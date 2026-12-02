@@ -1428,5 +1428,135 @@
 { "id": "q9", "text": "I already bought the groceries, so you ___ go to the supermarket today.", "correct": "don't have to", "options": ["don't have to", "mustn't", "must"] },
 { "id": "q10", "text": "If you want to pass the exam, you ___ study much harder.", "correct": "must", "options": ["mustn't", "don't have to", "must"] }
 ]
+},
+{
+    "id": "056",
+    "titre": "Should and Shouldn't for Advice",
+    "definition": "We use 'should' + base verb to give good advice or say what is the right thing to do, and 'shouldn't' + base verb to advise against something.",
+    "examples": [
+      "You should drink more water. / He shouldn't eat so much sugar. / Should I call the doctor?"
+    ],
+    "exampleSentences": [
+      "You look tired; you should get some rest.",
+      "People shouldn't spend too much time looking at screens before bed.",
+      "What should I wear to the job interview?"
+    ],
+    "instruction": "Choose the correct form using 'should' or 'shouldn't':",
+    "questions": [
+      { "id": "q1", "text": "You have a terrible toothache; you ___ go to the dentist right away.", "correct": "should", "options": ["shouldn't", "should", "should to"] },
+      { "id": "q2", "text": "It is raining heavily outside; you ___ forget to take your umbrella.", "correct": "shouldn't", "options": ["should", "don't should", "shouldn't"] },
+      { "id": "q3", "text": "Students ___ review their notes regularly before the final exam.", "correct": "should", "options": ["should", "shouldn't", "shoulds"] },
+      { "id": "q4", "text": "You ___ eat too many sweets if you want to stay healthy.", "correct": "shouldn't", "options": ["should", "shouldn't", "not should"] },
+      { "id": "q5", "text": "___ I bring anything to the dinner party tonight?", "correct": "Should", "options": ["Do should", "Shoulds", "Should"] },
+      { "id": "q6", "text": "He drives too fast; he ___ be more careful on the highway.", "correct": "should", "options": ["should", "shouldn't", "should to"] },
+      { "id": "q7", "text": "You ___ go to bed so late when you have an early class tomorrow.", "correct": "shouldn't", "options": ["should", "shouldn't", "shoulds"] },
+      { "id": "q8", "text": "If you want to improve your English, you ___ practice speaking every day.", "correct": "should", "options": ["shouldn't", "shoulds", "should"] },
+      { "id": "q9", "text": "Children ___ play with sharp knives in the kitchen.", "correct": "shouldn't", "options": ["shouldn't", "should", "not should"] },
+      { "id": "q10", "text": "She has a high fever, so she ___ stay home and rest today.", "correct": "should", "options": ["shouldn't", "should", "shoulds"] }
+    ]
+  },
+  {
+    "id": "057",
+    "titre": "May and Might for Possibility",
+    "definition": "We use 'may' and 'might' + base verb to talk about things that are possible in the present or future when we are not completely certain. The negative forms are 'may not' and 'might not'.",
+    "examples": [
+      "It might rain later this afternoon. / She may arrive on the evening train. / We might not have enough time."
+    ],
+    "exampleSentences": [
+      "Take a jacket because it might get cold tonight.",
+      "Paul isn't answering his phone; he may be in a meeting.",
+      "They might visit us next month if they get vacation days."
+    ],
+    "instruction": "Choose the correct option using 'may' or 'might' for possibility:",
+    "questions": [
+      { "id": "q1", "text": "Look at those gray clouds; it ___ rain later today.", "correct": "might", "options": ["mights", "might", "might to"] },
+      { "id": "q2", "text": "Where is Anna? — I'm not sure, she ___ be in the library.", "correct": "may", "options": ["is may", "mays", "may"] },
+      { "id": "q3", "text": "We ___ go to Kribi next weekend, depending on the weather.", "correct": "might", "options": ["might", "are might", "might going"] },
+      { "id": "q4", "text": "The traffic is very heavy, so we ___ arrive on time for the start of the movie.", "correct": "might not", "options": ["don't might", "might not", "not might"] },
+      { "id": "q5", "text": "Don't throw away that receipt; you ___ need it if you want to exchange the shirt.", "correct": "may", "options": ["may to", "mays", "may"] },
+      { "id": "q6", "text": "He hasn't decided yet, but he ___ study engineering at university.", "correct": "might", "options": ["might", "is might", "mights"] },
+      { "id": "q7", "text": "Be careful with that glass vase—it ___ break if you drop it.", "correct": "may", "options": ["mays", "may", "may to"] },
+      { "id": "q8", "text": "Sarah isn't feeling well, so she ___ come to the party tonight.", "correct": "may not", "options": ["doesn't may", "not may", "may not"] },
+      { "id": "q9", "text": "I can't find my keys; I ___ have left them in the car.", "correct": "might", "options": ["might", "mights", "am might"] },
+      { "id": "q10", "text": "Ask the teacher—she ___ know the answer to your question.", "correct": "may", "options": ["is may", "may", "may to"] }
+    ]
+  },
+  {
+    "id": "058",
+    "titre": "Could and Couldn't for Past Ability and Polite Requests",
+    "definition": "'Could' and 'couldn't' + base verb express general ability or inability in the past ('I could swim when I was five'). 'Could' is also used to make polite requests ('Could you help me, please?').",
+    "examples": [
+      "She could read at the age of four. / I couldn't sleep last night. / Could you pass me the salt, please?"
+    ],
+    "exampleSentences": [
+      "When my grandfather was young, he could run very fast.",
+      "We couldn't hear the speaker because the room was too noisy.",
+      "Could you repeat that question more slowly, please?"
+    ],
+    "instruction": "Choose the correct form using 'could' or 'couldn't':",
+    "questions": [
+      { "id": "q1", "text": "When I was six years old, I ___ already ride a bicycle.", "correct": "could", "options": ["can", "could", "coulds"] },
+      { "id": "q2", "text": "___ you please tell me how to get to the train station?", "correct": "Could", "options": ["Did could", "Coulds", "Could"] },
+      { "id": "q3", "text": "It was so dark in the room that we ___ see anything.", "correct": "couldn't", "options": ["couldn't", "can't", "didn't could"] },
+      { "id": "q4", "text": "Mozart ___ compose music when he was only five years old.", "correct": "could", "options": ["cans", "could", "could to"] },
+      { "id": "q5", "text": "I'm sorry I didn't call you yesterday; I ___ find my phone.", "correct": "couldn't", "options": ["can't", "not could", "couldn't"] },
+      { "id": "q6", "text": "___ you open the door for me, please? My hands are full.", "correct": "Could", "options": ["Could", "Are could", "Could to"] },
+      { "id": "q7", "text": "Before she took lessons, Maria ___ speak a single word of French.", "correct": "couldn't", "options": ["could", "couldn't", "didn't could"] },
+      { "id": "q8", "text": "Excuse me, ___ I borrow your pen for a moment?", "correct": "could", "options": ["do could", "coulds", "could"] },
+      { "id": "q9", "text": "We ___ go to the beach yesterday because it rained all day.", "correct": "couldn't", "options": ["couldn't", "can't", "not could"] },
+      { "id": "q10", "text": "My aunt ___ play three instruments when she was a teenager.", "correct": "could", "options": ["can", "could", "coulds"] }
+    ]
+  },
+  {
+    "id": "059",
+    "titre": "Gerunds and Infinitives: Basic Forms",
+    "definition": "A gerund is the '-ing' form of a verb used as a noun (after prepositions or as a subject: 'Swimming is fun'). An infinitive is 'to + base verb' (used after adjectives or to express purpose: 'It is easy to learn').",
+    "examples": [
+      "Reading helps you learn new words. / She is good at drawing. / I went to the store to buy milk."
+    ],
+    "exampleSentences": [
+      "Learning a new language takes time and practice.",
+      "Thank you for helping me with my project.",
+      "He is very happy to see his family again."
+    ],
+    "instruction": "Choose the correct gerund ('-ing') or infinitive ('to + verb') form:",
+    "questions": [
+      { "id": "q1", "text": "___ every morning keeps you healthy and energetic.", "correct": "Exercising", "options": ["To exercising", "Exercising", "Exercise"] },
+      { "id": "q2", "text": "She went to the library ___ some books for her research.", "correct": "to borrow", "options": ["borrowing", "borrow", "to borrow"] },
+      { "id": "q3", "text": "He is really good at ___ portraits.", "correct": "painting", "options": ["painting", "to paint", "paint"] },
+      { "id": "q4", "text": "It is important ___ plenty of water in hot weather.", "correct": "to drink", "options": ["drinking", "to drink", "drink"] },
+      { "id": "q5", "text": "Before ___ the house, make sure all the lights are off.", "correct": "leaving", "options": ["to leave", "leave", "leaving"] },
+      { "id": "q6", "text": "We were very excited ___ our cousins at the airport.", "correct": "to meet", "options": ["to meet", "meeting", "meet"] },
+      { "id": "q7", "text": "___ is my favorite hobby during the summer.", "correct": "Swimming", "options": ["Swim", "Swimming", "To swimming"] },
+      { "id": "q8", "text": "She turned on the radio ___ to the morning news.", "correct": "to listen", "options": ["listening", "listen", "to listen"] },
+      { "id": "q9", "text": "They are interested in ___ more about African history.", "correct": "learning", "options": ["learning", "to learn", "learn"] },
+      { "id": "q10", "text": "This math problem is quite difficult ___ without a calculator.", "correct": "to solve", "options": ["solving", "to solve", "solve"] }
+    ]
+  },
+  {
+    "id": "060",
+    "titre": "Verbs Followed by Gerunds",
+    "definition": "Certain English verbs are followed directly by a gerund ('verb-ing') rather than an infinitive. Common examples include 'enjoy', 'finish', 'avoid', 'mind', 'keep', 'suggest', 'miss', and 'practice'.",
+    "examples": [
+      "I enjoy reading. / She finished writing her essay. / Would you mind closing the window?"
+    ],
+    "exampleSentences": [
+      "They enjoy playing basketball on weekends.",
+      "Please avoid driving during rush hour if possible.",
+      "He kept talking even after the bell rang."
+    ],
+"instruction": "Choose the correct gerund form after each main verb:",
+"questions": [
+{ "id": "q1", "text": "We really enjoy ___ to live music on Friday nights.", "correct": "listening", "options": ["to listen", "listening", "listen"] },
+{ "id": "q2", "text": "Have you finished ___ your homework yet?", "correct": "doing", "options": ["to do", "do", "doing"] },
+{ "id": "q3", "text": "Would you mind ___ the door, please? It's noisy outside.", "correct": "closing", "options": ["closing", "to close", "close"] },
+{ "id": "q4", "text": "She suggested ___ a taxi because we were running late.", "correct": "taking", "options": ["to take", "taking", "take"] },
+{ "id": "q5", "text": "He avoids ___ fast food because he wants to stay fit.", "correct": "eating", "options": ["to eat", "eat", "eating"] },
+{ "id": "q6", "text": "You must practice ___ English every day to become fluent.", "correct": "speaking", "options": ["speaking", "to speak", "speak"] },
+{ "id": "q7", "text": "They kept ___ hard until the entire project was completed.", "correct": "working", "options": ["to work", "working", "work"] },
+{ "id": "q8", "text": "I miss ___ with my old friends from high school.", "correct": "hanging out", "options": ["to hang out", "hang out", "hanging out"] },
+{ "id": "q9", "text": "Stop ___ so much noise—the baby is sleeping!", "correct": "making", "options": ["making", "to make", "make"] },
+{ "id": "q10", "text": "My father gave up ___ five years ago and feels much healthier now.", "correct": "smoking", "options": ["to smoke", "smoking", "smoke"] }
+]
 }
 ]
