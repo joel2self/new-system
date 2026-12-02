@@ -1,188 +1,522 @@
 [
-{
-  "titre": "English Exercise 1",
-  "id": "exercise-1",
-  "slug": "exercise-1",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-1"
+  {
+    "id": "001",
+    "titre": "L'alphabet, les lettres et la prononciation",
+    "definition": "L'alphabet français compte 26 lettres : 6 voyelles (a, e, i, o, u, y) et 20 consonnes. On utilise aussi des accents (é, è, ê, à, ù) et des signes spéciaux comme la cédille (ç) pour préciser la prononciation des mots.",
+    "examples": [
+      "Voyelles : a, e, i, o, u, y / Consonnes : b, c, d, f, g... / Signes : é (accent aigu), è (accent grave), ç (cédille)"
+    ],
+    "exampleSentences": [
+      "Mon prénom commence par la lettre M et se termine par un E.",
+      "Le mot « garçon » s'écrit avec un c cédille (ç).",
+      "Pouvez-vous épeler votre nom de famille, s'il vous plaît ?"
+    ],
+    "instruction": "Choisissez la bonne réponse concernant l'alphabet et la prononciation en français :",
+    "questions": [
+      { "id": "q1", "text": "Combien de lettres y a-t-il au total dans l'alphabet français ?", "correct": "26 lettres", "options": ["24 lettres", "26 lettres", "28 lettres"] },
+      { "id": "q2", "text": "Parmi ces lettres, laquelle est une voyelle ?", "correct": "Y", "options": ["H", "R", "Y"] },
+      { "id": "q3", "text": "Quel signe utilise-t-on sous la lettre « c » pour obtenir le son [s] devant « a, o, u » ?", "correct": "La cédille (ç)", "options": ["La cédille (ç)", "L'apostrophe (')", "Le tréma (ë)"] },
+      { "id": "q4", "text": "Quelle lettre vient juste après la lettre « P » dans l'alphabet ?", "correct": "Q", "options": ["O", "Q", "R"] },
+      { "id": "q5", "text": "Comment s'appelle l'accent sur la lettre « é » dans le mot « école » ?", "correct": "L'accent aigu", "options": ["L'accent grave", "L'accent circonflexe", "L'accent aigu"] },
+      { "id": "q6", "text": "Combien de voyelles compte l'alphabet français ?", "correct": "6 voyelles", "options": ["6 voyelles", "5 voyelles", "7 voyelles"] },
+      { "id": "q7", "text": "Dans le mot « homme », comment prononce-t-on la première lettre « h » ?", "correct": "Elle est muette (on ne la prononce pas)", "options": ["Comme un [k]", "Elle est muette (on ne la prononce pas)", "Comme un [ch]"] },
+      { "id": "q8", "text": "Quelle lettre se situe exactement entre « L » et « N » ?", "correct": "M", "options": ["K", "O", "M"] },
+      { "id": "q9", "text": "Quel groupe de deux lettres produit le son [o] dans le mot « bateau » ?", "correct": "eau", "options": ["eau", "ou", "oi"] },
+      { "id": "q10", "text": "Quelle est la dernière lettre de l'alphabet français ?", "correct": "Z", "options": ["W", "Z", "Y"] }
+    ]
+  },
+  {
+    "id": "002",
+    "titre": "Les salutations et les formules de politesse",
+    "definition": "Les salutations permettent d'aborder quelqu'un ou de prendre congé selon le moment de la journée et le degré de familiarité. Les formules de politesse servent à remercier, s'excuser ou demander quelque chose avec respect.",
+    "examples": [
+      "Bonjour, Bonsoir, Salut, Au revoir, À bientôt, Merci, S'il vous plaît, Pardon, Excusez-moi"
+    ],
+    "exampleSentences": [
+      "Bonjour madame, comment allez-vous aujourd'hui ?",
+      "Je voudrais un café, s'il vous plaît.",
+      "Merci beaucoup pour votre aide ! — Je vous en prie."
+    ],
+    "instruction": "Choisissez la salutation ou la formule de politesse adaptée à la situation :",
+    "questions": [
+      { "id": "q1", "text": "Que dit-on pour saluer quelqu'un le soir à partir de 18 heures ?", "correct": "Bonsoir", "options": ["Bonjour", "Bonsoir", "Bonne nuit"] },
+      { "id": "q2", "text": "Que répondez-vous poliment quand quelqu'un vous dit « Merci beaucoup » ?", "correct": "De rien / Je vous en prie", "options": ["S'il vous plaît", "Pardon", "De rien / Je vous en prie"] },
+      { "id": "q3", "text": "Quelle formule utilise-t-on pour saluer un ami proche de manière familière ?", "correct": "Salut !", "options": ["Salut !", "Enchanté monsieur", "Mes respects"] },
+      { "id": "q4", "text": "Que dit-on à quelqu'un qui va aller se coucher pour dormir ?", "correct": "Bonne nuit", "options": ["Bonsoir", "Bonne nuit", "Bon appétit"] },
+      { "id": "q5", "text": "Vous marchez involontairement sur le pied de quelqu'un dans le bus. Que dites-vous ?", "correct": "Pardon / Excusez-moi", "options": ["Merci bien", "À tout à l'heure", "Pardon / Excusez-moi"] },
+      { "id": "q6", "text": "Quelle expression utilise-t-on avant de commencer un repas avec d'autres personnes ?", "correct": "Bon appétit !", "options": ["Bon appétit !", "Bonne chance !", "Bon voyage !"] },
+      { "id": "q7", "text": "Que dit-on quand on rencontre une personne pour la toute première fois ?", "correct": "Enchanté(e)", "options": ["À demain", "Enchanté(e)", "Bonne journée"] },
+      { "id": "q8", "text": "Vous quittez vos collègues le vendredi soir. Que leur souhaitez-vous ?", "correct": "Bon week-end !", "options": ["Bon courage !", "Bonne nuit !", "Bon week-end !"] },
+      { "id": "q9", "text": "Quel mot ajoute-t-on à la fin d'une demande adressée à un adulte inconnu ?", "correct": "s'il vous plaît", "options": ["s'il vous plaît", "s'il te plaît", "à bientôt"] },
+      { "id": "q10", "text": "Que dit-on à un ami qui part en vacances en avion ?", "correct": "Bon voyage !", "options": ["Bon appétit !", "Bon voyage !", "À tes souhaits !"] }
+    ]
+  },
+  {
+    "id": "003",
+    "titre": "Les nombres, les chiffres et les calculs simples",
+    "definition": "Les chiffres (de 0 à 9) permettent d'écrire tous les nombres (dix, vingt, trente, quarante, cinquante, soixante, soixante-dix, quatre-vingts, quatre-vingt-dix, cent, mille). Les opérations de base sont l'addition (+), la soustraction (-), la multiplication (×) et la division (÷).",
+    "examples": [
+      "15 = quinze, 21 = vingt et un, 70 = soixante-dix, 80 = quatre-vingts, 100 = cent"
+    ],
+    "exampleSentences": [
+      "Dans ma classe, il y a trente-deux élèves.",
+      "Dix plus cinq font quinze.",
+      "Ce cahier coûte deux mille francs."
+    ],
+    "instruction": "Choisissez la bonne écriture du nombre ou le bon résultat du calcul :",
+    "questions": [
+      { "id": "q1", "text": "Comment écrit-on le nombre « 16 » en lettres ?", "correct": "seize", "options": ["six", "seize", "soixante"] },
+      { "id": "q2", "text": "Combien font : douze + huit ?", "correct": "vingt", "options": ["dix-huit", "vingt-deux", "vingt"] },
+      { "id": "q3", "text": "Comment écrit-on le nombre « 75 » en français standard ?", "correct": "soixante-quinze", "options": ["soixante-quinze", "septante-cinq", "soixante-cinq"] },
+      { "id": "q4", "text": "Combien font : cinquante - quinze ?", "correct": "trente-cinq", "options": ["quarante-cinq", "trente-cinq", "vingt-cinq"] },
+      { "id": "q5", "text": "Comment s'écrit le nombre « 80 » en lettres ?", "correct": "quatre-vingts", "options": ["quatre-vingt", "huitante", "quatre-vingts"] },
+      { "id": "q6", "text": "Combien font : quatre × cinq ?", "correct": "vingt", "options": ["vingt", "neuf", "vingt-cinq"] },
+      { "id": "q7", "text": "À quel nombre correspond « quatre-vingt-douze » ?", "correct": "92", "options": ["82", "92", "72"] },
+      { "id": "q8", "text": "Combien font : trente ÷ trois ?", "correct": "dix", "options": ["neuf", "onze", "dix"] },
+      { "id": "q9", "text": "Comment écrit-on le nombre « 21 » en lettres ?", "correct": "vingt et un", "options": ["vingt et un", "vingt-un", "vingts et un"] },
+      { "id": "q10", "text": "Quel nombre vient juste après « quatre-vingt-dix-neuf » ?", "correct": "cent", "options": ["mille", "cent", "quatre-vingt-dix"] }
+    ]
+  },
+  {
+    "id": "004",
+    "titre": "Les jours de la semaine, les mois et les saisons",
+    "definition": "La semaine compte 7 jours (lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche). L'année compte 12 mois (de janvier à décembre) et est divisée en 4 saisons dans les régions tempérées (le printemps, l'été, l'automne, l'hiver).",
+    "examples": [
+      "Jours : lundi, mardi... / Mois : janvier, février, mars... / Saisons : printemps, été, automne, hiver"
+    ],
+    "exampleSentences": [
+      "Le samedi et le dimanche forment le week-end.",
+      "La rentrée scolaire a souvent lieu au mois de septembre.",
+      "En été, il fait chaud et les journées sont longues."
+    ],
+    "instruction": "Choisissez le jour, le mois ou la saison qui correspond à la question :",
+    "questions": [
+      { "id": "q1", "text": "Quel jour de la semaine vient juste après jeudi ?", "correct": "vendredi", "options": ["mercredi", "vendredi", "samedi"] },
+      { "id": "q2", "text": "Quel est le premier mois de l'année ?", "correct": "janvier", "options": ["décembre", "février", "janvier"] },
+      { "id": "q3", "text": "Pendant quelle saison les feuilles des arbres tombent-elles dans les pays tempérés ?", "correct": "l'automne", "options": ["l'automne", "le printemps", "l'été"] },
+      { "id": "q4", "text": "Quel est le dernier jour de la semaine du calendrier français ?", "correct": "dimanche", "options": ["samedi", "dimanche", "lundi"] },
+      { "id": "q5", "text": "Quel mois compte généralement 28 jours (ou 29 les années bissextiles) ?", "correct": "février", "options": ["mars", "avril", "février"] },
+      { "id": "q6", "text": "Quelle saison vient juste après l'hiver ?", "correct": "le printemps", "options": ["le printemps", "l'été", "l'automne"] },
+      { "id": "q7", "text": "Si aujourd'hui nous sommes mardi, quel jour étions-nous hier ?", "correct": "lundi", "options": ["mercredi", "lundi", "dimanche"] },
+      { "id": "q8", "text": "Quel est le douzième et dernier mois de l'année ?", "correct": "décembre", "options": ["novembre", "octobre", "décembre"] },
+      { "id": "q9", "text": "Quelle préposition utilise-t-on devant « printemps » pour dire « au printemps » ?", "correct": "au", "options": ["au", "en", "à"] },
+      { "id": "q10", "text": "Quel mois se situe entre juin et août ?", "correct": "juillet", "options": ["mai", "juillet", "septembre"] }
+    ]
+  },
+  {
+    "id": "005",
+"titre": "Les couleurs et les formes géométriques",
+"definition": "Les couleurs permettent de décrire l'apparence des objets (blanc, noir, rouge, bleu, vert, jaune, orange, rose, violet, gris, marron). Les formes géométriques de base désignent leur contour (le cercle/rond, le carré, le rectangle, le triangle, l'étoile, le losange).",
+"examples": [
+"Couleurs : rouge, bleu, vert, jaune, blanc, noir / Formes : un cercle, un carré, un triangle, un rectangle"
+],
+"exampleSentences": [
+"Le drapeau du Cameroun est vert, rouge et jaune avec une étoile jaune.",
+"La table de la salle à manger est rectangulaire.",
+"Le ballon de football est rond."
+],
+"instruction": "Choisissez la couleur ou la forme géométrique qui convient :",
+"questions": [
+{ "id": "q1", "text": "Quelle couleur obtient-on en mélangeant du bleu et du jaune ?", "correct": "du vert", "options": ["du violet", "du vert", "de l'orange"] },
+{ "id": "q2", "text": "Quelle forme géométrique possède trois côtés et trois angles ?", "correct": "un triangle", "options": ["un carré", "un cercle", "un triangle"] },
+{ "id": "q3", "text": "De quelle couleur est la neige fraîche ?", "correct": "blanche", "options": ["blanche", "grise", "noire"] },
+{ "id": "q4", "text": "Quelle forme géométrique a quatre côtés de même longueur et quatre angles droits ?", "correct": "un carré", "options": ["un rectangle", "un carré", "un rond"] },
+{ "id": "q5", "text": "Quelle couleur obtient-on en mélangeant du rouge et du blanc ?", "correct": "du rose", "options": ["du marron", "du gris", "du rose"] },
+{ "id": "q6", "text": "Quelle est la forme d'une pièce de monnaie ou d'une roue de vélo ?", "correct": "ronde (un cercle)", "options": ["ronde (un cercle)", "carrée", "triangulaire"] },
+{ "id": "q7", "text": "De quelle couleur est un citron bien mûr ?", "correct": "jaune", "options": ["bleu", "jaune", "violet"] },
+{ "id": "q8", "text": "Quelle couleur obtient-on en mélangeant du rouge et du bleu ?", "correct": "du violet", "options": ["de l'orange", "du vert", "du violet"] },
+{ "id": "q9", "text": "Quelle forme a une feuille de papier standard A4 ?", "correct": "rectangulaire", "options": ["rectangulaire", "circulaire", "triangulaire"] },
+{ "id": "q10", "text": "Quelle couleur obtient-on en mélangeant du noir et du blanc ?", "correct": "du gris", "options": ["du marron", "du gris", "du beige"] }
+]
 },
 {
-  "titre": "English Exercise 2",
-  "id": "exercise-2",
-  "slug": "exercise-2",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/Vocab-2"
+    "id": "006",
+    "titre": "La famille et les relations familiales",
+    "definition": "Le vocabulaire de la famille désigne les liens de parenté proches (parents, père, mère, frère, sœur, fils, fille) et élargis (grands-parents, oncle, tante, cousin, cousine, neveu, nièce, mari, femme).",
+    "examples": [
+      "le père, la mère, le frère, la sœur, le grand-père, la grand-mère, l'oncle, la tante, le cousin, la cousine"
+    ],
+    "exampleSentences": [
+      "Mes parents ont trois enfants : deux garçons et une fille.",
+      "La sœur de ma mère est ma tante.",
+      "Nous rendons visite à nos grands-parents chaque dimanche."
+    ],
+    "instruction": "Choisissez le membre de la famille qui correspond à la définition :",
+    "questions": [
+      { "id": "q1", "text": "Comment appelle-t-on le frère de votre père ou de votre mère ?", "correct": "votre oncle", "options": ["votre cousin", "votre oncle", "votre neveu"] },
+      { "id": "q2", "text": "Comment appelle-t-on la fille de votre oncle et de votre tante ?", "correct": "votre cousine", "options": ["votre nièce", "votre sœur", "votre cousine"] },
+      { "id": "q3", "text": "Comment appelle-t-on le père de votre mère ?", "correct": "votre grand-père", "options": ["votre grand-père", "votre beau-père", "votre parrain"] },
+      { "id": "q4", "text": "Comment appelle-t-on le fils de votre frère ou de votre sœur ?", "correct": "votre neveu", "options": ["votre cousin", "votre neveu", "votre petit-fils"] },
+      { "id": "q5", "text": "Comment appelle-t-on la sœur de votre père ?", "correct": "votre tante", "options": ["votre nièce", "votre grand-mère", "votre tante"] },
+      { "id": "q6", "text": "Comment appelle-t-on la fille de votre frère ou de votre sœur ?", "correct": "votre nièce", "options": ["votre nièce", "votre cousine", "votre belle-sœur"] },
+      { "id": "q7", "text": "Comment appelle-t-on l'homme avec qui une femme est mariée ?", "correct": "son mari (son époux)", "options": ["son frère", "son mari (son époux)", "son gendre"] },
+      { "id": "q8", "text": "Comment appelle-t-on un enfant qui n'a ni frère ni sœur ?", "correct": "un enfant unique", "options": ["un jumeau", "un cadet", "un enfant unique"] },
+      { "id": "q9", "text": "Comment appelle-t-on l'ensemble formé par le père et la mère ?", "correct": "les parents", "options": ["les parents", "les grands-parents", "les beaux-parents"] },
+      { "id": "q10", "text": "Comment appelle-t-on la mère de votre mari ou de votre femme ?", "correct": "votre belle-mère", "options": ["votre tante", "votre belle-mère", "votre marraine"] }
+    ]
+  },
+  {
+    "id": "007",
+    "titre": "Les pays, les nationalités et les langues",
+    "definition": "Les noms de pays prennent une majuscule (le Cameroun, la France, l'Espagne, le Japon), tandis que les adjectifs de nationalité et les noms de langues s'écrivent avec une minuscule en français (un étudiant camerounais, parler français).",
+    "examples": [
+      "Cameroun -> camerounais(e) / France -> français(e) / Allemagne -> allemand(e) / Italie -> italien(ne)"
+    ],
+    "exampleSentences": [
+      "Elle est née à Dakar, elle est sénégalaise.",
+      "Au Canada, on parle français et anglais.",
+      "Mon voisin est espagnol et vient de Madrid."
+    ],
+    "instruction": "Choisissez le pays, la nationalité ou la langue qui convient :",
+    "questions": [
+      { "id": "q1", "text": "Quelle est la nationalité d'une femme qui vient du Cameroun ?", "correct": "camerounaise", "options": ["camerounais", "camerounaise", "cameroune"] },
+      { "id": "q2", "text": "Quelle langue parle-t-on principalement au Brésil ?", "correct": "le portugais", "options": ["l'espagnol", "le brésilien", "le portugais"] },
+      { "id": "q3", "text": "Quel pays a pour capitale Rome ?", "correct": "l'Italie", "options": ["l'Italie", "l'Espagne", "la Grèce"] },
+      { "id": "q4", "text": "Comment appelle-t-on un habitant de la Côte d'Ivoire ?", "correct": "un Ivoirien", "options": ["un Côtois", "un Ivoirien", "un Ivoire"] },
+      { "id": "q5", "text": "Quelle est la nationalité d'un homme originaire d'Allemagne ?", "correct": "allemand", "options": ["alleman", "allemande", "allemand"] },
+      { "id": "q6", "text": "Quel pays a pour capitale Tokyo ?", "correct": "le Japon", "options": ["le Japon", "la Chine", "la Corée"] },
+      { "id": "q7", "text": "Quelle langue parle-t-on en Égypte et au Maroc ?", "correct": "l'arabe", "options": ["le turc", "l'arabe", "le persan"] },
+      { "id": "q8", "text": "Comment appelle-t-on une femme originaire du Canada ?", "correct": "une Canadienne", "options": ["une Canadoise", "une Canadien", "une Canadienne"] },
+      { "id": "q9", "text": "Quel pays européen a pour capitale Madrid ?", "correct": "l'Espagne", "options": ["l'Espagne", "le Portugal", "la Belgique"] },
+      { "id": "q10", "text": "Quelle est la langue officielle du Sénégal et du Gabon ?", "correct": "le français", "options": ["l'anglais", "le français", "le portugais"] }
+    ]
+  },
+  {
+    "id": "008",
+    "titre": "Les professions et les métiers courants",
+    "definition": "Les noms de métiers désignent l'activité professionnelle d'une personne. Beaucoup changent de terminaison au féminin (boulanger -> boulangère, infirmier -> infirmière, acteur -> actrice), tandis que d'autres gardent la même forme (médecin, professeur, journaliste, dentiste).",
+    "examples": [
+      "le médecin, l'enseignant(e), le boulanger / la boulangère, le pompier, l'avocat(e), le mécanicien / la mécanicienne"
+    ],
+    "exampleSentences": [
+      "Le boulanger prépare du pain frais chaque matin.",
+      "Ma sœur est infirmière à l'hôpital central.",
+      "Le mécanicien répare le moteur de la voiture."
+    ],
+    "instruction": "Choisissez le métier qui correspond à la description :",
+    "questions": [
+      { "id": "q1", "text": "Qui soigne les personnes malades à l'hôpital ou dans son cabinet ?", "correct": "le médecin", "options": ["le juge", "le médecin", "le facteur"] },
+      { "id": "q2", "text": "Qui éteint les incendies et porte secours aux personnes en danger ?", "correct": "le pompier", "options": ["le plombier", "le boulanger", "le pompier"] },
+      { "id": "q3", "text": "Qui prépare et vend du pain et des croissants ?", "correct": "le boulanger", "options": ["le boulanger", "le boucher", "le pharmacien"] },
+      { "id": "q4", "text": "Qui enseigne aux élèves dans une école ou un lycée ?", "correct": "le professeur", "options": ["l'architecte", "le professeur", "le coiffeur"] },
+      { "id": "q5", "text": "Qui distribue le courrier et les colis dans les boîtes aux lettres ?", "correct": "le facteur", "options": ["le serveur", "le chauffeur", "le facteur"] },
+      { "id": "q6", "text": "Qui soigne les caries et prend soin des dents ?", "correct": "le dentiste", "options": ["le dentiste", "le vétérinaire", "l'opticien"] },
+      { "id": "q7", "text": "Qui soigne les animaux malades ou blessés ?", "correct": "le vétérinaire", "options": ["le jardinier", "le vétérinaire", "le pharmacien"] },
+      { "id": "q8", "text": "Qui coupe et coiffe les cheveux des clients dans un salon ?", "correct": "le coiffeur", "options": ["le tailleur", "le peintre", "le coiffeur"] },
+      { "id": "q9", "text": "Qui défend ses clients devant un tribunal ?", "correct": "l'avocat", "options": ["l'avocat", "le journaliste", "le comptable"] },
+      { "id": "q10", "text": "Qui prépare les plats dans la cuisine d'un restaurant ?", "correct": "le cuisinier", "options": ["le serveur", "le cuisinier", "l'épicier"] }
+    ]
+  },
+  {
+    "id": "009",
+    "titre": "Les objets de la maison",
+    "definition": "Les objets de la maison regroupent les ustensiles de cuisine (assiette, verre, fourchette, couteau, cuillère, casserole), les appareils électroménagers (réfrigérateur, aspirateur, fer à repasser, machine à laver) et les accessoires du quotidien (lampe, miroir, oreiller, serviette).",
+    "examples": [
+      "une assiette, un verre, une cuillère, un couteau, une casserole, une lampe, un miroir, une clé"
+    ],
+    "exampleSentences": [
+      "Mets les aliments frais dans le réfrigérateur.",
+      "J'ai besoin d'un couteau et d'une fourchette pour manger.",
+      "Allume la lampe du salon, il commence à faire sombre."
+    ],
+    "instruction": "Choisissez l'objet de la maison qui correspond à son usage :",
+    "questions": [
+      { "id": "q1", "text": "Quel ustensile utilise-t-on pour manger de la soupe ?", "correct": "une cuillère", "options": ["une fourchette", "une cuillère", "un couteau"] },
+      { "id": "q2", "text": "Dans quel appareil range-t-on les aliments pour les garder au froid ?", "correct": "le réfrigérateur", "options": ["le four", "le lave-linge", "le réfrigérateur"] },
+      { "id": "q3", "text": "Quel objet pose-t-on sous sa tête pour dormir confortablement dans son lit ?", "correct": "un oreiller", "options": ["un oreiller", "un tapis", "un rideau"] },
+      { "id": "q4", "text": "Avec quel objet ouvre-t-on la serrure d'une porte fermée ?", "correct": "une clé", "options": ["une prise", "une clé", "une brosse"] },
+      { "id": "q5", "text": "Quel objet accroché au mur permet de voir son reflet ?", "correct": "un miroir", "options": ["un tableau", "une horloge", "un miroir"] },
+      { "id": "q6", "text": "Quel appareil utilise-t-on pour nettoyer la poussière sur le tapis ou le sol ?", "correct": "un aspirateur", "options": ["un aspirateur", "un grille-pain", "un sèche-cheveux"] },
+      { "id": "q7", "text": "Dans quoi verse-t-on de l'eau ou du jus pour boire ?", "correct": "un verre", "options": ["une assiette", "un verre", "une poêle"] },
+      { "id": "q8", "text": "Quel appareil utilise-t-on pour enlever les plis des vêtements après le lavage ?", "correct": "un fer à repasser", "options": ["un mixeur", "un ventilateur", "un fer à repasser"] },
+{ "id": "q9", "text": "Avec quoi s'essuie-t-on les mains et le corps après la douche ?", "correct": "une serviette", "options": ["une serviette", "une nappe", "un drap"] },
+{ "id": "q10", "text": "Quel objet met-on devant les fenêtres pour bloquer la lumière du soleil ?", "correct": "des rideaux", "options": ["des coussins", "des rideaux", "des étagères"] }
+]
 },
 {
-  "titre": "English Exercise 3",
-  "id": "exercise-3",
-  "slug": "exercise-3",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-3"
-},
-{
-  "titre": "English Exercise 4",
-  "id": "exercise-4",
-  "slug": "exercise-4",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/Vocab-4"
-},
-{
-  "titre": "English Exercise 5",
-  "id": "exercise-5",
-  "slug": "exercise-5",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-5"
-},
-{
-  "titre": "English Exercise 6",
-  "id": "exercise-6",
-  "slug": "exercise-6",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-6"
-},
-{
-  "titre": "English Exercise 7",
-  "id": "exercise-7",
-  "slug": "exercise-7",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-7"
-},
-{
-  "titre": "English Exercise 8",
-  "id": "exercise-8",
-  "slug": "exercise-8",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-8"
-},
-{
-  "titre": "English Exercise 9",
-  "id": "exercise-9",
-  "slug": "exercise-9",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-9"
-},
-{
-  "titre": "English Exercise 10",
-  "id": "exercise-10",
-  "slug": "exercise-10",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-10"
-},
-{
-  "titre": "English Exercise 11",
-  "id": "exercise-11",
-  "slug": "exercise-11",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-11"
-},
-{
-  "titre": "English Exercise 12",
-  "id": "exercise-12",
-  "slug": "exercise-12",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-12"
-},
-{
-  "titre": "English Exercise 13",
-  "id": "exercise-13",
-  "slug": "exercise-13",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-13"
-},
-{
-  "titre": "English Exercise 14",
-  "id": "exercise-14",
-  "slug": "exercise-14",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-14"
-},
-{
-  "titre": "English Exercise 15",
-  "id": "exercise-15",
-  "slug": "exercise-15",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-15"
-},
-{
-  "titre": "English Exercise 16",
-  "id": "exercise-16",
-  "slug": "exercise-16",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-16"
-},
-{
-  "titre": "English Exercise 17",
-  "id": "exercise-17",
-  "slug": "exercise-17",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-17"
-},
-{
-  "titre": "English Exercise 18",
-  "id": "exercise-18",
-  "slug": "exercise-18",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-18"
-},
-{
-  "titre": "English Exercise 19",
-  "id": "exercise-19",
-  "slug": "exercise-19",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-19"
-},
-{
-  "titre": "English Exercise 20",
-  "id": "exercise-20",
-  "slug": "exercise-20",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-20"
-},
-{
-  "titre": "English Exercise 21",
-  "id": "exercise-21",
-  "slug": "exercise-21",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-21"
+"id": "010",
+"titre": "Les pièces de la maison et les meubles",
+"definition": "Une maison ou un appartement se divise en plusieurs pièces (le salon, la cuisine, la chambre, la salle de bain, les toilettes, l'entrée, le couloir) équipées de meubles adaptés à chaque usage (le lit, l'armoire, le canapé, la table, la chaise, le bureau).",
+"examples": [
+"Pièces : le salon, la cuisine, la chambre, la salle de bain / Meubles : le lit, le canapé, la table, l'armoire"
+],
+"exampleSentences": [
+"Nous regardons la télévision assis sur le canapé du salon.",
+"Je range mes vêtements dans l'armoire de ma chambre.",
+"Ma mère prépare le repas dans la cuisine."
+],
+"instruction": "Choisissez la pièce de la maison ou le meuble qui correspond à la description :",
+"questions": [
+{ "id": "q1", "text": "Dans quelle pièce de la maison prépare-t-on les repas ?", "correct": "la cuisine", "options": ["la chambre", "la cuisine", "le salon"] },
+{ "id": "q2", "text": "Quel meuble confortable du salon permet d'asseoir plusieurs personnes ?", "correct": "le canapé", "options": ["le lit", "l'armoire", "le canapé"] },
+{ "id": "q3", "text": "Dans quelle pièce trouve-t-on la douche, la baignoire et le lavabo ?", "correct": "la salle de bain", "options": ["la salle de bain", "la salle à manger", "le grenier"] },
+{ "id": "q4", "text": "Dans quel meuble de la chambre range-t-on ses vêtements sur des cintres ?", "correct": "l'armoire", "options": ["le fauteuil", "l'armoire", "la table basse"] },
+{ "id": "q5", "text": "Dans quelle pièce dort-on la nuit ?", "correct": "la chambre", "options": ["le couloir", "le garage", "la chambre"] },
+{ "id": "q6", "text": "Sur quel meuble pose-t-on son ordinateur et ses cahiers pour étudier ou travailler ?", "correct": "le bureau", "options": ["le bureau", "le canapé", "la commode"] },
+{ "id": "q7", "text": "Où gare-t-on la voiture dans une maison individuelle ?", "correct": "dans le garage", "options": ["dans le salon", "dans le garage", "dans la cave"] },
+{ "id": "q8", "text": "Quel meuble place-t-on généralement juste à côté du lit pour poser un réveil ou une lampe ?", "correct": "une table de nuit", "options": ["une bibliothèque", "une table à manger", "une table de nuit"] },
+{ "id": "q9", "text": "Sur quel meuble range-t-on de nombreux livres dans le salon ou le bureau ?", "correct": "une bibliothèque", "options": ["une bibliothèque", "un lavabo", "un tabouret"] },
+{ "id": "q10", "text": "Comment s'appelle l'espace extérieur en hauteur d'un appartement où l'on peut prendre l'air ?", "correct": "le balcon", "options": ["le sous-sol", "le balcon", "le couloir"] }
+]
 },
  {
-    "titre": "English Exercise 22",
-    "id": "exercise-22",
-    "slug": "exercise-22",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-22"
+    "id": "011",
+    "titre": "Les aliments et les produits alimentaires",
+    "definition": "Les aliments regroupent les produits de base nécessaires à l'alimentation quotidienne : les céréales et féculents (pain, riz, pâtes, farine), les protéines (viande, poulet, poisson, œufs), les produits laitiers (lait, fromage, beurre, yaourt) et les condiments (sel, sucre, huile).",
+    "examples": [
+      "le pain, le riz, la viande, le poisson, l'œuf, le fromage, le beurre, le sucre, le sel, l'huile"
+    ],
+    "exampleSentences": [
+      "Le matin, je mange du pain avec du beurre et de la confiture.",
+      "Au déjeuner, nous préparons du riz avec du poisson braisé.",
+      "Il faut ajouter un peu de sel dans la sauce."
+    ],
+    "instruction": "Choisissez l'aliment ou le produit alimentaire qui correspond à la description :",
+    "questions": [
+      { "id": "q1", "text": "Quel aliment blanc et sucré met-on souvent dans le café ou les gâteaux ?", "correct": "le sucre", "options": ["le sel", "le sucre", "le poivre"] },
+      { "id": "q2", "text": "Quel produit laitier fabrique-t-on à partir du lait et mange-t-on souvent avec du pain ?", "correct": "le fromage", "options": ["la farine", "le miel", "le fromage"] },
+      { "id": "q3", "text": "Quel aliment est pondu par la poule et possède une coquille ?", "correct": "un œuf", "options": ["un œuf", "un yaourt", "un biscuit"] },
+      { "id": "q4", "text": "Avec quel ingrédient de base le boulanger fabrique-t-il le pain ?", "correct": "la farine", "options": ["le riz", "la farine", "le beurre"] },
+      { "id": "q5", "text": "Quel produit sucré est fabriqué par les abeilles ?", "correct": "le miel", "options": ["la confiture", "le chocolat", "le miel"] },
+      { "id": "q6", "text": "Quel aliment vit dans l'eau et se mange grillé ou en sauce ?", "correct": "le poisson", "options": ["le poisson", "le poulet", "le bœuf"] },
+      { "id": "q7", "text": "Quelle matière grasse jaune utilise-t-on pour tartiner le pain ou cuisiner ?", "correct": "le beurre", "options": ["le vinaigre", "le beurre", "la moutarde"] },
+      { "id": "q8", "text": "Quel produit utilise-t-on pour donner un goût salé aux plats ?", "correct": "le sel", "options": ["le sucre", "la vanille", "le sel"] },
+      { "id": "q9", "text": "Quel aliment en grains blancs est la base de nombreux plats en Afrique et en Asie ?", "correct": "le riz", "options": ["le riz", "les pâtes", "le fromage"] },
+      { "id": "q10", "text": "Quel produit liquide utilise-t-on dans la poêle pour faire frire des aliments ?", "correct": "l'huile", "options": ["le lait", "l'huile", "le yaourt"] }
+    ]
   },
   {
-    "titre": "English Exercise 23",
-    "id": "exercise-23",
-    "slug": "exercise-23",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-23"
+    "id": "012",
+    "titre": "Les fruits et les légumes",
+    "definition": "Les fruits sont généralement sucrés et se mangent souvent en dessert ou en collation (banane, mangue, ananas, orange, pomme, papaye, avocat), tandis que les légumes accompagnent les plats salés (tomate, carotte, oignon, pomme de terre, haricot vert, chou, gombo).",
+    "examples": [
+      "Fruits : la banane, la mangue, l'ananas, l'orange, la pomme / Légumes : la tomate, la carotte, l'oignon, la pomme de terre"
+    ],
+    "exampleSentences": [
+      "J'ai acheté des mangues et des bananes bien mûres au marché.",
+      "Pour faire cette salade, il faut des tomates et des carottes râpées.",
+      "L'ananas est un fruit tropical très juteux."
+    ],
+    "instruction": "Choisissez le fruit ou le légume qui correspond à la description :",
+    "questions": [
+      { "id": "q1", "text": "Quel fruit allongé a une peau jaune qu'il faut éplucher avant de le manger ?", "correct": "la banane", "options": ["la pomme", "la banane", "la fraise"] },
+      { "id": "q2", "text": "Quel légume orange et allongé pousse sous la terre et plaît beaucoup aux lapins ?", "correct": "la carotte", "options": ["la courgette", "le poivron", "la carotte"] },
+      { "id": "q3", "text": "Quel légume fait souvent pleurer les yeux quand on le coupe en petits morceaux ?", "correct": "l'oignon", "options": ["l'oignon", "le concombre", "le haricot"] },
+      { "id": "q4", "text": "Quel fruit rond et orange est très riche en vitamine C et sert à faire du jus ?", "correct": "l'orange", "options": ["la poire", "l'orange", "le raisin"] },
+      { "id": "q5", "text": "Quel légume rouge et rond utilise-t-on très souvent dans les salades et les sauces ?", "correct": "la tomate", "options": ["l'aubergine", "le chou", "la tomate"] },
+      { "id": "q6", "text": "Quel gros fruit vert à l'extérieur et rouge avec des pépins noirs à l'intérieur est très rafraîchissant ?", "correct": "la pastèque", "options": ["la pastèque", "la mangue", "le citron"] },
+      { "id": "q7", "text": "Avec quel légume (tubercule) prépare-t-on les frites et la purée ?", "correct": "la pomme de terre", "options": ["le radis", "la pomme de terre", "l'épinard"] },
+      { "id": "q8", "text": "Quel fruit jaune est très acide au goût ?", "correct": "le citron", "options": ["la papaye", "la pêche", "le citron"] },
+      { "id": "q9", "text": "Quel fruit tropical possède une peau épaisse et rugueuse et une couronne de feuilles vertes au sommet ?", "correct": "l'ananas", "options": ["l'ananas", "la cerise", "le kiwi"] },
+      { "id": "q10", "text": "Comment appelle-t-on les petits fruits ronds, verts ou noirs, qui poussent en grappes ?", "correct": "le raisin", "options": ["les noix", "le raisin", "les prunes"] }
+    ]
   },
   {
-    "titre": "English Exercise 24",
-    "id": "exercise-24",
-    "slug": "exercise-24",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-24"
+    "id": "013",
+    "titre": "Les boissons et les repas",
+    "definition": "La journée s'organise autour de trois repas principaux : le petit-déjeuner (le matin), le déjeuner (à midi) et le dîner (le soir), auxquels peut s'ajouter le goûter l'après-midi. On les accompagne de diverses boissons (eau, jus, lait, café, thé, soda).",
+    "examples": [
+      "Repas : le petit-déjeuner, le déjeuner, le goûter, le dîner / Boissons : l'eau, le jus d'orange, le café, le thé, le lait"
+    ],
+    "exampleSentences": [
+      "Le matin, je prends mon petit-déjeuner avec une tasse de thé.",
+      "À midi, nous déjeunons ensemble à la cantine.",
+      "Il faut boire beaucoup d'eau quand il fait chaud."
+    ],
+    "instruction": "Choisissez la boisson ou le repas qui convient :",
+    "questions": [
+      { "id": "q1", "text": "Comment appelle-t-on le premier repas de la journée, pris le matin au réveil ?", "correct": "le petit-déjeuner", "options": ["le dîner", "le petit-déjeuner", "le goûter"] },
+      { "id": "q2", "text": "Quelle est la boisson naturelle transparente indispensable à la vie ?", "correct": "l'eau", "options": ["le sirop", "le café", "l'eau"] },
+      { "id": "q3", "text": "Comment appelle-t-on le repas que l'on prend le soir avant d'aller se coucher ?", "correct": "le dîner", "options": ["le dîner", "le déjeuner", "le petit-déjeuner"] },
+      { "id": "q4", "text": "Quelle boisson chaude prépare-t-on en infusant des feuilles séchées dans de l'eau bouillante ?", "correct": "le thé", "options": ["le jus", "le thé", "le lait"] },
+      { "id": "q5", "text": "Comment appelle-t-on le repas pris vers midi ?", "correct": "le déjeuner", "options": ["le goûter", "le réveillon", "le déjeuner"] },
+      { "id": "q6", "text": "Quelle boisson blanche est produite par la vache ?", "correct": "le lait", "options": ["le lait", "la limonade", "le café"] },
+      { "id": "q7", "text": "Comment appelle-t-on la petite collation que les enfants prennent vers 16 heures après l'école ?", "correct": "le goûter", "options": ["le dîner", "le goûter", "le déjeuner"] },
+      { "id": "q8", "text": "Quelle boisson obtient-on en pressant des oranges ou des mangues ?", "correct": "un jus de fruits", "options": ["un chocolat chaud", "une tisane", "un jus de fruits"] },
+      { "id": "q9", "text": "Quelle boisson chaude noire et stimulante boit-on souvent le matin pour se réveiller ?", "correct": "le café", "options": ["le café", "l'eau gazeuse", "le sirop de menthe"] },
+      { "id": "q10", "text": "Quelle boisson chaude au cacao plaît beaucoup aux enfants au petit-déjeuner ?", "correct": "le chocolat chaud", "options": ["le thé vert", "le chocolat chaud", "le café noir"] }
+    ]
   },
   {
-    "titre": "English Exercise 25",
-    "id": "exercise-25",
-    "slug": "exercise-25",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-25"
+    "id": "014",
+    "titre": "Les vêtements et les accessoires",
+    "definition": "Les vêtements servent à habiller le corps selon le temps et l'occasion (pantalon, chemise, t-shirt, robe, jupe, pull, manteau, chaussures, chaussettes), tandis que les accessoires complètent la tenue (ceinture, chapeau, lunettes, sac, montre, écharpe).",
+    "examples": [
+      "Vêtements : un pantalon, une chemise, une robe, une jupe, un manteau, des chaussures / Accessoires : un sac, une ceinture, un chapeau"
+    ],
+    "exampleSentences": [
+      "Il fait froid aujourd'hui, mets ton manteau et ton écharpe !",
+      "Elle porte une jolie robe bleue avec des chaussures blanches.",
+      "J'ai besoin d'une ceinture pour tenir mon pantalon."
+    ],
+    "instruction": "Choisissez le vêtement ou l'accessoire qui correspond à son usage :",
+    "questions": [
+      { "id": "q1", "text": "Que met-on aux pieds avant d'enfiler ses chaussures ?", "correct": "des chaussettes", "options": ["des gants", "des chaussettes", "une écharpe"] },
+      { "id": "q2", "text": "Quel accessoire porte-t-on autour de la taille pour maintenir un pantalon ?", "correct": "une ceinture", "options": ["une cravate", "un collier", "une ceinture"] },
+      { "id": "q3", "text": "Quel vêtement chaud porte-t-on par-dessus ses habits quand il fait très froid dehors ?", "correct": "un manteau", "options": ["un manteau", "un t-shirt", "un short"] },
+      { "id": "q4", "text": "Quel accessoire porte-t-on sur la tête pour se protéger du soleil ?", "correct": "un chapeau (ou une casquette)", "options": ["une bague", "un chapeau (ou une casquette)", "une montre"] },
+      { "id": "q5", "text": "Que porte-t-on autour du cou en hiver pour ne pas avoir froid ?", "correct": "une écharpe", "options": ["une ceinture", "une jupe", "une écharpe"] },
+{ "id": "q6", "text": "Quel vêtement d'une seule pièce couvre le haut et le bas du corps (souvent porté par les femmes) ?", "correct": "une robe", "options": ["une robe", "une chemise", "un pantalon"] },
+{ "id": "q7", "text": "Que met-on sur ses mains quand il neige ou qu'il gèle ?", "correct": "des gants", "options": ["des lunettes", "des gants", "des chaussettes"] },
+{ "id": "q8", "text": "Quel vêtement porte-t-on la nuit pour dormir ?", "correct": "un pyjama", "options": ["un costume", "un imperméable", "un pyjama"] },
+{ "id": "q9", "text": "Quel accessoire permet de lire l'heure directement sur son poignet ?", "correct": "une montre", "options": ["une montre", "un bracelet", "une broche"] },
+{ "id": "q10", "text": "Quel vêtement léger à manches courtes porte-t-on en été ?", "correct": "un t-shirt", "options": ["un pull en laine", "un t-shirt", "un manteau"] }
+]
+},
+{
+"id": "015",
+"titre": "Le corps humain et ses différentes parties",
+"definition": "Le corps humain se compose de la tête (cheveux, front, yeux, nez, bouche, oreilles, menton), du tronc (cou, épaules, poitrine, dos, ventre) et des membres supérieurs (bras, coude, poignet, main, doigts) et inférieurs (jambe, genou, cheville, pied, orteils).",
+"examples": [
+"la tête, le cou, l'épaule, le bras, la main, le doigt, le dos, le ventre, la jambe, le genou, le pied"
+],
+"exampleSentences": [
+"Il s'est cassé le bras droit en jouant au football.",
+"J'ai mal au dos parce que j'ai porté des cartons lourds.",
+"Nous avons cinq doigts à chaque main."
+],
+"instruction": "Choisissez la partie du corps humain qui correspond à la description :",
+"questions": [
+{ "id": "q1", "text": "Quelle articulation relie la cuisse et le bas de la jambe ?", "correct": "le genou", "options": ["le coude", "le genou", "le poignet"] },
+{ "id": "q2", "text": "Combien de doigts possède une main humaine ?", "correct": "cinq doigts", "options": ["quatre doigts", "six doigts", "cinq doigts"] },
+{ "id": "q3", "text": "Quelle partie du corps relie la tête au reste du tronc ?", "correct": "le cou", "options": ["le cou", "l'épaule", "le menton"] },
+{ "id": "q4", "text": "Quelle articulation permet de plier le bras au milieu ?", "correct": "le coude", "options": ["la cheville", "le coude", "le genou"] },
+{ "id": "q5", "text": "Comment appelle-t-on la partie arrière du tronc, entre les épaules et la taille ?", "correct": "le dos", "options": ["le ventre", "la poitrine", "le dos"] },
+{ "id": "q6", "text": "Avec quelle partie du corps marche-t-on et porte-t-on des chaussures ?", "correct": "les pieds", "options": ["les pieds", "les mains", "les bras"] },
+{ "id": "q7", "text": "Quelle articulation relie la jambe au pied ?", "correct": "la cheville", "options": ["le poignet", "la cheville", "le coude"] },
+{ "id": "q8", "text": "Où se trouve l'estomac, sur la face avant du corps sous la poitrine ?", "correct": "dans le ventre", "options": ["dans le dos", "dans le cou", "dans le ventre"] },
+{ "id": "q9", "text": "Quel organe vit dans la poitrine et bat pour faire circuler le sang ?", "correct": "le cœur", "options": ["le cœur", "le cerveau", "le foie"] },
+{ "id": "q10", "text": "Comment appelle-t-on les doigts du pied ?", "correct": "les orteils", "options": ["les ongles", "les orteils", "les talons"] }
+]
+},
+ {
+    "id": "016",
+    "titre": "Les animaux domestiques et sauvages",
+    "definition": "Les animaux domestiques vivent auprès des humains (le chien, le chat, le lapin, le poisson rouge, le hamster), tandis que les animaux sauvages vivent en liberté dans la nature (le lion, l'éléphant, la girafe, le singe, le crocodile, le zèbre, l'aigle).",
+    "examples": [
+      "Domestiques : le chien, le chat, le lapin / Sauvages : le lion, l'éléphant, la girafe, le singe, le serpent"
+    ],
+    "exampleSentences": [
+      "Mon voisin a un petit chien noir très affectueux.",
+      "Le lion est souvent surnommé le roi des animaux.",
+      "Les éléphants vivent en troupeaux dans la savane."
+    ],
+    "instruction": "Choisissez l'animal domestique ou sauvage qui correspond à la description :",
+    "questions": [
+      { "id": "q1", "text": "Quel animal domestique aboie pour garder la maison ?", "correct": "le chien", "options": ["le chat", "le chien", "le lapin"] },
+      { "id": "q2", "text": "Quel grand animal sauvage possède un cou extrêmement long pour manger les feuilles des arbres ?", "correct": "la girafe", "options": ["le zèbre", "l'hippopotame", "la girafe"] },
+      { "id": "q3", "text": "Quel gros mammifère gris possède une longue trompe et de grandes oreilles ?", "correct": "l'éléphant", "options": ["l'éléphant", "le rhinocéros", "le gorille"] },
+      { "id": "q4", "text": "Quel animal sauvage ressemble à un cheval avec des rayures noires et blanches ?", "correct": "le zèbre", "options": ["le tigre", "le zèbre", "la panthère"] },
+      { "id": "q5", "text": "Quel petit animal domestique aime chasser les souris et ronronne quand on le caresse ?", "correct": "le chat", "options": ["le hamster", "la tortue", "le chat"] },
+      { "id": "q6", "text": "Quel reptile sans pattes rampe sur le sol ?", "correct": "le serpent", "options": ["le serpent", "le crocodile", "le lézard"] },
+      { "id": "q7", "text": "Quel animal agile grimpe dans les arbres et adore les bananes ?", "correct": "le singe", "options": ["l'ours", "le singe", "le loup"] },
+      { "id": "q8", "text": "Quel grand reptile vit dans les rivières et possède une mâchoire puissante ?", "correct": "le crocodile", "options": ["le requin", "la grenouille", "le crocodile"] },
+      { "id": "q9", "text": "Quel grand félin d'Afrique a une épaisse crinière autour de la tête ?", "correct": "le lion", "options": ["le lion", "le guépard", "le léopard"] },
+      { "id": "q10", "text": "Quel animal porte une carapace dure sur son dos et avance très lentement ?", "correct": "la tortue", "options": ["le hérisson", "la tortue", "l'escargot"] }
+    ]
   },
   {
-    "titre": "English Exercise 26",
-    "id": "exercise-26",
-    "slug": "exercise-26",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-26"
+    "id": "017",
+    "titre": "Les activités quotidiennes et les routines",
+    "definition": "Les activités quotidiennes décrivent les actions habituelles d'une journée du matin au soir : se réveiller, se lever, prendre sa douche, se brosser les dents, s'habiller, prendre son petit-déjeuner, aller à l'école ou au travail, déjeuner, faire ses devoirs, dîner et se coucher.",
+    "examples": [
+      "se réveiller, se lever, se laver, se brosser les dents, s'habiller, travailler, se reposer, se coucher"
+    ],
+    "exampleSentences": [
+      "Tous les matins, je me réveille à six heures et demie.",
+      "Je me brosse les dents après chaque repas.",
+      "Le soir, nous dînons en famille vers vingt heures."
+    ],
+    "instruction": "Choisissez l'activité quotidienne qui correspond au moment ou à l'action :",
+    "questions": [
+      { "id": "q1", "text": "Que fait-on le matin juste après avoir ouvert les yeux pour sortir du lit ?", "correct": "on se lève", "options": ["on se couche", "on se lève", "on s'endort"] },
+      { "id": "q2", "text": "Avec une brosse et du dentifrice, quelle action fait-on matin et soir ?", "correct": "on se brosse les dents", "options": ["on se peigne", "on se rase", "on se brosse les dents"] },
+      { "id": "q3", "text": "Sous l'eau avec du savon, quelle action fait-on pour se laver le corps ?", "correct": "on prend une douche", "options": ["on prend une douche", "on fait la sieste", "on met la table"] },
+      { "id": "q4", "text": "Que fait-on avant de sortir de la maison pour ne pas rester en pyjama ?", "correct": "on s'habille", "options": ["on se déshabille", "on s'habille", "on se réveille"] },
+      { "id": "q5", "text": "Que font les élèves le soir à la maison pour préparer leurs cours du lendemain ?", "correct": "ils font leurs devoirs", "options": ["ils font la grasse matinée", "ils prennent leur petit-déjeuner", "ils font leurs devoirs"] },
+      { "id": "q6", "text": "Comment appelle-t-on le fait de dormir un petit moment après le repas de midi ?", "correct": "faire la sieste", "options": ["faire la sieste", "faire les courses", "faire la vaisselle"] },
+      { "id": "q7", "text": "Que fait-on à la fin de la journée quand on est fatigué et qu'on va au lit ?", "correct": "on se couche", "options": ["on se réveille", "on se couche", "on se prépare"] },
+      { "id": "q8", "text": "Avec un peigne ou une brosse, que fait-on pour arranger ses cheveux ?", "correct": "on se coiffe", "options": ["on se maquille", "on se lave les mains", "on se coiffe"] },
+      { "id": "q9", "text": "Comment appelle-t-on l'action de nettoyer les assiettes et les verres après le repas ?", "correct": "faire la vaisselle", "options": ["faire la vaisselle", "faire le lit", "faire la cuisine"] },
+      { "id": "q10", "text": "Que fait-on au supermarché ou au marché pour acheter à manger pour la semaine ?", "correct": "on fait les courses", "options": ["on fait le ménage", "on fait les courses", "on fait du sport"] }
+    ]
   },
   {
-    "titre": "English Exercise 27",
-    "id": "exercise-27",
-    "slug": "exercise-27",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-27"
+    "id": "018",
+    "titre": "Les loisirs et les passe-temps",
+    "definition": "Les loisirs sont les activités agréables que l'on pratique pendant son temps libre pour se détendre ou se divertir : lire, écouter de la musique, regarder un film, dessiner, peindre, jardiner, voyager, jouer aux cartes ou aux jeux vidéo, cuisiner.",
+    "examples": [
+      "lire un roman, écouter de la musique, aller au cinéma, faire de la peinture, voyager, jouer de la guitare"
+    ],
+    "exampleSentences": [
+      "Le week-end, j'aime lire des romans ou écouter de la musique.",
+      "Mon frère passe son temps libre à dessiner et à peindre.",
+      "Nous allons souvent au cinéma le samedi soir."
+    ],
+    "instruction": "Choisissez le loisir ou le passe-temps qui correspond à la description :",
+    "questions": [
+      { "id": "q1", "text": "Quel loisir consiste à planter des fleurs, arroser des plantes et s'occuper d'un jardin ?", "correct": "le jardinage", "options": ["la couture", "le jardinage", "la poterie"] },
+      { "id": "q2", "text": "Où va-t-on pour voir des films sur un très grand écran ?", "correct": "au cinéma", "options": ["au théâtre", "au musée", "au cinéma"] },
+      { "id": "q3", "text": "Quelle activité artistique pratique-t-on avec des pinceaux et de la couleur sur une toile ?", "correct": "la peinture", "options": ["la peinture", "la sculpture", "la photographie"] },
+      { "id": "q4", "text": "Quel passe-temps consiste à visiter d'autres villes ou d'autres pays pendant les vacances ?", "correct": "voyager", "options": ["bricoler", "voyager", "cuisiner"] },
+      { "id": "q5", "text": "Avec un appareil photo, quelle activité pratique-t-on pour capturer des images ?", "correct": "la photographie", "options": ["la danse", "la lecture", "la photographie"] },
+      { "id": "q6", "text": "Quelle activité pratique-t-on en suivant des recettes pour préparer de bons plats ?", "correct": "la cuisine", "options": ["la cuisine", "la pêche", "le tricot"] },
+      { "id": "q7", "text": "Quel passe-temps calme pratique-t-on avec un livre, un journal ou une bande dessinée ?", "correct": "la lecture", "options": ["la natation", "la lecture", "le camping"] },
+      { "id": "q8", "text": "Où va-t-on pour admirer des tableaux célèbres et des objets anciens ?", "correct": "au musée", "options": ["au stade", "au marché", "au musée"] },
+      { "id": "q9", "text": "Quelle activité musicale pratique-t-on avec une guitare, un piano ou un tambour ?", "correct": "jouer d'un instrument", "options": ["jouer d'un instrument", "jouer aux échecs", "faire du théâtre"] },
+      { "id": "q10", "text": "Comment appelle-t-on le fait de dormir sous une tente en pleine nature ?", "correct": "faire du camping", "options": ["faire du shopping", "faire du camping", "faire de la randonnée"] }
+    ]
   },
   {
-    "titre": "English Exercise 28",
-    "id": "exercise-28",
-    "slug": "exercise-28",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-28"
-  },
-  {
-    "titre": "English Exercise 29",
-    "id": "exercise-29",
-    "slug": "exercise-29",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-29"
-  },
-  {
-    "titre": "English Exercise 30",
-    "id": "exercise-30",
-    "slug": "exercise-30",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-30"
-  },
-  {
-    "titre": "English Exercise 31",
-    "id": "exercise-31",
-    "slug": "exercise-31",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab31"
-  }
+    "id": "019",
+    "titre": "L'école et le matériel scolaire",
+    "definition": "Le vocabulaire de l'école comprend les lieux (la salle de classe, la cour de récréation, la bibliothèque, la cantine), les acteurs (le professeur, l'élève, le directeur) et les fournitures contenues dans le cartable ou la trousse (le stylo, le crayon, la gomme, la règle, le cahier, le livre).",
+    "examples": [
+      "le cartable, la trousse, le stylo, le crayon, la gomme, le taille-crayon, la règle, le cahier, le tableau"
+    ],
+    "exampleSentences": [
+      "Range ton stylo et ta gomme dans ta trousse.",
+      "Le professeur écrit la date au tableau avec une craie.",
+      "Les élèves jouent dans la cour pendant la récréation."
+    ],
+    "instruction": "Choisissez l'objet scolaire ou le lieu de l'école qui correspond à la description :",
+    "questions": [
+      { "id": "q1", "text": "Avec quel objet efface-t-on ce que l'on a écrit au crayon à papier ?", "correct": "une gomme", "options": ["une règle", "une gomme", "un compas"] },
+      { "id": "q2", "text": "Dans quelle petite pochette range-t-on ses stylos, ses crayons et sa gomme ?", "correct": "une trousse", "options": ["un classeur", "un agenda", "une trousse"] },
+      { "id": "q3", "text": "Quel outil utilise-t-on pour tracer des traits bien droits et mesurer des centimètres ?", "correct": "une règle", "options": ["une règle", "des ciseaux", "de la colle"] },
+{ "id": "q4", "text": "Comment appelle-t-on le sac que les élèves portent sur le dos pour transporter leurs cahiers ?", "correct": "un cartable (ou un sac à dos)", "options": ["une valise", "un cartable (ou un sac à dos)", "un portefeuille"] },
+{ "id": "q5", "text": "Quel objet utilise-t-on pour tailler la mine d'un crayon à papier ?", "correct": "un taille-crayon", "options": ["une agrafeuse", "un surligneur", "un taille-crayon"] },
+{ "id": "q6", "text": "Sur quoi le professeur écrit-il devant toute la classe ?", "correct": "le tableau", "options": ["le tableau", "le pupitre", "l'étagère"] },
+{ "id": "q7", "text": "Comment appelle-t-on le restaurant de l'école où les élèves déjeunent à midi ?", "correct": "la cantine", "options": ["le gymnase", "la cantine", "l'infirmerie"] },
+{ "id": "q8", "text": "Avec quel outil découpe-t-on des feuilles de papier ?", "correct": "une paire de ciseaux", "options": ["un tube de colle", "un stylo-bille", "une paire de ciseaux"] },
+{ "id": "q9", "text": "Quel livre épais contient la définition et l'orthographe de tous les mots d'une langue ?", "correct": "un dictionnaire", "options": ["un dictionnaire", "un brouillon", "un carnet"] },
+{ "id": "q10", "text": "Comment appelle-t-on la pause entre les cours où les élèves sortent se détendre ?", "correct": "la récréation", "options": ["la rentrée", "la récréation", "la retenue"] }
+]
+},
+{
+"id": "020",
+"titre": "Les matières scolaires et les disciplines",
+"definition": "Les matières scolaires sont les différentes disciplines enseignées à l'école, au collège et au lycée : le français, les mathématiques, l'histoire, la géographie, les sciences (biologie, physique, chimie), les langues vivantes (anglais, espagnol, allemand), l'éducation physique et sportive (EPS), la musique et les arts plastiques.",
+"examples": [
+"les mathématiques, le français, l'histoire, la géographie, l'anglais, les sciences, le sport (EPS)"
+],
+"exampleSentences": [
+"Ma matière préférée est la géographie parce que j'aime étudier les cartes du monde.",
+"En cours de mathématiques, nous apprenons à résoudre des équations.",
+"Nous avons cours d'anglais deux fois par semaine."
+],
+"instruction": "Choisissez la matière scolaire qui correspond au contenu étudié :",
+"questions": [
+{ "id": "q1", "text": "Dans quelle matière étudie-t-on les nombres, les calculs et la géométrie ?", "correct": "les mathématiques", "options": ["l'histoire", "les mathématiques", "la littérature"] },
+{ "id": "q2", "text": "Dans quelle matière étudie-t-on les cartes, les pays, les fleuves et les climats ?", "correct": "la géographie", "options": ["la chimie", "la philosophie", "la géographie"] },
+{ "id": "q3", "text": "Dans quelle matière apprend-on les événements du passé et les civilisations anciennes ?", "correct": "l'histoire", "options": ["l'histoire", "la biologie", "l'informatique"] },
+{ "id": "q4", "text": "Dans quelle matière étudie-t-on les êtres vivants, les plantes et le corps humain ?", "correct": "les sciences de la vie (biologie)", "options": ["la physique", "les sciences de la vie (biologie)", "l'économie"] },
+{ "id": "q5", "text": "Dans quelle matière court-on, saute-t-on et pratique-t-on des sports collectifs ?", "correct": "l'éducation physique et sportive (EPS)", "options": ["les arts plastiques", "la musique", "l'éducation physique et sportive (EPS)"] },
+{ "id": "q6", "text": "Dans quelle matière apprend-on à dessiner, peindre et créer des œuvres visuelles ?", "correct": "les arts plastiques", "options": ["les arts plastiques", "la géométrie", "la grammaire"] },
+{ "id": "q7", "text": "Dans quelle matière apprend-on à utiliser un ordinateur et des logiciels ?", "correct": "l'informatique", "options": ["la géographie", "l'informatique", "l'histoire"] },
+{ "id": "q8", "text": "Dans quelle matière étudie-t-on la grammaire, l'orthographe et les auteurs francophones ?", "correct": "le français", "options": ["l'anglais", "la physique", "le français"] },
+{ "id": "q9", "text": "Dans quelle matière chante-t-on et étudie-t-on le rythme et les instruments ?", "correct": "l'éducation musicale (la musique)", "options": ["l'éducation musicale (la musique)", "les sciences", "les mathématiques"] },
+{ "id": "q10", "text": "Dans quelle matière apprend-on les règles de la vie en société, les droits et les devoirs du citoyen ?", "correct": "l'éducation civique", "options": ["la chimie", "l'éducation civique", "la biologie"] }
+]
+}
 ]
