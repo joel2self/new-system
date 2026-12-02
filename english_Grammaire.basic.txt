@@ -1,4 +1,5 @@
- {
+ [
+  {
     "id": "001",
     "titre": "Personal Pronouns (Subject Pronouns)",
     "definition": "Subject pronouns replace a noun as the subject of a verb and show who or what is performing the action.",
@@ -127,5 +128,1305 @@
       { "id": "q9", "text": "Complete with the correct form: 'Emma ___ the piano very well.'", "correct": "plays", "options": ["plays", "play", "plaies"] },
       { "id": "q10", "text": "Complete with the correct form: 'Cats ___ sleeping in warm places.'", "correct": "love", "options": ["loves", "love", "loving"] }
     ]
-  }
+  },
+ {
+    "id": "006",
+    "titre": "Negative Sentences in the Present Simple",
+    "definition": "To form negative sentences in the present simple, we use 'do not' (don't) for I, you, we, they, and 'does not' (doesn't) for he, she, it, followed by the base form of the main verb (without -s).",
+    "examples": [
+      "I don't like coffee. / She doesn't eat meat. / They don't live here."
+    ],
+    "exampleSentences": [
+      "He does not drive to work; he takes the train.",
+      "We don't have class on Sundays.",
+      "She doesn't know the answer to that question."
+    ],
+    "instruction": "Choose the correct negative form in the present simple:",
+    "questions": [
+      { "id": "q1", "text": "She ___ like spicy food.", "correct": "doesn't", "options": ["don't", "doesn't", "isn't"] },
+      { "id": "q2", "text": "We ___ watch television in the morning.", "correct": "don't", "options": ["doesn't", "aren't", "don't"] },
+      { "id": "q3", "text": "My brother ___ play any musical instruments.", "correct": "doesn't", "options": ["doesn't", "don't", "not"] },
+      { "id": "q4", "text": "I ___ understand this math problem.", "correct": "don't", "options": ["doesn't", "don't", "am not"] },
+      { "id": "q5", "text": "They ___ live in the city center anymore.", "correct": "don't", "options": ["doesn't", "not", "don't"] },
+      { "id": "q6", "text": "He doesn't ___ to the gym on Fridays.", "correct": "go", "options": ["go", "goes", "going"] },
+      { "id": "q7", "text": "It ___ rain very often in the desert.", "correct": "doesn't", "options": ["don't", "doesn't", "isn't"] },
+      { "id": "q8", "text": "You ___ need to bring anything to the party.", "correct": "don't", "options": ["doesn't", "aren't", "don't"] },
+      { "id": "q9", "text": "Anna doesn't ___ tea without sugar.", "correct": "drink", "options": ["drink", "drinks", "drinking"] },
+      { "id": "q10", "text": "The shops ___ open before nine o'clock.", "correct": "don't", "options": ["doesn't", "don't", "isn't"] }
+    ]
+  },
+  {
+    "id": "007",
+    "titre": "Yes/No Questions in the Present Simple",
+    "definition": "Yes/No questions in the present simple start with the auxiliary verb 'Do' (for I, you, we, they) or 'Does' (for he, she, it), followed by the subject and the base form of the main verb.",
+    "examples": [
+      "Do you speak English? — Yes, I do. / Does she work here? — No, she doesn't."
+    ],
+    "exampleSentences": [
+      "Do they live near the university?",
+      "Does your father read the newspaper every day?",
+      "Do we need a ticket to enter the museum?"
+    ],
+    "instruction": "Choose the correct word to complete each Yes/No question or short answer:",
+    "questions": [
+      { "id": "q1", "text": "___ you like chocolate ice cream?", "correct": "Do", "options": ["Does", "Do", "Are"] },
+      { "id": "q2", "text": "___ she live with her parents?", "correct": "Does", "options": ["Do", "Is", "Does"] },
+      { "id": "q3", "text": "Does he ___ French and Spanish?", "correct": "speak", "options": ["speak", "speaks", "speaking"] },
+      { "id": "q4", "text": "___ your friends play basketball after school?", "correct": "Do", "options": ["Does", "Do", "Are"] },
+      { "id": "q5", "text": "Does it ___ a lot in your city during winter?", "correct": "snow", "options": ["snows", "snowing", "snow"] },
+      { "id": "q6", "text": "'Do you work on Saturdays?' — 'No, I ___.'", "correct": "don't", "options": ["don't", "doesn't", "am not"] },
+      { "id": "q7", "text": "___ the bus stop in front of the library?", "correct": "Does", "options": ["Do", "Does", "Is"] },
+      { "id": "q8", "text": "'Does Maria have a car?' — 'Yes, she ___.'", "correct": "does", "options": ["do", "has", "does"] },
+      { "id": "q9", "text": "___ we have enough milk for breakfast?", "correct": "Do", "options": ["Do", "Does", "Are"] },
+      { "id": "q10", "text": "Does your sister ___ to music while studying?", "correct": "listen", "options": ["listens", "listen", "listening"] }
+    ]
+  },
+  {
+    "id": "008",
+    "titre": "Wh-Questions: Who, What, Where, When, Why and How",
+    "definition": "Wh-questions ask for specific information and begin with a question word: Who (person), What (thing/action), Where (place), When (time), Why (reason), and How (manner/way).",
+    "examples": [
+      "Where do you live? / What is your name? / Why are you late? / How do you go to school?"
+    ],
+    "exampleSentences": [
+      "Who is that woman talking to the teacher?",
+      "When does the movie start tonight?",
+      "How many brothers and sisters do you have?"
+    ],
+    "instruction": "Choose the correct Wh-question word to complete each sentence:",
+    "questions": [
+      { "id": "q1", "text": "___ do you live? — I live in Yaoundé.", "correct": "Where", "options": ["When", "Where", "Who"] },
+      { "id": "q2", "text": "___ is your favorite color? — Blue.", "correct": "What", "options": ["Who", "Where", "What"] },
+      { "id": "q3", "text": "___ is knocking at the front door? — It's the postman.", "correct": "Who", "options": ["Who", "What", "Which"] },
+      { "id": "q4", "text": "___ does the English class begin? — At 9:00 a.m.", "correct": "When", "options": ["Where", "When", "Who"] },
+      { "id": "q5", "text": "___ are you wearing a heavy coat? — Because it is freezing outside.", "correct": "Why", "options": ["How", "What", "Why"] },
+      { "id": "q6", "text": "___ do you spell your last name?", "correct": "How", "options": ["How", "Who", "Where"] },
+      { "id": "q7", "text": "___ do you usually eat for lunch?", "correct": "What", "options": ["Where", "What", "Who"] },
+      { "id": "q8", "text": "___ are my sunglasses? I can't find them anywhere.", "correct": "Where", "options": ["When", "Why", "Where"] },
+      { "id": "q9", "text": "___ is your birthday? — On October 15th.", "correct": "When", "options": ["When", "Where", "Who"] },
+      { "id": "q10", "text": "___ old is your little brother? — He is eight years old.", "correct": "How", "options": ["What", "How", "Who"] }
+    ]
+  },
+  {
+    "id": "009",
+    "titre": "The English Alphabet and Basic Spelling Rules",
+    "definition": "The English alphabet has 26 letters: 5 standard vowels (A, E, I, O, U, plus Y sometimes) and 21 consonants. Basic spelling rules govern how endings (-s, -es, -ing, -ed) attach to words depending on final vowels or consonants.",
+    "examples": [
+      "baby -> babies (consonant + y -> ies) / play -> plays (vowel + y -> ys) / run -> running (double consonant)"
+    ],
+    "exampleSentences": [
+      "Please spell your first name slowly.",
+      "In English, 'q' is almost always followed by 'u'.",
+      "Words ending in -ch, -sh, -s, -x, or -o take -es in the third person singular."
+    ],
+    "instruction": "Choose the correct answer about the English alphabet and spelling rules:",
+    "questions": [
+      { "id": "q1", "text": "How many letters are there in the English alphabet?", "correct": "26", "options": ["24", "26", "28"] },
+      { "id": "q2", "text": "Which of the following letters is a vowel?", "correct": "E", "options": ["B", "G", "E"] },
+      { "id": "q3", "text": "What is the correct third-person singular spelling of 'study'?", "correct": "studies", "options": ["studies", "studys", "studyies"] },
+      { "id": "q4", "text": "What is the correct spelling when adding '-ing' to the short verb 'sit'?", "correct": "sitting", "options": ["siting", "sitting", "sitteing"] },
+      { "id": "q5", "text": "Which letter is silent in the word 'knife'?", "correct": "k", "options": ["n", "f", "k"] },
+      { "id": "q6", "text": "What is the correct third-person singular spelling of 'watch'?", "correct": "watches", "options": ["watches", "watchs", "watchies"] },
+      { "id": "q7", "text": "Which letter comes immediately after 'R' in the English alphabet?", "correct": "S", "options": ["Q", "S", "T"] },
+      { "id": "q8", "text": "What is the correct spelling when adding '-ing' to 'make'?", "correct": "making", "options": ["makeing", "makking", "making"] },
+      { "id": "q9", "text": "Which consonant pair makes the sound at the beginning of 'phone'?", "correct": "ph", "options": ["ph", "th", "ch"] },
+      { "id": "q10", "text": "What is the correct third-person singular spelling of 'play'?", "correct": "plays", "options": ["plaies", "plays", "playes"] }
+    ]
+  },
+  {
+    "id": "010",
+    "titre": "Definite and Indefinite Articles: A, An and The",
+    "definition": "Indefinite articles ('a' before a consonant sound, 'an' before a vowel sound) refer to a non-specific singular countable noun. The definite article ('the') refers to a specific or already known person or thing.",
+    "examples": [
+      "a book, a university (consonant sound /j/), an apple, an hour (silent h), the sun, the book on the table"
+    ],
+    "exampleSentences": [
+      "I ate an orange and a banana for breakfast.",
+      "Please close the door when you leave.",
+      "She is an honest person."
+    ],
+    "instruction": "Choose the correct article ('a', 'an', or 'the') to complete each sentence:",
+    "questions": [
+      { "id": "q1", "text": "She wants to buy ___ new umbrella because hers is broken.", "correct": "a", "options": ["an", "a", "the"] },
+      { "id": "q2", "text": "He ate ___ apple after lunch.", "correct": "an", "options": ["a", "the", "an"] },
+      { "id": "q3", "text": "Look at ___ moon tonight; it is so bright!", "correct": "the", "options": ["the", "a", "an"] },
+      { "id": "q4", "text": "We waited for ___ hour at the bus station.", "correct": "an", "options": ["a", "an", "the"] },
+      { "id": "q5", "text": "My brother studies at ___ university in London.", "correct": "a", "options": ["an", "the", "a"] },
+      { "id": "q6", "text": "Can you pass me ___ salt on the table, please?", "correct": "the", "options": ["the", "a", "an"] },
+      { "id": "q7", "text": "There is ___ elephant near the river.", "correct": "an", "options": ["a", "an", "the"] },
+{ "id": "q8", "text": "I have ___ dog and two cats.", "correct": "a", "options": ["an", "the", "a"] },
+{ "id": "q9", "text": "___ Eiffel Tower is located in Paris.", "correct": "The", "options": ["The", "A", "An"] },
+{ "id": "q10", "text": "Mr. Smith is ___ engineer.", "correct": "an", "options": ["a", "an", "the"] }
+]
+},
+{
+    "id": "011",
+    "titre": "Singular and Plural Nouns",
+    "definition": "Singular nouns refer to one person, place, or thing, while plural nouns refer to more than one. Most nouns form the plural by adding -s, though some irregular nouns change their spelling completely.",
+    "examples": [
+      "one cat -> two cats, one man -> two men, one child -> three children, one tooth -> many teeth"
+    ],
+    "exampleSentences": [
+      "There is one apple on the plate and three bananas in the bowl.",
+      "The children are playing happily in the schoolyard.",
+      "Two women are waiting at the bus stop."
+    ],
+    "instruction": "Choose the correct singular or plural noun form:",
+    "questions": [
+      { "id": "q1", "text": "What is the plural form of 'child'?", "correct": "children", "options": ["childs", "children", "childes"] },
+      { "id": "q2", "text": "There are five ___ standing near the entrance.", "correct": "men", "options": ["mans", "man", "men"] },
+      { "id": "q3", "text": "What is the plural form of 'foot'?", "correct": "feet", "options": ["feet", "foots", "feets"] },
+      { "id": "q4", "text": "My little sister lost two baby ___ this month.", "correct": "teeth", "options": ["tooths", "teeth", "tooth"] },
+      { "id": "q5", "text": "We saw three ___ running across the kitchen floor.", "correct": "mice", "options": ["mouses", "mouse", "mice"] },
+      { "id": "q6", "text": "What is the singular form of 'women'?", "correct": "woman", "options": ["woman", "womans", "womane"] },
+      { "id": "q7", "text": "There are many ___ in the city park today.", "correct": "people", "options": ["peoples", "people", "person"] },
+      { "id": "q8", "text": "What is the plural form of 'sheep'?", "correct": "sheep", "options": ["sheeps", "sheepes", "sheep"] },
+      { "id": "q9", "text": "The farmer has twenty ___ in his pond.", "correct": "fish", "options": ["fish", "fishs", "fisches"] },
+      { "id": "q10", "text": "Please put these ___ back on the bookshelf.", "correct": "books", "options": ["book", "books", "bookes"] }
+    ]
+  },
+  {
+    "id": "012",
+    "titre": "Regular Plural Nouns and Spelling Rules",
+    "definition": "Regular plural nouns follow specific spelling rules: add -s to most nouns, add -es to nouns ending in -s, -ss, -sh, -ch, -x, or -o, change consonant + y to -ies, and change -f/-fe to -ves.",
+    "examples": [
+      "box -> boxes, bus -> buses, city -> cities, leaf -> leaves, knife -> knives"
+    ],
+    "exampleSentences": [
+      "We visited three big cities during our trip.",
+      "Autumn leaves are falling from the trees.",
+      "Please put the dishes in the sink."
+    ],
+    "instruction": "Choose the correct plural spelling for each regular noun:",
+    "questions": [
+      { "id": "q1", "text": "What is the plural of 'box'?", "correct": "boxes", "options": ["boxs", "boxes", "boxies"] },
+      { "id": "q2", "text": "What is the plural of 'baby'?", "correct": "babies", "options": ["babys", "babyes", "babies"] },
+      { "id": "q3", "text": "What is the plural of 'leaf'?", "correct": "leaves", "options": ["leaves", "leafs", "leafves"] },
+      { "id": "q4", "text": "What is the plural of 'bus'?", "correct": "buses", "options": ["buss", "buses", "busies"] },
+      { "id": "q5", "text": "What is the plural of 'toy'?", "correct": "toys", "options": ["toies", "toyes", "toys"] },
+      { "id": "q6", "text": "What is the plural of 'tomato'?", "correct": "tomatoes", "options": ["tomatoes", "tomatos", "tomato"] },
+      { "id": "q7", "text": "What is the plural of 'knife'?", "correct": "knives", "options": ["knifes", "knives", "knifs"] },
+      { "id": "q8", "text": "What is the plural of 'watch'?", "correct": "watches", "options": ["watchs", "watchies", "watches"] },
+      { "id": "q9", "text": "What is the plural of 'dictionary'?", "correct": "dictionaries", "options": ["dictionaries", "dictionarys", "dictionaryes"] },
+      { "id": "q10", "text": "What is the plural of 'dish'?", "correct": "dishes", "options": ["dishs", "dishes", "dishies"] }
+    ]
+  },
+  {
+    "id": "013",
+    "titre": "Countable and Uncountable Nouns",
+    "definition": "Countable nouns refer to things we can count individually and have singular and plural forms (an apple, two apples). Uncountable nouns refer to substances, liquids, or abstract ideas that cannot be counted individually and have no plural form (water, rice, sugar, advice).",
+    "examples": [
+      "Countable: a chair, three eggs, many books / Uncountable: milk, bread, money, information"
+    ],
+    "exampleSentences": [
+      "I need two eggs and some flour to bake a cake.",
+      "Please drink plenty of water every day.",
+      "She gave me some very helpful advice."
+    ],
+    "instruction": "Choose the correct option for countable and uncountable nouns:",
+    "questions": [
+      { "id": "q1", "text": "Which of the following nouns is uncountable?", "correct": "water", "options": ["apple", "water", "chair"] },
+      { "id": "q2", "text": "Which of the following nouns is countable?", "correct": "banana", "options": ["rice", "sugar", "banana"] },
+      { "id": "q3", "text": "Can you give me ___ information about the train schedule?", "correct": "some", "options": ["some", "an", "many"] },
+      { "id": "q4", "text": "How ___ oranges did you buy at the market?", "correct": "many", "options": ["much", "many", "a"] },
+      { "id": "q5", "text": "There is a lot of ___ in the bowl.", "correct": "rice", "options": ["rices", "apple", "rice"] },
+      { "id": "q6", "text": "Which noun cannot be used with 'a' or 'an'?", "correct": "music", "options": ["music", "song", "guitar"] },
+      { "id": "q7", "text": "I bought three ___ of bread from the bakery.", "correct": "loaves", "options": ["breads", "loaves", "bread"] },
+      { "id": "q8", "text": "We don't have much ___ left before the flight.", "correct": "time", "options": ["minutes", "hours", "time"] },
+      { "id": "q9", "text": "She has a lot of ___ to do this weekend.", "correct": "homework", "options": ["homework", "homeworks", "a homework"] },
+      { "id": "q10", "text": "Would you like a glass of ___?", "correct": "milk", "options": ["milks", "milk", "a milk"] }
+    ]
+  },
+  {
+    "id": "014",
+    "titre": "Common Noun Gender and Personal References",
+    "definition": "In English, most nouns do not have grammatical gender, though some nouns referring to people or animals have distinct masculine and feminine forms (actor/actress, waiter/waitress, king/queen), while modern English increasingly uses gender-neutral terms (flight attendant, police officer).",
+    "examples": [
+      "brother / sister, uncle / aunt, nephew / niece, king / queen, actor / actress"
+    ],
+    "exampleSentences": [
+      "My uncle and aunt live in Douala.",
+      "The queen greeted the crowd from the balcony.",
+      "She works as a flight attendant for an international airline."
+    ],
+    "instruction": "Choose the correct masculine, feminine, or gender-neutral noun:",
+    "questions": [
+      { "id": "q1", "text": "What is the feminine counterpart of 'nephew'?", "correct": "niece", "options": ["cousin", "niece", "aunt"] },
+      { "id": "q2", "text": "What is the masculine counterpart of 'actress'?", "correct": "actor", "options": ["actress", "acting", "actor"] },
+      { "id": "q3", "text": "What is the feminine counterpart of 'king'?", "correct": "queen", "options": ["queen", "princess", "duchess"] },
+      { "id": "q4", "text": "What is the masculine counterpart of 'aunt'?", "correct": "uncle", "options": ["father", "uncle", "brother"] },
+      { "id": "q5", "text": "What is the feminine counterpart of 'waiter'?", "correct": "waitress", "options": ["waiter", "servant", "waitress"] },
+      { "id": "q6", "text": "Which term is gender-neutral for someone who serves passengers on an airplane?", "correct": "flight attendant", "options": ["flight attendant", "air hostess", "steward"] },
+      { "id": "q7", "text": "What is the feminine counterpart of 'lion'?", "correct": "lioness", "options": ["tiger", "lioness", "cub"] },
+      { "id": "q8", "text": "What is the masculine counterpart of 'daughter'?", "correct": "son", "options": ["boy", "nephew", "son"] },
+      { "id": "q9", "text": "What is the feminine counterpart of 'groom' at a wedding?", "correct": "bride", "options": ["bride", "widow", "maid"] },
+      { "id": "q10", "text": "Which term is gender-neutral for someone who enforces the law?", "correct": "police officer", "options": ["policeman", "police officer", "policewoman"] }
+    ]
+  },
+  {
+    "id": "015",
+    "titre": "Possessive Adjectives: My, Your, His, Her, Its, Our and Their",
+    "definition": "Possessive adjectives come before a noun to show who owns or is associated with it. They agree with the possessor, not with the noun that follows.",
+    "examples": [
+      "my car, your house, his sister, her brother, its tail, our school, their parents"
+    ],
+    "exampleSentences": [
+      "John is washing his new car.",
+      "Mary forgot her umbrella on the bus.",
+      "The dog is wagging its tail happily."
+    ],
+    "instruction": "Choose the correct possessive adjective to complete each sentence:",
+    "questions": [
+      { "id": "q1", "text": "Anna is wearing ___ favorite blue dress today.", "correct": "her", "options": ["his", "her", "its"] },
+      { "id": "q2", "text": "We love ___ new English teacher.", "correct": "our", "options": ["us", "we", "our"] },
+      { "id": "q3", "text": "Paul is looking for ___ keys in his backpack.", "correct": "his", "options": ["his", "her", "their"] },
+      { "id": "q4", "text": "The cat is drinking ___ milk from the bowl.", "correct": "its", "options": ["it's", "its", "his"] },
+      { "id": "q5", "text": "Tom and Lisa are visiting ___ grandparents this weekend.", "correct": "their", "options": ["them", "they", "their"] },
+      { "id": "q6", "text": "I always brush ___ teeth after breakfast.", "correct": "my", "options": ["my", "me", "mine"] },
+{ "id": "q7", "text": "Excuse me, sir, is this ___ wallet on the floor?", "correct": "your", "options": ["you", "your", "yours"] },
+{ "id": "q8", "text": "My brother and I share ___ bedroom.", "correct": "our", "options": ["my", "their", "our"] },
+{ "id": "q9", "text": "Sarah and ___ husband live in Montreal.", "correct": "her", "options": ["her", "his", "she"] },
+{ "id": "q10", "text": "The students opened ___ notebooks to take notes.", "correct": "their", "options": ["there", "their", "they're"] }
+]
+},
+ {
+    "id": "016",
+    "titre": "Possessive Pronouns: Mine, Yours, His, Hers, Ours and Theirs",
+    "definition": "Possessive pronouns replace a possessive adjective + noun to avoid repetition. They stand alone without a noun after them.",
+    "examples": [
+      "This book is mine. / Is that pen yours? / The red car is hers. / The big house is theirs."
+    ],
+    "exampleSentences": [
+      "My phone is dead; can I borrow yours?",
+      "That blue jacket belongs to Paul—it is his.",
+      "Our garden is small, but theirs is huge."
+    ],
+    "instruction": "Choose the correct possessive pronoun to complete each sentence:",
+    "questions": [
+      { "id": "q1", "text": "I forgot my umbrella at home, so Sarah lent me ___.", "correct": "hers", "options": ["her", "hers", "she"] },
+      { "id": "q2", "text": "This backpack belongs to me. It is ___.", "correct": "mine", "options": ["my", "me", "mine"] },
+      { "id": "q3", "text": "We have our tickets ready; do you have ___?", "correct": "yours", "options": ["yours", "your", "you"] },
+      { "id": "q4", "text": "John's bike is blue, and this green one is also ___.", "correct": "his", "options": ["him", "his", "he's"] },
+      { "id": "q5", "text": "That apartment on the corner belongs to my parents; it is ___.", "correct": "theirs", "options": ["their", "them", "theirs"] },
+      { "id": "q6", "text": "Tom and I won the trophy together, so the prize is ___.", "correct": "ours", "options": ["ours", "our", "us"] },
+      { "id": "q7", "text": "Whose keys are these? Are they ___?", "correct": "yours", "options": ["your", "yours", "you're"] },
+      { "id": "q8", "text": "Her handwriting is much neater than ___.", "correct": "mine", "options": ["my", "me", "mine"] },
+      { "id": "q9", "text": "They brought their lunch, and we brought ___.", "correct": "ours", "options": ["ours", "our", "we"] },
+      { "id": "q10", "text": "Anna's seat is by the window, and the aisle seat is ___ too.", "correct": "hers", "options": ["her", "hers", "she's"] }
+    ]
+  },
+  {
+    "id": "017",
+    "titre": "Demonstrative Adjectives: This, That, These and Those",
+    "definition": "Demonstrative adjectives point out specific nouns and show whether they are near or far in space or time. Use 'this' (singular near), 'that' (singular far), 'these' (plural near), and 'those' (plural far).",
+    "examples": [
+      "this apple (here), that tree (over there), these books (here), those birds (in the sky)"
+    ],
+    "exampleSentences": [
+      "This coffee I am drinking is delicious.",
+      "Look at those mountains in the distance!",
+      "These shoes in my hand are brand new."
+    ],
+    "instruction": "Choose the correct demonstrative adjective ('this', 'that', 'these', or 'those'):",
+    "questions": [
+      { "id": "q1", "text": "Look at ___ stars high up in the night sky!", "correct": "those", "options": ["these", "those", "that"] },
+      { "id": "q2", "text": "___ pen I am holding right now writes very smoothly.", "correct": "This", "options": ["That", "These", "This"] },
+      { "id": "q3", "text": "Can you pass me ___ blue folder on the desk over there?", "correct": "that", "options": ["that", "this", "those"] },
+      { "id": "q4", "text": "___ flowers here on the table smell wonderful.", "correct": "These", "options": ["This", "These", "Those"] },
+      { "id": "q5", "text": "Who is ___ man standing across the street?", "correct": "that", "options": ["this", "these", "that"] },
+      { "id": "q6", "text": "I really like ___ sneakers you are wearing today.", "correct": "those", "options": ["those", "that", "this"] },
+      { "id": "q7", "text": "___ morning, I woke up at six o'clock.", "correct": "This", "options": ["Those", "This", "These"] },
+      { "id": "q8", "text": "Put ___ dirty dishes here in the sink, please.", "correct": "these", "options": ["that", "this", "these"] },
+      { "id": "q9", "text": "Do you remember ___ summer we spent at the beach three years ago?", "correct": "that", "options": ["that", "these", "this"] },
+      { "id": "q10", "text": "___ cookies in the jar over there are homemade.", "correct": "Those", "options": ["This", "Those", "These"] }
+    ]
+  },
+  {
+    "id": "018",
+    "titre": "Demonstrative Pronouns",
+    "definition": "Demonstrative pronouns ('this', 'that', 'these', 'those') stand alone without a following noun to identify people or things based on distance or context.",
+    "examples": [
+      "This is my brother. / That was a great movie! / These are my keys. / Those look delicious."
+    ],
+    "exampleSentences": [
+      "This is the best cake I have ever tasted.",
+      "What is that on the top shelf?",
+      "These are my favorite photos from our trip."
+    ],
+    "instruction": "Choose the correct demonstrative pronoun to complete each sentence:",
+    "questions": [
+      { "id": "q1", "text": "Hello! ___ is my friend Michael from university.", "correct": "This", "options": ["These", "This", "Those"] },
+      { "id": "q2", "text": "Look at the pastries in the window: ___ look delicious!", "correct": "those", "options": ["that", "this", "those"] },
+      { "id": "q3", "text": "___ was an amazing concert last night!", "correct": "That", "options": ["That", "These", "Those"] },
+      { "id": "q4", "text": "Here are two shirts: I prefer ___ in my right hand.", "correct": "this", "options": ["these", "this", "those"] },
+      { "id": "q5", "text": "___ are my glasses right here on my desk.", "correct": "These", "options": ["This", "That", "These"] },
+      { "id": "q6", "text": "What is ___ noise coming from outside?", "correct": "that", "options": ["that", "those", "these"] },
+      { "id": "q7", "text": "We have two options, and ___ is the easiest one to choose.", "correct": "this", "options": ["these", "those", "this"] },
+      { "id": "q8", "text": "Are ___ your shoes by the front door over there?", "correct": "those", "options": ["that", "those", "this"] },
+      { "id": "q9", "text": "Thank you for helping me—___ is very kind of you.", "correct": "that", "options": ["that", "these", "those"] },
+      { "id": "q10", "text": "Take ___ with you; they are the documents you need.", "correct": "these", "options": ["this", "that", "these"] }
+    ]
+  },
+  {
+    "id": "019",
+    "titre": "Adjective Order and Basic Adjective Placement",
+    "definition": "In English, adjectives usually come before the noun they describe or after a linking verb like 'to be'. Adjectives do not change for plural nouns, and when using multiple adjectives, opinion comes before size, age, shape, and color.",
+    "examples": [
+      "a big red car, two happy children, a beautiful small round table, The sky is blue."
+    ],
+    "exampleSentences": [
+      "She bought a lovely new dress.",
+      "They live in a big white house.",
+      "These exercises are very easy."
+    ],
+    "instruction": "Choose the sentence or phrase with the correct adjective placement and order:",
+    "questions": [
+      { "id": "q1", "text": "Choose the correct phrase:", "correct": "a fast black car", "options": ["a black fast car", "a fast black car", "a car fast black"] },
+      { "id": "q2", "text": "Choose the correct plural phrase:", "correct": "three tall trees", "options": ["three talls trees", "three trees tall", "three tall trees"] },
+      { "id": "q3", "text": "Choose the correct order of adjectives:", "correct": "a nice little dog", "options": ["a nice little dog", "a little nice dog", "a dog nice little"] },
+      { "id": "q4", "text": "Choose the correct phrase:", "correct": "an old wooden table", "options": ["a wooden old table", "an old wooden table", "an old woodens table"] },
+      { "id": "q5", "text": "Choose the correct sentence:", "correct": "She has long brown hair.", "options": ["She has brown long hair.", "She has hairs long brown.", "She has long brown hair."] },
+      { "id": "q6", "text": "Choose the correct order of adjectives:", "correct": "a small round box", "options": ["a small round box", "a round small box", "a box small round"] },
+      { "id": "q7", "text": "Choose the correct sentence:", "correct": "My new shoes are comfortable.", "options": ["My shoes new are comfortables.", "My new shoes are comfortable.", "My news shoes are comfortable."] },
+      { "id": "q8", "text": "Choose the correct order of adjectives:", "correct": "a delicious hot soup", "options": ["a hot delicious soup", "a soup delicious hot", "a delicious hot soup"] },
+      { "id": "q9", "text": "Choose the correct phrase:", "correct": "two large blue bags", "options": ["two large blue bags", "two blue large bags", "two larges blues bags"] },
+      { "id": "q10", "text": "Choose the correct sentence:", "correct": "He is wearing a clean white shirt.", "options": ["He is wearing a white clean shirt.", "He is wearing a clean white shirt.", "He is wearing a shirt clean white."] }
+    ]
+  },
+  {
+    "id": "020",
+    "titre": "Basic Prepositions of Place: In, On, Under, Behind and Between",
+    "definition": "Prepositions of place show where someone or something is located: 'in' (inside an enclosed space), 'on' (resting on a surface), 'under' (directly below), 'behind' (at the back of), and 'between' (in the middle of two things).",
+    "examples": [
+      "The keys are in my pocket. / The book is on the desk. / The cat is under the bed. / The bank is between the post office and the bakery."
+    ],
+    "exampleSentences": [
+      "There is a painting on the wall.",
+      "The dog is hiding behind the sofa.",
+      "I keep my pens in my pencil case."
+    ],
+    "instruction": "Choose the correct preposition of place to complete each sentence:",
+    "questions": [
+      { "id": "q1", "text": "The milk is ___ the refrigerator.", "correct": "in", "options": ["on", "in", "under"] },
+      { "id": "q2", "text": "Please put your cup ___ the table.", "correct": "on", "options": ["in", "between", "on"] },
+{ "id": "q3", "text": "The pharmacy is ___ the supermarket and the bank.", "correct": "between", "options": ["between", "under", "in"] },
+{ "id": "q4", "text": "My shoes are ___ the bed, out of sight.", "correct": "under", "options": ["on", "under", "between"] },
+{ "id": "q5", "text": "The sun disappeared ___ a dark cloud.", "correct": "behind", "options": ["on", "in", "behind"] },
+{ "id": "q6", "text": "There is a beautiful clock hanging ___ the wall.", "correct": "on", "options": ["on", "under", "in"] },
+{ "id": "q7", "text": "Paul is sitting ___ Maria and David on the bench.", "correct": "between", "options": ["under", "between", "in"] },
+{ "id": "q8", "text": "She keeps her passport safely ___ her handbag.", "correct": "in", "options": ["on", "behind", "in"] },
+{ "id": "q9", "text": "We sat ___ a big tree to stay out of the hot sun.", "correct": "under", "options": ["under", "in", "between"] },
+{ "id": "q10", "text": "The garden is ___ the house, so you can't see it from the street.", "correct": "behind", "options": ["on", "behind", "between"] }
+]
+},
+ {
+    "id": "021",
+    "titre": "Basic Prepositions of Time: In, On and At",
+    "definition": "Prepositions of time show when an action happens: use 'at' for exact clock times and specific points (at 8:00, at noon, at night), 'on' for days and dates (on Monday, on July 4th), and 'in' for months, years, seasons, and parts of the day (in May, in 2026, in the morning).",
+    "examples": [
+      "at 7:30 a.m., at night, on Friday, on May 20th, in August, in summer, in the afternoon"
+    ],
+    "exampleSentences": [
+      "Our English class starts at nine o'clock.",
+      "We always visit our family on Sundays.",
+      "My birthday is in September."
+    ],
+    "instruction": "Choose the correct preposition of time ('in', 'on', or 'at'):",
+    "questions": [
+      { "id": "q1", "text": "The train leaves the station ___ 6:45 a.m.", "correct": "at", "options": ["in", "at", "on"] },
+      { "id": "q2", "text": "We don't have school ___ Saturday.", "correct": "on", "options": ["at", "in", "on"] },
+      { "id": "q3", "text": "Trees lose their leaves ___ autumn.", "correct": "in", "options": ["in", "on", "at"] },
+      { "id": "q4", "text": "I usually drink a cup of tea ___ the morning.", "correct": "in", "options": ["on", "in", "at"] },
+      { "id": "q5", "text": "Her wedding is ___ June 14th.", "correct": "on", "options": ["in", "at", "on"] },
+      { "id": "q6", "text": "The stars shine brightly ___ night.", "correct": "at", "options": ["at", "in", "on"] },
+      { "id": "q7", "text": "My sister was born ___ 2004.", "correct": "in", "options": ["on", "in", "at"] },
+      { "id": "q8", "text": "Let's meet for lunch ___ noon tomorrow.", "correct": "at", "options": ["in", "on", "at"] },
+      { "id": "q9", "text": "They are flying to Paris ___ Monday morning.", "correct": "on", "options": ["on", "in", "at"] },
+      { "id": "q10", "text": "The movie finishes ___ ten minutes.", "correct": "in", "options": ["at", "in", "on"] }
+    ]
+  },
+  {
+    "id": "022",
+    "titre": "There Is and There Are",
+    "definition": "We use 'there is' (singular and uncountable nouns) and 'there are' (plural nouns) to say that something exists or is present in a place.",
+    "examples": [
+      "There is a book on the desk. / There is some milk in the fridge. / There are twenty students in the room."
+    ],
+    "exampleSentences": [
+      "There is a bank next to the post office.",
+      "There are many trees in the park.",
+      "Is there a pharmacy near here?"
+    ],
+    "instruction": "Choose the correct form ('There is', 'There are', 'Is there', or 'Are there'):",
+    "questions": [
+      { "id": "q1", "text": "___ a large supermarket across the street.", "correct": "There is", "options": ["There are", "There is", "They are"] },
+      { "id": "q2", "text": "___ five apples in the fruit basket.", "correct": "There are", "options": ["There is", "It is", "There are"] },
+      { "id": "q3", "text": "___ any water left in the bottle?", "correct": "Is there", "options": ["Is there", "Are there", "There are"] },
+      { "id": "q4", "text": "___ two bathrooms in our new apartment.", "correct": "There are", "options": ["There is", "There are", "It has"] },
+      { "id": "q5", "text": "___ a message for you on the table.", "correct": "There is", "options": ["There are", "They are", "There is"] },
+      { "id": "q6", "text": "___ many people waiting at the bus stop today.", "correct": "There are", "options": ["There are", "There is", "Is there"] },
+      { "id": "q7", "text": "___ a good restaurant near your office?", "correct": "Is there", "options": ["Are there", "Is there", "There are"] },
+      { "id": "q8", "text": "___ seven days in a week.", "correct": "There are", "options": ["There is", "It is", "There are"] },
+      { "id": "q9", "text": "___ some sugar in the cupboard.", "correct": "There is", "options": ["There is", "There are", "Are there"] },
+      { "id": "q10", "text": "___ any chairs available in the meeting room?", "correct": "Are there", "options": ["Is there", "Are there", "There is"] }
+    ]
+  },
+  {
+    "id": "023",
+    "titre": "Have Got and Has Got",
+    "definition": "'Have got' and 'has got' are used (especially in British English) to talk about possession, family relationships, physical appearance, and illnesses. Use 'have got' with I, you, we, they and 'has got' with he, she, it.",
+    "examples": [
+      "I've got a new bike. / She's got blue eyes. / Have you got a pen? / He hasn't got any brothers."
+    ],
+    "exampleSentences": [
+      "We've got two tickets for tonight's concert.",
+      "My brother has got a new job.",
+      "Have you got the time, please?"
+    ],
+    "instruction": "Choose the correct form of 'have got' or 'has got':",
+    "questions": [
+      { "id": "q1", "text": "Sarah ___ got long curly hair.", "correct": "has", "options": ["have", "has", "is"] },
+      { "id": "q2", "text": "We ___ got a big garden behind our house.", "correct": "have", "options": ["has", "are", "have"] },
+      { "id": "q3", "text": "___ you got a spare key for the front door?", "correct": "Have", "options": ["Have", "Has", "Do"] },
+      { "id": "q4", "text": "He ___ got a cold, so he is staying in bed today.", "correct": "has", "options": ["have", "has", "had"] },
+      { "id": "q5", "text": "They ___ got any pets in their apartment.", "correct": "haven't", "options": ["hasn't", "don't", "haven't"] },
+      { "id": "q6", "text": "___ your sister got a driving license?", "correct": "Has", "options": ["Has", "Have", "Does"] },
+      { "id": "q7", "text": "I ___ got enough money to buy that expensive watch.", "correct": "haven't", "options": ["hasn't", "haven't", "am not"] },
+      { "id": "q8", "text": "Our classroom ___ got three large windows.", "correct": "has", "options": ["have", "are", "has"] },
+      { "id": "q9", "text": "'Have they got a car?' — 'Yes, they ___.'", "correct": "have", "options": ["have", "has", "do"] },
+      { "id": "q10", "text": "Tom ___ got two cousins who live in Canada.", "correct": "has", "options": ["have", "has", "is"] }
+    ]
+  },
+  {
+    "id": "024",
+    "titre": "The Imperative Form",
+    "definition": "The imperative form is used to give commands, instructions, warnings, or polite requests. It uses the base form of the verb without a subject, and 'Don't + base verb' for negative commands.",
+    "examples": [
+      "Open your books! / Listen carefully. / Don't touch that! / Please sit down."
+    ],
+    "exampleSentences": [
+      "Turn left at the traffic lights.",
+      "Don't forget to lock the door.",
+      "Please pass me the water."
+    ],
+    "instruction": "Choose the correct imperative form to complete each sentence:",
+    "questions": [
+      { "id": "q1", "text": "___ your homework before watching television!", "correct": "Do", "options": ["Doing", "Do", "Does"] },
+      { "id": "q2", "text": "___ so fast! The road is wet and slippery.", "correct": "Don't drive", "options": ["Not drive", "Doesn't drive", "Don't drive"] },
+      { "id": "q3", "text": "Please ___ quiet in the library.", "correct": "be", "options": ["be", "are", "being"] },
+      { "id": "q4", "text": "___ the window, please; it's getting cold in here.", "correct": "Close", "options": ["Closes", "Close", "Closed"] },
+      { "id": "q5", "text": "___ late for your job interview tomorrow morning!", "correct": "Don't be", "options": ["Not be", "Don't are", "Don't be"] },
+      { "id": "q6", "text": "___ straight ahead for two blocks, then turn right.", "correct": "Walk", "options": ["Walk", "Walks", "Walking"] },
+      { "id": "q7", "text": "___ your hands before eating dinner.", "correct": "Wash", "options": ["Washing", "Wash", "Washes"] },
+      { "id": "q8", "text": "___ that wire—it is dangerous!", "correct": "Don't touch", "options": ["Doesn't touch", "Not touching", "Don't touch"] },
+      { "id": "q9", "text": "___ careful when you cross the busy street.", "correct": "Be", "options": ["Be", "Are", "Is"] },
+      { "id": "q10", "text": "___ me a text message when you arrive safely at home.", "correct": "Send", "options": ["Sends", "Send", "Sending"] }
+    ]
+  },
+  {
+    "id": "025",
+    "titre": "Basic Adverbs of Frequency",
+    "definition": "Adverbs of frequency tell how often an action happens (always, usually, often, sometimes, rarely, never). They normally go before the main verb, but after the verb 'to be'.",
+    "examples": [
+      "always (100%), usually (80%), often (60%), sometimes (40%), rarely (15%), never (0%)"
+    ],
+    "exampleSentences": [
+      "I always brush my teeth before bed.",
+      "She is never late for work.",
+      "We sometimes go to the beach on weekends."
+    ],
+    "instruction": "Choose the correct adverb of frequency or word order:",
+    "questions": [
+      { "id": "q1", "text": "He hates coffee; he ___ drinks it.", "correct": "never", "options": ["always", "never", "often"] },
+      { "id": "q2", "text": "Choose the sentence with the correct word order:", "correct": "She is always happy.", "options": ["She always is happy.", "She is happy always.", "She is always happy."] },
+      { "id": "q3", "text": "The sun ___ rises in the east—every single day without exception.", "correct": "always", "options": ["always", "sometimes", "rarely"] },
+      { "id": "q4", "text": "Choose the sentence with the correct word order:", "correct": "We usually eat dinner at 7 p.m.", "options": ["We eat usually dinner at 7 p.m.", "We usually eat dinner at 7 p.m.", "Usually we are eat dinner at 7 p.m."] },
+      { "id": "q5", "text": "It snows once every ten years here; it ___ snows.", "correct": "rarely", "options": ["always", "usually", "rarely"] },
+      { "id": "q6", "text": "Choose the sentence with the correct word order:", "correct": "They are never late for class.", "options": ["They are never late for class.", "They never are late for class.", "Never they are late for class."] },
+{ "id": "q7", "text": "I go to the cinema about twice a month, so I ___ go to the cinema.", "correct": "sometimes", "options": ["never", "sometimes", "always"] },
+{ "id": "q8", "text": "Choose the sentence with the correct word order:", "correct": "He often plays tennis on Sundays.", "options": ["He plays often tennis on Sundays.", "Often he is play tennis on Sundays.", "He often plays tennis on Sundays."] },
+{ "id": "q9", "text": "She takes the bus five days a week; she ___ takes the bus to school.", "correct": "usually", "options": ["usually", "never", "rarely"] },
+{ "id": "q10", "text": "Which adverb of frequency represents 0% of the time?", "correct": "never", "options": ["rarely", "never", "sometimes"] }
+]
+},
+{
+    "id": "026",
+    "titre": "Basic Adverbs of Manner",
+    "definition": "Adverbs of manner describe how an action happens. Many are formed by adding '-ly' to an adjective (slow -> slowly, careful -> carefully), while a few common ones are irregular (good -> well, fast -> fast, hard -> hard).",
+    "examples": [
+      "slow -> slowly, quiet -> quietly, happy -> happily, good -> well, fast -> fast"
+    ],
+    "exampleSentences": [
+      "Please speak quietly in the library.",
+      "She plays the piano very well.",
+      "He drove carefully because of the heavy rain."
+    ],
+    "instruction": "Choose the correct adverb of manner to complete each sentence:",
+    "questions": [
+      { "id": "q1", "text": "The baby is sleeping, so please close the door ___.", "correct": "quietly", "options": ["quiet", "quietly", "quieter"] },
+      { "id": "q2", "text": "Sarah speaks English and French very ___.", "correct": "well", "options": ["good", "goodly", "well"] },
+      { "id": "q3", "text": "The turtle moves very ___ across the garden.", "correct": "slowly", "options": ["slowly", "slow", "slower"] },
+      { "id": "q4", "text": "You must drive ___ when the roads are icy.", "correct": "carefully", "options": ["careful", "carefully", "carefull"] },
+      { "id": "q5", "text": "He runs very ___ and wins almost every race.", "correct": "fast", "options": ["fastly", "faster", "fast"] },
+      { "id": "q6", "text": "The children laughed ___ while playing in the park.", "correct": "happily", "options": ["happily", "happy", "happyly"] },
+      { "id": "q7", "text": "She answered all the exam questions ___.", "correct": "easily", "options": ["easy", "easily", "easyly"] },
+      { "id": "q8", "text": "My father works very ___ to support our family.", "correct": "hard", "options": ["hardly", "harder", "hard"] },
+      { "id": "q9", "text": "The teacher explained the grammar rule ___ so everyone understood.", "correct": "clearly", "options": ["clearly", "clear", "clearer"] },
+      { "id": "q10", "text": "Suddenly, the dog barked ___ at the stranger.", "correct": "loudly", "options": ["loud", "loudly", "louder"] }
+    ]
+  },
+  {
+    "id": "027",
+    "titre": "The Present Continuous Tense",
+    "definition": "The present continuous tense describes actions happening right now at the moment of speaking or temporary situations. It is formed with 'am / is / are + verb-ing'.",
+    "examples": [
+      "I am reading a book. / She is cooking dinner. / They are playing football right now."
+    ],
+    "exampleSentences": [
+      "Look! It is raining outside.",
+      "We are studying English grammar at the moment.",
+      "He is not watching TV; he is sleeping."
+    ],
+    "instruction": "Choose the correct present continuous verb form:",
+    "questions": [
+      { "id": "q1", "text": "Be quiet! The baby ___ in the bedroom.", "correct": "is sleeping", "options": ["sleeps", "is sleeping", "are sleeping"] },
+      { "id": "q2", "text": "Look at the kids! They ___ in the swimming pool.", "correct": "are swimming", "options": ["is swimming", "swim", "are swimming"] },
+      { "id": "q3", "text": "I ___ a letter to my cousin right now.", "correct": "am writing", "options": ["am writing", "is writing", "write"] },
+      { "id": "q4", "text": "What ___ you ___ at the moment?", "correct": "are / doing", "options": ["is / doing", "are / doing", "do / doing"] },
+      { "id": "q5", "text": "She ___ dinner in the kitchen right now.", "correct": "is cooking", "options": ["are cooking", "cooks", "is cooking"] },
+      { "id": "q6", "text": "We ___ for the bus at the corner of the street.", "correct": "are waiting", "options": ["are waiting", "is waiting", "waits"] },
+      { "id": "q7", "text": "He ___ not ___ to music; he is studying.", "correct": "is / listening", "options": ["are / listening", "is / listening", "does / listening"] },
+      { "id": "q8", "text": "Listen! Someone ___ at the front door.", "correct": "is knocking", "options": ["knocks", "are knocking", "is knocking"] },
+      { "id": "q9", "text": "My parents ___ a movie in the living room.", "correct": "are watching", "options": ["are watching", "is watching", "watches"] },
+      { "id": "q10", "text": "Why ___ she ___ so fast?", "correct": "is / running", "options": ["are / running", "is / running", "does / running"] }
+    ]
+  },
+  {
+    "id": "028",
+    "titre": "Present Simple vs Present Continuous",
+    "definition": "Use the present simple for habits, routines, and permanent facts (with words like 'always', 'every day', 'usually'). Use the present continuous for actions happening right now or around now (with words like 'now', 'at the moment', 'look!').",
+    "examples": [
+      "I usually walk to school (habit), but today I am taking the bus (now)."
+    ],
+    "exampleSentences": [
+      "She drinks tea every morning, but today she is drinking coffee.",
+      "They play tennis on Saturdays.",
+      "Look! The bus is coming now."
+    ],
+    "instruction": "Choose between the present simple and the present continuous:",
+    "questions": [
+      { "id": "q1", "text": "My father ___ to work every day at 7:30 a.m.", "correct": "drives", "options": ["is driving", "drives", "drive"] },
+      { "id": "q2", "text": "Look out the window! It ___ heavily right now.", "correct": "is snowing", "options": ["snows", "snow", "is snowing"] },
+      { "id": "q3", "text": "I can't talk right now because I ___ my dinner.", "correct": "am eating", "options": ["am eating", "eat", "eats"] },
+      { "id": "q4", "text": "The Earth ___ around the Sun.", "correct": "goes", "options": ["is going", "goes", "go"] },
+      { "id": "q5", "text": "Usually we ___ at home, but tonight we are eating at a restaurant.", "correct": "cook", "options": ["are cooking", "cooks", "cook"] },
+      { "id": "q6", "text": "Where is Paul? — He ___ a shower at the moment.", "correct": "is taking", "options": ["is taking", "takes", "take"] },
+      { "id": "q7", "text": "Sarah ___ three languages: English, French, and Spanish.", "correct": "speaks", "options": ["is speaking", "speaks", "speak"] },
+      { "id": "q8", "text": "Please turn down the radio; I ___ to study for my test.", "correct": "am trying", "options": ["try", "tries", "am trying"] },
+      { "id": "q9", "text": "How often ___ you ___ to the gym?", "correct": "do / go", "options": ["do / go", "are / going", "does / go"] },
+      { "id": "q10", "text": "She ___ a red jacket today because it's chilly.", "correct": "is wearing", "options": ["wears", "is wearing", "wear"] }
+    ]
+  },
+  {
+    "id": "029",
+    "titre": "Can and Cannot for Ability",
+    "definition": "We use the modal verb 'can' + base verb to express ability or skill, and 'cannot' (can't) to express inability. 'Can' stays the same for all subjects.",
+    "examples": [
+      "I can swim. / She can speak three languages. / He can't drive a car. / Can you play the guitar?"
+    ],
+    "exampleSentences": [
+      "My little brother can ride a bicycle without training wheels.",
+      "Penguins are birds, but they cannot fly.",
+      "Can you help me lift this heavy box?"
+    ],
+    "instruction": "Choose the correct form using 'can' or 'can't' for ability:",
+    "questions": [
+      { "id": "q1", "text": "Fish ___ breathe underwater, but humans cannot.", "correct": "can", "options": ["can't", "can", "cans"] },
+      { "id": "q2", "text": "I don't have my glasses, so I ___ read the small text on the board.", "correct": "can't", "options": ["can", "not can", "can't"] },
+      { "id": "q3", "text": "___ your sister play the piano?", "correct": "Can", "options": ["Can", "Does can", "Cans"] },
+      { "id": "q4", "text": "She ___ run 10 kilometers without stopping; she is very fit!", "correct": "can", "options": ["can't", "can", "is can"] },
+      { "id": "q5", "text": "He has never taken swimming lessons, so he ___ swim.", "correct": "cannot", "options": ["can", "not can", "cannot"] },
+      { "id": "q6", "text": "A cheetah ___ run faster than any other land animal.", "correct": "can", "options": ["can", "can't", "cans"] },
+      { "id": "q7", "text": "'Can you speak Japanese?' — 'No, I ___.'", "correct": "can't", "options": ["don't", "can't", "am not"] },
+      { "id": "q8", "text": "My grandmother is 85, and she ___ still bake the best cakes.", "correct": "can", "options": ["can't", "cans", "can"] },
+      { "id": "q9", "text": "Can he ___ a horse?", "correct": "ride", "options": ["ride", "rides", "riding"] },
+      { "id": "q10", "text": "Babies ___ walk when they are just one month old.", "correct": "can't", "options": ["can", "can't", "doesn't can"] }
+    ]
+  },
+  {
+    "id": "030",
+    "titre": "Can and Cannot for Permission",
+    "definition": "We use 'can' to ask for or give permission, and 'cannot' (can't) to refuse permission or state that something is not allowed.",
+    "examples": [
+      "Can I open the window? — Yes, you can. / You can't park your car here."
+    ],
+    "exampleSentences": [
+      "Can I borrow your dictionary for a minute?",
+      "You can use my computer while I am out.",
+      "Visitors cannot take photos inside the museum."
+    ],
+    "instruction": "Choose the correct form using 'can' or 'can't' for permission:",
+    "questions": [
+      { "id": "q1", "text": "Excuse me, ___ I sit in this empty chair?", "correct": "can", "options": ["do", "can", "am"] },
+      { "id": "q2", "text": "The sign says 'No Parking', so you ___ leave your car here.", "correct": "can't", "options": ["can", "cans", "can't"] },
+      { "id": "q3", "text": "'Can I go to the party tonight, Mom?' — 'Yes, you ___, if you finish your homework first.'", "correct": "can", "options": ["can", "can't", "do"] },
+      { "id": "q4", "text": "Students ___ use their mobile phones during the exam.", "correct": "cannot", "options": ["can", "cannot", "not can"] },
+      { "id": "q5", "text": "___ we bring our dog into the restaurant?", "correct": "Can", "options": ["Do", "Are", "Can"] },
+{ "id": "q6", "text": "You ___ borrow my umbrella; I don't need it today.", "correct": "can", "options": ["can", "can't", "doesn't"] },
+{ "id": "q7", "text": "I'm sorry, you ___ enter the building without a visitor badge.", "correct": "can't", "options": ["can", "can't", "cans"] },
+{ "id": "q8", "text": "Can I ___ the window? It's very hot in this room.", "correct": "open", "options": ["opens", "opening", "open"] },
+{ "id": "q9", "text": "Passengers ___ smoke on airplanes; it is strictly forbidden.", "correct": "cannot", "options": ["cannot", "can", "are can"] },
+{ "id": "q10", "text": "'Can I have another glass of water, please?' — 'Of course you ___!'", "correct": "can", "options": ["can't", "can", "have"] }
+]
+},
+{
+    "id": "031",
+    "titre": "Basic Conjunctions: And, But and Or",
+    "definition": "Coordinating conjunctions connect words, phrases, or clauses: 'and' adds similar ideas together, 'but' shows contrast or difference, and 'or' presents a choice or alternative.",
+    "examples": [
+      "I bought apples and bananas. / He is tired, but he keeps working. / Would you like tea or coffee?"
+    ],
+    "exampleSentences": [
+      "She speaks English and French.",
+      "I wanted to go for a walk, but it started raining.",
+      "We can take the bus or walk to the station."
+    ],
+    "instruction": "Choose the correct conjunction ('and', 'but', or 'or') to complete each sentence:",
+    "questions": [
+      { "id": "q1", "text": "Would you prefer juice ___ water with your meal?", "correct": "or", "options": ["and", "or", "but"] },
+      { "id": "q2", "text": "The jacket is very stylish, ___ it is too expensive for me.", "correct": "but", "options": ["and", "or", "but"] },
+      { "id": "q3", "text": "My sister ___ I share the same bedroom.", "correct": "and", "options": ["and", "but", "or"] },
+      { "id": "q4", "text": "He studied very hard for the test, ___ he still found it difficult.", "correct": "but", "options": ["or", "but", "and"] },
+      { "id": "q5", "text": "You can pay in cash ___ by credit card at the counter.", "correct": "or", "options": ["but", "and", "or"] },
+      { "id": "q6", "text": "We visited the museum ___ walked through the botanical garden.", "correct": "and", "options": ["and", "but", "or"] },
+      { "id": "q7", "text": "She called her friend, ___ nobody answered the phone.", "correct": "but", "options": ["and", "but", "or"] },
+      { "id": "q8", "text": "Is your birthday in May ___ in June?", "correct": "or", "options": ["and", "but", "or"] },
+      { "id": "q9", "text": "Tom is tall, ___ his younger brother is quite short.", "correct": "but", "options": ["but", "and", "or"] },
+      { "id": "q10", "text": "Please bring a pen, a notebook, ___ your dictionary to class.", "correct": "and", "options": ["or", "and", "but"] }
+    ]
+  },
+  {
+    "id": "032",
+    "titre": "Object Pronouns: Me, You, Him, Her, It, Us and Them",
+    "definition": "Object pronouns replace a noun that receives the action of a verb or follows a preposition. They come after the verb or preposition.",
+    "examples": [
+      "me, you, him, her, it, us, them / I see him. / She helps us. / This gift is for them."
+    ],
+    "exampleSentences": [
+      "John is my friend; I meet him every day after school.",
+      "Can you help me carry these heavy boxes?",
+      "Where are my glasses? I can't find them."
+    ],
+    "instruction": "Choose the correct object pronoun to complete each sentence:",
+    "questions": [
+      { "id": "q1", "text": "Sarah is in the garden. Go and call ___ for dinner.", "correct": "her", "options": ["she", "her", "hers"] },
+      { "id": "q2", "text": "We are lost! Could you please show ___ the way to the station?", "correct": "us", "options": ["we", "our", "us"] },
+      { "id": "q3", "text": "My parents live far away, so I phone ___ every Sunday.", "correct": "them", "options": ["them", "they", "their"] },
+      { "id": "q4", "text": "Look at Paul! Do you know ___?", "correct": "him", "options": ["he", "him", "his"] },
+      { "id": "q5", "text": "I love this song; I listen to ___ every morning.", "correct": "it", "options": ["him", "them", "it"] },
+      { "id": "q6", "text": "Don't worry, I will help ___ with your English homework.", "correct": "you", "options": ["you", "your", "yours"] },
+      { "id": "q7", "text": "I can't open this jar. Can you open it for ___?", "correct": "me", "options": ["I", "my", "me"] },
+      { "id": "q8", "text": "The children are hungry; please give ___ some fruit.", "correct": "them", "options": ["they", "them", "us"] },
+      { "id": "q9", "text": "Mr. Davis is our coach, and we all respect ___ very much.", "correct": "him", "options": ["him", "he", "his"] },
+      { "id": "q10", "text": "My aunt sent ___ a lovely birthday card from Canada.", "correct": "me", "options": ["I", "me", "mine"] }
+    ]
+  },
+  {
+    "id": "033",
+    "titre": "Basic Quantifiers: Some, Any, Much and Many",
+    "definition": "Quantifiers indicate amount or quantity: use 'some' in affirmative sentences, 'any' in negative sentences and questions, 'many' with plural countable nouns, and 'much' with uncountable nouns.",
+    "examples": [
+      "I have some apples. / Do you have any milk? / How many books? / How much water?"
+    ],
+    "exampleSentences": [
+      "There are some oranges in the kitchen.",
+      "We don't have any bread left.",
+      "How much sugar do you take in your tea?"
+    ],
+    "instruction": "Choose the correct quantifier ('some', 'any', 'much', or 'many'):",
+    "questions": [
+      { "id": "q1", "text": "There aren't ___ eggs in the refrigerator.", "correct": "any", "options": ["some", "any", "much"] },
+      { "id": "q2", "text": "How ___ students are in your English class?", "correct": "many", "options": ["much", "some", "many"] },
+      { "id": "q3", "text": "I bought ___ fresh strawberries at the market this morning.", "correct": "some", "options": ["some", "any", "much"] },
+      { "id": "q4", "text": "How ___ money does this train ticket cost?", "correct": "much", "options": ["many", "much", "any"] },
+      { "id": "q5", "text": "Do you have ___ brothers or sisters?", "correct": "any", "options": ["some", "much", "any"] },
+      { "id": "q6", "text": "We don't have ___ time before the movie starts, so hurry up!", "correct": "much", "options": ["much", "many", "some"] },
+      { "id": "q7", "text": "She has ___ friends in Paris who she visits every summer.", "correct": "many", "options": ["much", "many", "any"] },
+      { "id": "q8", "text": "Would you like ___ tea while you wait?", "correct": "some", "options": ["any", "many", "some"] },
+      { "id": "q9", "text": "Is there ___ orange juice left in the carton?", "correct": "any", "options": ["any", "many", "some"] },
+      { "id": "q10", "text": "He didn't make ___ mistakes on his grammar test.", "correct": "many", "options": ["much", "many", "some"] }
+    ]
+  },
+  {
+    "id": "034",
+    "titre": "Basic Sentence Structure: Subject, Verb and Object",
+    "definition": "The standard word order in an English declarative sentence is Subject + Verb + Object (SVO). The subject performs the action, the verb expresses the action, and the object receives the action.",
+    "examples": [
+      "The cat (Subject) chases (Verb) the mouse (Object). / Maria (S) reads (V) books (O)."
+    ],
+    "exampleSentences": [
+      "My brother plays the guitar.",
+      "The chef prepares delicious meals.",
+      "Students write essays in class."
+    ],
+    "instruction": "Choose the sentence with the correct Subject + Verb + Object word order:",
+    "questions": [
+      { "id": "q1", "text": "Put the words in the correct order: 'apples / eats / Sarah'", "correct": "Sarah eats apples.", "options": ["Eats Sarah apples.", "Sarah eats apples.", "Apples Sarah eats."] },
+      { "id": "q2", "text": "Put the words in the correct order: 'football / play / the boys'", "correct": "The boys play football.", "options": ["Play the boys football.", "Football play the boys.", "The boys play football."] },
+      { "id": "q3", "text": "In the sentence 'David drives a blue car', what is the object?", "correct": "a blue car", "options": ["a blue car", "David", "drives"] },
+      { "id": "q4", "text": "Put the words in the correct order: 'coffee / drinks / my father / every morning'", "correct": "My father drinks coffee every morning.", "options": ["Drinks my father coffee every morning.", "My father drinks coffee every morning.", "Coffee my father drinks every morning."] },
+      { "id": "q5", "text": "In the sentence 'The teacher explains the lesson', what is the subject?", "correct": "The teacher", "options": ["explains", "the lesson", "The teacher"] },
+      { "id": "q6", "text": "Put the words in the correct order: 'a letter / is writing / Anna'", "correct": "Anna is writing a letter.", "options": ["Anna is writing a letter.", "Is writing Anna a letter.", "A letter Anna is writing."] },
+      { "id": "q7", "text": "Put the words in the correct order: 'new shoes / bought / we / yesterday'", "correct": "We bought new shoes yesterday.", "options": ["Bought we new shoes yesterday.", "New shoes we bought yesterday.", "We bought new shoes yesterday."] },
+      { "id": "q8", "text": "In the sentence 'Birds build nests', what is the verb?", "correct": "build", "options": ["Birds", "build", "nests"] },
+      { "id": "q9", "text": "Put the words in the correct order: 'the piano / plays / beautifully / she'", "correct": "She plays the piano beautifully.", "options": ["She plays the piano beautifully.", "Plays she the piano beautifully.", "The piano she plays beautifully."] },
+      { "id": "q10", "text": "Put the words in the correct order: 'his homework / finished / Tom'", "correct": "Tom finished his homework.", "options": ["Finished Tom his homework.", "Tom finished his homework.", "His homework Tom finished."] }
+    ]
+  },
+  {
+    "id": "035",
+    "titre": "Basic Question Tags: Introduction and Simple Usage",
+    "definition": "Question tags are short questions added to the end of a statement to ask for confirmation. A positive statement takes a negative tag, and a negative statement takes a positive tag, matching the auxiliary verb and subject pronoun.",
+    "examples": [
+      "You are ready, aren't you? / She isn't here, is she? / They live in London, don't they?"
+    ],
+    "exampleSentences": [
+      "It's a lovely day, isn't it?",
+      "You speak English, don't you?",
+      "He can't swim, can he?"
+    ],
+    "instruction": "Choose the correct question tag to complete each sentence:",
+    "questions": [
+{ "id": "q1", "text": "You are a student here, ___?", "correct": "aren't you", "options": ["are you", "aren't you", "don't you"] },
+{ "id": "q2", "text": "She isn't late for the meeting, ___?", "correct": "is she", "options": ["isn't she", "does she", "is she"] },
+{ "id": "q3", "text": "They live near the park, ___?", "correct": "don't they", "options": ["don't they", "aren't they", "do they"] },
+{ "id": "q4", "text": "Paul can play the guitar very well, ___?", "correct": "can't he", "options": ["doesn't he", "can't he", "can he"] },
+{ "id": "q5", "text": "We don't have class tomorrow, ___?", "correct": "do we", "options": ["don't we", "are we", "do we"] },
+{ "id": "q6", "text": "It is very cold outside today, ___?", "correct": "isn't it", "options": ["isn't it", "is it", "doesn't it"] },
+{ "id": "q7", "text": "Maria speaks Spanish fluently, ___?", "correct": "doesn't she", "options": ["isn't she", "doesn't she", "does she"] },
+{ "id": "q8", "text": "You can't drive a car yet, ___?", "correct": "can you", "options": ["can't you", "do you", "can you"] },
+{ "id": "q9", "text": "The children are in the garden, ___?", "correct": "aren't they", "options": ["aren't they", "don't they", "are they"] },
+{ "id": "q10", "text": "He doesn't like coffee, ___?", "correct": "does he", "options": ["doesn't he", "does he", "is he"] }
+]
+},
+{
+    "id": "036",
+    "titre": "The Past Simple Tense",
+    "definition": "The past simple tense is used to talk about completed actions, events, or states at a specific time in the past. It is often used with time expressions such as 'yesterday', 'last week', 'in 2020', and 'two days ago'.",
+    "examples": [
+      "I visited London last year. / She was very happy yesterday. / They went to the cinema on Friday."
+    ],
+    "exampleSentences": [
+      "We watched a great movie yesterday evening.",
+      "He lived in Douala when he was a child.",
+      "The train arrived ten minutes ago."
+    ],
+    "instruction": "Choose the correct past simple form to complete each sentence:",
+    "questions": [
+      { "id": "q1", "text": "Yesterday, we ___ to the beach and swam in the ocean.", "correct": "went", "options": ["go", "went", "going"] },
+      { "id": "q2", "text": "She ___ very tired after the long flight last night.", "correct": "was", "options": ["is", "were", "was"] },
+      { "id": "q3", "text": "My parents ___ a new house two years ago.", "correct": "bought", "options": ["bought", "buy", "buys"] },
+      { "id": "q4", "text": "The students ___ all the exercises before the bell rang.", "correct": "finished", "options": ["finish", "finished", "finishing"] },
+      { "id": "q5", "text": "They ___ at the concert last Saturday.", "correct": "were", "options": ["was", "are", "were"] },
+      { "id": "q6", "text": "I ___ a very interesting book last weekend.", "correct": "read", "options": ["read", "reading", "reads"] },
+      { "id": "q7", "text": "Paul ___ his keys on the kitchen table this morning.", "correct": "left", "options": ["leaves", "left", "leaving"] },
+      { "id": "q8", "text": "It ___ heavily all day yesterday.", "correct": "rained", "options": ["rains", "raining", "rained"] },
+      { "id": "q9", "text": "We ___ our grandparents during the summer holidays.", "correct": "visited", "options": ["visited", "visit", "visiting"] },
+      { "id": "q10", "text": "He ___ his leg while playing football last month.", "correct": "broke", "options": ["breaks", "broke", "broken"] }
+    ]
+  },
+  {
+    "id": "037",
+    "titre": "Regular Verbs in the Past Simple",
+    "definition": "Regular verbs form the past simple by adding '-ed' to the base verb. If the verb ends in '-e', add '-d'; if it ends in consonant + 'y', change 'y' to '-ied'; and for short one-syllable verbs ending in consonant-vowel-consonant, double the final consonant before '-ed'.",
+    "examples": [
+      "work -> worked, live -> lived, study -> studied, stop -> stopped, play -> played"
+    ],
+    "exampleSentences": [
+      "She studied English for three hours yesterday.",
+      "The bus stopped right in front of the hotel.",
+      "We danced and laughed all night at the party."
+    ],
+    "instruction": "Choose the correct past simple spelling for each regular verb:",
+    "questions": [
+      { "id": "q1", "text": "What is the past simple form of 'study'?", "correct": "studied", "options": ["studyed", "studied", "studyd"] },
+      { "id": "q2", "text": "The car suddenly ___ at the red traffic light.", "correct": "stopped", "options": ["stoped", "stopping", "stopped"] },
+      { "id": "q3", "text": "What is the past simple form of 'live'?", "correct": "lived", "options": ["lived", "liveed", "livd"] },
+      { "id": "q4", "text": "The children ___ in the park until sunset.", "correct": "played", "options": ["plaied", "played", "playd"] },
+      { "id": "q5", "text": "She ___ her heavy suitcase up the stairs.", "correct": "carried", "options": ["carryed", "carred", "carried"] },
+      { "id": "q6", "text": "We ___ the museum in the city center yesterday.", "correct": "visited", "options": ["visited", "visitted", "visiteed"] },
+      { "id": "q7", "text": "He ___ to open the locked door, but he didn't have the key.", "correct": "tried", "options": ["tryed", "tried", "trid"] },
+      { "id": "q8", "text": "They ___ their vacation in Kribi very much.", "correct": "enjoyed", "options": ["enjoied", "enjoyd", "enjoyed"] },
+      { "id": "q9", "text": "I ___ all the windows before leaving the house.", "correct": "closed", "options": ["closed", "closeed", "clossed"] },
+      { "id": "q10", "text": "We ___ our trip several months in advance.", "correct": "planned", "options": ["planed", "planned", "plannied"] }
+    ]
+  },
+  {
+    "id": "038",
+    "titre": "Irregular Verbs in the Past Simple",
+    "definition": "Irregular verbs do not follow the '-ed' rule in the past simple; instead, they change their form in various ways (or stay the same) and must be memorized individually.",
+    "examples": [
+      "go -> went, see -> saw, eat -> ate, drink -> drank, take -> took, write -> wrote, come -> came, put -> put"
+    ],
+    "exampleSentences": [
+      "I saw a shooting star last night.",
+      "She wrote a long email to her manager.",
+      "They ate pizza for dinner on Saturday."
+    ],
+    "instruction": "Choose the correct irregular past simple verb form:",
+    "questions": [
+      { "id": "q1", "text": "What is the past simple form of 'see'?", "correct": "saw", "options": ["seed", "saw", "seen"] },
+      { "id": "q2", "text": "She ___ a delicious chocolate cake for my birthday.", "correct": "made", "options": ["maked", "make", "made"] },
+      { "id": "q3", "text": "We ___ the early morning train to Yaoundé.", "correct": "took", "options": ["took", "taked", "taken"] },
+      { "id": "q4", "text": "He ___ two glasses of cold water after running.", "correct": "drank", "options": ["drinked", "drank", "drunk"] },
+      { "id": "q5", "text": "My cousin ___ to visit us from Canada last winter.", "correct": "came", "options": ["comed", "come", "came"] },
+      { "id": "q6", "text": "I ___ my wallet at home this morning.", "correct": "forgot", "options": ["forgot", "forgetted", "forgotten"] },
+      { "id": "q7", "text": "They ___ a lot of fun at the music festival.", "correct": "had", "options": ["haved", "had", "has"] },
+      { "id": "q8", "text": "Who ___ that window yesterday afternoon?", "correct": "broke", "options": ["breaked", "broken", "broke"] },
+      { "id": "q9", "text": "She ___ me a very helpful book about grammar.", "correct": "gave", "options": ["gave", "gived", "given"] },
+      { "id": "q10", "text": "I ___ the book on the shelf an hour ago.", "correct": "put", "options": ["putted", "put", "puts"] }
+    ]
+  },
+  {
+    "id": "039",
+    "titre": "Negative Sentences in the Past Simple",
+    "definition": "To make negative sentences in the past simple (except with 'to be'), use 'did not' (didn't) + the base form of the main verb for all subjects. For 'to be', use 'was not' (wasn't) or 'were not' (weren't).",
+    "examples": [
+      "I didn't go to school yesterday. / She didn't see him. / They weren't at home."
+    ],
+    "exampleSentences": [
+      "We didn't watch the match because we were busy.",
+      "He didn't buy anything at the shopping mall.",
+      "The movie wasn't very interesting."
+    ],
+    "instruction": "Choose the correct negative form in the past simple:",
+    "questions": [
+      { "id": "q1", "text": "I ___ to the party last night because I was sick.", "correct": "didn't go", "options": ["didn't went", "didn't go", "wasn't go"] },
+      { "id": "q2", "text": "They ___ at the office yesterday afternoon.", "correct": "weren't", "options": ["didn't be", "wasn't", "weren't"] },
+      { "id": "q3", "text": "She didn't ___ the email you sent her.", "correct": "receive", "options": ["receive", "received", "receives"] },
+      { "id": "q4", "text": "We ___ enough time to finish the project.", "correct": "didn't have", "options": ["didn't had", "didn't have", "weren't have"] },
+      { "id": "q5", "text": "The weather ___ very nice during our weekend trip.", "correct": "wasn't", "options": ["didn't be", "weren't", "wasn't"] },
+      { "id": "q6", "text": "He didn't ___ his breakfast this morning.", "correct": "eat", "options": ["eat", "ate", "eaten"] },
+      { "id": "q7", "text": "You ___ me that you were moving to another city!", "correct": "didn't tell", "options": ["didn't told", "didn't tell", "not told"] },
+      { "id": "q8", "text": "My friends ___ the movie at all.", "correct": "didn't like", "options": ["didn't liked", "weren't like", "didn't like"] },
+      { "id": "q9", "text": "It ___ yesterday, so we walked to the park.", "correct": "didn't rain", "options": ["didn't rain", "didn't rained", "wasn't rain"] },
+      { "id": "q10", "text": "Sarah didn't ___ the answer to the last question.", "correct": "know", "options": ["knew", "know", "known"] }
+    ]
+  },
+  {
+    "id": "040",
+    "titre": "Questions in the Past Simple",
+    "definition": "To ask questions in the past simple (except with 'to be'), place 'Did' before the subject and use the base form of the main verb. With 'to be', place 'Was' or 'Were' before the subject.",
+    "examples": [
+      "Did you see the film? — Yes, I did. / Where did she go? / Were they late?"
+    ],
+    "exampleSentences": [
+      "Did you enjoy your trip to France?",
+      "What time did the meeting end yesterday?",
+      "Was Paul at school last Monday?"
+    ],
+    "instruction": "Choose the correct word or phrase to complete each past simple question:",
+    "questions": [
+      { "id": "q1", "text": "___ you call your mother yesterday evening?", "correct": "Did", "options": ["Do", "Did", "Were"] },
+      { "id": "q2", "text": "Where did they ___ for their summer vacation?", "correct": "go", "options": ["went", "going", "go"] },
+      { "id": "q3", "text": "___ she at the library when you arrived?", "correct": "Was", "options": ["Was", "Did", "Were"] },
+      { "id": "q4", "text": "What time ___ the train leave this morning?", "correct": "did", "options": ["was", "did", "does"] },
+      { "id": "q5", "text": "Did he ___ his driving test on the first try?", "correct": "pass", "options": ["passed", "passing", "pass"] },
+{ "id": "q6", "text": "___ your parents happy with your exam results?", "correct": "Were", "options": ["Were", "Did", "Was"] },
+{ "id": "q7", "text": "'Did you buy the tickets?' — 'Yes, I ___.'", "correct": "did", "options": ["bought", "did", "was"] },
+{ "id": "q8", "text": "Why did Anna ___ the party so early?", "correct": "leave", "options": ["left", "leaves", "leave"] },
+{ "id": "q9", "text": "Who ___ you meet at the conference last week?", "correct": "did", "options": ["did", "were", "do"] },
+{ "id": "q10", "text": "Did it ___ while you were in the mountains?", "correct": "snow", "options": ["snowed", "snow", "snowing"] }
+]
+},
+{
+    "id": "041",
+    "titre": "The Past Continuous Tense",
+    "definition": "The past continuous tense describes an action that was in progress at a specific moment in the past or sets the background scene of a story. It is formed with 'was' or 'were' + verb-ing.",
+    "examples": [
+      "I was reading at 8 p.m. / She was sleeping. / They were playing football when it started to rain."
+    ],
+    "exampleSentences": [
+      "At seven o'clock yesterday evening, we were having dinner.",
+      "The sun was shining and the birds were singing.",
+      "What were you doing when I called you?"
+    ],
+    "instruction": "Choose the correct past continuous verb form:",
+    "questions": [
+      { "id": "q1", "text": "At 9:00 p.m. last night, I ___ a book in bed.", "correct": "was reading", "options": ["were reading", "was reading", "read"] },
+      { "id": "q2", "text": "The children ___ in the garden all afternoon yesterday.", "correct": "were playing", "options": ["was playing", "played", "were playing"] },
+      { "id": "q3", "text": "What ___ you ___ at ten o'clock this morning?", "correct": "were / doing", "options": ["were / doing", "was / doing", "did / doing"] },
+      { "id": "q4", "text": "She ___ dinner when the guests arrived.", "correct": "was cooking", "options": ["were cooking", "was cooking", "cooked"] },
+      { "id": "q5", "text": "We ___ not ___ attention when the teacher gave the instructions.", "correct": "were / paying", "options": ["was / paying", "did / paying", "were / paying"] },
+      { "id": "q6", "text": "It ___ heavily when we left the cinema.", "correct": "was raining", "options": ["was raining", "were raining", "rained"] },
+      { "id": "q7", "text": "Why ___ he ___ so fast down the street?", "correct": "was / running", "options": ["were / running", "was / running", "did / run"] },
+      { "id": "q8", "text": "My parents ___ TV in the living room while I was studying.", "correct": "were watching", "options": ["was watching", "watched", "were watching"] },
+      { "id": "q9", "text": "The baby ___ peacefully in her crib.", "correct": "was sleeping", "options": ["was sleeping", "were sleeping", "slept"] },
+      { "id": "q10", "text": "They ___ to music on the bus on their way to school.", "correct": "were listening", "options": ["was listening", "were listening", "listened"] }
+    ]
+  },
+  {
+    "id": "042",
+    "titre": "Past Simple vs Past Continuous",
+    "definition": "When talking about the past, use the past continuous for a longer background action in progress, and the past simple for a shorter completed action that interrupts it (often introduced by 'when' or 'while').",
+    "examples": [
+      "I was walking home (long action) when I met Paul (short interrupting action). / While she was cooking, the phone rang."
+    ],
+    "exampleSentences": [
+      "We were watching a movie when the electricity went out.",
+      "While I was waiting for the bus, I saw an old friend.",
+      "He broke his arm while he was skiing."
+    ],
+    "instruction": "Choose between the past simple and the past continuous:",
+    "questions": [
+      { "id": "q1", "text": "I ___ a shower when the telephone rang.", "correct": "was taking", "options": ["took", "was taking", "were taking"] },
+      { "id": "q2", "text": "While they ___ in the park, it suddenly started to rain.", "correct": "were walking", "options": ["walked", "was walking", "were walking"] },
+      { "id": "q3", "text": "She was driving to work when she ___ a flat tire.", "correct": "had", "options": ["had", "was having", "were having"] },
+      { "id": "q4", "text": "What were you doing when the accident ___?", "correct": "happened", "options": ["was happening", "happened", "were happening"] },
+      { "id": "q5", "text": "He ___ his keys while he was running for the bus.", "correct": "dropped", "options": ["was dropping", "were dropping", "dropped"] },
+      { "id": "q6", "text": "We ___ dinner when someone knocked on the door.", "correct": "were eating", "options": ["were eating", "ate", "was eating"] },
+      { "id": "q7", "text": "Sarah fell asleep while she ___ the boring documentary.", "correct": "was watching", "options": ["watched", "was watching", "were watching"] },
+      { "id": "q8", "text": "When I entered the classroom, the teacher ___ on the board.", "correct": "was writing", "options": ["wrote", "were writing", "was writing"] },
+      { "id": "q9", "text": "They ___ at the station just as the train was leaving.", "correct": "arrived", "options": ["arrived", "were arriving", "was arriving"] },
+      { "id": "q10", "text": "While my mother was reading, my father ___ the dishes.", "correct": "was washing", "options": ["washed", "was washing", "were washing"] }
+    ]
+  },
+  {
+    "id": "043",
+    "titre": "The Future with Going To",
+    "definition": "We use 'be (am/is/are) + going to + base verb' to talk about future plans and intentions decided before the moment of speaking, or to make predictions based on clear present evidence.",
+    "examples": [
+      "I am going to visit my aunt next week. / Look at those dark clouds—it is going to rain!"
+    ],
+    "exampleSentences": [
+      "We are going to buy a new car next month.",
+      "She is going to study medicine at university.",
+      "Be careful! That glass is going to fall off the table."
+    ],
+    "instruction": "Choose the correct future form using 'going to':",
+    "questions": [
+      { "id": "q1", "text": "Look at the black clouds in the sky! It ___ rain soon.", "correct": "is going to", "options": ["are going to", "is going to", "am going to"] },
+      { "id": "q2", "text": "We ___ visit our grandparents in Kribi next weekend.", "correct": "are going to", "options": ["is going to", "am going to", "are going to"] },
+      { "id": "q3", "text": "I ___ start a new English course next Monday.", "correct": "am going to", "options": ["am going to", "is going to", "are going to"] },
+      { "id": "q4", "text": "What ___ you ___ wear to the wedding on Saturday?", "correct": "are / going to", "options": ["is / going to", "are / going to", "do / going to"] },
+      { "id": "q5", "text": "She ___ not ___ travel this summer because she is saving money.", "correct": "is / going to", "options": ["are / going to", "am / going to", "is / going to"] },
+      { "id": "q6", "text": "They ___ paint their living room blue tomorrow.", "correct": "are going to", "options": ["are going to", "is going to", "going to"] },
+      { "id": "q7", "text": "Watch out! You ___ drop those heavy boxes!", "correct": "are going to", "options": ["is going to", "are going to", "am going to"] },
+      { "id": "q8", "text": "My brother ___ learn how to drive next year.", "correct": "is going to", "options": ["are going to", "am going to", "is going to"] },
+      { "id": "q9", "text": "___ Paul ___ join us for dinner tonight?", "correct": "Is / going to", "options": ["Is / going to", "Are / going to", "Does / going to"] },
+      { "id": "q10", "text": "I'm tired, so I ___ go to bed early tonight.", "correct": "am going to", "options": ["is going to", "am going to", "are going to"] }
+    ]
+  },
+  {
+    "id": "044",
+    "titre": "The Future with Will",
+    "definition": "We use 'will' ('ll) + base verb for spontaneous decisions made at the moment of speaking, promises, offers, requests, and general predictions about the future. The negative form is 'will not' (won't).",
+    "examples": [
+      "I'll help you with your bags. / Don't worry, I won't tell anyone. / People will live on Mars one day."
+    ],
+    "exampleSentences": [
+      "The phone is ringing—I'll answer it!",
+      "I promise I will call you as soon as I arrive.",
+      "Will you open the window, please?"
+    ],
+    "instruction": "Choose the correct future form using 'will' or 'won't':",
+    "questions": [
+      { "id": "q1", "text": "It's cold in here. I ___ close the window for you.", "correct": "will", "options": ["am", "will", "going to"] },
+      { "id": "q2", "text": "Don't worry about the exam; I'm sure you ___ pass easily.", "correct": "will", "options": ["are", "won't to", "will"] },
+      { "id": "q3", "text": "I promise I ___ be late for the meeting tomorrow.", "correct": "won't", "options": ["won't", "willn't", "don't"] },
+      { "id": "q4", "text": "___ you help me carry this suitcase upstairs, please?", "correct": "Will", "options": ["Are", "Will", "Do"] },
+      { "id": "q5", "text": "In the year 2050, cars ___ probably fly.", "correct": "will", "options": ["are", "going", "will"] },
+      { "id": "q6", "text": "She ___ definitely love the birthday gift you bought her.", "correct": "will", "options": ["will", "is", "does"] },
+      { "id": "q7", "text": "'We don't have any milk left.' — 'Really? I ___ buy some on my way home.'", "correct": "'ll", "options": ["'m", "'ll", "'ve"] },
+      { "id": "q8", "text": "The train is delayed, so we ___ arrive before 8:00 p.m.", "correct": "won't", "options": ["aren't", "willn't", "won't"] },
+      { "id": "q9", "text": "What time ___ the concert finish tonight?", "correct": "will", "options": ["will", "is", "going"] },
+      { "id": "q10", "text": "I think it ___ be sunny and warm tomorrow afternoon.", "correct": "will", "options": ["is", "will", "going to"] }
+    ]
+  },
+  {
+    "id": "045",
+    "titre": "Will vs Going To",
+    "definition": "Use 'will' for instant decisions made right now, promises, and opinions about the future ('I think...'). Use 'going to' for plans already decided beforehand and predictions based on visible evidence.",
+    "examples": [
+      "Instant decision: 'I'm thirsty.' -> 'I'll get you some water.' / Prior plan: 'I bought paint because I'm going to paint my room.'"
+    ],
+    "exampleSentences": [
+      "Look at that guy running—he's going to catch the bus!",
+      "I forgot to buy bread; I'll go back to the bakery right now.",
+      "We already booked our flights: we are going to fly to Dakar next month."
+    ],
+"instruction": "Choose between 'will' and 'going to' based on the context:",
+"questions": [
+{ "id": "q1", "text": "'There's someone at the front door.' — 'I ___ go and see who it is.'", "correct": "'ll", "options": ["'m going to", "'ll", "go"] },
+{ "id": "q2", "text": "We have already bought our tickets; we ___ visit Paris next month.", "correct": "are going to", "options": ["will", "go to", "are going to"] },
+{ "id": "q3", "text": "Look at that child climbing the tree—he ___ fall!", "correct": "is going to", "options": ["is going to", "will", "falls"] },
+{ "id": "q4", "text": "I think Brazil ___ win the next World Cup.", "correct": "will", "options": ["is going", "will", "are going to"] },
+{ "id": "q5", "text": "'Why did you buy flour and eggs?' — 'Because I ___ make a cake this afternoon.'", "correct": "am going to", "options": ["will", "make", "am going to"] },
+{ "id": "q6", "text": "'This bag is really heavy!' — 'Give it to me, I ___ carry it for you.'", "correct": "will", "options": ["will", "am going to", "carry"] },
+{ "id": "q7", "text": "My sister has decided on her career: she ___ become an architect.", "correct": "is going to", "options": ["will", "is going to", "becomes"] },
+{ "id": "q8", "text": "I promise I ___ send you the photos tonight.", "correct": "will", "options": ["am going to", "sending", "will"] },
+{ "id": "q9", "text": "The score is 5–0 with one minute left. Our team ___ win the match!", "correct": "is going to", "options": ["is going to", "will", "wins"] },
+{ "id": "q10", "text": "'Would you like tea or coffee?' — 'I ___ have coffee, please.'", "correct": "'ll", "options": ["'m going to", "'ll", "have to"] }
+]
+},
+ {
+    "id": "046",
+    "titre": "The Present Perfect Simple",
+    "definition": "The present perfect simple connects the past with the present. It is formed with 'have' or 'has' + the past participle of the main verb and is used for life experiences, recent actions with present results, and situations that started in the past and continue now.",
+    "examples": [
+      "I have visited Paris. / She has finished her work. / We have lived here for five years."
+    ],
+    "exampleSentences": [
+      "They have bought a new apartment.",
+      "He has broken his glasses, so he can't read.",
+      "Have you seen my keys anywhere?"
+    ],
+    "instruction": "Choose the correct present perfect simple form:",
+    "questions": [
+      { "id": "q1", "text": "She ___ just ___ her final university exam.", "correct": "has / passed", "options": ["have / passed", "has / passed", "has / pass"] },
+      { "id": "q2", "text": "We ___ in this neighborhood since 2019.", "correct": "have lived", "options": ["has lived", "lived", "have lived"] },
+      { "id": "q3", "text": "I ___ never ___ sushi before.", "correct": "have / eaten", "options": ["have / eaten", "has / eaten", "have / ate"] },
+      { "id": "q4", "text": "Paul ___ his leg, so he cannot play in tomorrow's match.", "correct": "has broken", "options": ["have broken", "has broken", "has broke"] },
+      { "id": "q5", "text": "___ you ever ___ to London?", "correct": "Have / been", "options": ["Has / been", "Did / been", "Have / been"] },
+      { "id": "q6", "text": "They ___ not ___ their homework yet.", "correct": "have / finished", "options": ["have / finished", "has / finished", "have / finish"] },
+      { "id": "q7", "text": "My parents ___ three different countries this year.", "correct": "have visited", "options": ["has visited", "have visited", "have visit"] },
+      { "id": "q8", "text": "Someone ___ my bicycle! It's not where I left it.", "correct": "has stolen", "options": ["have stolen", "has stole", "has stolen"] },
+      { "id": "q9", "text": "___ Sarah ___ the email I sent her this morning?", "correct": "Has / read", "options": ["Has / read", "Have / read", "Did / read"] },
+      { "id": "q10", "text": "We ___ known each other for more than ten years.", "correct": "have", "options": ["has", "have", "are"] }
+    ]
+  },
+  {
+    "id": "047",
+    "titre": "Present Perfect with Ever, Never, Already and Yet",
+    "definition": "Several time adverbs commonly accompany the present perfect: 'ever' (in questions about life experience), 'never' (negative experience), 'already' (sooner than expected in affirmative sentences), and 'yet' (at the end of negative sentences and questions).",
+    "examples": [
+      "Have you ever ridden a horse? / I have never seen snow. / She has already left. / Have you finished yet?"
+    ],
+    "exampleSentences": [
+      "We have already booked our hotel rooms.",
+      "He hasn't replied to my message yet.",
+      "This is the best book I have ever read."
+    ],
+    "instruction": "Choose the correct adverb ('ever', 'never', 'already', or 'yet') to complete each sentence:",
+    "questions": [
+      { "id": "q1", "text": "Have you ___ tried traditional Cameroonian food?", "correct": "ever", "options": ["never", "ever", "yet"] },
+      { "id": "q2", "text": "I haven't finished reading the newspaper ___.", "correct": "yet", "options": ["already", "ever", "yet"] },
+      { "id": "q3", "text": "Don't worry about the dishes—I have ___ washed them!", "correct": "already", "options": ["already", "yet", "ever"] },
+      { "id": "q4", "text": "She has ___ flown in an airplane; this will be her first flight.", "correct": "never", "options": ["ever", "never", "yet"] },
+      { "id": "q5", "text": "Has the postman arrived ___?", "correct": "yet", "options": ["already", "never", "yet"] },
+      { "id": "q6", "text": "We don't need to buy tickets; Tom has ___ bought them online.", "correct": "already", "options": ["already", "yet", "ever"] },
+      { "id": "q7", "text": "That is the tallest building I have ___ seen in my life!", "correct": "ever", "options": ["never", "yet", "ever"] },
+      { "id": "q8", "text": "My brother has ___ been late for work—not even once.", "correct": "never", "options": ["ever", "never", "already"] },
+      { "id": "q9", "text": "They haven't decided where to go on vacation ___.", "correct": "yet", "options": ["yet", "already", "ever"] },
+      { "id": "q10", "text": "Is it 8:00 a.m. ___? Time flies so fast!", "correct": "already", "options": ["never", "already", "ever"] }
+    ]
+  },
+  {
+    "id": "048",
+    "titre": "Present Perfect vs Past Simple",
+    "definition": "Use the past simple for completed actions at a specific, finished time in the past ('yesterday', 'in 2018', 'last week'). Use the present perfect for actions at an unspecified time or actions connected to the present ('since', 'for', 'just', 'so far').",
+    "examples": [
+      "I saw that movie yesterday (finished time). / I have seen that movie three times (experience up to now)."
+    ],
+    "exampleSentences": [
+      "She moved to Douala two years ago.",
+      "She has lived in Douala for two years.",
+      "I lost my keys yesterday, and I still haven't found them."
+    ],
+    "instruction": "Choose between the present perfect and the past simple:",
+    "questions": [
+      { "id": "q1", "text": "We ___ to Paris last summer for two weeks.", "correct": "went", "options": ["have gone", "went", "have been"] },
+      { "id": "q2", "text": "I ___ my best friend since we were in primary school.", "correct": "have known", "options": ["knew", "know", "have known"] },
+      { "id": "q3", "text": "She ___ her university degree in 2022.", "correct": "finished", "options": ["finished", "has finished", "have finished"] },
+      { "id": "q4", "text": "Look! Someone ___ a glass on the kitchen floor.", "correct": "has broken", "options": ["broke", "has broken", "breaks"] },
+      { "id": "q5", "text": "What time ___ you ___ home last night?", "correct": "did / get", "options": ["have / got", "did / got", "did / get"] },
+      { "id": "q6", "text": "He ___ three cups of coffee so far this morning.", "correct": "has drunk", "options": ["has drunk", "drank", "drinks"] },
+      { "id": "q7", "text": "William Shakespeare ___ many famous plays in the 16th century.", "correct": "wrote", "options": ["has written", "wrote", "writes"] },
+      { "id": "q8", "text": "___ you ___ the new museum yet?", "correct": "Have / visited", "options": ["Did / visit", "Do / visit", "Have / visited"] },
+      { "id": "q9", "text": "My parents ___ married for thirty years.", "correct": "have been", "options": ["have been", "were", "are"] },
+      { "id": "q10", "text": "I ___ a wonderful concert two days ago.", "correct": "attended", "options": ["have attended", "attended", "attend"] }
+    ]
+  },
+  {
+    "id": "049",
+    "titre": "Comparative Adjectives",
+    "definition": "Comparative adjectives compare two people, places, or things, usually followed by 'than'. Short adjectives take '-er' (tall -> taller, big -> bigger, happy -> happier), long adjectives take 'more' (more expensive), and irregulars change completely (good -> better, bad -> worse).",
+    "examples": [
+      "taller than, bigger than, easier than, more interesting than, better than, worse than"
+    ],
+    "exampleSentences": [
+      "An airplane is much faster than a train.",
+      "This smartphone is more expensive than my old one.",
+      "Her English is better than mine."
+    ],
+    "instruction": "Choose the correct comparative form to complete each sentence:",
+    "questions": [
+      { "id": "q1", "text": "A cheetah is much ___ than a horse.", "correct": "faster", "options": ["more fast", "faster", "fastest"] },
+      { "id": "q2", "text": "This math exercise is ___ than the previous one.", "correct": "easier", "options": ["more easy", "easyer", "easier"] },
+      { "id": "q3", "text": "Flying by plane is ___ than traveling by bus.", "correct": "more comfortable", "options": ["more comfortable", "comfortabler", "most comfortable"] },
+      { "id": "q4", "text": "Today's weather is much ___ than yesterday's.", "correct": "better", "options": ["gooder", "better", "more good"] },
+      { "id": "q5", "text": "Summer in Yaoundé is ___ than winter in Canada.", "correct": "hotter", "options": ["hoter", "more hot", "hotter"] },
+      { "id": "q6", "text": "His cold got ___ after he walked in the rain without a coat.", "correct": "worse", "options": ["worse", "badder", "more bad"] },
+      { "id": "q7", "text": "The blue jacket is ___ than the black one.", "correct": "more expensive", "options": ["expensiver", "more expensive", "most expensive"] },
+      { "id": "q8", "text": "My brother is two years ___ than I am.", "correct": "older", "options": ["more old", "oldest", "older"] },
+      { "id": "q9", "text": "The city center is always ___ than the countryside.", "correct": "noisier", "options": ["noisier", "more noisy", "noisyer"] },
+      { "id": "q10", "text": "Books are often ___ than movies.", "correct": "more interesting", "options": ["interestinger", "more interesting", "most interesting"] }
+    ]
+  },
+  {
+    "id": "050",
+    "titre": "Superlative Adjectives",
+    "definition": "Superlative adjectives compare three or more things and show the highest or lowest degree, always preceded by 'the'. Short adjectives take '-est' (the tallest), long adjectives take 'the most' (the most famous), and irregulars include 'the best' and 'the worst'.",
+    "examples": [
+      "the tallest, the biggest, the happiest, the most beautiful, the best, the worst"
+    ],
+    "exampleSentences": [
+      "Mount Everest is the highest mountain in the world.",
+      "She is the most intelligent student in our class.",
+      "That was the best meal I have ever had."
+    ],
+    "instruction": "Choose the correct superlative form to complete each sentence:",
+    "questions": [
+{ "id": "q1", "text": "The Nile is one of ___ rivers in the world.", "correct": "the longest", "options": ["the longer", "the longest", "the most long"] },
+{ "id": "q2", "text": "This is ___ restaurant in the entire city!", "correct": "the best", "options": ["the goodest", "the better", "the best"] },
+{ "id": "q3", "text": "What is ___ animal on Earth?", "correct": "the biggest", "options": ["the biggest", "the bigest", "the most big"] },
+{ "id": "q4", "text": "That was ___ movie I have ever watched; I fell asleep!", "correct": "the most boring", "options": ["the boringest", "the most boring", "more boring"] },
+{ "id": "q5", "text": "February is ___ month of the year.", "correct": "the shortest", "options": ["the shorter", "most short", "the shortest"] },
+{ "id": "q6", "text": "Yesterday was ___ day of the whole winter.", "correct": "the coldest", "options": ["the coldest", "the most cold", "coldest"] },
+{ "id": "q7", "text": "Traffic on Friday evening is ___ time to drive across town.", "correct": "the worst", "options": ["the baddest", "the worst", "the worse"] },
+{ "id": "q8", "text": "She bought ___ dress in the boutique.", "correct": "the most expensive", "options": ["the expensivest", "more expensive", "the most expensive"] },
+{ "id": "q9", "text": "He is ___ runner on our school's track team.", "correct": "the fastest", "options": ["the fastest", "the faster", "the most fast"] },
+{ "id": "q10", "text": "Which subject do you think is ___ to learn?", "correct": "the easiest", "options": ["the easyest", "the easiest", "the most easy"] }
+]
+},
+{
+    "id": "051",
+    "titre": "Equality Comparisons: As…As",
+    "definition": "We use 'as + adjective/adverb + as' to say that two people or things are equal in some way, and 'not as + adjective/adverb + as' to show that they are unequal.",
+    "examples": [
+      "Paul is as tall as his father. / This exercise is not as difficult as the last one. / She runs as fast as her brother."
+    ],
+    "exampleSentences": [
+      "My new phone is just as good as yours.",
+      "The train isn't as fast as the airplane.",
+      "Please come as soon as possible."
+    ],
+    "instruction": "Choose the correct option to complete each 'as…as' comparison:",
+    "questions": [
+      { "id": "q1", "text": "Sarah is 1.70 m tall and Anna is 1.70 m tall: Sarah is ___ Anna.", "correct": "as tall as", "options": ["so tall than", "as tall as", "as taller as"] },
+      { "id": "q2", "text": "A bicycle is ___ a motorcycle.", "correct": "not as fast as", "options": ["not as faster as", "not so fast than", "not as fast as"] },
+      { "id": "q3", "text": "This suitcase is just ___ that one—they both weigh 20 kilos.", "correct": "as heavy as", "options": ["as heavy as", "as heavier as", "heavy as"] },
+      { "id": "q4", "text": "Today is warm, but it is ___ yesterday.", "correct": "not as hot as", "options": ["not as hotter as", "not as hot as", "no as hot than"] },
+      { "id": "q5", "text": "He speaks French almost ___ a native speaker.", "correct": "as fluently as", "options": ["as fluent than", "so fluently than", "as fluently as"] },
+      { "id": "q6", "text": "The movie wasn't ___ the book.", "correct": "as interesting as", "options": ["as interesting as", "as more interesting as", "so interesting than"] },
+      { "id": "q7", "text": "Don't worry, the exam isn't ___ you think!", "correct": "as hard as", "options": ["as harder as", "as hard as", "harder as"] },
+      { "id": "q8", "text": "Please reply to this email ___ you can.", "correct": "as quickly as", "options": ["as quick than", "so quickly than", "as quickly as"] },
+      { "id": "q9", "text": "My coffee is ___ yours because we both put two spoons of sugar in it.", "correct": "as sweet as", "options": ["as sweet as", "as sweeter as", "sweet than"] },
+      { "id": "q10", "text": "Silver is valuable, though it is ___ gold.", "correct": "not as expensive as", "options": ["not as expensiver as", "not as expensive as", "not expensive than"] }
+    ]
+  },
+  {
+    "id": "052",
+    "titre": "Too and Enough",
+    "definition": "'Too' means more than necessary or wanted and goes before an adjective or adverb ('too hot'). 'Enough' means the right or sufficient amount; it goes after an adjective or adverb ('warm enough') and before a noun ('enough time').",
+    "examples": [
+      "This tea is too hot to drink. / She is old enough to drive. / We don't have enough chairs."
+    ],
+    "exampleSentences": [
+      "The box is too heavy for me to lift alone.",
+      "Is the water warm enough for swimming?",
+      "There are enough seats for everyone in the room."
+    ],
+    "instruction": "Choose the correct phrase using 'too' or 'enough':",
+    "questions": [
+      { "id": "q1", "text": "I can't buy this jacket because it is ___ for me.", "correct": "too expensive", "options": ["expensive enough", "too expensive", "enough expensive"] },
+      { "id": "q2", "text": "You must be eighteen years old—you aren't ___ to vote yet.", "correct": "old enough", "options": ["enough old", "too old", "old enough"] },
+      { "id": "q3", "text": "We need to go to the supermarket because we don't have ___ for dinner.", "correct": "enough food", "options": ["enough food", "food enough", "too food"] },
+      { "id": "q4", "text": "Slow down! You are driving ___ on this narrow road.", "correct": "too fast", "options": ["fast enough", "too fast", "enough fast"] },
+      { "id": "q5", "text": "I can't hear the music; the volume isn't ___.", "correct": "loud enough", "options": ["enough loud", "too loud", "loud enough"] },
+      { "id": "q6", "text": "Don't put any more sugar in my coffee; it's already ___.", "correct": "too sweet", "options": ["too sweet", "sweet enough", "enough sweet"] },
+      { "id": "q7", "text": "Did you have ___ to finish all the questions on the test?", "correct": "enough time", "options": ["time enough", "enough time", "too time"] },
+      { "id": "q8", "text": "He couldn't reach the top shelf because he wasn't ___.", "correct": "tall enough", "options": ["enough tall", "too tall", "tall enough"] },
+      { "id": "q9", "text": "It is ___ to go outside without a warm coat today.", "correct": "too cold", "options": ["too cold", "cold enough", "enough cold"] },
+      { "id": "q10", "text": "This suitcase is ___ to fit in the airplane's overhead compartment.", "correct": "small enough", "options": ["enough small", "small enough", "too small"] }
+    ]
+  },
+  {
+    "id": "053",
+    "titre": "Adverbs of Frequency and Their Position",
+    "definition": "Adverbs of frequency ('always', 'usually', 'often', 'sometimes', 'seldom', 'rarely', 'never') go before the main verb, after the verb 'to be', and between an auxiliary verb and the main verb.",
+    "examples": [
+      "She always arrives early. / They are never late. / I have often visited that museum."
+    ],
+    "exampleSentences": [
+      "We usually have lunch together at noon.",
+      "He doesn't often eat fast food.",
+      "You should always wear a seatbelt in the car."
+    ],
+    "instruction": "Choose the sentence with the correct position for the adverb of frequency:",
+    "questions": [
+      { "id": "q1", "text": "Choose the correct sentence:", "correct": "My sister usually wakes up at 6:30 a.m.", "options": ["My sister wakes up usually at 6:30 a.m.", "My sister usually wakes up at 6:30 a.m.", "Usually my sister is wake up at 6:30 a.m."] },
+      { "id": "q2", "text": "Choose the correct sentence:", "correct": "They are rarely absent from class.", "options": ["They rarely are absent from class.", "They are absent rarely from class.", "They are rarely absent from class."] },
+      { "id": "q3", "text": "Choose the correct sentence:", "correct": "I have never been to Australia.", "options": ["I have never been to Australia.", "I never have been to Australia.", "I have been never to Australia."] },
+      { "id": "q4", "text": "Choose the correct sentence:", "correct": "We don't often go out on weeknights.", "options": ["We don't go often out on weeknights.", "We don't often go out on weeknights.", "We often don't go out on weeknights."] },
+      { "id": "q5", "text": "Choose the correct sentence:", "correct": "You must always lock the door when you leave.", "options": ["You always must lock the door when you leave.", "You must lock always the door when you leave.", "You must always lock the door when you leave."] },
+      { "id": "q6", "text": "Choose the correct sentence:", "correct": "He is always friendly to everyone.", "options": ["He is always friendly to everyone.", "He always is friendly to everyone.", "Always he is friendly to everyone."] },
+      { "id": "q7", "text": "Choose the correct sentence:", "correct": "Do you usually take the train to work?", "options": ["Do usually you take the train to work?", "Do you usually take the train to work?", "Do you take usually the train to work?"] },
+      { "id": "q8", "text": "Choose the correct sentence:", "correct": "She has always wanted to learn Spanish.", "options": ["She always has wanted to learn Spanish.", "She has wanted always to learn Spanish.", "She has always wanted to learn Spanish."] },
+      { "id": "q9", "text": "Choose the correct sentence:", "correct": "It seldom rains in this region during summer.", "options": ["It seldom rains in this region during summer.", "It rains seldom in this region during summer.", "Seldom it is rains in this region during summer."] },
+      { "id": "q10", "text": "Choose the correct sentence:", "correct": "We can sometimes see the mountains from our balcony.", "options": ["We sometimes can see the mountains from our balcony.", "We can sometimes see the mountains from our balcony.", "We can see sometimes the mountains from our balcony."] }
+    ]
+  },
+  {
+    "id": "054",
+    "titre": "Adverbs of Degree: Very, Too, Quite and Enough",
+    "definition": "Adverbs of degree show the intensity of an adjective, adverb, or verb: 'very' adds strong emphasis, 'quite' means moderately or fairly, 'too' expresses an excessive negative degree, and 'enough' indicates sufficiency.",
+    "examples": [
+      "The movie was very good. / It's quite warm today. / This bag is too heavy. / Is the room big enough?"
+    ],
+    "exampleSentences": [
+      "She speaks English quite well after only six months of study.",
+      "I am very grateful for all your help.",
+      "The music is too loud—I can't concentrate."
+    ],
+    "instruction": "Choose the correct adverb of degree ('very', 'too', 'quite', or 'enough'):",
+    "questions": [
+      { "id": "q1", "text": "Thank you ___ much for inviting us to your home!", "correct": "very", "options": ["too", "very", "enough"] },
+      { "id": "q2", "text": "I can't drink this soup yet; it's ___ hot and will burn my tongue.", "correct": "too", "options": ["very", "quite", "too"] },
+      { "id": "q3", "text": "The hotel wasn't luxurious, but it was ___ comfortable for a two-night stay.", "correct": "quite", "options": ["quite", "too", "enough"] },
+      { "id": "q4", "text": "Are you sure you are warm ___? I can turn up the heater.", "correct": "enough", "options": ["very", "enough", "too"] },
+      { "id": "q5", "text": "Mount Cameroon is a ___ high volcano in Central Africa.", "correct": "very", "options": ["too", "enough", "very"] },
+      { "id": "q6", "text": "We missed the flight because we arrived at the airport ___ late.", "correct": "too", "options": ["too", "quite", "enough"] },
+{ "id": "q7", "text": "The test was ___ easy, so most students finished ten minutes early.", "correct": "quite", "options": ["too", "quite", "enough"] },
+{ "id": "q8", "text": "She didn't get the job because she didn't have ___ experience.", "correct": "enough", "options": ["very", "too", "enough"] },
+{ "id": "q9", "text": "He was ___ tired after running the marathon that he slept for ten hours.", "correct": "so / very", "options": ["enough", "very", "too"] },
+{ "id": "q10", "text": "This shirt is ___ small for me now; I need a larger size.", "correct": "too", "options": ["quite", "very", "too"] }
+]
+},
+{
+"id": "055",
+"titre": "Modal Verbs: Must, Mustn't and Have To",
+"definition": "'Must' and 'have to' express obligation or necessity ('You must wear a helmet'). However, their negatives differ completely: 'mustn't' expresses prohibition (it is forbidden), while 'don't have to' means there is no obligation (it is not necessary).",
+"examples": [
+"You must stop at a red light. / You mustn't smoke here (forbidden). / You don't have to come if you are busy (not necessary)."
+],
+"exampleSentences": [
+"Passengers must fasten their seatbelts during takeoff.",
+"You mustn't touch those electrical wires—it's dangerous!",
+"Tomorrow is Sunday, so I don't have to wake up early."
+],
+"instruction": "Choose the correct modal form ('must', 'mustn't', 'have to', or 'don't have to'):",
+"questions": [
+{ "id": "q1", "text": "Tomorrow is a public holiday, so we ___ go to school.", "correct": "don't have to", "options": ["mustn't", "don't have to", "must"] },
+{ "id": "q2", "text": "Visitors ___ take photographs inside this art gallery; it is strictly prohibited.", "correct": "mustn't", "options": ["don't have to", "have to", "mustn't"] },
+{ "id": "q3", "text": "All drivers ___ stop when the traffic light turns red.", "correct": "must", "options": ["must", "mustn't", "don't have to"] },
+{ "id": "q4", "text": "She ___ wear a uniform at her new job every day.", "correct": "has to", "options": ["have to", "has to", "mustn't"] },
+{ "id": "q5", "text": "You ___ tell anyone my secret—promise me!", "correct": "mustn't", "options": ["don't have to", "have to", "mustn't"] },
+{ "id": "q6", "text": "Entrance to the museum is free on Sundays, so you ___ pay anything.", "correct": "don't have to", "options": ["don't have to", "mustn't", "must"] },
+{ "id": "q7", "text": "You ___ show your passport at the airport security check.", "correct": "have to", "options": ["mustn't", "have to", "don't have to"] },
+{ "id": "q8", "text": "Students ___ talk during the final exam.", "correct": "mustn't", "options": ["don't have to", "have to", "mustn't"] },
+{ "id": "q9", "text": "I already bought the groceries, so you ___ go to the supermarket today.", "correct": "don't have to", "options": ["don't have to", "mustn't", "must"] },
+{ "id": "q10", "text": "If you want to pass the exam, you ___ study much harder.", "correct": "must", "options": ["mustn't", "don't have to", "must"] }
+]
+}
 ]
