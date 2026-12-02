@@ -1,188 +1,262 @@
 [
-{
-  "titre": "English Exercise 1",
-  "id": "exercise-1",
-  "slug": "exercise-1",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-1"
-},
-{
-  "titre": "English Exercise 2",
-  "id": "exercise-2",
-  "slug": "exercise-2",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/Vocab-2"
-},
-{
-  "titre": "English Exercise 3",
-  "id": "exercise-3",
-  "slug": "exercise-3",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-3"
-},
-{
-  "titre": "English Exercise 4",
-  "id": "exercise-4",
-  "slug": "exercise-4",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/Vocab-4"
-},
-{
-  "titre": "English Exercise 5",
-  "id": "exercise-5",
-  "slug": "exercise-5",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-5"
-},
-{
-  "titre": "English Exercise 6",
-  "id": "exercise-6",
-  "slug": "exercise-6",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-6"
-},
-{
-  "titre": "English Exercise 7",
-  "id": "exercise-7",
-  "slug": "exercise-7",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-7"
-},
-{
-  "titre": "English Exercise 8",
-  "id": "exercise-8",
-  "slug": "exercise-8",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-8"
-},
-{
-  "titre": "English Exercise 9",
-  "id": "exercise-9",
-  "slug": "exercise-9",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-9"
-},
-{
-  "titre": "English Exercise 10",
-  "id": "exercise-10",
-  "slug": "exercise-10",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-10"
-},
-{
-  "titre": "English Exercise 11",
-  "id": "exercise-11",
-  "slug": "exercise-11",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-11"
-},
-{
-  "titre": "English Exercise 12",
-  "id": "exercise-12",
-  "slug": "exercise-12",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-12"
-},
-{
-  "titre": "English Exercise 13",
-  "id": "exercise-13",
-  "slug": "exercise-13",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-13"
-},
-{
-  "titre": "English Exercise 14",
-  "id": "exercise-14",
-  "slug": "exercise-14",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-14"
-},
-{
-  "titre": "English Exercise 15",
-  "id": "exercise-15",
-  "slug": "exercise-15",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-15"
-},
-{
-  "titre": "English Exercise 16",
-  "id": "exercise-16",
-  "slug": "exercise-16",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-16"
-},
-{
-  "titre": "English Exercise 17",
-  "id": "exercise-17",
-  "slug": "exercise-17",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-17"
-},
-{
-  "titre": "English Exercise 18",
-  "id": "exercise-18",
-  "slug": "exercise-18",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-18"
-},
-{
-  "titre": "English Exercise 19",
-  "id": "exercise-19",
-  "slug": "exercise-19",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-19"
-},
-{
-  "titre": "English Exercise 20",
-  "id": "exercise-20",
-  "slug": "exercise-20",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-20"
-},
-{
-  "titre": "English Exercise 21",
-  "id": "exercise-21",
-  "slug": "exercise-21",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-21"
-},
- {
-    "titre": "English Exercise 22",
-    "id": "exercise-22",
-    "slug": "exercise-22",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-22"
+  {
+    "id": "001",
+    "titre": "L'alphabet, les lettres et la prononciation",
+    "definition": "L'alphabet français compte 26 lettres : 6 voyelles (a, e, i, o, u, y) et 20 consonnes. On utilise aussi des accents (é, è, ê, à, ù) et des signes spéciaux comme la cédille (ç) pour préciser la prononciation des mots.",
+    "examples": [
+      "Voyelles : a, e, i, o, u, y / Consonnes : b, c, d, f, g... / Signes : é (accent aigu), è (accent grave), ç (cédille)"
+    ],
+    "exampleSentences": [
+      "Mon prénom commence par la lettre M et se termine par un E.",
+      "Le mot « garçon » s'écrit avec un c cédille (ç).",
+      "Pouvez-vous épeler votre nom de famille, s'il vous plaît ?"
+    ],
+    "instruction": "Choisissez la bonne réponse concernant l'alphabet et la prononciation en français :",
+    "questions": [
+      { "id": "q1", "text": "Combien de lettres y a-t-il au total dans l'alphabet français ?", "correct": "26 lettres", "options": ["24 lettres", "26 lettres", "28 lettres"] },
+      { "id": "q2", "text": "Parmi ces lettres, laquelle est une voyelle ?", "correct": "Y", "options": ["H", "R", "Y"] },
+      { "id": "q3", "text": "Quel signe utilise-t-on sous la lettre « c » pour obtenir le son [s] devant « a, o, u » ?", "correct": "La cédille (ç)", "options": ["La cédille (ç)", "L'apostrophe (')", "Le tréma (ë)"] },
+      { "id": "q4", "text": "Quelle lettre vient juste après la lettre « P » dans l'alphabet ?", "correct": "Q", "options": ["O", "Q", "R"] },
+      { "id": "q5", "text": "Comment s'appelle l'accent sur la lettre « é » dans le mot « école » ?", "correct": "L'accent aigu", "options": ["L'accent grave", "L'accent circonflexe", "L'accent aigu"] },
+      { "id": "q6", "text": "Combien de voyelles compte l'alphabet français ?", "correct": "6 voyelles", "options": ["6 voyelles", "5 voyelles", "7 voyelles"] },
+      { "id": "q7", "text": "Dans le mot « homme », comment prononce-t-on la première lettre « h » ?", "correct": "Elle est muette (on ne la prononce pas)", "options": ["Comme un [k]", "Elle est muette (on ne la prononce pas)", "Comme un [ch]"] },
+      { "id": "q8", "text": "Quelle lettre se situe exactement entre « L » et « N » ?", "correct": "M", "options": ["K", "O", "M"] },
+      { "id": "q9", "text": "Quel groupe de deux lettres produit le son [o] dans le mot « bateau » ?", "correct": "eau", "options": ["eau", "ou", "oi"] },
+      { "id": "q10", "text": "Quelle est la dernière lettre de l'alphabet français ?", "correct": "Z", "options": ["W", "Z", "Y"] }
+    ]
   },
   {
-    "titre": "English Exercise 23",
-    "id": "exercise-23",
-    "slug": "exercise-23",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-23"
+    "id": "002",
+    "titre": "Les salutations et les formules de politesse",
+    "definition": "Les salutations permettent d'aborder quelqu'un ou de prendre congé selon le moment de la journée et le degré de familiarité. Les formules de politesse servent à remercier, s'excuser ou demander quelque chose avec respect.",
+    "examples": [
+      "Bonjour, Bonsoir, Salut, Au revoir, À bientôt, Merci, S'il vous plaît, Pardon, Excusez-moi"
+    ],
+    "exampleSentences": [
+      "Bonjour madame, comment allez-vous aujourd'hui ?",
+      "Je voudrais un café, s'il vous plaît.",
+      "Merci beaucoup pour votre aide ! — Je vous en prie."
+    ],
+    "instruction": "Choisissez la salutation ou la formule de politesse adaptée à la situation :",
+    "questions": [
+      { "id": "q1", "text": "Que dit-on pour saluer quelqu'un le soir à partir de 18 heures ?", "correct": "Bonsoir", "options": ["Bonjour", "Bonsoir", "Bonne nuit"] },
+      { "id": "q2", "text": "Que répondez-vous poliment quand quelqu'un vous dit « Merci beaucoup » ?", "correct": "De rien / Je vous en prie", "options": ["S'il vous plaît", "Pardon", "De rien / Je vous en prie"] },
+      { "id": "q3", "text": "Quelle formule utilise-t-on pour saluer un ami proche de manière familière ?", "correct": "Salut !", "options": ["Salut !", "Enchanté monsieur", "Mes respects"] },
+      { "id": "q4", "text": "Que dit-on à quelqu'un qui va aller se coucher pour dormir ?", "correct": "Bonne nuit", "options": ["Bonsoir", "Bonne nuit", "Bon appétit"] },
+      { "id": "q5", "text": "Vous marchez involontairement sur le pied de quelqu'un dans le bus. Que dites-vous ?", "correct": "Pardon / Excusez-moi", "options": ["Merci bien", "À tout à l'heure", "Pardon / Excusez-moi"] },
+      { "id": "q6", "text": "Quelle expression utilise-t-on avant de commencer un repas avec d'autres personnes ?", "correct": "Bon appétit !", "options": ["Bon appétit !", "Bonne chance !", "Bon voyage !"] },
+      { "id": "q7", "text": "Que dit-on quand on rencontre une personne pour la toute première fois ?", "correct": "Enchanté(e)", "options": ["À demain", "Enchanté(e)", "Bonne journée"] },
+      { "id": "q8", "text": "Vous quittez vos collègues le vendredi soir. Que leur souhaitez-vous ?", "correct": "Bon week-end !", "options": ["Bon courage !", "Bonne nuit !", "Bon week-end !"] },
+      { "id": "q9", "text": "Quel mot ajoute-t-on à la fin d'une demande adressée à un adulte inconnu ?", "correct": "s'il vous plaît", "options": ["s'il vous plaît", "s'il te plaît", "à bientôt"] },
+      { "id": "q10", "text": "Que dit-on à un ami qui part en vacances en avion ?", "correct": "Bon voyage !", "options": ["Bon appétit !", "Bon voyage !", "À tes souhaits !"] }
+    ]
   },
   {
-    "titre": "English Exercise 24",
-    "id": "exercise-24",
-    "slug": "exercise-24",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-24"
+    "id": "003",
+    "titre": "Les nombres, les chiffres et les calculs simples",
+    "definition": "Les chiffres (de 0 à 9) permettent d'écrire tous les nombres (dix, vingt, trente, quarante, cinquante, soixante, soixante-dix, quatre-vingts, quatre-vingt-dix, cent, mille). Les opérations de base sont l'addition (+), la soustraction (-), la multiplication (×) et la division (÷).",
+    "examples": [
+      "15 = quinze, 21 = vingt et un, 70 = soixante-dix, 80 = quatre-vingts, 100 = cent"
+    ],
+    "exampleSentences": [
+      "Dans ma classe, il y a trente-deux élèves.",
+      "Dix plus cinq font quinze.",
+      "Ce cahier coûte deux mille francs."
+    ],
+    "instruction": "Choisissez la bonne écriture du nombre ou le bon résultat du calcul :",
+    "questions": [
+      { "id": "q1", "text": "Comment écrit-on le nombre « 16 » en lettres ?", "correct": "seize", "options": ["six", "seize", "soixante"] },
+      { "id": "q2", "text": "Combien font : douze + huit ?", "correct": "vingt", "options": ["dix-huit", "vingt-deux", "vingt"] },
+      { "id": "q3", "text": "Comment écrit-on le nombre « 75 » en français standard ?", "correct": "soixante-quinze", "options": ["soixante-quinze", "septante-cinq", "soixante-cinq"] },
+      { "id": "q4", "text": "Combien font : cinquante - quinze ?", "correct": "trente-cinq", "options": ["quarante-cinq", "trente-cinq", "vingt-cinq"] },
+      { "id": "q5", "text": "Comment s'écrit le nombre « 80 » en lettres ?", "correct": "quatre-vingts", "options": ["quatre-vingt", "huitante", "quatre-vingts"] },
+      { "id": "q6", "text": "Combien font : quatre × cinq ?", "correct": "vingt", "options": ["vingt", "neuf", "vingt-cinq"] },
+      { "id": "q7", "text": "À quel nombre correspond « quatre-vingt-douze » ?", "correct": "92", "options": ["82", "92", "72"] },
+      { "id": "q8", "text": "Combien font : trente ÷ trois ?", "correct": "dix", "options": ["neuf", "onze", "dix"] },
+      { "id": "q9", "text": "Comment écrit-on le nombre « 21 » en lettres ?", "correct": "vingt et un", "options": ["vingt et un", "vingt-un", "vingts et un"] },
+      { "id": "q10", "text": "Quel nombre vient juste après « quatre-vingt-dix-neuf » ?", "correct": "cent", "options": ["mille", "cent", "quatre-vingt-dix"] }
+    ]
   },
   {
-    "titre": "English Exercise 25",
-    "id": "exercise-25",
-    "slug": "exercise-25",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-25"
+    "id": "004",
+    "titre": "Les jours de la semaine, les mois et les saisons",
+    "definition": "La semaine compte 7 jours (lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche). L'année compte 12 mois (de janvier à décembre) et est divisée en 4 saisons dans les régions tempérées (le printemps, l'été, l'automne, l'hiver).",
+    "examples": [
+      "Jours : lundi, mardi... / Mois : janvier, février, mars... / Saisons : printemps, été, automne, hiver"
+    ],
+    "exampleSentences": [
+      "Le samedi et le dimanche forment le week-end.",
+      "La rentrée scolaire a souvent lieu au mois de septembre.",
+      "En été, il fait chaud et les journées sont longues."
+    ],
+    "instruction": "Choisissez le jour, le mois ou la saison qui correspond à la question :",
+    "questions": [
+      { "id": "q1", "text": "Quel jour de la semaine vient juste après jeudi ?", "correct": "vendredi", "options": ["mercredi", "vendredi", "samedi"] },
+      { "id": "q2", "text": "Quel est le premier mois de l'année ?", "correct": "janvier", "options": ["décembre", "février", "janvier"] },
+      { "id": "q3", "text": "Pendant quelle saison les feuilles des arbres tombent-elles dans les pays tempérés ?", "correct": "l'automne", "options": ["l'automne", "le printemps", "l'été"] },
+      { "id": "q4", "text": "Quel est le dernier jour de la semaine du calendrier français ?", "correct": "dimanche", "options": ["samedi", "dimanche", "lundi"] },
+      { "id": "q5", "text": "Quel mois compte généralement 28 jours (ou 29 les années bissextiles) ?", "correct": "février", "options": ["mars", "avril", "février"] },
+      { "id": "q6", "text": "Quelle saison vient juste après l'hiver ?", "correct": "le printemps", "options": ["le printemps", "l'été", "l'automne"] },
+      { "id": "q7", "text": "Si aujourd'hui nous sommes mardi, quel jour étions-nous hier ?", "correct": "lundi", "options": ["mercredi", "lundi", "dimanche"] },
+      { "id": "q8", "text": "Quel est le douzième et dernier mois de l'année ?", "correct": "décembre", "options": ["novembre", "octobre", "décembre"] },
+      { "id": "q9", "text": "Quelle préposition utilise-t-on devant « printemps » pour dire « au printemps » ?", "correct": "au", "options": ["au", "en", "à"] },
+      { "id": "q10", "text": "Quel mois se situe entre juin et août ?", "correct": "juillet", "options": ["mai", "juillet", "septembre"] }
+    ]
   },
   {
-    "titre": "English Exercise 26",
-    "id": "exercise-26",
-    "slug": "exercise-26",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-26"
+    "id": "005",
+"titre": "Les couleurs et les formes géométriques",
+"definition": "Les couleurs permettent de décrire l'apparence des objets (blanc, noir, rouge, bleu, vert, jaune, orange, rose, violet, gris, marron). Les formes géométriques de base désignent leur contour (le cercle/rond, le carré, le rectangle, le triangle, l'étoile, le losange).",
+"examples": [
+"Couleurs : rouge, bleu, vert, jaune, blanc, noir / Formes : un cercle, un carré, un triangle, un rectangle"
+],
+"exampleSentences": [
+"Le drapeau du Cameroun est vert, rouge et jaune avec une étoile jaune.",
+"La table de la salle à manger est rectangulaire.",
+"Le ballon de football est rond."
+],
+"instruction": "Choisissez la couleur ou la forme géométrique qui convient :",
+"questions": [
+{ "id": "q1", "text": "Quelle couleur obtient-on en mélangeant du bleu et du jaune ?", "correct": "du vert", "options": ["du violet", "du vert", "de l'orange"] },
+{ "id": "q2", "text": "Quelle forme géométrique possède trois côtés et trois angles ?", "correct": "un triangle", "options": ["un carré", "un cercle", "un triangle"] },
+{ "id": "q3", "text": "De quelle couleur est la neige fraîche ?", "correct": "blanche", "options": ["blanche", "grise", "noire"] },
+{ "id": "q4", "text": "Quelle forme géométrique a quatre côtés de même longueur et quatre angles droits ?", "correct": "un carré", "options": ["un rectangle", "un carré", "un rond"] },
+{ "id": "q5", "text": "Quelle couleur obtient-on en mélangeant du rouge et du blanc ?", "correct": "du rose", "options": ["du marron", "du gris", "du rose"] },
+{ "id": "q6", "text": "Quelle est la forme d'une pièce de monnaie ou d'une roue de vélo ?", "correct": "ronde (un cercle)", "options": ["ronde (un cercle)", "carrée", "triangulaire"] },
+{ "id": "q7", "text": "De quelle couleur est un citron bien mûr ?", "correct": "jaune", "options": ["bleu", "jaune", "violet"] },
+{ "id": "q8", "text": "Quelle couleur obtient-on en mélangeant du rouge et du bleu ?", "correct": "du violet", "options": ["de l'orange", "du vert", "du violet"] },
+{ "id": "q9", "text": "Quelle forme a une feuille de papier standard A4 ?", "correct": "rectangulaire", "options": ["rectangulaire", "circulaire", "triangulaire"] },
+{ "id": "q10", "text": "Quelle couleur obtient-on en mélangeant du noir et du blanc ?", "correct": "du gris", "options": ["du marron", "du gris", "du beige"] }
+]
+},
+{
+    "id": "006",
+    "titre": "La famille et les relations familiales",
+    "definition": "Le vocabulaire de la famille désigne les liens de parenté proches (parents, père, mère, frère, sœur, fils, fille) et élargis (grands-parents, oncle, tante, cousin, cousine, neveu, nièce, mari, femme).",
+    "examples": [
+      "le père, la mère, le frère, la sœur, le grand-père, la grand-mère, l'oncle, la tante, le cousin, la cousine"
+    ],
+    "exampleSentences": [
+      "Mes parents ont trois enfants : deux garçons et une fille.",
+      "La sœur de ma mère est ma tante.",
+      "Nous rendons visite à nos grands-parents chaque dimanche."
+    ],
+    "instruction": "Choisissez le membre de la famille qui correspond à la définition :",
+    "questions": [
+      { "id": "q1", "text": "Comment appelle-t-on le frère de votre père ou de votre mère ?", "correct": "votre oncle", "options": ["votre cousin", "votre oncle", "votre neveu"] },
+      { "id": "q2", "text": "Comment appelle-t-on la fille de votre oncle et de votre tante ?", "correct": "votre cousine", "options": ["votre nièce", "votre sœur", "votre cousine"] },
+      { "id": "q3", "text": "Comment appelle-t-on le père de votre mère ?", "correct": "votre grand-père", "options": ["votre grand-père", "votre beau-père", "votre parrain"] },
+      { "id": "q4", "text": "Comment appelle-t-on le fils de votre frère ou de votre sœur ?", "correct": "votre neveu", "options": ["votre cousin", "votre neveu", "votre petit-fils"] },
+      { "id": "q5", "text": "Comment appelle-t-on la sœur de votre père ?", "correct": "votre tante", "options": ["votre nièce", "votre grand-mère", "votre tante"] },
+      { "id": "q6", "text": "Comment appelle-t-on la fille de votre frère ou de votre sœur ?", "correct": "votre nièce", "options": ["votre nièce", "votre cousine", "votre belle-sœur"] },
+      { "id": "q7", "text": "Comment appelle-t-on l'homme avec qui une femme est mariée ?", "correct": "son mari (son époux)", "options": ["son frère", "son mari (son époux)", "son gendre"] },
+      { "id": "q8", "text": "Comment appelle-t-on un enfant qui n'a ni frère ni sœur ?", "correct": "un enfant unique", "options": ["un jumeau", "un cadet", "un enfant unique"] },
+      { "id": "q9", "text": "Comment appelle-t-on l'ensemble formé par le père et la mère ?", "correct": "les parents", "options": ["les parents", "les grands-parents", "les beaux-parents"] },
+      { "id": "q10", "text": "Comment appelle-t-on la mère de votre mari ou de votre femme ?", "correct": "votre belle-mère", "options": ["votre tante", "votre belle-mère", "votre marraine"] }
+    ]
   },
   {
-    "titre": "English Exercise 27",
-    "id": "exercise-27",
-    "slug": "exercise-27",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-27"
+    "id": "007",
+    "titre": "Les pays, les nationalités et les langues",
+    "definition": "Les noms de pays prennent une majuscule (le Cameroun, la France, l'Espagne, le Japon), tandis que les adjectifs de nationalité et les noms de langues s'écrivent avec une minuscule en français (un étudiant camerounais, parler français).",
+    "examples": [
+      "Cameroun -> camerounais(e) / France -> français(e) / Allemagne -> allemand(e) / Italie -> italien(ne)"
+    ],
+    "exampleSentences": [
+      "Elle est née à Dakar, elle est sénégalaise.",
+      "Au Canada, on parle français et anglais.",
+      "Mon voisin est espagnol et vient de Madrid."
+    ],
+    "instruction": "Choisissez le pays, la nationalité ou la langue qui convient :",
+    "questions": [
+      { "id": "q1", "text": "Quelle est la nationalité d'une femme qui vient du Cameroun ?", "correct": "camerounaise", "options": ["camerounais", "camerounaise", "cameroune"] },
+      { "id": "q2", "text": "Quelle langue parle-t-on principalement au Brésil ?", "correct": "le portugais", "options": ["l'espagnol", "le brésilien", "le portugais"] },
+      { "id": "q3", "text": "Quel pays a pour capitale Rome ?", "correct": "l'Italie", "options": ["l'Italie", "l'Espagne", "la Grèce"] },
+      { "id": "q4", "text": "Comment appelle-t-on un habitant de la Côte d'Ivoire ?", "correct": "un Ivoirien", "options": ["un Côtois", "un Ivoirien", "un Ivoire"] },
+      { "id": "q5", "text": "Quelle est la nationalité d'un homme originaire d'Allemagne ?", "correct": "allemand", "options": ["alleman", "allemande", "allemand"] },
+      { "id": "q6", "text": "Quel pays a pour capitale Tokyo ?", "correct": "le Japon", "options": ["le Japon", "la Chine", "la Corée"] },
+      { "id": "q7", "text": "Quelle langue parle-t-on en Égypte et au Maroc ?", "correct": "l'arabe", "options": ["le turc", "l'arabe", "le persan"] },
+      { "id": "q8", "text": "Comment appelle-t-on une femme originaire du Canada ?", "correct": "une Canadienne", "options": ["une Canadoise", "une Canadien", "une Canadienne"] },
+      { "id": "q9", "text": "Quel pays européen a pour capitale Madrid ?", "correct": "l'Espagne", "options": ["l'Espagne", "le Portugal", "la Belgique"] },
+      { "id": "q10", "text": "Quelle est la langue officielle du Sénégal et du Gabon ?", "correct": "le français", "options": ["l'anglais", "le français", "le portugais"] }
+    ]
   },
   {
-    "titre": "English Exercise 28",
-    "id": "exercise-28",
-    "slug": "exercise-28",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-28"
+    "id": "008",
+    "titre": "Les professions et les métiers courants",
+    "definition": "Les noms de métiers désignent l'activité professionnelle d'une personne. Beaucoup changent de terminaison au féminin (boulanger -> boulangère, infirmier -> infirmière, acteur -> actrice), tandis que d'autres gardent la même forme (médecin, professeur, journaliste, dentiste).",
+    "examples": [
+      "le médecin, l'enseignant(e), le boulanger / la boulangère, le pompier, l'avocat(e), le mécanicien / la mécanicienne"
+    ],
+    "exampleSentences": [
+      "Le boulanger prépare du pain frais chaque matin.",
+      "Ma sœur est infirmière à l'hôpital central.",
+      "Le mécanicien répare le moteur de la voiture."
+    ],
+    "instruction": "Choisissez le métier qui correspond à la description :",
+    "questions": [
+      { "id": "q1", "text": "Qui soigne les personnes malades à l'hôpital ou dans son cabinet ?", "correct": "le médecin", "options": ["le juge", "le médecin", "le facteur"] },
+      { "id": "q2", "text": "Qui éteint les incendies et porte secours aux personnes en danger ?", "correct": "le pompier", "options": ["le plombier", "le boulanger", "le pompier"] },
+      { "id": "q3", "text": "Qui prépare et vend du pain et des croissants ?", "correct": "le boulanger", "options": ["le boulanger", "le boucher", "le pharmacien"] },
+      { "id": "q4", "text": "Qui enseigne aux élèves dans une école ou un lycée ?", "correct": "le professeur", "options": ["l'architecte", "le professeur", "le coiffeur"] },
+      { "id": "q5", "text": "Qui distribue le courrier et les colis dans les boîtes aux lettres ?", "correct": "le facteur", "options": ["le serveur", "le chauffeur", "le facteur"] },
+      { "id": "q6", "text": "Qui soigne les caries et prend soin des dents ?", "correct": "le dentiste", "options": ["le dentiste", "le vétérinaire", "l'opticien"] },
+      { "id": "q7", "text": "Qui soigne les animaux malades ou blessés ?", "correct": "le vétérinaire", "options": ["le jardinier", "le vétérinaire", "le pharmacien"] },
+      { "id": "q8", "text": "Qui coupe et coiffe les cheveux des clients dans un salon ?", "correct": "le coiffeur", "options": ["le tailleur", "le peintre", "le coiffeur"] },
+      { "id": "q9", "text": "Qui défend ses clients devant un tribunal ?", "correct": "l'avocat", "options": ["l'avocat", "le journaliste", "le comptable"] },
+      { "id": "q10", "text": "Qui prépare les plats dans la cuisine d'un restaurant ?", "correct": "le cuisinier", "options": ["le serveur", "le cuisinier", "l'épicier"] }
+    ]
   },
   {
-    "titre": "English Exercise 29",
-    "id": "exercise-29",
-    "slug": "exercise-29",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-29"
-  },
-  {
-    "titre": "English Exercise 30",
-    "id": "exercise-30",
-    "slug": "exercise-30",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-30"
-  },
-  {
-    "titre": "English Exercise 31",
-    "id": "exercise-31",
-    "slug": "exercise-31",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab31"
-  }
+    "id": "009",
+    "titre": "Les objets de la maison",
+    "definition": "Les objets de la maison regroupent les ustensiles de cuisine (assiette, verre, fourchette, couteau, cuillère, casserole), les appareils électroménagers (réfrigérateur, aspirateur, fer à repasser, machine à laver) et les accessoires du quotidien (lampe, miroir, oreiller, serviette).",
+    "examples": [
+      "une assiette, un verre, une cuillère, un couteau, une casserole, une lampe, un miroir, une clé"
+    ],
+    "exampleSentences": [
+      "Mets les aliments frais dans le réfrigérateur.",
+      "J'ai besoin d'un couteau et d'une fourchette pour manger.",
+      "Allume la lampe du salon, il commence à faire sombre."
+    ],
+    "instruction": "Choisissez l'objet de la maison qui correspond à son usage :",
+    "questions": [
+      { "id": "q1", "text": "Quel ustensile utilise-t-on pour manger de la soupe ?", "correct": "une cuillère", "options": ["une fourchette", "une cuillère", "un couteau"] },
+      { "id": "q2", "text": "Dans quel appareil range-t-on les aliments pour les garder au froid ?", "correct": "le réfrigérateur", "options": ["le four", "le lave-linge", "le réfrigérateur"] },
+      { "id": "q3", "text": "Quel objet pose-t-on sous sa tête pour dormir confortablement dans son lit ?", "correct": "un oreiller", "options": ["un oreiller", "un tapis", "un rideau"] },
+      { "id": "q4", "text": "Avec quel objet ouvre-t-on la serrure d'une porte fermée ?", "correct": "une clé", "options": ["une prise", "une clé", "une brosse"] },
+      { "id": "q5", "text": "Quel objet accroché au mur permet de voir son reflet ?", "correct": "un miroir", "options": ["un tableau", "une horloge", "un miroir"] },
+      { "id": "q6", "text": "Quel appareil utilise-t-on pour nettoyer la poussière sur le tapis ou le sol ?", "correct": "un aspirateur", "options": ["un aspirateur", "un grille-pain", "un sèche-cheveux"] },
+      { "id": "q7", "text": "Dans quoi verse-t-on de l'eau ou du jus pour boire ?", "correct": "un verre", "options": ["une assiette", "un verre", "une poêle"] },
+      { "id": "q8", "text": "Quel appareil utilise-t-on pour enlever les plis des vêtements après le lavage ?", "correct": "un fer à repasser", "options": ["un mixeur", "un ventilateur", "un fer à repasser"] },
+{ "id": "q9", "text": "Avec quoi s'essuie-t-on les mains et le corps après la douche ?", "correct": "une serviette", "options": ["une serviette", "une nappe", "un drap"] },
+{ "id": "q10", "text": "Quel objet met-on devant les fenêtres pour bloquer la lumière du soleil ?", "correct": "des rideaux", "options": ["des coussins", "des rideaux", "des étagères"] }
+]
+},
+{
+"id": "010",
+"titre": "Les pièces de la maison et les meubles",
+"definition": "Une maison ou un appartement se divise en plusieurs pièces (le salon, la cuisine, la chambre, la salle de bain, les toilettes, l'entrée, le couloir) équipées de meubles adaptés à chaque usage (le lit, l'armoire, le canapé, la table, la chaise, le bureau).",
+"examples": [
+"Pièces : le salon, la cuisine, la chambre, la salle de bain / Meubles : le lit, le canapé, la table, l'armoire"
+],
+"exampleSentences": [
+"Nous regardons la télévision assis sur le canapé du salon.",
+"Je range mes vêtements dans l'armoire de ma chambre.",
+"Ma mère prépare le repas dans la cuisine."
+],
+"instruction": "Choisissez la pièce de la maison ou le meuble qui correspond à la description :",
+"questions": [
+{ "id": "q1", "text": "Dans quelle pièce de la maison prépare-t-on les repas ?", "correct": "la cuisine", "options": ["la chambre", "la cuisine", "le salon"] },
+{ "id": "q2", "text": "Quel meuble confortable du salon permet d'asseoir plusieurs personnes ?", "correct": "le canapé", "options": ["le lit", "l'armoire", "le canapé"] },
+{ "id": "q3", "text": "Dans quelle pièce trouve-t-on la douche, la baignoire et le lavabo ?", "correct": "la salle de bain", "options": ["la salle de bain", "la salle à manger", "le grenier"] },
+{ "id": "q4", "text": "Dans quel meuble de la chambre range-t-on ses vêtements sur des cintres ?", "correct": "l'armoire", "options": ["le fauteuil", "l'armoire", "la table basse"] },
+{ "id": "q5", "text": "Dans quelle pièce dort-on la nuit ?", "correct": "la chambre", "options": ["le couloir", "le garage", "la chambre"] },
+{ "id": "q6", "text": "Sur quel meuble pose-t-on son ordinateur et ses cahiers pour étudier ou travailler ?", "correct": "le bureau", "options": ["le bureau", "le canapé", "la commode"] },
+{ "id": "q7", "text": "Où gare-t-on la voiture dans une maison individuelle ?", "correct": "dans le garage", "options": ["dans le salon", "dans le garage", "dans la cave"] },
+{ "id": "q8", "text": "Quel meuble place-t-on généralement juste à côté du lit pour poser un réveil ou une lampe ?", "correct": "une table de nuit", "options": ["une bibliothèque", "une table à manger", "une table de nuit"] },
+{ "id": "q9", "text": "Sur quel meuble range-t-on de nombreux livres dans le salon ou le bureau ?", "correct": "une bibliothèque", "options": ["une bibliothèque", "un lavabo", "un tabouret"] },
+{ "id": "q10", "text": "Comment s'appelle l'espace extérieur en hauteur d'un appartement où l'on peut prendre l'air ?", "correct": "le balcon", "options": ["le sous-sol", "le balcon", "le couloir"] }
+]
+}
 ]
