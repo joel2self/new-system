@@ -2338,5 +2338,265 @@
 { "id": "q9", "text": "Our new office building, ___ has solar panels on the roof, is very energy-efficient.", "correct": "which", "options": ["which", "that", "who"] },
 { "id": "q10", "text": "My cousin David, ___ lives in Montreal, is coming to our wedding.", "correct": "who", "options": ["that", "who", "which"] }
 ]
+},
+{
+    "id": "091",
+    "titre": "Relative Pronouns: Whose, Where and When",
+    "definition": "We use 'whose' to show possession (replacing his, her, its, or their), 'where' to refer to places (replacing in/at/to which), and 'when' to refer to times, days, or years (replacing on/in which).",
+    "examples": [
+      "The man whose car was stolen called the police. / That is the hotel where we stayed. / Summer is the season when we travel."
+    ],
+    "exampleSentences": [
+      "I have a friend whose sister is a famous singer.",
+      "This is the restaurant where we celebrated my birthday.",
+      "Do you remember the day when we first met?"
+    ],
+    "instruction": "Choose the correct relative pronoun ('whose', 'where', or 'when'):",
+    "questions": [
+      { "id": "q1", "text": "That is the woman ___ daughter won the national science prize.", "correct": "whose", "options": ["who", "whose", "where"] },
+      { "id": "q2", "text": "We visited the small village ___ my grandfather was born.", "correct": "where", "options": ["when", "whose", "where"] },
+      { "id": "q3", "text": "2020 was the year ___ many people started working from home.", "correct": "when", "options": ["when", "where", "whose"] },
+      { "id": "q4", "text": "The student ___ phone rang during the exam apologized to the teacher.", "correct": "whose", "options": ["who", "whose", "when"] },
+      { "id": "q5", "text": "Is this the café ___ you left your umbrella yesterday?", "correct": "where", "options": ["when", "whose", "where"] },
+      { "id": "q6", "text": "Friday afternoon is the time ___ everyone feels happiest at the office.", "correct": "when", "options": ["when", "where", "whose"] },
+      { "id": "q7", "text": "They adopted a dog ___ leg had been injured in an accident.", "correct": "whose", "options": ["which", "whose", "where"] },
+      { "id": "q8", "text": "Kribi is a coastal city ___ tourists love to eat fresh grilled fish.", "correct": "where", "options": ["when", "whose", "where"] },
+      { "id": "q9", "text": "I will never forget the moment ___ I heard the good news.", "correct": "when", "options": ["when", "where", "whose"] },
+      { "id": "q10", "text": "Mr. Kamga is the neighbor ___ garden is full of mango trees.", "correct": "whose", "options": ["who", "whose", "where"] }
+    ]
+  },
+  {
+    "id": "092",
+    "titre": "Gerunds vs Infinitives: Advanced Usage",
+    "definition": "Some verbs can be followed by either a gerund ('-ing') or a full infinitive ('to + verb') with a change in meaning: 'remember/forget doing' (past memory) vs 'remember/forget to do' (task/duty); 'stop doing' (quit a habit) vs 'stop to do' (pause in order to do something else).",
+    "examples": [
+      "I remember locking the door (past memory). / Remember to lock the door! (duty) / He stopped smoking (quit). / He stopped to smoke (paused)."
+    ],
+    "exampleSentences": [
+      "I will never forget meeting the president in person.",
+      "Don't forget to buy milk on your way home!",
+      "We stopped to take some photos of the waterfall."
+    ],
+    "instruction": "Choose the correct gerund or infinitive form according to the meaning of the sentence:",
+    "questions": [
+      { "id": "q1", "text": "Please remember ___ your passport before leaving for the airport!", "correct": "to pack", "options": ["packing", "to pack", "pack"] },
+      { "id": "q2", "text": "I clearly remember ___ my keys on the kitchen table, so they must be there.", "correct": "putting", "options": ["to put", "put", "putting"] },
+      { "id": "q3", "text": "On our long drive to Douala, we stopped ___ some fresh fruit by the road.", "correct": "to buy", "options": ["to buy", "buying", "buy"] },
+      { "id": "q4", "text": "My doctor advised me to stop ___ so much sugar if I want to feel better.", "correct": "eating", "options": ["to eat", "eat", "eating"] },
+      { "id": "q5", "text": "I'll never forget ___ the ocean for the very first time as a child.", "correct": "seeing", "options": ["to see", "seeing", "see"] },
+      { "id": "q6", "text": "We regret ___ you that your flight has been delayed by two hours.", "correct": "to inform", "options": ["to inform", "informing", "inform"] },
+      { "id": "q7", "text": "If the computer freezes, try ___ it off and turning it back on again.", "correct": "turning", "options": ["to turn", "turn", "turning"] },
+      { "id": "q8", "text": "She tried ___ the heavy suitcase, but it was too heavy for her.", "correct": "to lift", "options": ["to lift", "lifting", "lift"] },
+      { "id": "q9", "text": "I regret ___ so much money on clothes I never wear.", "correct": "spending", "options": ["to spend", "spending", "spend"] },
+      { "id": "q10", "text": "Did you remember ___ the email to the client this morning?", "correct": "to send", "options": ["sending", "send", "to send"] }
+    ]
+  },
+  {
+    "id": "093",
+    "titre": "The -ing Form and the Present Participle",
+    "definition": "The '-ing' form acts as a present participle in continuous tenses, as an adjective describing something that causes a feeling ('interesting', 'boring'), and in participle clauses showing two simultaneous actions by the same subject.",
+    "examples": [
+      "The movie was exciting. / Walking down the street, I saw an old friend. / Look at the sleeping baby."
+    ],
+    "exampleSentences": [
+      "Hearing a loud noise, she ran to the window.",
+      "This book is really fascinating.",
+      "He sat on the sofa reading the newspaper."
+    ],
+    "instruction": "Choose the correct '-ing' form or present participle:",
+    "questions": [
+      { "id": "q1", "text": "The lecture was so ___ that several students nearly fell asleep.", "correct": "boring", "options": ["bored", "boring", "bore"] },
+      { "id": "q2", "text": "___ the door quietly, he tiptoed into the sleeping baby's room.", "correct": "Opening", "options": ["Opened", "Open", "Opening"] },
+      { "id": "q3", "text": "We heard the birds ___ happily in the trees early this morning.", "correct": "singing", "options": ["singing", "sang", "sung"] },
+      { "id": "q4", "text": "The news about the economy was very ___ for all the workers.", "correct": "encouraging", "options": ["encouraged", "encouraging", "encourage"] },
+      { "id": "q5", "text": "___ tired after the long hike, they decided to rest under a tree.", "correct": "Feeling", "options": ["Felt", "Feel", "Feeling"] },
+      { "id": "q6", "text": "Who is that woman ___ next to the window?", "correct": "standing", "options": ["standing", "stood", "stands"] },
+      { "id": "q7", "text": "I spent the entire Sunday afternoon ___ for my final exams.", "correct": "studying", "options": ["to study", "studied", "studying"] },
+      { "id": "q8", "text": "That rollercoaster ride was the most ___ experience of my life!", "correct": "thrilling", "options": ["thrilled", "thrilling", "thrill"] },
+      { "id": "q9", "text": "___ not know the address, the taxi driver stopped to check his GPS.", "correct": "Knowing", "options": ["Knowing", "Known", "Knew"] },
+      { "id": "q10", "text": "Do you smell something ___ in the kitchen?", "correct": "burning", "options": ["burned", "burn", "burning"] }
+    ]
+  },
+  {
+    "id": "094",
+    "titre": "The Zero, First, Second and Third Conditionals: Review",
+    "definition": "English has four main conditional structures: Zero (general truths: If + present, present), First (real future: If + present, will + verb), Second (unreal present/future: If + past simple, would + verb), and Third (unreal past: If + past perfect, would have + past participle).",
+    "examples": [
+      "Zero: If you freeze water, it turns to ice. / First: If it rains, I'll stay home. / Second: If I had wings, I'd fly. / Third: If I'd known, I'd have come."
+    ],
+    "exampleSentences": [
+      "If you mix blue and yellow, you get green.",
+      "If she studies tonight, she will pass tomorrow's quiz.",
+      "If we had left earlier, we wouldn't have missed the bus."
+    ],
+    "instruction": "Choose the correct verb form matching the conditional type:",
+    "questions": [
+      { "id": "q1", "text": "If you heat metal, it ___ (Zero Conditional).", "correct": "expands", "options": ["will expand", "expands", "would expand"] },
+      { "id": "q2", "text": "If I ___ you, I would take that scholarship opportunity (Second Conditional).", "correct": "were", "options": ["am", "had been", "were"] },
+      { "id": "q3", "text": "We ___ to the beach tomorrow if the weather is nice (First Conditional).", "correct": "will go", "options": ["will go", "would go", "went"] },
+      { "id": "q4", "text": "If they ___ me about the change of schedule, I wouldn't have arrived late (Third Conditional).", "correct": "had told", "options": ["told", "would tell", "had told"] },
+      { "id": "q5", "text": "She ___ fluent French if she lived in Paris for a year (Second Conditional).", "correct": "would speak", "options": ["will speak", "would speak", "spoke"] },
+      { "id": "q6", "text": "If you don't water plants, they ___ (Zero Conditional).", "correct": "die", "options": ["died", "would die", "die"] },
+      { "id": "q7", "text": "I ___ you as soon as my flight lands tonight (First Conditional).", "correct": "will call", "options": ["will call", "would call", "called"] },
+      { "id": "q8", "text": "If he ___ harder last semester, he would have passed all his courses (Third Conditional).", "correct": "had worked", "options": ["worked", "had worked", "would work"] },
+      { "id": "q9", "text": "What would you buy if you ___ a million dollars? (Second Conditional)", "correct": "won", "options": ["win", "had won", "won"] },
+      { "id": "q10", "text": "If she ___ early tomorrow, she will catch the first train (First Conditional).", "correct": "wakes up", "options": ["wakes up", "will wake up", "woke up"] }
+    ]
+  },
+  {
+    "id": "095",
+    "titre": "Wish and If Only for Present and Past Situations",
+"definition": "We use 'wish' and 'if only' + past simple (or 'were') to express regrets about present situations we want to be different, and 'wish' / 'if only' + past perfect ('had + past participle') to express regrets about past actions that cannot be changed.",
+"examples": [
+"I wish I had more free time (present). / If only I were taller! (present) / I wish I had studied harder for the exam (past)."
+],
+"exampleSentences": [
+"She wishes she spoke Spanish fluently.",
+"If only we hadn't missed the last train yesterday!",
+"I wish it would stop raining so we could go outside."
+],
+"instruction": "Choose the correct verb form after 'wish' or 'if only':",
+"questions": [
+{ "id": "q1", "text": "I don't know how to swim. I wish I ___ how to swim!", "correct": "knew", "options": ["know", "knew", "will know"] },
+{ "id": "q2", "text": "She failed the test because she didn't study. Now she wishes she ___ harder.", "correct": "had studied", "options": ["studied", "would study", "had studied"] },
+{ "id": "q3", "text": "If only I ___ rich enough to buy that house by the sea!", "correct": "were", "options": ["were", "am", "will be"] },
+{ "id": "q4", "text": "We got soaked in the storm. I wish we ___ our umbrellas with us!", "correct": "had brought", "options": ["brought", "had brought", "bring"] },
+{ "id": "q5", "text": "It is raining heavily today. Paul wishes the weather ___ sunny.", "correct": "were", "options": ["is", "will be", "were"] },
+{ "id": "q6", "text": "I ate way too much cake at the party—I wish I ___ so much!", "correct": "hadn't eaten", "options": ["hadn't eaten", "didn't eat", "wouldn't eat"] },
+{ "id": "q7", "text": "My apartment is very small; I wish I ___ a bigger living room.", "correct": "had", "options": ["have", "had", "will have"] },
+{ "id": "q8", "text": "If only he ___ so fast yesterday, he wouldn't have gotten a speeding ticket.", "correct": "hadn't driven", "options": ["didn't drive", "wouldn't drive", "hadn't driven"] },
+{ "id": "q9", "text": "Sarah lives very far away; I wish she ___ closer to our city.", "correct": "lived", "options": ["lived", "lives", "will live"] },
+{ "id": "q10", "text": "I regret not going to the concert. I wish I ___ with you last night!", "correct": "had gone", "options": ["went", "had gone", "go"] }
+]
+},
+{
+    "id": "096",
+    "titre": "Used To, Be Used To and Get Used To",
+    "definition": "'Used to + base verb' describes past habits or states that are no longer true. 'Be used to + noun/verb-ing' means being accustomed to something now. 'Get used to + noun/verb-ing' describes the process of becoming accustomed to something new.",
+    "examples": [
+      "I used to play tennis every day (past habit). / She is used to waking up early (accustomed). / You will soon get used to living here (adapting)."
+    ],
+    "exampleSentences": [
+      "We used to live in a small village before moving to Yaoundé.",
+      "He is used to driving in heavy city traffic.",
+      "It took me a few weeks to get used to the cold weather."
+    ],
+    "instruction": "Choose the correct form using 'used to', 'be used to', or 'get used to':",
+    "questions": [
+      { "id": "q1", "text": "When I was a child, I ___ watch cartoons every Saturday morning.", "correct": "used to", "options": ["am used to", "used to", "got used to"] },
+      { "id": "q2", "text": "She has been a nurse for ten years, so she ___ working night shifts.", "correct": "is used to", "options": ["used to", "use to", "is used to"] },
+      { "id": "q3", "text": "Moving to a new country is hard at first, but you quickly ___ the local culture.", "correct": "get used to", "options": ["get used to", "used to", "are use to"] },
+      { "id": "q4", "text": "There ___ be a cinema on this street, but it closed down five years ago.", "correct": "used to", "options": ["was used to", "used to", "got used to"] },
+      { "id": "q5", "text": "I am used to ___ early because my classes start at 7:30 a.m.", "correct": "waking up", "options": ["wake up", "woke up", "waking up"] },
+      { "id": "q6", "text": "Did you ___ have long hair when you were in high school?", "correct": "use to", "options": ["use to", "used to", "used"] },
+      { "id": "q7", "text": "Don't worry about the noise from the train; you'll soon ___ it.", "correct": "get used to", "options": ["used to", "get used to", "use to"] },
+      { "id": "q8", "text": "He isn't used to ___ spicy food, so he drank three glasses of water!", "correct": "eating", "options": ["eat", "ate", "eating"] },
+      { "id": "q9", "text": "My grandfather ___ walk five kilometers to school every day when he was young.", "correct": "used to", "options": ["used to", "is used to", "gets used to"] },
+      { "id": "q10", "text": "After living in Canada for a year, Maria finally ___ the snowy winters.", "correct": "got used to", "options": ["used to", "got used to", "use to"] }
+    ]
+  },
+  {
+    "id": "097",
+    "titre": "Causative Structures: Have Something Done",
+    "definition": "We use the causative structure 'have + object + past participle' (or 'get + object + past participle' informally) when we arrange for someone else (a professional) to do a service for us rather than doing it ourselves.",
+    "examples": [
+      "I had my hair cut yesterday. / We are having our house painted next week. / She needs to have her car repaired."
+    ],
+    "exampleSentences": [
+      "Paul is having his eyes tested at the optician's.",
+      "They had their roof repaired after the storm.",
+      "Where do you usually have your suit cleaned?"
+    ],
+    "instruction": "Choose the correct causative structure ('have/get + object + past participle'):",
+    "questions": [
+      { "id": "q1", "text": "Your hair is getting very long; when are you going to ___?", "correct": "have it cut", "options": ["cut it yourself", "have it cut", "have cut it"] },
+      { "id": "q2", "text": "We ___ our living room painted by professionals last month.", "correct": "had", "options": ["have", "having", "had"] },
+      { "id": "q3", "text": "She took her car to the garage to have the brakes ___.", "correct": "checked", "options": ["checked", "check", "checking"] },
+      { "id": "q4", "text": "I can't read small print anymore; I need to ___ my eyes tested.", "correct": "have", "options": ["had", "have", "having"] },
+      { "id": "q5", "text": "They are currently ___ a new swimming pool built in their backyard.", "correct": "having", "options": ["have", "had", "having"] },
+      { "id": "q6", "text": "He didn't fix his computer himself—he ___ at the repair shop.", "correct": "had it fixed", "options": ["had it fixed", "had fixed it", "fixed it himself"] },
+      { "id": "q7", "text": "We will have the wedding cake ___ by a famous local bakery.", "correct": "made", "options": ["make", "making", "made"] },
+      { "id": "q8", "text": "How often do you ___ your teeth checked by the dentist?", "correct": "have", "options": ["having", "has", "have"] },
+      { "id": "q9", "text": "Sarah had her passport ___ while she was traveling on a crowded train.", "correct": "stolen", "options": ["stolen", "steal", "stole"] },
+      { "id": "q10", "text": "You should get that broken window ___ before the rainy season starts.", "correct": "repaired", "options": ["repair", "repaired", "repairing"] }
+    ]
+  },
+  {
+    "id": "098",
+    "titre": "Linking Words: Although, However, Therefore and Despite",
+    "definition": "Linking words connect ideas logically: 'although' (+ clause) and 'despite' (+ noun/-ing) introduce contrast; 'however' introduces a contrasting sentence; and 'therefore' introduces a logical result or consequence.",
+    "examples": [
+      "Although it rained, we went out. / Despite the rain, we went out. / It rained; however, we went out. / It rained; therefore, we stayed home."
+    ],
+    "exampleSentences": [
+      "Despite feeling tired, she finished the marathon.",
+      "He studied very hard; therefore, he passed with top marks.",
+      "The hotel was expensive. However, the service was disappointing."
+    ],
+    "instruction": "Choose the correct linking word ('although', 'however', 'therefore', or 'despite'):",
+    "questions": [
+      { "id": "q1", "text": "___ the heavy traffic, we arrived at the airport on time.", "correct": "Despite", "options": ["Although", "Despite", "Therefore"] },
+      { "id": "q2", "text": "She didn't have enough money; ___, she couldn't buy the concert ticket.", "correct": "therefore", "options": ["however", "although", "therefore"] },
+      { "id": "q3", "text": "___ he was feeling sick, he still went to work yesterday.", "correct": "Although", "options": ["Although", "Despite", "However"] },
+      { "id": "q4", "text": "The book is quite long. ___, it is so exciting that you won't want to put it down.", "correct": "However", "options": ["Therefore", "However", "Despite"] },
+      { "id": "q5", "text": "___ having no prior experience, Maria got the job because of her enthusiasm.", "correct": "Despite", "options": ["Although", "Therefore", "Despite"] },
+      { "id": "q6", "text": "The roads were covered in ice; ___, all schools were closed for safety.", "correct": "therefore", "options": ["therefore", "although", "despite"] },
+      { "id": "q7", "text": "___ the restaurant was very crowded, we only waited ten minutes for a table.", "correct": "Although", "options": ["Despite", "Although", "Therefore"] },
+      { "id": "q8", "text": "We wanted to go hiking; ___, the sudden thunderstorm forced us to stay indoors.", "correct": "however", "options": ["therefore", "despite", "however"] },
+      { "id": "q9", "text": "He passed the driving test on his first attempt ___ his nervousness.", "correct": "despite", "options": ["despite", "although", "however"] },
+      { "id": "q10", "text": "Solar energy is clean and renewable; ___, many countries are investing in it.", "correct": "therefore", "options": ["although", "therefore", "despite"] }
+    ]
+  },
+  {
+    "id": "099",
+    "titre": "Conjunctions and Subordinate Clauses of Purpose, Result and Concession",
+    "definition": "Subordinate clauses express complex relationships: purpose ('so that', 'in order to' + base verb), result ('so + adjective + that', 'such + noun + that'), and concession ('even though', 'whereas').",
+    "examples": [
+      "I left early so that I wouldn't miss the train (purpose). / It was so cold that the lake froze (result). / Even though it was late, he kept studying (concession)."
+    ],
+    "exampleSentences": [
+      "She spoke slowly in order to help everyone understand.",
+      "It was such a great movie that we watched it twice.",
+      "Even though she was exhausted, she smiled warmly."
+    ],
+    "instruction": "Choose the correct conjunction or structure of purpose, result, or concession:",
+    "questions": [
+      { "id": "q1", "text": "He set two alarms ___ he wouldn't oversleep on the day of his exam.", "correct": "so that", "options": ["in order to", "so that", "such that"] },
+      { "id": "q2", "text": "The box was ___ heavy that two people were needed to lift it.", "correct": "so", "options": ["such", "in order", "so"] },
+      { "id": "q3", "text": "She wakes up at 5:30 a.m. every day ___ exercise before going to work.", "correct": "in order to", "options": ["in order to", "so that", "even though"] },
+      { "id": "q4", "text": "It was ___ a beautiful sunny day that we decided to have a picnic in the park.", "correct": "such", "options": ["so", "such", "even"] },
+      { "id": "q5", "text": "___ he trained for months, he couldn't finish the race due to a knee injury.", "correct": "Even though", "options": ["So that", "In order to", "Even though"] },
+      { "id": "q6", "text": "My brother loves outdoor sports, ___ I prefer reading and playing chess indoors.", "correct": "whereas", "options": ["whereas", "so that", "in order to"] },
+      { "id": "q7", "text": "Please write down the address ___ you don't forget it.", "correct": "so that", "options": ["in order to", "so that", "such that"] },
+      { "id": "q8", "text": "They spoke ___ quietly that nobody else in the room could hear them.", "correct": "so", "options": ["such", "even", "so"] },
+{ "id": "q9", "text": "We booked our flights three months in advance ___ get the cheapest fares.", "correct": "in order to", "options": ["in order to", "so that", "whereas"] },
+{ "id": "q10", "text": "There were ___ many people at the stadium that all the seats were full.", "correct": "so", "options": ["such", "so", "even"] }
+]
+},
+{
+"id": "100",
+"titre": "Question Tags: Advanced Forms and Usage",
+"definition": "Advanced question tags follow special rules: 'Let's...' takes 'shall we?'; imperatives take 'will you?'; 'I am...' takes 'aren't I?'; negative words like 'never' or 'nobody' take a positive tag; and 'nobody/everyone' takes 'they'.",
+"examples": [
+"I'm right, aren't I? / Let's go for a walk, shall we? / Open the window, will you? / Nobody called, did they?"
+],
+"exampleSentences": [
+"Let's take a short break, shall we?",
+"Nobody knew the answer to that riddle, did they?",
+"I'm invited to the party too, aren't I?"
+],
+"instruction": "Choose the correct advanced question tag to complete each sentence:",
+"questions": [
+{ "id": "q1", "text": "Let's have dinner at that new restaurant tonight, ___?", "correct": "shall we", "options": ["will we", "shall we", "don't we"] },
+{ "id": "q2", "text": "I'm on the guest list for tomorrow's event, ___?", "correct": "aren't I", "options": ["amn't I", "isn't I", "aren't I"] },
+{ "id": "q3", "text": "Nobody called while I was out, ___?", "correct": "did they", "options": ["did they", "didn't they", "did he"] },
+{ "id": "q4", "text": "Please help me carry this box to the car, ___?", "correct": "will you", "options": ["shall you", "will you", "do you"] },
+{ "id": "q5", "text": "She never arrives late for her appointments, ___?", "correct": "does she", "options": ["doesn't she", "is she", "does she"] },
+{ "id": "q6", "text": "Everyone enjoyed the concert last night, ___?", "correct": "didn't they", "options": ["didn't they", "didn't he", "wasn't it"] },
+{ "id": "q7", "text": "Don't forget to lock the front door, ___?", "correct": "will you", "options": ["won't you", "will you", "shall you"] },
+{ "id": "q8", "text": "There isn't any milk left in the fridge, ___?", "correct": "is there", "options": ["isn't there", "is it", "is there"] },
+{ "id": "q9", "text": "Nothing went wrong during the presentation, ___?", "correct": "did it", "options": ["did it", "didn't it", "did they"] },
+{ "id": "q10", "text": "You'd rather stay home tonight than go out, ___?", "correct": "wouldn't you", "options": ["hadn't you", "wouldn't you", "didn't you"] }
+]
 }
 ]
