@@ -1,1116 +1,132 @@
 [
   {
     "id": "001",
-    "titre": "Les verbes conjugués au passé du conditionnel",
-    "definition": "Le passé du conditionnel exprime une action qui aurait pu se produire dans le passé, mais qui ne s’est pas réalisée. Il se forme avec l’auxiliaire être ou avoir au conditionnel présent, suivi du participe passé du verbe.",
+    "titre": "Les pronoms personnels sujets",
+    "definition": "Les pronoms personnels sujets remplacent un nom ou un groupe nominal et indiquent qui fait l'action exprimée par le verbe.",
     "examples": [
-      "j’aurais parlé, tu aurais fini, il serait venu, nous aurions pris, vous seriez partis, vous seriez partis, ils auraient réussi"
+      "je, tu, il, elle, on, nous, vous, ils, elles"
     ],
     "exampleSentences": [
-      "Si j’avais su, je serais venu plus tôt.",
-      "Elle aurait réussi avec un peu plus de temps.",
-      "Ils auraient pu gagner."
+      "Nous habitons à Yaoundé.",
+      "Elles préparent le dîner ensemble.",
+      "Tu parles très bien français."
     ],
-    "instruction": "Choisissez la bonne forme du verbe au passé du conditionnel :",
+    "instruction": "Choisissez le bon pronom personnel sujet pour compléter la phrase :",
     "questions": [
-      {
-        "id": "q1",
-        "text": "Vous ___ (aimer) venir à la fête si vous aviez pu.",
-        "correct": "auriez aimé",
-        "options": [
-          "auriez aimé",
-          "auriez aimés",
-          "auriez aimer"
-        ]
-      },
-      {
-        "id": "q2",
-        "text": "Elles ___ (attendre) ici jusqu'à ton arrivée.",
-        "correct": "auraient attendu",
-        "options": [
-          "auraient attendues",
-          "auraient attendu",
-          "auraient attendus"
-        ]
-      },
-      {
-        "id": "q3",
-        "text": "Je ___ (savoir) quoi faire dans cette situation.",
-        "correct": "aurais su",
-        "options": [
-          "aurais su",
-          "aurais sus",
-          "aurais sues"
-        ]
-      },
-      {
-        "id": "q4",
-        "text": "Tu ___ (voir) ce film avec moi si tu étais là ?",
-        "correct": "aurais vu",
-        "options": [
-          "aurais vu",
-          "aurais vus",
-          "aurais vue"
-        ]
-      },
-      {
-        "id": "q5",
-        "text": "Il ___ (venir) te chercher à l'aéroport s'il avait su.",
-        "correct": "serait venu",
-        "options": [
-          "serait venu",
-          "aurait venu",
-          "aurais venu"
-        ]
-      },
-      {
-        "id": "q6",
-        "text": "Nous ___ (partir) en vacances si nous avions eu assez d'argent.",
-        "correct": "serions partis",
-        "options": [
-          "serions partis",
-          "aurions partis",
-          "serions partus"
-        ]
-      },
-      {
-        "id": "q7",
-        "text": "Vous ___ (pouvoir) m'appeler si vous aviez eu mon numéro ?",
-        "correct": "auriez pu",
-        "options": [
-          "auriez pu",
-          "auriez pu",
-          "auriez pue"
-        ]
-      },
-      {
-        "id": "q8",
-        "text": "Elles ___ (acheter) une nouvelle maison si elles avaient trouvé un bon prix.",
-        "correct": "auraient acheté",
-        "options": [
-          "auraient acheté",
-          "auraient achetés",
-          "auraient achetée"
-        ]
-      },
-      {
-        "id": "q9",
-        "text": "Je ___ (devoir) étudier plus pour réussir cet examen.",
-        "correct": "aurais dû",
-        "options": [
-          "aurais dû",
-          "aurais du",
-          "aurais dûs"
-        ]
-      },
-      {
-        "id": "q10",
-        "text": "Tu ___ (envoyer) ce colis pour moi si tu avais eu le temps ?",
-        "correct": "aurais envoyé",
-        "options": [
-          "aurais envoyé",
-          "aurais envoyés",
-          "aurais envoyée"
-        ]
-      }
+      { "id": "q1", "text": "___ suis étudiant à l'université.", "correct": "Je", "options": ["Tu", "Je", "Il"] },
+      { "id": "q2", "text": "Marie et Paul sont prêts ? Oui, ___ arrivent dans cinq minutes.", "correct": "ils", "options": ["elles", "nous", "ils"] },
+      { "id": "q3", "text": "___ avez terminé votre travail, monsieur ?", "correct": "Vous", "options": ["Vous", "Tu", "Ils"] },
+      { "id": "q4", "text": "Ma sœur adore la lecture ; ___ lit un livre chaque semaine.", "correct": "elle", "options": ["il", "elle", "on"] },
+      { "id": "q5", "text": "Toi et moi, ___ allons au marché ce matin.", "correct": "nous", "options": ["vous", "ils", "nous"] },
+      { "id": "q6", "text": "___ aimes le chocolat noir ?", "correct": "Tu", "options": ["Tu", "Je", "Vous"] },
+      { "id": "q7", "text": "Les filles sont dans le jardin ; ___ jouent au ballon.", "correct": "elles", "options": ["ils", "elles", "nous"] },
+      { "id": "q8", "text": "Mon père travaille à la banque ; ___ rentre à 18 heures.", "correct": "il", "options": ["elle", "tu", "il"] },
+      { "id": "q9", "text": "En France, ___ mange souvent du pain avec le repas.", "correct": "on", "options": ["on", "je", "elles"] },
+      { "id": "q10", "text": "Toi et ton frère, ___ partez en vacances demain ?", "correct": "vous", "options": ["nous", "vous", "ils"] }
     ]
   },
   {
     "id": "002",
-    "titre": "Les verbes conjugués au passé du conditionnel",
-    "definition": "Le passé du conditionnel exprime une action qui aurait pu se produire dans le passé, mais qui ne s’est pas réalisée. Il se forme avec l’auxiliaire être ou avoir au conditionnel présent, suivi du participe passé du verbe.",
+    "titre": "Les articles définis",
+    "definition": "Les articles définis désignent une personne, un animal ou une chose précise, déjà connue ou identifiée.",
     "examples": [
-      "j’aurais parlé, tu aurais fini, il serait venu, nous aurions pris, vous seriez partis, ils auraient réussi"
+      "le (masculin singulier), la (féminin singulier), l' (devant voyelle ou h muet), les (pluriel)"
     ],
     "exampleSentences": [
-      "Si j’avais su, je serais venu plus tôt.",
-      "Elle aurait réussi avec un peu plus de temps.",
-      "Ils auraient pu gagner."
+      "Le soleil brille aujourd'hui.",
+      "L'école ouvre à huit heures.",
+      "Les enfants jouent dans la cour."
     ],
-    "instruction": "Choisissez la bonne forme du verbe au passé du conditionnel :",
+    "instruction": "Choisissez l'article défini qui convient :",
     "questions": [
-      {
-        "id": "q1",
-        "text": "Si j'avais eu plus de temps, je ___ (voyager) autour du monde.",
-        "correct": "aurais voyagé",
-        "options": [
-          "aurais voyagé",
-          "aurais voyager",
-          "aurais voyage"
-        ]
-      },
-      {
-        "id": "q2",
-        "text": "Tu ___ (pouvoir) m'aider avec ce problème si tu avais été là ?",
-        "correct": "aurais pu",
-        "options": [
-          "aurais pu",
-          "aurais pu",
-          "aurais pu"
-        ]
-      },
-      {
-        "id": "q3",
-        "text": "Il ___ (aimer) apprendre à jouer du piano s'il avait eu l'occasion.",
-        "correct": "aurait aimé",
-        "options": [
-          "aurait aimé",
-          "aurait aimer",
-          "aurait aimai"
-        ]
-      },
-      {
-        "id": "q4",
-        "text": "Nous ___ (aller) à la plage si le temps avait été meilleur.",
-        "correct": "serions allés",
-        "options": [
-          "aurions allé",
-          "serions allé",
-          "serions allés"
-        ]
-      },
-      {
-        "id": "q5",
-        "text": "Vous ___ (devoir) faire plus attention.",
-        "correct": "auriez dû",
-        "options": [
-          "auriez dû",
-          "auriez du",
-          "auriez dûs"
-        ]
-      },
-      {
-        "id": "q6",
-        "text": "Elles ___ (vouloir) venir avec nous si elles avaient su.",
-        "correct": "auraient voulu",
-        "options": [
-          "auraient voulu",
-          "auraient voulues",
-          "auraient voulu"
-        ]
-      },
-      {
-        "id": "q7",
-        "text": "Je ___ (faire) un gâteau si j'avais eu les ingrédients.",
-        "correct": "aurais fait",
-        "options": [
-          "aurais fait",
-          "aurais fais",
-          "aurais faite"
-        ]
-      },
-      {
-        "id": "q8",
-        "text": "Tu ___ (prendre) un café avec moi si tu avais eu le temps ?",
-        "correct": "aurais pris",
-        "options": [
-          "aurais pris",
-          "aurais prendu",
-          "aurais pris"
-        ]
-      },
-      {
-        "id": "q9",
-        "text": "Il ___ (être) heureux de te voir.",
-        "correct": "aurait été",
-        "options": [
-          "aurait été",
-          "aurait été",
-          "aurait été"
-        ]
-      },
-      {
-        "id": "q10",
-        "text": "Nous ___ (finir) ce projet à temps si nous avions commencé plus tôt.",
-        "correct": "aurions fini",
-        "options": [
-          "aurions fini",
-          "aurions finis",
-          "aurions finit"
-        ]
-      }
+      { "id": "q1", "text": "J'aime beaucoup ___ musique classique.", "correct": "la", "options": ["le", "les", "la"] },
+      { "id": "q2", "text": "___ train de Paris arrive sur le quai numéro 2.", "correct": "Le", "options": ["Le", "La", "L'"] },
+      { "id": "q3", "text": "Elle ferme ___ fenêtre parce qu'il fait froid.", "correct": "la", "options": ["le", "la", "les"] },
+      { "id": "q4", "text": "___ arbre devant la maison est très grand.", "correct": "L'", "options": ["Le", "La", "L'"] },
+      { "id": "q5", "text": "Nous regardons ___ étoiles dans le ciel.", "correct": "les", "options": ["les", "la", "le"] },
+      { "id": "q6", "text": "Où est ___ livre que je t'ai prêté ?", "correct": "le", "options": ["la", "le", "l'"] },
+      { "id": "q7", "text": "___ hôtel où nous dormons est très confortable.", "correct": "L'", "options": ["Le", "Les", "L'"] },
+      { "id": "q8", "text": "Il brosse ___ dents après chaque repas.", "correct": "les", "options": ["les", "le", "la"] },
+      { "id": "q9", "text": "___ voiture de mon oncle est rouge.", "correct": "La", "options": ["Le", "La", "L'"] },
+      { "id": "q10", "text": "___ ordinateur est posé sur le bureau.", "correct": "L'", "options": ["Le", "La", "L'"] }
     ]
   },
   {
     "id": "003",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
+    "titre": "Les articles indéfinis",
+    "definition": "Les articles indéfinis s'emploient devant un nom pour désigner une personne ou une chose non précise ou mentionnée pour la première fois.",
+    "examples": [
+      "un (masculin singulier), une (féminin singulier), des (pluriel)"
+    ],
+    "exampleSentences": [
+      "J'ai acheté un cahier et une gomme.",
+      "Il y a des fleurs sur la table.",
+      "Elle adopte un petit chat."
+    ],
+    "instruction": "Choisissez le bon article indéfini :",
+    "questions": [
+      { "id": "q1", "text": "Sur la table, il y a ___ pomme rouge.", "correct": "une", "options": ["un", "une", "des"] },
+      { "id": "q2", "text": "J'ai acheté ___ nouveau téléphone hier.", "correct": "un", "options": ["un", "une", "des"] },
+      { "id": "q3", "text": "Dans mon sac, j'ai ___ stylos et un cahier.", "correct": "des", "options": ["un", "une", "des"] },
+      { "id": "q4", "text": "C'est ___ excellente idée !", "correct": "une", "options": ["une", "un", "des"] },
+      { "id": "q5", "text": "Nous avons vu ___ oiseaux rares dans le parc.", "correct": "des", "options": ["un", "des", "une"] },
+      { "id": "q6", "text": "Il habite dans ___ grand appartement.", "correct": "un", "options": ["une", "des", "un"] },
+      { "id": "q7", "text": "Elle porte ___ robe bleue très élégante.", "correct": "une", "options": ["une", "un", "des"] },
+      { "id": "q8", "text": "Tu as ___ questions à poser au professeur ?", "correct": "des", "options": ["un", "des", "une"] },
+      { "id": "q9", "text": "J'ai mangé ___ sandwich à midi.", "correct": "un", "options": ["une", "un", "des"] },
+      { "id": "q10", "text": "Il y a ___ erreur dans cet exercice.", "correct": "une", "options": ["un", "des", "une"] }
+    ]
   },
   {
     "id": "004",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
+    "titre": "Les articles partitifs",
+    "definition": "Les articles partitifs expriment une quantité indéterminée ou une partie d'un ensemble qu'on ne peut pas compter.",
+    "examples": [
+      "du (masculin singulier), de la (féminin singulier), de l' (devant voyelle ou h muet), des (pluriel)"
+    ],
+    "exampleSentences": [
+      "Je bois du café le matin.",
+      "Elle met de la confiture sur son pain.",
+      "Nous achetons de l'eau minérale."
+    ],
+    "instruction": "Choisissez l'article partitif approprié :",
+    "questions": [
+      { "id": "q1", "text": "Le matin, je prends toujours ___ thé chaud.", "correct": "du", "options": ["de la", "du", "de l'"] },
+      { "id": "q2", "text": "Tu veux ___ salade avec ton poulet ?", "correct": "de la", "options": ["de la", "du", "des"] },
+      { "id": "q3", "text": "Il faut boire ___ eau tous les jours.", "correct": "de l'", "options": ["du", "de la", "de l'"] },
+      { "id": "q4", "text": "Pour faire ce gâteau, j'ai besoin de farine et ___ sucre.", "correct": "de", "options": ["du", "de", "des"] },
+      { "id": "q5", "text": "Nous mangeons ___ riz avec du poisson.", "correct": "du", "options": ["du", "de la", "de l'"] },
+      { "id": "q6", "text": "Elle a acheté ___ fruits frais au marché.", "correct": "des", "options": ["du", "de la", "des"] },
+      { "id": "q7", "text": "Tu mets ___ huile d'olive dans la poêle ?", "correct": "de l'", "options": ["de la", "de l'", "du"] },
+      { "id": "q8", "text": "Il a beaucoup ___ courage pour affronter cette épreuve.", "correct": "de", "options": ["du", "de la", "de"] },
+      { "id": "q9", "text": "Je voudrais ___ pain s'il vous plaît.", "correct": "du", "options": ["du", "de la", "des"] },
+      { "id": "q10", "text": "Elle écoute ___ musique douce pour se détendre.", "correct": "de la", "options": ["du", "de la", "de l'"] }
+    ]
   },
   {
     "id": "005",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "006",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "007",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "008",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "009",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "010",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "011",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "012",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "013",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "014",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "015",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "016",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "017",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "018",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "019",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "020",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "021",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "022",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "023",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "024",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "025",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "026",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "027",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "028",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "029",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "030",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "031",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "032",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "033",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "034",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "035",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "036",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "037",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "038",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "039",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "040",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "041",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "042",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "043",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "044",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "045",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "046",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "047",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "048",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "049",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "050",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "051",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "052",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "053",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "054",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "055",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "056",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "057",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "058",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "059",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "060",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "061",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "062",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "063",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "064",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "065",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "066",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "067",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "068",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "069",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "070",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "071",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "072",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "073",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "074",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "075",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "076",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "077",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "078",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "079",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "080",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "081",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "082",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "083",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "084",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "085",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "086",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "087",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "088",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "089",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "090",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "091",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "092",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "093",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "094",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "095",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "096",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "097",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "098",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "099",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
-  },
-  {
-    "id": "100",
-    "titre": "",
-    "definition": "",
-    "examples": [],
-    "exampleSentences": [],
-    "instruction": "",
-    "questions": []
+    "titre": "Le genre des noms : masculin et féminin",
+    "definition": "En français, tous les noms ont un genre grammatical : masculin ou féminin. On forme souvent le féminin en ajoutant un -e au nom masculin, ou en modifiant sa terminaison.",
+    "examples": [
+      "un ami -> une amie, un boulanger -> une boulangère, un acteur -> une actrice, un serveur -> une serveuse"
+    ],
+    "exampleSentences": [
+      "Mon voisin est gentil, ma voisine est aussi très gentille.",
+      "C'est un excellent musicien et une grande musicienne.",
+      "Le directeur et la directrice sont en réunion."
+    ],
+    "instruction": "Choisissez la forme correcte du nom selon le genre indiqué :",
+    "questions": [
+      { "id": "q1", "text": "Le féminin de « un étudiant » est :", "correct": "une étudiante", "options": ["une étudiante", "une étudiant", "une étudiantes"] },
+      { "id": "q2", "text": "Le féminin de « un chanteur » est :", "correct": "une chanteuse", "options": ["une chanteure", "une chanteuse", "une chantrice"] },
+      { "id": "q3", "text": "Le masculin de « une actrice » est :", "correct": "un acteur", "options": ["un actrice", "un acter", "un acteur"] },
+      { "id": "q4", "text": "Le féminin de « un pharmacien » est :", "correct": "une pharmacienne", "options": ["une pharmacienne", "une pharmaciene", "une pharmacieuse"] },
+      { "id": "q5", "text": "Le féminin de « un boulanger » est :", "correct": "une boulangère", "options": ["une boulangere", "une boulangère", "une boulangeuse"] },
+      { "id": "q6", "text": "Le féminin de « un sportif » est :", "correct": "une sportive", "options": ["une sportife", "une sportiv", "une sportive"] },
+      { "id": "q7", "text": "Le masculin de « une lionne » est :", "correct": "un lion", "options": ["un lion", "un lione", "un lionneau"] },
+      { "id": "q8", "text": "Le féminin de « un cousin » est :", "correct": "une cousine", "options": ["une cousinne", "une cousine", "une cousin"] },
+      { "id": "q9", "text": "Le féminin de « un directeur » est :", "correct": "une directrice", "options": ["une directeure", "une directeuse", "une directrice"] },
+      { "id": "q10", "text": "Le masculin de « une vendeuse » est :", "correct": "un vendeur", "options": ["un vendeur", "un vendrice", "un vendeux"] }
+    ]
   }
 ]
