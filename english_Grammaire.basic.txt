@@ -1,188 +1,131 @@
-[
-{
-  "titre": "English Exercise 1",
-  "id": "exercise-1",
-  "slug": "exercise-1",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-1"
-},
-{
-  "titre": "English Exercise 2",
-  "id": "exercise-2",
-  "slug": "exercise-2",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/Vocab-2"
-},
-{
-  "titre": "English Exercise 3",
-  "id": "exercise-3",
-  "slug": "exercise-3",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-3"
-},
-{
-  "titre": "English Exercise 4",
-  "id": "exercise-4",
-  "slug": "exercise-4",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/Vocab-4"
-},
-{
-  "titre": "English Exercise 5",
-  "id": "exercise-5",
-  "slug": "exercise-5",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-5"
-},
-{
-  "titre": "English Exercise 6",
-  "id": "exercise-6",
-  "slug": "exercise-6",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-6"
-},
-{
-  "titre": "English Exercise 7",
-  "id": "exercise-7",
-  "slug": "exercise-7",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-7"
-},
-{
-  "titre": "English Exercise 8",
-  "id": "exercise-8",
-  "slug": "exercise-8",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-8"
-},
-{
-  "titre": "English Exercise 9",
-  "id": "exercise-9",
-  "slug": "exercise-9",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-9"
-},
-{
-  "titre": "English Exercise 10",
-  "id": "exercise-10",
-  "slug": "exercise-10",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-10"
-},
-{
-  "titre": "English Exercise 11",
-  "id": "exercise-11",
-  "slug": "exercise-11",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-11"
-},
-{
-  "titre": "English Exercise 12",
-  "id": "exercise-12",
-  "slug": "exercise-12",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-12"
-},
-{
-  "titre": "English Exercise 13",
-  "id": "exercise-13",
-  "slug": "exercise-13",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-13"
-},
-{
-  "titre": "English Exercise 14",
-  "id": "exercise-14",
-  "slug": "exercise-14",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-14"
-},
-{
-  "titre": "English Exercise 15",
-  "id": "exercise-15",
-  "slug": "exercise-15",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-15"
-},
-{
-  "titre": "English Exercise 16",
-  "id": "exercise-16",
-  "slug": "exercise-16",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-16"
-},
-{
-  "titre": "English Exercise 17",
-  "id": "exercise-17",
-  "slug": "exercise-17",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-17"
-},
-{
-  "titre": "English Exercise 18",
-  "id": "exercise-18",
-  "slug": "exercise-18",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-18"
-},
-{
-  "titre": "English Exercise 19",
-  "id": "exercise-19",
-  "slug": "exercise-19",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-19"
-},
-{
-  "titre": "English Exercise 20",
-  "id": "exercise-20",
-  "slug": "exercise-20",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-20"
-},
-{
-  "titre": "English Exercise 21",
-  "id": "exercise-21",
-  "slug": "exercise-21",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-21"
-},
  {
-    "titre": "English Exercise 22",
-    "id": "exercise-22",
-    "slug": "exercise-22",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-22"
+    "id": "001",
+    "titre": "Personal Pronouns (Subject Pronouns)",
+    "definition": "Subject pronouns replace a noun as the subject of a verb and show who or what is performing the action.",
+    "examples": [
+      "I, you, he, she, it, we, you, they"
+    ],
+    "exampleSentences": [
+      "She is a talented musician.",
+      "We live in a quiet neighborhood.",
+      "They are playing football in the park."
+    ],
+    "instruction": "Choose the correct subject pronoun to complete each sentence:",
+    "questions": [
+      { "id": "q1", "text": "___ am very happy to meet you today.", "correct": "I", "options": ["He", "I", "They"] },
+      { "id": "q2", "text": "John and Sarah are late; ___ missed the morning bus.", "correct": "they", "options": ["we", "she", "they"] },
+      { "id": "q3", "text": "My sister is a doctor. ___ works at the central hospital.", "correct": "She", "options": ["She", "He", "It"] },
+      { "id": "q4", "text": "Look at that dog! ___ is chasing a butterfly.", "correct": "It", "options": ["He", "It", "They"] },
+      { "id": "q5", "text": "Tom and I are classmates; ___ study together every afternoon.", "correct": "we", "options": ["you", "they", "we"] },
+      { "id": "q6", "text": "___ are my best friend, David!", "correct": "You", "options": ["You", "I", "He"] },
+      { "id": "q7", "text": "Mr. Brown is our English teacher. ___ explains grammar clearly.", "correct": "He", "options": ["She", "He", "It"] },
+      { "id": "q8", "text": "Where are my keys? ___ were on the kitchen table a minute ago.", "correct": "They", "options": ["It", "We", "They"] },
+      { "id": "q9", "text": "___ is raining heavily outside, so take an umbrella.", "correct": "It", "options": ["It", "He", "She"] },
+      { "id": "q10", "text": "Anna and you are ready, aren't ___?", "correct": "you", "options": ["we", "you", "they"] }
+    ]
   },
   {
-    "titre": "English Exercise 23",
-    "id": "exercise-23",
-    "slug": "exercise-23",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-23"
+    "id": "002",
+    "titre": "The Verb To Be in the Present Simple",
+    "definition": "The verb 'to be' is used to describe states, identities, nationalities, professions, and locations. In the present simple, it has three forms: am, is, and are.",
+    "examples": [
+      "I am (I'm), you are (you're), he/she/it is (he's/she's/it's), we are (we're), they are (they're)"
+    ],
+    "exampleSentences": [
+      "I am a university student.",
+      "She is from Cameroon.",
+      "They are very tired after the long trip."
+    ],
+    "instruction": "Choose the correct form of the verb 'to be' in the present simple:",
+    "questions": [
+      { "id": "q1", "text": "My parents ___ at work right now.", "correct": "are", "options": ["is", "are", "am"] },
+      { "id": "q2", "text": "I ___ ready for the English exam.", "correct": "am", "options": ["is", "are", "am"] },
+      { "id": "q3", "text": "The weather ___ warm and sunny today.", "correct": "is", "options": ["is", "are", "am"] },
+      { "id": "q4", "text": "You ___ very kind to help me with my luggage.", "correct": "are", "options": ["am", "are", "is"] },
+      { "id": "q5", "text": "This book ___ really interesting.", "correct": "is", "options": ["are", "am", "is"] },
+      { "id": "q6", "text": "We ___ excited about our summer vacation.", "correct": "are", "options": ["are", "is", "am"] },
+      { "id": "q7", "text": "Paul ___ twenty-two years old.", "correct": "is", "options": ["am", "is", "are"] },
+      { "id": "q8", "text": "The children ___ in the garden playing with their toys.", "correct": "are", "options": ["is", "am", "are"] },
+      { "id": "q9", "text": "I ___ not hungry at the moment, thank you.", "correct": "am", "options": ["am", "is", "are"] },
+      { "id": "q10", "text": "My new shoes ___ black and white.", "correct": "are", "options": ["is", "are", "am"] }
+    ]
   },
   {
-    "titre": "English Exercise 24",
-    "id": "exercise-24",
-    "slug": "exercise-24",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-24"
+    "id": "003",
+    "titre": "The Verb To Have in the Present Simple",
+    "definition": "The verb 'to have' expresses possession, relationships, characteristics, and states. In the present simple, it takes the form 'have' for I, you, we, they, and 'has' for he, she, it.",
+    "examples": [
+      "I have, you have, he/she/it has, we have, they have"
+    ],
+    "exampleSentences": [
+      "I have two brothers and one sister.",
+      "She has long dark hair.",
+      "We have a meeting at ten o'clock."
+    ],
+    "instruction": "Choose the correct form of the verb 'to have' in the present simple:",
+    "questions": [
+      { "id": "q1", "text": "She ___ a beautiful red bicycle.", "correct": "has", "options": ["have", "has", "having"] },
+      { "id": "q2", "text": "We ___ a lot of homework to finish tonight.", "correct": "have", "options": ["has", "having", "have"] },
+      { "id": "q3", "text": "My grandfather ___ a large farm in the countryside.", "correct": "has", "options": ["has", "have", "haves"] },
+      { "id": "q4", "text": "Do you ___ a spare pen I can borrow?", "correct": "have", "options": ["has", "have", "had"] },
+      { "id": "q5", "text": "That house ___ four bedrooms and a swimming pool.", "correct": "has", "options": ["have", "haves", "has"] },
+      { "id": "q6", "text": "They ___ three cats and a friendly dog.", "correct": "have", "options": ["have", "has", "having"] },
+      { "id": "q7", "text": "I ___ a slight headache this morning.", "correct": "have", "options": ["has", "have", "haves"] },
+      { "id": "q8", "text": "He ___ blue eyes and a warm smile.", "correct": "has", "options": ["have", "having", "has"] },
+      { "id": "q9", "text": "You ___ plenty of time before the train leaves.", "correct": "have", "options": ["have", "has", "haves"] },
+      { "id": "q10", "text": "Our school ___ a modern library and a science lab.", "correct": "has", "options": ["have", "has", "having"] }
+    ]
   },
   {
-    "titre": "English Exercise 25",
-    "id": "exercise-25",
-    "slug": "exercise-25",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-25"
+    "id": "004",
+    "titre": "The Present Simple Tense",
+    "definition": "The present simple tense is used to talk about daily routines, habits, general truths, and permanent situations. For the third-person singular (he, she, it), we usually add -s or -es to the base verb.",
+    "examples": [
+      "I work, you work, he/she/it works, we work, they work / she watches, he goes, it flies"
+    ],
+    "exampleSentences": [
+      "The sun rises in the east.",
+      "He drinks coffee every morning.",
+      "They live near the city center."
+    ],
+    "instruction": "Choose the correct present simple verb form:",
+    "questions": [
+      { "id": "q1", "text": "Water ___ at 100 degrees Celsius.", "correct": "boils", "options": ["boil", "boils", "boiling"] },
+      { "id": "q2", "text": "My brother ___ football every Saturday afternoon.", "correct": "plays", "options": ["play", "playes", "plays"] },
+      { "id": "q3", "text": "We ___ to the radio during breakfast.", "correct": "listen", "options": ["listen", "listens", "listening"] },
+      { "id": "q4", "text": "Sarah ___ English and French fluently.", "correct": "speaks", "options": ["speak", "speaks", "speaking"] },
+      { "id": "q5", "text": "The train ___ the station at 7:30 a.m. sharp.", "correct": "leaves", "options": ["leave", "leaving", "leaves"] },
+      { "id": "q6", "text": "She ___ her teeth twice a day.", "correct": "brushes", "options": ["brushes", "brush", "brushs"] },
+      { "id": "q7", "text": "Birds ___ south in the winter.", "correct": "fly", "options": ["flies", "fly", "flys"] },
+      { "id": "q8", "text": "He ___ hard to pass his final exams.", "correct": "studies", "options": ["studys", "study", "studies"] },
+      { "id": "q9", "text": "You ___ very fast when you are late.", "correct": "walk", "options": ["walk", "walks", "walking"] },
+      { "id": "q10", "text": "My father ___ to work by bus every day.", "correct": "goes", "options": ["go", "goes", "gos"] }
+    ]
   },
   {
-    "titre": "English Exercise 26",
-    "id": "exercise-26",
-    "slug": "exercise-26",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-26"
-  },
-  {
-    "titre": "English Exercise 27",
-    "id": "exercise-27",
-    "slug": "exercise-27",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-27"
-  },
-  {
-    "titre": "English Exercise 28",
-    "id": "exercise-28",
-    "slug": "exercise-28",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-28"
-  },
-  {
-    "titre": "English Exercise 29",
-    "id": "exercise-29",
-    "slug": "exercise-29",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-29"
-  },
-  {
-    "titre": "English Exercise 30",
-    "id": "exercise-30",
-    "slug": "exercise-30",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-30"
-  },
-  {
-    "titre": "English Exercise 31",
-    "id": "exercise-31",
-    "slug": "exercise-31",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab31"
+    "id": "005",
+    "titre": "Affirmative Sentences in the Present Simple",
+    "definition": "Affirmative sentences in the present simple follow the basic order: Subject + Base Verb (+ -s/-es for he, she, it) + Object/Complement.",
+    "examples": [
+      "I read books. / She reads books. / We watch movies on Friday."
+    ],
+    "exampleSentences": [
+      "My mother cooks delicious meals.",
+      "Students arrive at school before eight o'clock.",
+      "The shop opens at nine in the morning."
+    ],
+    "instruction": "Choose the correctly formed affirmative sentence in the present simple:",
+    "questions": [
+      { "id": "q1", "text": "Complete with the correct form: 'Mark ___ in a bank.'", "correct": "works", "options": ["work", "works", "is work"] },
+      { "id": "q2", "text": "Complete with the correct form: 'They ___ fresh fruit at the market.'", "correct": "buy", "options": ["buys", "buying", "buy"] },
+      { "id": "q3", "text": "Complete with the correct form: 'She ___ television after dinner.'", "correct": "watches", "options": ["watches", "watch", "watchs"] },
+      { "id": "q4", "text": "Complete with the correct form: 'I ___ my grandparents every Sunday.'", "correct": "visit", "options": ["visits", "visit", "visiting"] },
+      { "id": "q5", "text": "Complete with the correct form: 'The baby ___ when he is hungry.'", "correct": "cries", "options": ["cry", "crys", "cries"] },
+      { "id": "q6", "text": "Complete with the correct form: 'You ___ a lot of water after running.'", "correct": "drink", "options": ["drink", "drinks", "drinking"] },
+      { "id": "q7", "text": "Complete with the correct form: 'He ___ his car every weekend.'", "correct": "washes", "options": ["wash", "washes", "washs"] },
+      { "id": "q8", "text": "Complete with the correct form: 'We ___ playing chess together.'", "correct": "enjoy", "options": ["enjoys", "enjoying", "enjoy"] },
+      { "id": "q9", "text": "Complete with the correct form: 'Emma ___ the piano very well.'", "correct": "plays", "options": ["plays", "play", "plaies"] },
+      { "id": "q10", "text": "Complete with the correct form: 'Cats ___ sleeping in warm places.'", "correct": "love", "options": ["loves", "love", "loving"] }
+    ]
   }
 ]
