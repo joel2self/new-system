@@ -1,188 +1,262 @@
 [
-{
-  "titre": "English Exercise 1",
-  "id": "exercise-1",
-  "slug": "exercise-1",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-1"
-},
-{
-  "titre": "English Exercise 2",
-  "id": "exercise-2",
-  "slug": "exercise-2",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/Vocab-2"
-},
-{
-  "titre": "English Exercise 3",
-  "id": "exercise-3",
-  "slug": "exercise-3",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-3"
-},
-{
-  "titre": "English Exercise 4",
-  "id": "exercise-4",
-  "slug": "exercise-4",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/Vocab-4"
-},
-{
-  "titre": "English Exercise 5",
-  "id": "exercise-5",
-  "slug": "exercise-5",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-5"
-},
-{
-  "titre": "English Exercise 6",
-  "id": "exercise-6",
-  "slug": "exercise-6",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-6"
-},
-{
-  "titre": "English Exercise 7",
-  "id": "exercise-7",
-  "slug": "exercise-7",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-7"
-},
-{
-  "titre": "English Exercise 8",
-  "id": "exercise-8",
-  "slug": "exercise-8",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-8"
-},
-{
-  "titre": "English Exercise 9",
-  "id": "exercise-9",
-  "slug": "exercise-9",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-9"
-},
-{
-  "titre": "English Exercise 10",
-  "id": "exercise-10",
-  "slug": "exercise-10",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-10"
-},
-{
-  "titre": "English Exercise 11",
-  "id": "exercise-11",
-  "slug": "exercise-11",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-11"
-},
-{
-  "titre": "English Exercise 12",
-  "id": "exercise-12",
-  "slug": "exercise-12",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-12"
-},
-{
-  "titre": "English Exercise 13",
-  "id": "exercise-13",
-  "slug": "exercise-13",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-13"
-},
-{
-  "titre": "English Exercise 14",
-  "id": "exercise-14",
-  "slug": "exercise-14",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-14"
-},
-{
-  "titre": "English Exercise 15",
-  "id": "exercise-15",
-  "slug": "exercise-15",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-15"
-},
-{
-  "titre": "English Exercise 16",
-  "id": "exercise-16",
-  "slug": "exercise-16",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-16"
-},
-{
-  "titre": "English Exercise 17",
-  "id": "exercise-17",
-  "slug": "exercise-17",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-17"
-},
-{
-  "titre": "English Exercise 18",
-  "id": "exercise-18",
-  "slug": "exercise-18",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-18"
-},
-{
-  "titre": "English Exercise 19",
-  "id": "exercise-19",
-  "slug": "exercise-19",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-19"
-},
-{
-  "titre": "English Exercise 20",
-  "id": "exercise-20",
-  "slug": "exercise-20",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-20"
-},
-{
-  "titre": "English Exercise 21",
-  "id": "exercise-21",
-  "slug": "exercise-21",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-21"
-},
- {
-    "titre": "English Exercise 22",
-    "id": "exercise-22",
-    "slug": "exercise-22",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-22"
+  {
+    "id": "001",
+    "titre": "The English Alphabet, Letters and Pronunciation",
+    "definition": "The English alphabet consists of 26 letters: 5 standard vowels (A, E, I, O, U, plus Y as a semi-vowel) and 21 consonants. Understanding letter names, vowel sounds, and silent letters is essential for clear spelling and pronunciation.",
+    "examples": [
+      "Vowels: A, E, I, O, U / Silent letters: 'k' in knee, 'b' in climb, 'h' in hour / Digraphs: sh, ch, th, ph"
+    ],
+    "exampleSentences": [
+      "Could you please spell your surname for me?",
+      "In English, the letter 'W' is pronounced 'double-u'.",
+      "The word 'island' has a silent 's'."
+    ],
+    "instruction": "Choose the correct answer about the English alphabet, letters, and pronunciation:",
+    "questions": [
+      { "id": "q1", "text": "How many letters are in the standard English alphabet?", "correct": "26 letters", "options": ["24 letters", "26 letters", "28 letters"] },
+      { "id": "q2", "text": "Which of these letters is one of the five main English vowels?", "correct": "U", "options": ["H", "W", "U"] },
+      { "id": "q3", "text": "Which letter is completely silent when pronouncing the word 'climb'?", "correct": "b", "options": ["b", "c", "l"] },
+      { "id": "q4", "text": "Which letter comes immediately before 'K' in the English alphabet?", "correct": "J", "options": ["I", "J", "L"] },
+      { "id": "q5", "text": "Which two-letter combination makes the /f/ sound in the word 'elephant'?", "correct": "ph", "options": ["th", "sh", "ph"] },
+      { "id": "q6", "text": "How is the letter 'H' pronounced at the start of the word 'honest'?", "correct": "It is silent", "options": ["It is silent", "Like a hard 'k'", "Like 'ch'"] },
+      { "id": "q7", "text": "Which letter comes directly between 'V' and 'X'?", "correct": "W", "options": ["U", "Y", "W"] },
+      { "id": "q8", "text": "Which of these words begins with a short vowel sound?", "correct": "apple", "options": ["apple", "university", "yellow"] },
+      { "id": "q9", "text": "Which letter is silent in the word 'listen'?", "correct": "t", "options": ["l", "t", "n"] },
+      { "id": "q10", "text": "What is the twenty-sixth and final letter of the English alphabet?", "correct": "Z", "options": ["X", "Y", "Z"] }
+    ]
   },
   {
-    "titre": "English Exercise 23",
-    "id": "exercise-23",
-    "slug": "exercise-23",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-23"
+    "id": "002",
+    "titre": "Greetings and Basic Expressions of Politeness",
+    "definition": "Greetings and polite expressions help you start conversations, say goodbye, thank people, apologize, and make respectful requests in everyday English interactions.",
+    "examples": [
+      "Good morning, Good afternoon, Good evening, Goodbye, Please, Thank you, You're welcome, Excuse me, I'm sorry"
+    ],
+    "exampleSentences": [
+      "Good morning! How are you doing today?",
+      "Could you pass me the menu, please?",
+      "Thank you so much for your help! — You're very welcome."
+    ],
+    "instruction": "Choose the most appropriate greeting or polite expression for each situation:",
+    "questions": [
+      { "id": "q1", "text": "What do you say to greet someone politely at 9:00 a.m.?", "correct": "Good morning!", "options": ["Good night!", "Good morning!", "Good evening!"] },
+      { "id": "q2", "text": "What is the standard polite reply when someone says 'Thank you'?", "correct": "You're welcome.", "options": ["Excuse me.", "I'm sorry.", "You're welcome."] },
+      { "id": "q3", "text": "What do you say to someone right before they go to bed to sleep?", "correct": "Good night!", "options": ["Good night!", "Good afternoon!", "Nice to meet you!"] },
+      { "id": "q4", "text": "You accidentally bump into someone in a crowded bus. What should you say?", "correct": "Excuse me / I'm sorry.", "options": ["Bless you!", "Excuse me / I'm sorry.", "See you later!"] },
+      { "id": "q5", "text": "What do you say when you are introduced to someone for the very first time?", "correct": "Nice to meet you.", "options": ["How old are you?", "Welcome back.", "Nice to meet you."] },
+      { "id": "q6", "text": "Which polite word should you add at the end of a request like 'Can I have some water, ___?'", "correct": "please", "options": ["please", "thanks", "pardon"] },
+      { "id": "q7", "text": "Your friend is about to take an important exam. What do you say to encourage them?", "correct": "Good luck!", "options": ["Enjoy your meal!", "Good luck!", "Sleep tight!"] },
+      { "id": "q8", "text": "What do you say to greet someone at 7:00 p.m. when arriving at a dinner party?", "correct": "Good evening!", "options": ["Good morning!", "Good night!", "Good evening!"] },
+      { "id": "q9", "text": "What do you say when someone sneezes near you?", "correct": "Bless you!", "options": ["Bless you!", "Congratulations!", "Cheers!"] },
+      { "id": "q10", "text": "How do you politely ask someone to repeat what they just said because you didn't hear them?", "correct": "Pardon me? / Could you repeat that, please?", "options": ["Speak louder now!", "Pardon me? / Could you repeat that, please?", "Never mind!"] }
+    ]
   },
   {
-    "titre": "English Exercise 24",
-    "id": "exercise-24",
-    "slug": "exercise-24",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-24"
+    "id": "003",
+    "titre": "Numbers, Counting and Basic Calculations",
+    "definition": "Cardinal numbers are used for counting quantities (one, two, ten, twenty, one hundred, one thousand), while basic arithmetic operations include addition (+ plus), subtraction (- minus), multiplication (× times), and division (÷ divided by).",
+    "examples": [
+      "13 = thirteen, 30 = thirty, 100 = one hundred, 1,000 = one thousand / Five plus seven equals twelve."
+    ],
+    "exampleSentences": [
+      "There are twenty-four hours in a day.",
+      "Fifteen minus six equals nine.",
+      "This jacket costs fifty dollars."
+    ],
+    "instruction": "Choose the correct number spelling or calculation result:",
+    "questions": [
+      { "id": "q1", "text": "How do you write the number '14' in English words?", "correct": "fourteen", "options": ["forty", "fourteen", "fourten"] },
+      { "id": "q2", "text": "What is eighteen plus seven?", "correct": "twenty-five", "options": ["twenty-three", "twenty-four", "twenty-five"] },
+      { "id": "q3", "text": "How do you write the number '40' in English words?", "correct": "forty", "options": ["forty", "fourty", "fourteen"] },
+      { "id": "q4", "text": "What is sixty minus twenty-five?", "correct": "thirty-five", "options": ["forty-five", "thirty-five", "twenty-five"] },
+      { "id": "q5", "text": "What is six times four?", "correct": "twenty-four", "options": ["ten", "twenty-eight", "twenty-four"] },
+      { "id": "q6", "text": "Which number comes immediately after 'ninety-nine'?", "correct": "one hundred", "options": ["one hundred", "one thousand", "ninety-eight"] },
+      { "id": "q7", "text": "What is thirty-six divided by six?", "correct": "six", "options": ["five", "six", "seven"] },
+      { "id": "q8", "text": "How do you write '12' in English words?", "correct": "twelve", "options": ["twenty", "twelf", "twelve"] },
+      { "id": "q9", "text": "How many zeros are in the number 'one thousand'?", "correct": "three zeros (1,000)", "options": ["three zeros (1,000)", "two zeros (100)", "four zeros (10,000)"] },
+      { "id": "q10", "text": "What is fifty plus fifty?", "correct": "one hundred", "options": ["ninety", "one hundred", "one thousand"] }
+    ]
   },
   {
-    "titre": "English Exercise 25",
-    "id": "exercise-25",
-    "slug": "exercise-25",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-25"
+    "id": "004",
+    "titre": "Days of the Week, Months and Seasons",
+    "definition": "There are 7 days in a week (Monday through Sunday), 12 months in a year (January through December), and 4 main seasons in temperate climates (spring, summer, autumn/fall, winter). In English, days and months always begin with a capital letter.",
+    "examples": [
+      "Days: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday / Seasons: spring, summer, autumn (fall), winter"
+    ],
+    "exampleSentences": [
+      "Saturday and Sunday make up the weekend.",
+      "Schools usually open in September.",
+      "In summer, the days are long and sunny."
+    ],
+    "instruction": "Choose the correct day, month, or season to answer each question:",
+    "questions": [
+      { "id": "q1", "text": "Which day of the week comes right after Wednesday?", "correct": "Thursday", "options": ["Tuesday", "Thursday", "Friday"] },
+      { "id": "q2", "text": "What is the first month of the calendar year?", "correct": "January", "options": ["December", "February", "January"] },
+      { "id": "q3", "text": "During which season do leaves change colour and fall from the trees?", "correct": "autumn (fall)", "options": ["autumn (fall)", "spring", "summer"] },
+      { "id": "q4", "text": "Which month usually has 28 days (and 29 in a leap year)?", "correct": "February", "options": ["March", "February", "April"] },
+      { "id": "q5", "text": "If today is Friday, what day will it be tomorrow?", "correct": "Saturday", "options": ["Thursday", "Sunday", "Saturday"] },
+      { "id": "q6", "text": "Which season comes right after winter when flowers begin to bloom?", "correct": "spring", "options": ["spring", "summer", "autumn"] },
+      { "id": "q7", "text": "What is the twelfth and final month of the year?", "correct": "December", "options": ["October", "December", "November"] },
+      { "id": "q8", "text": "Which two days are considered the weekend in most countries?", "correct": "Saturday and Sunday", "options": ["Friday and Saturday", "Sunday and Monday", "Saturday and Sunday"] },
+      { "id": "q9", "text": "Which month lies directly between June and August?", "correct": "July", "options": ["July", "May", "September"] },
+      { "id": "q10", "text": "Which season is typically the coldest of the year in northern countries?", "correct": "winter", "options": ["spring", "winter", "summer"] }
+    ]
   },
   {
-    "titre": "English Exercise 26",
-    "id": "exercise-26",
-    "slug": "exercise-26",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-26"
+    "id": "005",
+    "titre": "Colours and Basic Shapes",
+"definition": "Colours describe the appearance of objects (red, blue, yellow, green, black, white, orange, purple, pink, brown, grey), while basic shapes describe their geometric form (circle, square, triangle, rectangle, star, oval).",
+"examples": [
+"Colours: red, blue, yellow, green, purple, orange / Shapes: a circle (round), a square, a triangle, a rectangle"
+],
+"exampleSentences": [
+"The flag of Cameroon is green, red, and yellow with a yellow star.",
+"A football is round like a sphere or circle.",
+"Our dining table has a rectangular shape."
+],
+"instruction": "Choose the colour or geometric shape that matches each description:",
+"questions": [
+{ "id": "q1", "text": "What colour do you get when you mix blue and yellow paint?", "correct": "green", "options": ["purple", "green", "orange"] },
+{ "id": "q2", "text": "Which shape has three straight sides and three angles?", "correct": "a triangle", "options": ["a square", "a circle", "a triangle"] },
+{ "id": "q3", "text": "What colour is fresh snow or a glass of milk?", "correct": "white", "options": ["white", "grey", "beige"] },
+{ "id": "q4", "text": "Which shape has four equal sides and four right angles?", "correct": "a square", "options": ["a rectangle", "a square", "an oval"] },
+{ "id": "q5", "text": "What colour do you get when you mix red and white?", "correct": "pink", "options": ["brown", "purple", "pink"] },
+{ "id": "q6", "text": "What shape is a standard bicycle wheel or a coin?", "correct": "round (a circle)", "options": ["round (a circle)", "triangular", "square"] },
+{ "id": "q7", "text": "What colour is a ripe lemon or a school bus?", "correct": "yellow", "options": ["blue", "yellow", "violet"] },
+{ "id": "q8", "text": "What colour do you get when you mix red and blue?", "correct": "purple", "options": ["green", "orange", "purple"] },
+{ "id": "q9", "text": "What shape is a standard sheet of A4 printer paper or a door?", "correct": "a rectangle", "options": ["a rectangle", "a circle", "a triangle"] },
+{ "id": "q10", "text": "What colour do you get when you mix black and white?", "correct": "grey", "options": ["brown", "grey", "navy"] }
+]
+},
+{
+    "id": "006",
+    "titre": "Family Members and Family Relationships",
+    "definition": "Family vocabulary describes immediate relatives (parents, father, mother, brother, sister, son, daughter) as well as extended family members (grandparents, uncle, aunt, cousin, nephew, niece, husband, wife).",
+    "examples": [
+      "father, mother, brother, sister, grandfather, grandmother, uncle, aunt, cousin, nephew, niece"
+    ],
+    "exampleSentences": [
+      "My parents have three children: two sons and one daughter.",
+      "My mother's sister is my aunt.",
+      "We visit our grandparents every Sunday afternoon."
+    ],
+    "instruction": "Choose the family member that matches each definition:",
+    "questions": [
+      { "id": "q1", "text": "What do you call the brother of your father or mother?", "correct": "your uncle", "options": ["your cousin", "your uncle", "your nephew"] },
+      { "id": "q2", "text": "What do you call the daughter of your uncle and aunt?", "correct": "your cousin", "options": ["your niece", "your sister", "your cousin"] },
+      { "id": "q3", "text": "What do you call the mother of your mother or father?", "correct": "your grandmother", "options": ["your grandmother", "your mother-in-law", "your godmother"] },
+      { "id": "q4", "text": "What do you call the son of your brother or sister?", "correct": "your nephew", "options": ["your cousin", "your nephew", "your grandson"] },
+      { "id": "q5", "text": "What do you call the sister of your father?", "correct": "your aunt", "options": ["your niece", "your grandmother", "your aunt"] },
+      { "id": "q6", "text": "What do you call the daughter of your brother or sister?", "correct": "your niece", "options": ["your niece", "your cousin", "your sister-in-law"] },
+      { "id": "q7", "text": "What do you call the man that a woman is married to?", "correct": "her husband", "options": ["her brother", "her husband", "her son-in-law"] },
+      { "id": "q8", "text": "What do you call a child who has no brothers or sisters?", "correct": "an only child", "options": ["a twin", "a sibling", "an only child"] },
+      { "id": "q9", "text": "What word refers to both your father and mother together?", "correct": "parents", "options": ["parents", "grandparents", "relatives"] },
+      { "id": "q10", "text": "What do you call the mother of your husband or wife?", "correct": "your mother-in-law", "options": ["your aunt", "your mother-in-law", "your stepmother"] }
+    ]
   },
   {
-    "titre": "English Exercise 27",
-    "id": "exercise-27",
-    "slug": "exercise-27",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-27"
+    "id": "007",
+    "titre": "Countries, Nationalities and Languages",
+    "definition": "In English, countries, nationalities, and languages are always capitalized (Cameroon -> Cameroonian, France -> French, Spain -> Spanish, Japan -> Japanese).",
+    "examples": [
+      "Cameroon -> Cameroonian / France -> French / Germany -> German / Italy -> Italian / Brazil -> Brazilian (Portuguese)"
+    ],
+    "exampleSentences": [
+      "She was born in Yaoundé, so she is Cameroonian.",
+      "In Canada, people speak English and French.",
+      "My neighbor is Spanish and comes from Madrid."
+    ],
+    "instruction": "Choose the correct country, nationality, or language:",
+    "questions": [
+      { "id": "q1", "text": "What is the nationality of a person from Cameroon?", "correct": "Cameroonian", "options": ["Cameroonese", "Cameroonian", "Cameroonish"] },
+      { "id": "q2", "text": "What is the official language spoken in Brazil?", "correct": "Portuguese", "options": ["Spanish", "Brazilian", "Portuguese"] },
+      { "id": "q3", "text": "Which country has Rome as its capital city?", "correct": "Italy", "options": ["Italy", "Spain", "Greece"] },
+      { "id": "q4", "text": "What is the nationality of someone from France?", "correct": "French", "options": ["France", "French", "Frenchian"] },
+      { "id": "q5", "text": "What is the nationality of someone born in Germany?", "correct": "German", "options": ["Germany", "Dutch", "German"] },
+      { "id": "q6", "text": "Which country has Tokyo as its capital city?", "correct": "Japan", "options": ["Japan", "China", "South Korea"] },
+      { "id": "q7", "text": "What language is spoken in Egypt and Morocco?", "correct": "Arabic", "options": ["Turkish", "Arabic", "Persian"] },
+      { "id": "q8", "text": "What is the nationality of someone from Nigeria?", "correct": "Nigerian", "options": ["Nigeriese", "Niger", "Nigerian"] },
+      { "id": "q9", "text": "Which European country has Madrid as its capital city?", "correct": "Spain", "options": ["Spain", "Portugal", "Belgium"] },
+      { "id": "q10", "text": "What is the nationality of someone from Switzerland?", "correct": "Swiss", "options": ["Swedish", "Swiss", "Switzer"] }
+    ]
   },
   {
-    "titre": "English Exercise 28",
-    "id": "exercise-28",
-    "slug": "exercise-28",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-28"
+    "id": "008",
+    "titre": "Common Jobs and Occupations",
+    "definition": "Jobs and occupations describe the work people do to earn a living. In English, we always use an indefinite article ('a' or 'an') before a singular job title ('She is a teacher', 'He is an engineer').",
+    "examples": [
+      "a doctor, a teacher, a baker, a firefighter, a lawyer, a mechanic, a nurse, an engineer"
+    ],
+    "exampleSentences": [
+      "The baker makes fresh bread every morning.",
+      "My sister works as a nurse at the central hospital.",
+      "The mechanic repaired our car's engine."
+    ],
+    "instruction": "Choose the job or occupation that matches each description:",
+    "questions": [
+      { "id": "q1", "text": "Who examines and treats sick or injured people at a hospital or clinic?", "correct": "a doctor", "options": ["a judge", "a doctor", "a postman"] },
+      { "id": "q2", "text": "Who puts out fires and rescues people from dangerous emergencies?", "correct": "a firefighter", "options": ["a plumber", "a baker", "a firefighter"] },
+      { "id": "q3", "text": "Who bakes and sells bread, cakes, and pastries?", "correct": "a baker", "options": ["a baker", "a butcher", "a pharmacist"] },
+      { "id": "q4", "text": "Who teaches students in a school or college?", "correct": "a teacher", "options": ["an architect", "a teacher", "a hairdresser"] },
+      { "id": "q5", "text": "Who delivers letters and packages to homes and offices?", "correct": "a mail carrier (postman)", "options": ["a waiter", "a driver", "a mail carrier (postman)"] },
+      { "id": "q6", "text": "Who checks and treats people's teeth?", "correct": "a dentist", "options": ["a dentist", "a veterinarian", "an optician"] },
+      { "id": "q7", "text": "Who provides medical care for sick or injured animals?", "correct": "a veterinarian (vet)", "options": ["a gardener", "a veterinarian (vet)", "a pharmacist"] },
+      { "id": "q8", "text": "Who cuts and styles people's hair in a salon?", "correct": "a hairdresser (barber)", "options": ["a tailor", "a painter", "a hairdresser (barber)"] },
+      { "id": "q9", "text": "Who represents and defends clients in a court of law?", "correct": "a lawyer", "options": ["a lawyer", "a journalist", "an accountant"] },
+      { "id": "q10", "text": "Who prepares and cooks food in a restaurant kitchen?", "correct": "a chef (cook)", "options": ["a waiter", "a chef (cook)", "a grocer"] }
+    ]
   },
   {
-    "titre": "English Exercise 29",
-    "id": "exercise-29",
-    "slug": "exercise-29",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-29"
+    "id": "009",
+    "titre": "Household Objects and Everyday Items",
+    "definition": "Household objects include kitchen utensils (plate, glass, fork, knife, spoon, saucepan), home appliances (refrigerator, vacuum cleaner, iron, washing machine), and everyday items (lamp, mirror, pillow, towel).",
+    "examples": [
+      "a plate, a glass, a spoon, a knife, a fork, a lamp, a mirror, a key, a pillow, a towel"
+    ],
+    "exampleSentences": [
+      "Put the milk and vegetables in the refrigerator.",
+      "I need a knife and fork to eat my steak.",
+      "Turn on the lamp—it is getting dark in the living room."
+    ],
+    "instruction": "Choose the household object that matches each use:",
+    "questions": [
+      { "id": "q1", "text": "Which utensil do you use to eat soup or cereal?", "correct": "a spoon", "options": ["a fork", "a spoon", "a knife"] },
+      { "id": "q2", "text": "Which kitchen appliance keeps food and drinks cold?", "correct": "a refrigerator (fridge)", "options": ["an oven", "a washing machine", "a refrigerator (fridge)"] },
+      { "id": "q3", "text": "What soft object do you rest your head on when sleeping in bed?", "correct": "a pillow", "options": ["a pillow", "a rug", "a curtain"] },
+      { "id": "q4", "text": "What small metal object do you use to unlock a door?", "correct": "a key", "options": ["a plug", "a key", "a brush"] },
+      { "id": "q5", "text": "What glass object on the wall allows you to see your own reflection?", "correct": "a mirror", "options": ["a painting", "a clock", "a mirror"] },
+      { "id": "q6", "text": "Which appliance cleans dust and dirt from carpets and floors?", "correct": "a vacuum cleaner", "options": ["a vacuum cleaner", "a toaster", "a hairdryer"] },
+      { "id": "q7", "text": "What do you pour water or juice into when you want to drink?", "correct": "a glass", "options": ["a plate", "a glass", "a frying pan"] },
+      { "id": "q8", "text": "Which appliance removes wrinkles from clothes using heat?", "correct": "an iron", "options": ["a blender", "a fan", "an iron"] },
+      { "id": "q9", "text": "What do you use to dry your hands and body after taking a shower?", "correct": "a towel", "options": ["a towel", "a tablecloth", "a blanket"] },
+      { "id": "q10", "text": "What fabric panels hang in front of windows to block sunlight or provide privacy?", "correct": "curtains", "options": ["cushions", "curtains", "shelves"] }
+    ]
   },
   {
-    "titre": "English Exercise 30",
-    "id": "exercise-30",
-    "slug": "exercise-30",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-30"
-  },
-  {
-    "titre": "English Exercise 31",
-    "id": "exercise-31",
-    "slug": "exercise-31",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab31"
-  }
+    "id": "010",
+    "titre": "Rooms of the House and Furniture",
+    "definition": "A house or apartment is divided into different rooms (living room, kitchen, bedroom, bathroom, dining room, hallway, garage) furnished with items suited to each space (bed, wardrobe, sofa, table, chair, desk).",
+    "examples": [
+"Rooms: living room, kitchen, bedroom, bathroom, garage / Furniture: bed, sofa, table, wardrobe, desk"
+],
+"exampleSentences": [
+"We watch television sitting on the comfortable sofa in the living room.",
+"I hang my shirts and jackets in the wardrobe in my bedroom.",
+"My father is cooking dinner in the kitchen."
+],
+"instruction": "Choose the room of the house or piece of furniture that matches each description:",
+"questions": [
+{ "id": "q1", "text": "In which room of the house do people prepare and cook meals?", "correct": "the kitchen", "options": ["the bedroom", "the kitchen", "the garage"] },
+{ "id": "q2", "text": "What long, soft piece of furniture in the living room seats several people?", "correct": "a sofa (couch)", "options": ["a bed", "a wardrobe", "a sofa (couch)"] },
+{ "id": "q3", "text": "In which room do you find a shower, a bathtub, and a sink?", "correct": "the bathroom", "options": ["the bathroom", "the dining room", "the attic"] },
+{ "id": "q4", "text": "In which bedroom furniture item do you hang clothes on hangers?", "correct": "a wardrobe (closet)", "options": ["an armchair", "a wardrobe (closet)", "a coffee table"] },
+{ "id": "q5", "text": "In which room do people sleep at night?", "correct": "the bedroom", "options": ["the hallway", "the basement", "the bedroom"] },
+{ "id": "q6", "text": "At which piece of furniture do you sit to study or work on a computer?", "correct": "a desk", "options": ["a desk", "a sofa", "a dresser"] },
+{ "id": "q7", "text": "Where do people usually park their car in a house?", "correct": "in the garage", "options": ["in the living room", "in the garage", "in the attic"] },
+{ "id": "q8", "text": "What small table is placed right beside a bed for an alarm clock or reading lamp?", "correct": "a bedside table (nightstand)", "options": ["a bookcase", "a dining table", "a bedside table (nightstand)"] },
+{ "id": "q9", "text": "On which piece of furniture with shelves do people store their books?", "correct": "a bookcase (bookshelf)", "options": ["a bookcase (bookshelf)", "a sink", "a stool"] },
+{ "id": "q10", "text": "What outdoor platform attached to an upper floor of an apartment lets you enjoy fresh air?", "correct": "a balcony", "options": ["a basement", "a balcony", "a corridor"] }
+]
+}
 ]
