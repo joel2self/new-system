@@ -258,5 +258,655 @@
 { "id": "q9", "text": "On which piece of furniture with shelves do people store their books?", "correct": "a bookcase (bookshelf)", "options": ["a bookcase (bookshelf)", "a sink", "a stool"] },
 { "id": "q10", "text": "What outdoor platform attached to an upper floor of an apartment lets you enjoy fresh air?", "correct": "a balcony", "options": ["a basement", "a balcony", "a corridor"] }
 ]
+},
+{
+    "id": "011",
+    "titre": "Food and Basic Food Items",
+    "definition": "Basic food items include staples and grains (bread, rice, pasta, flour), protein foods (meat, chicken, fish, eggs), dairy products (milk, cheese, butter, yogurt), and everyday seasonings (salt, sugar, cooking oil).",
+    "examples": [
+      "bread, rice, meat, fish, egg, cheese, butter, sugar, salt, oil"
+    ],
+    "exampleSentences": [
+      "In the morning, I eat bread with butter and jam.",
+      "For lunch, we are having rice with grilled fish.",
+      "Please add a pinch of salt to the soup."
+    ],
+    "instruction": "Choose the food item that matches each description:",
+    "questions": [
+      { "id": "q1", "text": "Which white, sweet substance do people often put in coffee or cakes?", "correct": "sugar", "options": ["salt", "sugar", "pepper"] },
+      { "id": "q2", "text": "Which dairy product is made from milk and often eaten on sandwiches or pizza?", "correct": "cheese", "options": ["flour", "honey", "cheese"] },
+      { "id": "q3", "text": "Which oval food item has a hard shell and is laid by a hen?", "correct": "an egg", "options": ["an egg", "a yogurt", "a biscuit"] },
+      { "id": "q4", "text": "What basic white powder does a baker use to make bread and cakes?", "correct": "flour", "options": ["rice", "flour", "butter"] },
+      { "id": "q5", "text": "Which sweet, golden food is made by bees?", "correct": "honey", "options": ["jam", "chocolate", "honey"] },
+      { "id": "q6", "text": "Which animal lives in water and is eaten grilled, fried, or in stews?", "correct": "fish", "options": ["fish", "chicken", "beef"] },
+      { "id": "q7", "text": "Which yellow fat made from cream is spread on toast or used in baking?", "correct": "butter", "options": ["vinegar", "butter", "mustard"] },
+      { "id": "q8", "text": "Which white mineral seasoning is added to make food taste salty?", "correct": "salt", "options": ["sugar", "vanilla", "salt"] },
+      { "id": "q9", "text": "Which small white or brown grain is a staple food across Africa and Asia?", "correct": "rice", "options": ["rice", "pasta", "cheese"] },
+      { "id": "q10", "text": "Which liquid fat do people heat in a pan to fry food?", "correct": "cooking oil", "options": ["milk", "cooking oil", "juice"] }
+    ]
+  },
+  {
+    "id": "012",
+    "titre": "Fruits and Vegetables",
+    "definition": "Fruits are usually sweet and eaten raw or as desserts (banana, mango, pineapple, orange, apple, papaya, watermelon), while vegetables are savoury plant foods used in cooking and salads (tomato, carrot, onion, potato, cabbage, green beans).",
+    "examples": [
+      "Fruits: banana, mango, pineapple, orange, apple / Vegetables: tomato, carrot, onion, potato, cabbage"
+    ],
+    "exampleSentences": [
+      "I bought ripe mangoes and bananas at the market.",
+      "We need fresh tomatoes and carrots to make a salad.",
+      "Pineapple is a sweet and juicy tropical fruit."
+    ],
+    "instruction": "Choose the fruit or vegetable that matches each description:",
+    "questions": [
+      { "id": "q1", "text": "Which long, curved fruit has a yellow peel that you remove before eating?", "correct": "a banana", "options": ["an apple", "a banana", "a strawberry"] },
+      { "id": "q2", "text": "Which long, orange root vegetable grows underground and is a favorite food of rabbits?", "correct": "a carrot", "options": ["a zucchini", "a pepper", "a carrot"] },
+      { "id": "q3", "text": "Which round vegetable often makes your eyes water when you chop it?", "correct": "an onion", "options": ["an onion", "a cucumber", "a bean"] },
+      { "id": "q4", "text": "Which round, orange citrus fruit is rich in vitamin C and squeezed for juice?", "correct": "an orange", "options": ["a pear", "an orange", "a grape"] },
+      { "id": "q5", "text": "Which soft, red vegetable (botanically a fruit) is essential for making ketchup and pasta sauce?", "correct": "a tomato", "options": ["an eggplant", "a cabbage", "a tomato"] },
+      { "id": "q6", "text": "Which large fruit has a green rind, sweet red flesh, and black seeds?", "correct": "a watermelon", "options": ["a watermelon", "a mango", "a lemon"] },
+      { "id": "q7", "text": "Which starchy underground vegetable is used to make French fries and mashed potatoes?", "correct": "a potato", "options": ["a radish", "a potato", "spinach"] },
+      { "id": "q8", "text": "Which bright yellow citrus fruit has a very sour taste?", "correct": "a lemon", "options": ["a papaya", "a peach", "a lemon"] },
+      { "id": "q9", "text": "Which tropical fruit has a rough, spiky skin and a crown of green leaves on top?", "correct": "a pineapple", "options": ["a pineapple", "a cherry", "a kiwi"] },
+      { "id": "q10", "text": "What do you call the small round green or purple fruits that grow in bunches on vines?", "correct": "grapes", "options": ["nuts", "grapes", "plums"] }
+    ]
+  },
+  {
+    "id": "013",
+    "titre": "Drinks and Everyday Meals",
+    "definition": "A typical day includes three main meals: breakfast (in the morning), lunch (around midday), and dinner (in the evening), plus an optional snack between meals. Meals are accompanied by drinks such as water, juice, milk, coffee, tea, or hot chocolate.",
+    "examples": [
+      "Meals: breakfast, lunch, snack, dinner / Drinks: water, orange juice, coffee, tea, milk, hot chocolate"
+    ],
+    "exampleSentences": [
+      "Every morning, I have breakfast with a cup of hot tea.",
+      "At noon, we eat lunch together in the cafeteria.",
+      "You should drink plenty of water when the weather is hot."
+    ],
+    "instruction": "Choose the drink or meal that matches each description:",
+    "questions": [
+      { "id": "q1", "text": "What do you call the first meal of the day, eaten in the morning after waking up?", "correct": "breakfast", "options": ["dinner", "breakfast", "supper"] },
+      { "id": "q2", "text": "Which clear, natural liquid is essential for all living things to survive?", "correct": "water", "options": ["syrup", "coffee", "water"] },
+      { "id": "q3", "text": "What do you call the main evening meal eaten before going to bed?", "correct": "dinner", "options": ["dinner", "lunch", "breakfast"] },
+      { "id": "q4", "text": "Which hot drink is made by steeping dried leaves in boiling water?", "correct": "tea", "options": ["juice", "tea", "milk"] },
+      { "id": "q5", "text": "What do you call the meal eaten around the middle of the day (12:00 to 1:00 p.m.)?", "correct": "lunch", "options": ["snack", "brunch", "lunch"] },
+      { "id": "q6", "text": "Which white, nutritious drink comes from cows?", "correct": "milk", "options": ["milk", "lemonade", "soda"] },
+      { "id": "q7", "text": "What do you call a small amount of food eaten between main meals when you feel a little hungry?", "correct": "a snack", "options": ["a banquet", "a snack", "a feast"] },
+      { "id": "q8", "text": "Which drink do you make by squeezing fresh oranges or mangoes?", "correct": "fruit juice", "options": ["hot chocolate", "herbal tea", "fruit juice"] },
+      { "id": "q9", "text": "Which dark, hot drink made from roasted beans helps many adults wake up in the morning?", "correct": "coffee", "options": ["coffee", "sparkling water", "mint syrup"] },
+      { "id": "q10", "text": "Which sweet, warm cocoa drink is especially popular with children at breakfast?", "correct": "hot chocolate", "options": ["green tea", "hot chocolate", "black coffee"] }
+    ]
+  },
+  {
+    "id": "014",
+    "titre": "Clothes, Shoes and Accessories",
+    "definition": "Clothes cover and protect the body according to the weather and occasion (trousers/pants, shirt, T-shirt, dress, skirt, sweater, coat, shoes, socks), while accessories complete an outfit (belt, hat, glasses, bag, watch, scarf, gloves).",
+    "examples": [
+      "Clothes: trousers, shirt, T-shirt, dress, skirt, coat, shoes, socks / Accessories: belt, hat, scarf, gloves, watch"
+    ],
+    "exampleSentences": [
+      "It is freezing outside today—put on your warm coat and scarf!",
+      "She is wearing a lovely blue dress with white sneakers.",
+      "I need a leather belt to hold up my trousers."
+    ],
+    "instruction": "Choose the item of clothing, footwear, or accessory that matches each use:",
+    "questions": [
+      { "id": "q1", "text": "What do you put on your feet before putting on your shoes?", "correct": "socks", "options": ["gloves", "socks", "a scarf"] },
+      { "id": "q2", "text": "Which accessory do you wear around your waist to keep your trousers up?", "correct": "a belt", "options": ["a tie", "a necklace", "a belt"] },
+      { "id": "q3", "text": "Which heavy outer garment do you wear over your clothes in cold winter weather?", "correct": "a coat", "options": ["a coat", "a T-shirt", "shorts"] },
+      { "id": "q4", "text": "What do you wear on your head to protect your face from the bright sun?", "correct": "a hat (or a cap)", "options": ["a ring", "a hat (or a cap)", "a watch"] },
+      { "id": "q5", "text": "What long piece of warm fabric do you wrap around your neck in winter?", "correct": "a scarf", "options": ["a belt", "a skirt", "a scarf"] },
+      { "id": "q6", "text": "Which one-piece garment covers both the upper body and legs, usually worn by women and girls?", "correct": "a dress", "options": ["a dress", "a shirt", "trousers"] },
+      { "id": "q7", "text": "What do you wear on your hands to keep your fingers warm in freezing weather?", "correct": "gloves", "options": ["glasses", "gloves", "sandals"] },
+      { "id": "q8", "text": "What comfortable clothes do people wear in bed when sleeping at night?", "correct": "pajamas", "options": ["a suit", "a raincoat", "pajamas"] },
+      { "id": "q9", "text": "Which accessory worn on your wrist tells you the time?", "correct": "a watch", "options": ["a watch", "a bracelet", "a brooch"] },
+{ "id": "q10", "text": "Which light, short-sleeved cotton top is very common in warm weather?", "correct": "a T-shirt", "options": ["a wool sweater", "a T-shirt", "an overcoat"] }
+]
+},
+{
+"id": "015",
+"titre": "The Human Body and Its Parts",
+"definition": "The human body consists of the head (hair, forehead, eyes, nose, mouth, ears, chin), the torso (neck, shoulders, chest, back, stomach), the upper limbs (arm, elbow, wrist, hand, fingers), and the lower limbs (leg, knee, ankle, foot, toes).",
+"examples": [
+"head, neck, shoulder, arm, elbow, hand, finger, back, stomach, leg, knee, ankle, foot, toe"
+],
+"exampleSentences": [
+"He hurt his right arm while playing basketball.",
+"My back aches because I carried heavy boxes yesterday.",
+"Humans have five fingers on each hand."
+],
+"instruction": "Choose the part of the human body that matches each description:",
+"questions": [
+{ "id": "q1", "text": "Which joint bends in the middle of your leg between the thigh and lower leg?", "correct": "the knee", "options": ["the elbow", "the knee", "the wrist"] },
+{ "id": "q2", "text": "How many fingers (including the thumb) are on one human hand?", "correct": "five", "options": ["four", "six", "five"] },
+{ "id": "q3", "text": "Which body part connects your head to your shoulders and torso?", "correct": "the neck", "options": ["the neck", "the shoulder", "the chin"] },
+{ "id": "q4", "text": "Which joint bends in the middle of your arm?", "correct": "the elbow", "options": ["the ankle", "the elbow", "the knee"] },
+{ "id": "q5", "text": "What do you call the rear part of your body from your shoulders down to your waist?", "correct": "the back", "options": ["the stomach", "the chest", "the back"] },
+{ "id": "q6", "text": "Which body parts at the end of your legs do you stand and walk on?", "correct": "your feet", "options": ["your feet", "your hands", "your arms"] },
+{ "id": "q7", "text": "Which joint connects your lower leg to your foot?", "correct": "the ankle", "options": ["the wrist", "the ankle", "the elbow"] },
+{ "id": "q8", "text": "Where does food go right after you swallow it?", "correct": "into your stomach", "options": ["into your lungs", "into your brain", "into your stomach"] },
+{ "id": "q9", "text": "Which vital organ inside your chest pumps blood throughout your entire body?", "correct": "the heart", "options": ["the heart", "the liver", "the kidney"] },
+{ "id": "q10", "text": "What do you call the five digits at the end of each foot?", "correct": "toes", "options": ["nails", "toes", "heels"] }
+]
+},
+ {
+    "id": "016",
+    "titre": "Domestic and Wild Animals",
+    "definition": "Domestic animals (pets) live with humans at home (dog, cat, rabbit, goldfish, hamster), whereas wild animals live freely in nature (lion, elephant, giraffe, monkey, crocodile, zebra, eagle).",
+    "examples": [
+      "Domestic: dog, cat, rabbit, hamster / Wild: lion, elephant, giraffe, monkey, snake, zebra"
+    ],
+    "exampleSentences": [
+      "My neighbor has a friendly black dog.",
+      "The lion is often called the king of the jungle.",
+      "Elephants live in herds across the African savanna."
+    ],
+    "instruction": "Choose the domestic or wild animal that matches each description:",
+    "questions": [
+      { "id": "q1", "text": "Which domestic animal barks and often guards the house?", "correct": "a dog", "options": ["a cat", "a dog", "a rabbit"] },
+      { "id": "q2", "text": "Which tall wild animal has an extremely long neck to reach leaves high in trees?", "correct": "a giraffe", "options": ["a zebra", "a hippopotamus", "a giraffe"] },
+      { "id": "q3", "text": "Which huge grey mammal has a long trunk and large ears?", "correct": "an elephant", "options": ["an elephant", "a rhinoceros", "a gorilla"] },
+      { "id": "q4", "text": "Which wild animal looks like a horse with black and white stripes?", "correct": "a zebra", "options": ["a tiger", "a zebra", "a leopard"] },
+      { "id": "q5", "text": "Which small pet chases mice and purrs softly when you pet it?", "correct": "a cat", "options": ["a hamster", "a turtle", "a cat"] },
+      { "id": "q6", "text": "Which reptile has no legs and slithers across the ground?", "correct": "a snake", "options": ["a snake", "a crocodile", "a lizard"] },
+      { "id": "q7", "text": "Which clever animal climbs trees easily and loves eating bananas?", "correct": "a monkey", "options": ["a bear", "a monkey", "a wolf"] },
+      { "id": "q8", "text": "Which large reptile lives in rivers and has very strong jaws?", "correct": "a crocodile", "options": ["a shark", "a frog", "a crocodile"] },
+      { "id": "q9", "text": "Which big African cat has a thick mane of hair around its head?", "correct": "a lion", "options": ["a lion", "a cheetah", "a jaguar"] },
+      { "id": "q10", "text": "Which animal carries a hard shell on its back and walks very slowly?", "correct": "a turtle (tortoise)", "options": ["a hedgehog", "a turtle (tortoise)", "a snail"] }
+    ]
+  },
+  {
+    "id": "017",
+    "titre": "Daily Routines and Everyday Activities",
+    "definition": "Daily routines describe the regular activities we do from morning until night: wake up, get up, take a shower, brush your teeth, get dressed, have breakfast, go to school or work, have lunch, do homework, have dinner, and go to bed.",
+    "examples": [
+      "wake up, get up, take a shower, brush my teeth, get dressed, go to work, do homework, go to bed"
+    ],
+    "exampleSentences": [
+      "Every morning, I wake up at 6:30 a.m.",
+      "I brush my teeth after every meal.",
+      "In the evening, we have dinner together around eight o'clock."
+    ],
+    "instruction": "Choose the daily routine or activity that matches each description:",
+    "questions": [
+      { "id": "q1", "text": "What do you do in the morning right after opening your eyes to leave your bed?", "correct": "get up", "options": ["go to bed", "get up", "fall asleep"] },
+      { "id": "q2", "text": "What activity do you do morning and night using a toothbrush and toothpaste?", "correct": "brush your teeth", "options": ["comb your hair", "shave", "brush your teeth"] },
+      { "id": "q3", "text": "What do you do under running water with soap to wash your whole body?", "correct": "take a shower", "options": ["take a shower", "take a nap", "set the table"] },
+      { "id": "q4", "text": "What do you do before leaving the house so you aren't wearing pajamas?", "correct": "get dressed", "options": ["get undressed", "get dressed", "wake up"] },
+      { "id": "q5", "text": "What do students do at home in the evening to complete assignments from their teachers?", "correct": "do their homework", "options": ["sleep in", "have breakfast", "do their homework"] },
+      { "id": "q6", "text": "What do you call taking a short sleep during the afternoon?", "correct": "taking a nap", "options": ["taking a nap", "doing the shopping", "washing the dishes"] },
+      { "id": "q7", "text": "What do you do at the end of the day when you are tired and ready to sleep?", "correct": "go to bed", "options": ["wake up", "go to bed", "get ready"] },
+      { "id": "q8", "text": "What do you do with a comb or brush to make your hair look neat?", "correct": "comb (brush) your hair", "options": ["put on makeup", "wash your hands", "comb (brush) your hair"] },
+      { "id": "q9", "text": "What household chore involves cleaning plates, glasses, and forks after a meal?", "correct": "washing the dishes (doing the dishes)", "options": ["washing the dishes (doing the dishes)", "making the bed", "cooking dinner"] },
+      { "id": "q10", "text": "What do you do at the supermarket or market when you buy food for the week?", "correct": "do the grocery shopping", "options": ["do the laundry", "do the grocery shopping", "do exercise"] }
+    ]
+  },
+  {
+    "id": "018",
+    "titre": "Hobbies and Leisure Activities",
+    "definition": "Hobbies and leisure activities are enjoyable pastimes people do in their free time to relax or have fun: reading, listening to music, watching movies, drawing, painting, gardening, traveling, playing games, and cooking.",
+    "examples": [
+      "read a novel, listen to music, go to the cinema, paint, travel, play the guitar, go camping"
+    ],
+    "exampleSentences": [
+      "On weekends, I enjoy reading novels and listening to music.",
+      "My brother spends his free time drawing and painting.",
+      "We often go to the cinema on Saturday evenings."
+    ],
+    "instruction": "Choose the hobby or leisure activity that matches each description:",
+    "questions": [
+      { "id": "q1", "text": "Which hobby involves planting flowers, watering plants, and taking care of a yard?", "correct": "gardening", "options": ["sewing", "gardening", "pottery"] },
+      { "id": "q2", "text": "Where do people go to watch newly released movies on a giant screen?", "correct": "to the cinema (movie theater)", "options": ["to the theater", "to the museum", "to the cinema (movie theater)"] },
+      { "id": "q3", "text": "Which artistic hobby uses brushes and colours on paper or canvas?", "correct": "painting", "options": ["painting", "sculpture", "photography"] },
+      { "id": "q4", "text": "Which leisure activity involves visiting other cities or foreign countries during holidays?", "correct": "traveling", "options": ["knitting", "traveling", "baking"] },
+      { "id": "q5", "text": "Which hobby uses a camera to capture pictures of people, landscapes, and events?", "correct": "photography", "options": ["dancing", "reading", "photography"] },
+      { "id": "q6", "text": "Which activity involves following recipes to prepare tasty meals and desserts?", "correct": "cooking (baking)", "options": ["cooking (baking)", "fishing", "jogging"] },
+      { "id": "q7", "text": "Which quiet pastime involves enjoying books, magazines, or comic books?", "correct": "reading", "options": ["swimming", "reading", "camping"] },
+      { "id": "q8", "text": "Where do people go to admire famous paintings, sculptures, and historical artifacts?", "correct": "to a museum", "options": ["to a stadium", "to a market", "to a museum"] },
+      { "id": "q9", "text": "Which musical hobby involves playing a guitar, piano, or drums?", "correct": "playing a musical instrument", "options": ["playing a musical instrument", "playing chess", "acting"] },
+      { "id": "q10", "text": "What outdoor leisure activity involves sleeping in a tent in nature?", "correct": "going camping", "options": ["going shopping", "going camping", "going bowling"] }
+    ]
+  },
+  {
+    "id": "019",
+    "titre": "School Supplies and Classroom Objects",
+    "definition": "School vocabulary covers classroom furniture and equipment (desk, chair, board, chalk, marker) as well as supplies students carry in their backpack or pencil case (pen, pencil, eraser, ruler, notebook, textbook, scissors, glue).",
+    "examples": [
+      "backpack, pencil case, pen, pencil, eraser (rubber), sharpener, ruler, notebook, dictionary, board"
+    ],
+    "exampleSentences": [
+      "Put your pen, pencil, and eraser inside your pencil case.",
+      "The teacher writes the date on the board at the start of class.",
+      "Students carry their textbooks and notebooks in a backpack."
+    ],
+    "instruction": "Choose the school supply or classroom object that matches each description:",
+    "questions": [
+      { "id": "q1", "text": "What small object do you use to remove pencil marks from paper?", "correct": "an eraser (rubber)", "options": ["a ruler", "an eraser (rubber)", "a compass"] },
+      { "id": "q2", "text": "In which small zippered pouch do students keep their pens, pencils, and erasers?", "correct": "a pencil case", "options": ["a binder", "a folder", "a pencil case"] },
+      { "id": "q3", "text": "Which tool do you use to draw straight lines and measure centimeters or inches?", "correct": "a ruler", "options": ["a ruler", "scissors", "glue"] },
+      { "id": "q4", "text": "What bag do students wear on their shoulders to carry books and notebooks to school?", "correct": "a backpack (schoolbag)", "options": ["a suitcase", "a backpack (schoolbag)", "a wallet"] },
+      { "id": "q5", "text": "Which small tool is used to make a dull wooden pencil sharp again?", "correct": "a pencil sharpener", "options": ["a stapler", "a highlighter", "a pencil sharpener"] },
+{ "id": "q6", "text": "On what large surface at the front of the classroom does the teacher write notes for everyone?", "correct": "the board (whiteboard/blackboard)", "options": ["the board (whiteboard/blackboard)", "the bookshelf", "the window"] },
+{ "id": "q7", "text": "What do you call the school dining hall where students eat lunch?", "correct": "the cafeteria (canteen)", "options": ["the gymnasium", "the cafeteria (canteen)", "the laboratory"] },
+{ "id": "q8", "text": "Which tool with two blades do you use to cut paper or cardboard?", "correct": "scissors", "options": ["a glue stick", "a ballpoint pen", "scissors"] },
+{ "id": "q9", "text": "Which reference book lists words in alphabetical order along with their meanings and spellings?", "correct": "a dictionary", "options": ["a dictionary", "a sketchbook", "a diary"] },
+{ "id": "q10", "text": "What do you call the short break between lessons when students go outside to relax and play?", "correct": "recess (break time)", "options": ["detention", "recess (break time)", "graduation"] }
+]
+},
+{
+"id": "020",
+"titre": "School Subjects and Academic Disciplines",
+"definition": "School subjects are the academic disciplines taught in schools and universities: English, mathematics (math), history, geography, science (biology, physics, chemistry), foreign languages, physical education (PE), music, and art.",
+"examples": [
+"mathematics (math), English, history, geography, biology, chemistry, physics, physical education (PE), art"
+],
+"exampleSentences": [
+"My favorite school subject is geography because I love studying maps and countries.",
+"In mathematics, we learn how to solve equations.",
+"We have physical education twice a week in the school gym."
+],
+"instruction": "Choose the school subject that matches each description:",
+"questions": [
+{ "id": "q1", "text": "In which subject do students study numbers, arithmetic, algebra, and geometry?", "correct": "mathematics (math)", "options": ["history", "mathematics (math)", "literature"] },
+{ "id": "q2", "text": "In which subject do students learn about maps, countries, rivers, mountains, and climates?", "correct": "geography", "options": ["chemistry", "philosophy", "geography"] },
+{ "id": "q3", "text": "In which subject do students study past events, wars, and ancient civilizations?", "correct": "history", "options": ["history", "biology", "computer science"] },
+{ "id": "q4", "text": "In which science subject do students study living organisms, plants, animals, and the human body?", "correct": "biology", "options": ["physics", "biology", "economics"] },
+{ "id": "q5", "text": "In which subject do students run, exercise, and play team sports?", "correct": "physical education (PE)", "options": ["art", "music", "physical education (PE)"] },
+{ "id": "q6", "text": "In which subject do students learn to draw, paint, and sculpt?", "correct": "art", "options": ["art", "geometry", "grammar"] },
+{ "id": "q7", "text": "In which subject do students learn how to use computers, software, and coding?", "correct": "computer science (IT)", "options": ["geography", "computer science (IT)", "history"] },
+{ "id": "q8", "text": "In which science subject do students mix substances and study chemical reactions?", "correct": "chemistry", "options": ["literature", "sociology", "chemistry"] },
+{ "id": "q9", "text": "In which subject do students sing songs, read notes, and play instruments?", "correct": "music", "options": ["music", "physics", "algebra"] },
+{ "id": "q10", "text": "In which subject do students learn about citizenship, laws, government, and human rights?", "correct": "civics (social studies)", "options": ["chemistry", "civics (social studies)", "biology"] }
+]
+},
+ {
+    "id": "021",
+    "titre": "Personal Belongings and Everyday Accessories",
+    "definition": "Personal belongings are the everyday items people carry in their pockets, bags, or wallets when they leave home, such as keys, a mobile phone, a wallet, glasses, an umbrella, headphones, and identification cards.",
+    "examples": [
+      "a mobile phone, a wallet, keys, a watch, glasses, an umbrella, headphones, a passport, a charger"
+    ],
+    "exampleSentences": [
+      "I always check that I have my keys, wallet, and phone before leaving the house.",
+      "Take an umbrella with you—the sky looks very cloudy.",
+      "She wears sunglasses to protect her eyes on bright sunny days."
+    ],
+    "instruction": "Choose the personal belonging or everyday accessory that matches each description:",
+    "questions": [
+      { "id": "q1", "text": "In which small folding case do you keep paper money, coins, and bank cards?", "correct": "a wallet", "options": ["a pencil case", "a wallet", "a suitcase"] },
+      { "id": "q2", "text": "What folding object do you open above your head to keep dry in the rain?", "correct": "an umbrella", "options": ["a fan", "a scarf", "an umbrella"] },
+      { "id": "q3", "text": "What do you wear on your face to help you see clearly or protect your eyes from the sun?", "correct": "glasses (sunglasses)", "options": ["glasses (sunglasses)", "headphones", "earrings"] },
+      { "id": "q4", "text": "Which portable electronic device do people carry everywhere to make calls and send messages?", "correct": "a mobile phone (smartphone)", "options": ["a remote control", "a mobile phone (smartphone)", "a calculator"] },
+      { "id": "q5", "text": "Which official document is required when traveling by plane to a foreign country?", "correct": "a passport", "options": ["a bus ticket", "a library card", "a passport"] },
+      { "id": "q6", "text": "What do you put over or inside your ears to listen to music privately in public?", "correct": "headphones (earphones)", "options": ["headphones (earphones)", "a microphone", "a USB stick"] },
+      { "id": "q7", "text": "What small square of soft paper or cloth do you use when you sneeze or have a runny nose?", "correct": "a tissue (handkerchief)", "options": ["a receipt", "a tissue (handkerchief)", "a stamp"] },
+      { "id": "q8", "text": "On what metal ring do you keep all your house and car keys together?", "correct": "a keyring (keychain)", "options": ["a bracelet", "a padlock", "a keyring (keychain)"] },
+      { "id": "q9", "text": "What cable and plug do you need when your smartphone battery is nearly empty?", "correct": "a charger", "options": ["a charger", "a flashlight", "an alarm clock"] },
+      { "id": "q10", "text": "What small bag do many women carry on their shoulder or in their hand for daily items?", "correct": "a handbag (purse)", "options": ["a backpack", "a handbag (purse)", "a trunk"] }
+    ]
+  },
+  {
+    "id": "022",
+    "titre": "Parts of the Face and Physical Appearance",
+    "definition": "Facial features include the hair, forehead, eyebrows, eyes, nose, cheeks, ears, mouth, lips, teeth, and chin. Physical appearance is also described using height (tall, short), build (slim, well-built), and hair colour or style (curly, straight, bald).",
+    "examples": [
+      "eyes, nose, mouth, ears, hair, cheeks, chin, beard, tall, short, slim, curly, straight, bald"
+    ],
+    "exampleSentences": [
+      "She has large brown eyes and long curly hair.",
+      "My older brother is very tall and slim.",
+      "He grew a short beard and a mustache last winter."
+    ],
+    "instruction": "Choose the facial feature or physical appearance word that matches each description:",
+    "questions": [
+      { "id": "q1", "text": "With which two organs on the sides of your head do you hear sounds and music?", "correct": "your ears", "options": ["your eyes", "your ears", "your cheeks"] },
+      { "id": "q2", "text": "Which part of the face is right in the middle, between the eyes and above the mouth?", "correct": "the nose", "options": ["the chin", "the forehead", "the nose"] },
+      { "id": "q3", "text": "What do you call the hair that grows on a man's chin and lower cheeks?", "correct": "a beard", "options": ["a beard", "eyebrows", "eyelashes"] },
+      { "id": "q4", "text": "Which part of the face is above the eyebrows and below the hairline?", "correct": "the forehead", "options": ["the neck", "the forehead", "the throat"] },
+      { "id": "q5", "text": "With which part of your face do you eat, speak, and smile?", "correct": "your mouth", "options": ["your nose", "your ear", "your mouth"] },
+      { "id": "q6", "text": "Which adjective describes someone with pale yellow or golden hair?", "correct": "blonde", "options": ["brunette", "blonde", "red-haired"] },
+      { "id": "q7", "text": "What do you call the two soft parts of the face below the eyes that turn pink when you blush?", "correct": "the cheeks", "options": ["the cheeks", "the temples", "the lips"] },
+      { "id": "q8", "text": "Which adjective describes hair that forms tight loops or ringlets rather than hanging flat?", "correct": "curly", "options": ["straight", "curly", "bald"] },
+      { "id": "q9", "text": "Which part of the face is at the very bottom, directly below the lower lip?", "correct": "the chin", "options": ["the forehead", "the eyebrow", "the chin"] },
+      { "id": "q10", "text": "Which adjective describes a person who has no hair on the top of their head?", "correct": "bald", "options": ["bald", "bearded", "freckled"] }
+    ]
+  },
+  {
+    "id": "023",
+    "titre": "Basic Adjectives for Describing People and Objects",
+    "definition": "Descriptive adjectives give details about a person's character (kind, friendly, funny, shy, hard-working, generous) or an object's qualities (big, small, heavy, light, new, old, clean, dirty, strong, fragile).",
+    "examples": [
+      "People: kind, funny, shy, generous, hard-working / Objects: heavy, light, brand-new, clean, dirty, fragile"
+    ],
+    "exampleSentences": [
+      "This cardboard box is too heavy for me to carry alone.",
+      "Our neighbor is a very kind and generous person.",
+      "I bought a brand-new bicycle yesterday."
+    ],
+    "instruction": "Choose the descriptive adjective that best matches each definition:",
+    "questions": [
+      { "id": "q1", "text": "Which adjective describes an object that was just bought and has never been used before?", "correct": "brand-new", "options": ["ancient", "brand-new", "worn-out"] },
+      { "id": "q2", "text": "Which adjective describes a person who makes everyone laugh with jokes and stories?", "correct": "funny", "options": ["serious", "shy", "funny"] },
+      { "id": "q3", "text": "What is the opposite of the adjective 'heavy'?", "correct": "light", "options": ["light", "thick", "hard"] },
+      { "id": "q4", "text": "Which adjective describes a glass cup that breaks very easily if you drop it?", "correct": "fragile", "options": ["sturdy", "fragile", "flexible"] },
+      { "id": "q5", "text": "Which adjective describes a person who loves sharing and giving to others?", "correct": "generous", "options": ["selfish", "greedy", "generous"] },
+      { "id": "q6", "text": "What is the opposite of the adjective 'clean'?", "correct": "dirty", "options": ["dirty", "empty", "dry"] },
+      { "id": "q7", "text": "Which adjective describes someone who feels nervous speaking in front of strangers?", "correct": "shy", "options": ["talkative", "shy", "loud"] },
+      { "id": "q8", "text": "Which adjective describes a kitchen knife that cuts vegetables very easily?", "correct": "sharp", "options": ["blunt", "flat", "sharp"] },
+      { "id": "q9", "text": "Which adjective describes someone who puts a lot of effort into their studies or job?", "correct": "hard-working", "options": ["hard-working", "lazy", "careless"] },
+      { "id": "q10", "text": "Which adjective describes a street so slim that two cars cannot pass each other?", "correct": "narrow", "options": ["wide", "narrow", "deep"] }
+    ]
+  },
+  {
+    "id": "024",
+    "titre": "Common Action Verbs",
+    "definition": "Action verbs describe physical or mental activities people do every day, such as moving (walk, run, jump, climb, fall), communicating (speak, listen, read, write, ask, answer), and everyday tasks (eat, drink, open, close, give, take, buy, sell).",
+    "examples": [
+      "walk, run, jump, open, close, buy, sell, give, take, listen, watch, write, swim"
+    ],
+    "exampleSentences": [
+      "Please open the window to let some fresh air into the room.",
+      "The children run around the playground during recess.",
+      "We buy fresh fruit and vegetables at the local market."
+    ],
+    "instruction": "Choose the common action verb that fits each description:",
+    "questions": [
+      { "id": "q1", "text": "Which verb means moving forward on foot much faster than walking?", "correct": "run", "options": ["crawl", "run", "sit"] },
+      { "id": "q2", "text": "What is the opposite action of 'open'?", "correct": "close (shut)", "options": ["break", "push", "close (shut)"] },
+      { "id": "q3", "text": "Which verb do you use when you pay money to get something in a shop?", "correct": "buy", "options": ["buy", "sell", "lend"] },
+      { "id": "q4", "text": "What action do you perform with a pen or pencil on a sheet of paper?", "correct": "write", "options": ["erase", "write", "fold"] },
+      { "id": "q5", "text": "Which verb describes moving upward from the ground floor to the second floor using the stairs?", "correct": "climb (go up)", "options": ["descend", "drop", "climb (go up)"] },
+      { "id": "q6", "text": "What do you do with your ears when someone is speaking or playing music?", "correct": "listen", "options": ["listen", "watch", "taste"] },
+{ "id": "q7", "text": "Which verb means pushing yourself off the ground into the air with your legs?", "correct": "jump", "options": ["slide", "jump", "float"] },
+{ "id": "q8", "text": "What is the opposite action of 'give'?", "correct": "receive (take)", "options": ["offer", "send", "receive (take)"] },
+{ "id": "q9", "text": "What action do you perform in a pool or the ocean to move through water?", "correct": "swim", "options": ["swim", "fly", "drive"] },
+{ "id": "q10", "text": "Which verb means discovering something you were looking for?", "correct": "find", "options": ["lose", "find", "hide"] }
+]
+},
+{
+"id": "025",
+"titre": "Basic Emotions and Feelings",
+"definition": "Emotions and feelings express how people react inside to events and situations: happiness (happy, glad, excited), sadness (sad, unhappy), anger (angry, mad), fear (scared, afraid, worried), surprise (surprised, shocked), and physical states like tired or bored.",
+"examples": [
+"happy, excited, sad, angry, scared (afraid), surprised, worried, proud, tired, bored"
+],
+"exampleSentences": [
+"She is very happy because she passed her driving test.",
+"My little brother is scared of the dark when we turn off the lights.",
+"The teacher was angry because the class was making too much noise."
+],
+"instruction": "Choose the emotion or feeling that best fits each situation:",
+"questions": [
+{ "id": "q1", "text": "How do you feel when you receive wonderful news or a birthday gift?", "correct": "happy (delighted)", "options": ["angry", "happy (delighted)", "bored"] },
+{ "id": "q2", "text": "How does a child feel when a large dog barks loudly right in front of them?", "correct": "scared (afraid)", "options": ["thrilled", "proud", "scared (afraid)"] },
+{ "id": "q3", "text": "How do you feel when a close friend moves far away and you miss them?", "correct": "sad", "options": ["sad", "amused", "calm"] },
+{ "id": "q4", "text": "How does someone feel when they shout and frown because someone broke their phone?", "correct": "angry (mad)", "options": ["relieved", "angry (mad)", "sleepy"] },
+{ "id": "q5", "text": "How do you feel when something completely unexpected happens suddenly?", "correct": "surprised", "options": ["jealous", "exhausted", "surprised"] },
+{ "id": "q6", "text": "How do you feel when you have been waiting for two hours with nothing to do?", "correct": "bored", "options": ["bored", "excited", "proud"] },
+{ "id": "q7", "text": "How do parents feel when their child wins first place at school?", "correct": "proud", "options": ["worried", "proud", "disappointed"] },
+{ "id": "q8", "text": "How do you feel when a family member is sick and you are waiting for the doctor's news?", "correct": "worried (anxious)", "options": ["worried (anxious)", "cheerful", "relaxed"] },
+{ "id": "q9", "text": "How do you feel after walking all day in the hot sun?", "correct": "tired (exhausted)", "options": ["astonished", "furious", "tired (exhausted)"] },
+{ "id": "q10", "text": "How do you feel when you learn that a dangerous situation is over and everyone is safe?", "correct": "relieved", "options": ["relieved", "jealous", "furious"] }
+]
+},
+  {
+    "id": "026",
+    "titre": "Common Means of Transport",
+    "definition": "Means of transport are vehicles used to travel from one place to another on land (car, bus, taxi, train, bicycle, motorbike, subway), on water (boat, ferry, ship), or in the air (airplane, helicopter). We usually use 'by + transport' (by bus, by train) and 'on foot' for walking.",
+    "examples": [
+      "by car, by bus, by train, by plane, by boat, by bicycle, on foot"
+    ],
+    "exampleSentences": [
+      "I go to university by bus every morning.",
+      "To cross the ocean quickly, you have to travel by airplane.",
+      "My brother enjoys riding his bicycle on Sunday afternoons."
+    ],
+    "instruction": "Choose the means of transport or preposition that matches each description:",
+    "questions": [
+      { "id": "q1", "text": "Which vehicle flies high in the sky and carries passengers between distant countries?", "correct": "an airplane (plane)", "options": ["a train", "an airplane (plane)", "a subway"] },
+      { "id": "q2", "text": "Which two-wheeled vehicle do you move forward by pushing pedals with your feet?", "correct": "a bicycle (bike)", "options": ["a motorbike", "a scooter", "a bicycle (bike)"] },
+      { "id": "q3", "text": "Which long public vehicle runs on metal tracks and stops at railway stations?", "correct": "a train", "options": ["a train", "a bus", "a truck"] },
+      { "id": "q4", "text": "Which expression means traveling by walking instead of using any vehicle?", "correct": "on foot", "options": ["by foot", "on foot", "in foot"] },
+      { "id": "q5", "text": "Which hired car with a driver takes you directly to a specific address in town for a fare?", "correct": "a taxi (cab)", "options": ["a tram", "a subway", "a taxi (cab)"] },
+      { "id": "q6", "text": "Which vessel travels across rivers, lakes, or oceans and docks at a port?", "correct": "a boat (or ship)", "options": ["a boat (or ship)", "a helicopter", "a coach"] },
+      { "id": "q7", "text": "Which large road vehicle is built to transport heavy goods and cargo?", "correct": "a truck (lorry)", "options": ["an ambulance", "a truck (lorry)", "a moped"] },
+      { "id": "q8", "text": "What do you call the underground railway system in major cities like London or New York?", "correct": "the underground (subway / metro)", "options": ["the ferry", "the cable car", "the underground (subway / metro)"] },
+      { "id": "q9", "text": "Which emergency vehicle rushes sick or injured people to the hospital with sirens flashing?", "correct": "an ambulance", "options": ["an ambulance", "a tour bus", "a tractor"] },
+      { "id": "q10", "text": "Which preposition is used in the phrase 'We traveled to Douala ___ train'?", "correct": "by", "options": ["on", "by", "with"] }
+    ]
+  },
+  {
+    "id": "027",
+    "titre": "Places in Town and Public Buildings",
+    "definition": "Towns and cities contain public service buildings (town hall, post office, hospital, police station, school, library), shops (bakery, pharmacy, supermarket, bank), and leisure or transit hubs (park, stadium, train station, airport).",
+    "examples": [
+      "bakery, pharmacy, bank, post office, hospital, town hall, train station, market, library"
+    ],
+    "exampleSentences": [
+      "I need to go to the pharmacy to buy some medicine.",
+      "We buy stamps and mail packages at the post office.",
+      "The express train arrives at the central station at noon."
+    ],
+    "instruction": "Choose the place in town or public building that matches each description:",
+    "questions": [
+      { "id": "q1", "text": "Where do you go to buy medicine prescribed by a doctor?", "correct": "to the pharmacy (drugstore)", "options": ["to the bookshop", "to the pharmacy (drugstore)", "to the butcher's"] },
+      { "id": "q2", "text": "Where do travelers go to catch an international flight?", "correct": "to the airport", "options": ["to the train station", "to the harbor", "to the airport"] },
+      { "id": "q3", "text": "In which public building does the mayor work and local government operate?", "correct": "the town hall (city hall)", "options": ["the town hall (city hall)", "the fire station", "the courthouse"] },
+      { "id": "q4", "text": "Where can you borrow books for free and read in a quiet environment?", "correct": "at the library", "options": ["at the stationery shop", "at the library", "at the newsstand"] },
+      { "id": "q5", "text": "Where do people deposit, withdraw, or exchange money?", "correct": "at the bank", "options": ["at the grocery store", "at the town hall", "at the bank"] },
+      { "id": "q6", "text": "Where do you go early in the morning to buy fresh bread and croissants?", "correct": "to the bakery", "options": ["to the bakery", "to the fishmonger's", "to the hardware store"] },
+      { "id": "q7", "text": "Where do you go to buy postage stamps and send letters or parcels?", "correct": "to the post office", "options": ["to the police station", "to the post office", "to the stadium"] },
+      { "id": "q8", "text": "Where are seriously ill or injured people taken for medical treatment and surgery?", "correct": "to the hospital", "options": ["to the gymnasium", "to the museum", "to the hospital"] },
+      { "id": "q9", "text": "Where do thousands of fans gather to watch a major football match?", "correct": "at the stadium", "options": ["at the stadium", "at the theater", "at the opera house"] },
+      { "id": "q10", "text": "What busy open-air or covered place sells fresh fruit, vegetables, fish, and spices from stalls?", "correct": "the market", "options": ["the bank", "the market", "the factory"] }
+    ]
+  },
+  {
+    "id": "028",
+    "titre": "Time Expressions and Parts of the Day",
+    "definition": "A day is divided into distinct parts: dawn, morning, noon (12:00 p.m.), afternoon, evening, midnight (12:00 a.m.), and night. Common time expressions include yesterday, today, tomorrow, the day before yesterday, and the day after tomorrow.",
+    "examples": [
+      "morning, noon, afternoon, evening, midnight, night, yesterday, today, tomorrow"
+    ],
+    "exampleSentences": [
+      "In the morning, the sun rises in the east.",
+      "Tomorrow afternoon, I have an appointment with the dentist.",
+      "At midnight, the streets of the town are very quiet."
+    ],
+    "instruction": "Choose the part of the day or time expression that matches each question:",
+    "questions": [
+      { "id": "q1", "text": "What do you call the part of the day between sunrise and 12:00 p.m.?", "correct": "morning", "options": ["evening", "morning", "night"] },
+      { "id": "q2", "text": "If today is Wednesday, what day is 'the day after tomorrow'?", "correct": "Friday", "options": ["Thursday", "Saturday", "Friday"] },
+      { "id": "q3", "text": "What word means exactly 12:00 p.m. in the middle of the day?", "correct": "noon (midday)", "options": ["noon (midday)", "midnight", "dawn"] },
+      { "id": "q4", "text": "What do you call the period between 12:00 p.m. and around 6:00 p.m.?", "correct": "afternoon", "options": ["morning", "afternoon", "night"] },
+      { "id": "q5", "text": "If today is Sunday, what day was 'the day before yesterday'?", "correct": "Friday", "options": ["Saturday", "Thursday", "Friday"] },
+      { "id": "q6", "text": "During which part of the day do the moon and stars shine in a dark sky?", "correct": "night", "options": ["night", "morning", "noon"] },
+      { "id": "q7", "text": "What word means exactly 12:00 a.m. (00:00) in the middle of the night?", "correct": "midnight", "options": ["noon", "midnight", "dusk"] },
+      { "id": "q8", "text": "What do you call the very first light in the sky just before the sun rises?", "correct": "dawn (daybreak)", "options": ["evening", "afternoon", "dawn (daybreak)"] },
+      { "id": "q9", "text": "Which word refers to the day immediately before today?", "correct": "yesterday", "options": ["yesterday", "tomorrow", "soon"] },
+      { "id": "q10", "text": "During which part of the day does the sun set and dinner usually take place?", "correct": "evening", "options": ["noon", "evening", "morning"] }
+    ]
+  },
+  {
+    "id": "029",
+    "titre": "Holidays, Festivals and Celebrations",
+    "definition": "Celebrations mark important personal or cultural occasions: birthdays, weddings, graduations, New Year's Day, National Day, Labor Day, and Mother's Day. They often involve wishes, gifts, candles, fireworks, and festive gatherings.",
+    "examples": [
+      "birthday, wedding, New Year's Day, National Day, gift, candle, fireworks, congratulations"
+    ],
+    "exampleSentences": [
+      "Happy birthday! Make a wish and blow out the candles on your cake!",
+      "On January 1st, people wish each other a Happy New Year.",
+      "Congratulations on your wedding and best wishes for a happy life together!"
+    ],
+    "instruction": "Choose the word or expression related to holidays and celebrations:",
+    "questions": [
+      { "id": "q1", "text": "What do you say to a friend on the annual date they were born?", "correct": "Happy birthday!", "options": ["Have a safe trip!", "Happy birthday!", "Get well soon!"] },
+      { "id": "q2", "text": "What small wax sticks are placed on top of a birthday cake and blown out after making a wish?", "correct": "candles", "options": ["matches", "flowers", "candles"] },
+      { "id": "q3", "text": "Which global holiday is celebrated on January 1st?", "correct": "New Year's Day", "options": ["New Year's Day", "Labor Day", "Mother's Day"] },
+      { "id": "q4", "text": "What ceremony celebrates two people getting officially married?", "correct": "a wedding", "options": ["a christening", "a wedding", "a retirement"] },
+      { "id": "q5", "text": "What word do you say to someone who just passed a major exam or got a new job?", "correct": "Congratulations!", "options": ["Excuse me!", "Enjoy your meal!", "Congratulations!"] },
+{ "id": "q6", "text": "What do you call a wrapped item given to someone to celebrate a special occasion?", "correct": "a gift (present)", "options": ["a gift (present)", "a bill", "a receipt"] },
+{ "id": "q7", "text": "On which date is International Workers' Day (Labor Day) celebrated in many countries?", "correct": "May 1st", "options": ["July 14th", "May 1st", "December 25th"] },
+{ "id": "q8", "text": "What do you call the festive evening celebration on December 31st before the new year begins?", "correct": "New Year's Eve", "options": ["Boxing Day", "Thanksgiving", "New Year's Eve"] },
+{ "id": "q9", "text": "What bright, colorful explosions light up the night sky during major national festivals?", "correct": "fireworks", "options": ["fireworks", "rainbows", "lightning"] },
+{ "id": "q10", "text": "What do people often say when raising their glasses together before taking a drink at a celebration?", "correct": "Cheers!", "options": ["Goodbye!", "Cheers!", "Bless you!"] }
+]
+},
+{
+"id": "030",
+"titre": "Common Sports and Physical Activities",
+"definition": "Sports can be played in teams or individually: football (soccer), basketball, tennis, swimming, running (athletics), cycling, judo, and volleyball. In English, we use 'play' for ball games ('play tennis'), 'go' for '-ing' activities ('go swimming'), and 'do' for martial arts or exercises ('do judo').",
+"examples": [
+"play football, play basketball, play tennis / go swimming, go cycling, go running / do judo"
+],
+"exampleSentences": [
+"Football is the most popular sport in Cameroon.",
+"She goes swimming twice a week at the local pool.",
+"You need a racket and a ball to play tennis."
+],
+"instruction": "Choose the sport or sports equipment that matches each description:",
+"questions": [
+{ "id": "q1", "text": "In which team sport do two teams of eleven players try to kick a ball into the opposing goal?", "correct": "football (soccer)", "options": ["handball", "football (soccer)", "rugby"] },
+{ "id": "q2", "text": "Which sport takes place in a pool, lake, or ocean using arms and legs to move through water?", "correct": "swimming", "options": ["horse riding", "fencing", "swimming"] },
+{ "id": "q3", "text": "What piece of equipment do players use to hit the ball across the net in tennis?", "correct": "a racket", "options": ["a racket", "a golf club", "a bat"] },
+{ "id": "q4", "text": "In which team sport do players bounce an orange ball and score by throwing it through a high hoop?", "correct": "basketball", "options": ["volleyball", "basketball", "ice hockey"] },
+{ "id": "q5", "text": "What do you call the official who enforces the rules and blows a whistle during a sports match?", "correct": "the referee", "options": ["the goalkeeper", "the spectator", "the referee"] },
+{ "id": "q6", "text": "Which sport involves riding a bicycle over long distances or in races?", "correct": "cycling", "options": ["cycling", "gymnastics", "boxing"] },
+{ "id": "q7", "text": "What shiny award is given to the first-place winner at the Olympic Games?", "correct": "a gold medal", "options": ["a red card", "a gold medal", "a whistle"] },
+{ "id": "q8", "text": "Which Japanese martial art is practiced barefoot on a mat wearing a white uniform?", "correct": "judo (or karate)", "options": ["tennis", "rowing", "judo (or karate)"] },
+{ "id": "q9", "text": "What do you call a long-distance running race covering over 42 kilometers (26.2 miles)?", "correct": "a marathon", "options": ["a marathon", "a sprint", "a relay"] },
+{ "id": "q10", "text": "In which team sport do two teams of six players hit a ball back and forth over a high net with their hands?", "correct": "volleyball", "options": ["golf", "volleyball", "table tennis"] }
+]
+},
+{
+    "id": "031",
+    "titre": "Farm Animals and Farm Life",
+    "definition": "Farm animals are raised by farmers in the countryside for food (milk, eggs, meat), wool, or farm work: cow, bull, calf, sheep, lamb, goat, pig, horse, donkey, hen, rooster, and duck.",
+    "examples": [
+      "cow, pig, sheep, goat, hen, rooster, horse, donkey, duck, barn, tractor"
+    ],
+    "exampleSentences": [
+      "The rooster crows early every morning to wake up the farm.",
+      "Cows provide fresh milk every day.",
+      "Hens peck at corn and seeds in the farmyard."
+    ],
+    "instruction": "Choose the farm animal or farm term that matches each description:",
+    "questions": [
+      { "id": "q1", "text": "Which farm animal produces the milk people drink at breakfast?", "correct": "a cow", "options": ["a hen", "a cow", "a pig"] },
+      { "id": "q2", "text": "Which male farm bird crows 'cock-a-doodle-doo' at sunrise?", "correct": "a rooster", "options": ["a duck", "a goose", "a rooster"] },
+      { "id": "q3", "text": "Which woolly farm animal provides fleece used to make warm sweaters?", "correct": "a sheep", "options": ["a sheep", "a horse", "a donkey"] },
+      { "id": "q4", "text": "What do you call a baby cow?", "correct": "a calf", "options": ["a lamb", "a calf", "a chick"] },
+      { "id": "q5", "text": "Which farm bird has webbed feet, a flat bill, and loves swimming in the pond?", "correct": "a duck", "options": ["a turkey", "a pigeon", "a duck"] },
+      { "id": "q6", "text": "Which large, strong animal can people ride or use to pull a cart?", "correct": "a horse", "options": ["a horse", "a goat", "a rabbit"] },
+      { "id": "q7", "text": "What do you call a baby hen that just hatched from an egg?", "correct": "a chick", "options": ["a piglet", "a chick", "a kid"] },
+      { "id": "q8", "text": "Which pink farm animal has a flat snout and a short curly tail?", "correct": "a pig", "options": ["a donkey", "a sheep", "a pig"] },
+      { "id": "q9", "text": "Which grey farm animal has very long ears, brays ('hee-haw'), and carries heavy loads?", "correct": "a donkey", "options": ["a donkey", "a bull", "a turkey"] },
+      { "id": "q10", "text": "Which agile farm animal has small horns, a little beard, and loves climbing rocks?", "correct": "a goat", "options": ["a goose", "a goat", "a cow"] }
+    ]
+  },
+  {
+    "id": "032",
+    "titre": "Nature and Natural Elements",
+    "definition": "Nature vocabulary describes outdoor landscapes and natural features: mountain, hill, forest, river, lake, sea, ocean, beach, desert, and island, along with plants and celestial bodies (tree, flower, grass, leaf, sun, moon).",
+    "examples": [
+      "mountain, forest, river, sea, beach, island, tree, flower, sun, moon, waterfall"
+    ],
+    "exampleSentences": [
+      "We enjoy walking under the tall green trees in the forest.",
+      "The Wouri River flows through Douala toward the Atlantic Ocean.",
+      "Children love building sandcastles on the sandy beach."
+    ],
+    "instruction": "Choose the natural element or landscape that matches each description:",
+    "questions": [
+      { "id": "q1", "text": "What do you call a large area of land covered with many trees and wild plants?", "correct": "a forest (woods)", "options": ["a desert", "a forest (woods)", "a glacier"] },
+      { "id": "q2", "text": "What do you call the sandy or pebbly shore right next to the sea or ocean?", "correct": "the beach", "options": ["the valley", "the cliff", "the beach"] },
+      { "id": "q3", "text": "What is a large natural stream of fresh water flowing toward the sea or a lake?", "correct": "a river", "options": ["a river", "a pond", "a puddle"] },
+      { "id": "q4", "text": "What do you call a piece of land completely surrounded by water on all sides?", "correct": "an island", "options": ["a peninsula", "an island", "a hill"] },
+      { "id": "q5", "text": "Which very high natural landform often has snow on its peak?", "correct": "a mountain", "options": ["a plain", "a swamp", "a mountain"] },
+      { "id": "q6", "text": "What do you call a huge, very dry area covered in sand where almost no rain falls?", "correct": "a desert", "options": ["a desert", "a meadow", "a jungle"] },
+      { "id": "q7", "text": "Which part of a tree grows underground to absorb water and hold the tree steady?", "correct": "the roots", "options": ["the branches", "the roots", "the leaves"] },
+      { "id": "q8", "text": "What do you call a large body of fresh water surrounded by land?", "correct": "a lake", "options": ["an ocean", "a stream", "a lake"] },
+      { "id": "q9", "text": "Which bright star shines in the sky during the day and gives Earth light and warmth?", "correct": "the sun", "options": ["the sun", "the moon", "a comet"] },
+      { "id": "q10", "text": "What do you call a place where a river drops steeply over a rocky ledge?", "correct": "a waterfall", "options": ["a wave", "a waterfall", "a spring"] }
+    ]
+  },
+  {
+    "id": "033",
+    "titre": "Basic Weather Conditions",
+    "definition": "To talk about the weather in English, we usually use 'It is + adjective' (sunny, cloudy, windy, rainy, snowy, foggy, hot, cold, warm, cool) or 'It is + verb-ing' (raining, snowing).",
+    "examples": [
+      "It is sunny. / It is raining. / It is windy. / It is cloudy. / It is foggy. / It is hot and humid."
+    ],
+    "exampleSentences": [
+      "Take your umbrella—it is raining heavily outside!",
+      "During the dry season, it is hot and sunny every day.",
+      "It is very windy today, so hold onto your hat."
+    ],
+    "instruction": "Choose the weather word or expression that matches each situation:",
+    "questions": [
+      { "id": "q1", "text": "What do you say when drops of water fall from grey clouds in the sky?", "correct": "It is raining (rainy).", "options": ["It is snowing.", "It is raining (rainy).", "It is freezing."] },
+      { "id": "q2", "text": "What do you say when the sky is clear blue and the sun is shining brightly?", "correct": "It is sunny.", "options": ["It is foggy.", "It is stormy.", "It is sunny."] },
+      { "id": "q3", "text": "What do you say when strong air blows through the trees and moves the leaves?", "correct": "It is windy.", "options": ["It is windy.", "It is misty.", "It is hailing."] },
+      { "id": "q4", "text": "What colorful arch appears in the sky when the sun shines through falling rain?", "correct": "a rainbow", "options": ["lightning", "a rainbow", "a cloud"] },
+      { "id": "q5", "text": "What do you say when thick white mist near the ground makes it hard for drivers to see far ahead?", "correct": "It is foggy.", "options": ["It is sunny.", "It is boiling hot.", "It is foggy."] },
+      { "id": "q6", "text": "What loud rumbling sound follows a flash of lightning during a storm?", "correct": "thunder", "options": ["thunder", "a breeze", "dew"] },
+      { "id": "q7", "text": "What do you say when soft white ice flakes fall from the sky in winter?", "correct": "It is snowing (snowy).", "options": ["It is raining.", "It is snowing (snowy).", "It is mild."] },
+      { "id": "q8", "text": "What do you say when the thermometer reaches 38 degrees Celsius in the shade?", "correct": "It is boiling hot.", "options": ["It is chilly.", "It is freezing cold.", "It is boiling hot."] },
+      { "id": "q9", "text": "What do you call small balls of ice that fall from the sky during a severe thunderstorm?", "correct": "hail", "options": ["hail", "drizzle", "frost"] },
+      { "id": "q10", "text": "What do you say when the sky is completely covered with grey clouds and you cannot see the sun?", "correct": "It is cloudy (overcast).", "options": ["It is starry.", "It is cloudy (overcast).", "It is clear."] }
+    ]
+  },
+  {
+    "id": "034",
+    "titre": "Positions, Directions and Movements",
+    "definition": "Position words locate things in space (up, down, left, right, in front of, behind, inside, outside, in the middle), while direction expressions guide people from one place to another (go straight ahead, turn left/right, cross the street).",
+    "examples": [
+      "on the left, on the right, straight ahead, upstairs, downstairs, in front of, behind, inside, outside"
+    ],
+    "exampleSentences": [
+      "To get to the post office, go straight ahead and turn right at the traffic lights.",
+      "The cat is hiding behind the sofa.",
+      "It is raining outside, so let's go inside!"
+    ],
+    "instruction": "Choose the position, direction, or movement word that fits each question:",
+    "questions": [
+      { "id": "q1", "text": "What is the opposite of 'on the left'?", "correct": "on the right", "options": ["straight ahead", "on the right", "backward"] },
+      { "id": "q2", "text": "Which verb means walking from one side of the street to the other using a crosswalk?", "correct": "cross", "options": ["reverse", "turn", "cross"] },
+      { "id": "q3", "text": "What is the opposite of 'inside'?", "correct": "outside", "options": ["outside", "above", "between"] },
+      { "id": "q4", "text": "What does the direction 'go straight ahead' mean?", "correct": "continue forward without turning left or right", "options": ["make a U-turn", "continue forward without turning left or right", "stop immediately"] },
+      { "id": "q5", "text": "What is the opposite of 'upstairs'?", "correct": "downstairs", "options": ["next door", "opposite", "downstairs"] },
+      { "id": "q6", "text": "Where does a car driver sit compared to passengers in the back seat?", "correct": "in front of them", "options": ["in front of them", "behind them", "underneath them"] },
+      { "id": "q7", "text": "Which verb means moving backward toward your starting point?", "correct": "go back (reverse)", "options": ["move forward", "go back (reverse)", "climb up"] },
+      { "id": "q8", "text": "Where is the center spot on a football pitch?", "correct": "in the middle", "options": ["in the corner", "on the edge", "in the middle"] },
+{ "id": "q9", "text": "What is the opposite of 'near' (close to)?", "correct": "far from", "options": ["far from", "next to", "across from"] },
+{ "id": "q10", "text": "Which compass direction is usually at the top of a standard map?", "correct": "north", "options": ["south", "north", "west"] }
+]
+},
+{
+"id": "035",
+"titre": "Common Everyday Expressions",
+"definition": "Everyday expressions help you communicate naturally in daily situations: asking for prices, checking on friends, agreeing or disagreeing, apologizing, and wishing people well.",
+"examples": [
+"How are you? / How much does this cost? / That's too expensive. / Sounds good! / No problem. / Take care!"
+],
+"exampleSentences": [
+"Hi! How is it going? — Pretty good, thanks! How about you?",
+"Excuse me, how much is this T-shirt?",
+"Have a safe trip home, and take care!"
+],
+"instruction": "Choose the most natural everyday expression for each situation:",
+"questions": [
+{ "id": "q1", "text": "You want to know the price of mangoes at the market. What do you ask the seller?", "correct": "How much are these?", "options": ["What time is it?", "How much are these?", "Where do you live?"] },
+{ "id": "q2", "text": "Your friend is sick in bed with the flu. What do you say to wish them a fast recovery?", "correct": "Get well soon!", "options": ["Enjoy your meal!", "Bless you!", "Get well soon!"] },
+{ "id": "q3", "text": "Your friend suggests going to the cinema tonight and you happily agree. What do you say?", "correct": "Sounds great! / I'd love to!", "options": ["Not at all!", "I don't care!", "Sounds great! / I'd love to!"] },
+{ "id": "q4", "text": "Someone thanks you for holding the door open for them. What is a friendly everyday reply?", "correct": "No problem! / Anytime!", "options": ["No problem! / Anytime!", "Hurry up!", "Never mind!"] },
+{ "id": "q5", "text": "You arrive ten minutes late for a meeting with a colleague. What do you say first?", "correct": "Sorry I'm late!", "options": ["I'm early!", "Sorry I'm late!", "See you tomorrow!"] },
+{ "id": "q6", "text": "You welcome guests who are visiting your home for the first time. What do you say?", "correct": "Welcome! Make yourself at home.", "options": ["Welcome! Make yourself at home.", "Goodbye!", "Good luck!"] },
+{ "id": "q7", "text": "Someone asks you a difficult question and you do not know the answer. What do you say?", "correct": "I have no idea. / I'm not sure.", "options": ["What a pity!", "I'm in a hurry.", "I have no idea. / I'm not sure."] },
+{ "id": "q8", "text": "Your friend accidentally spills a little water on your notebook and apologizes. How do you reassure them?", "correct": "Don't worry, it's no big deal.", "options": ["Don't worry, it's no big deal.", "It's urgent!", "How dare you!"] },
+{ "id": "q9", "text": "You are saying goodbye to a close friend who is traveling back home. What warm expression do you use?", "correct": "Take care! Text me when you get home.", "options": ["Bless you!", "Take care! Text me when you get home.", "Congratulations!"] },
+{ "id": "q10", "text": "You see an old friend you haven't met in many months. What common greeting do you say?", "correct": "Long time no see!", "options": ["See you in a minute!", "Long time no see!", "Good night!"] }
+]
 }
 ]
