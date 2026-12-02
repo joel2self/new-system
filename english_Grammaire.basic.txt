@@ -1558,5 +1558,265 @@
 { "id": "q9", "text": "Stop ___ so much noise—the baby is sleeping!", "correct": "making", "options": ["making", "to make", "make"] },
 { "id": "q10", "text": "My father gave up ___ five years ago and feels much healthier now.", "correct": "smoking", "options": ["to smoke", "smoking", "smoke"] }
 ]
+},
+{
+    "id": "061",
+    "titre": "Verbs Followed by Infinitives",
+    "definition": "Certain English verbs are followed directly by a full infinitive ('to + base verb') rather than a gerund. Common examples include 'want', 'decide', 'hope', 'plan', 'agree', 'refuse', 'promise', 'need', and 'learn'.",
+    "examples": [
+      "I want to travel. / She decided to study medicine. / They promised to arrive early."
+    ],
+    "exampleSentences": [
+      "We plan to visit our cousins next summer.",
+      "He agreed to help me move the furniture.",
+      "She hopes to pass all her final exams with high grades."
+    ],
+    "instruction": "Choose the correct infinitive form after each main verb:",
+    "questions": [
+      { "id": "q1", "text": "She decided ___ a new laptop for her university studies.", "correct": "to buy", "options": ["buying", "to buy", "buy"] },
+      { "id": "q2", "text": "We hope ___ you again very soon!", "correct": "to see", "options": ["seeing", "see", "to see"] },
+      { "id": "q3", "text": "He promised ___ me as soon as his plane landed.", "correct": "to call", "options": ["to call", "calling", "call"] },
+      { "id": "q4", "text": "They are learning ___ French before moving to Montreal.", "correct": "to speak", "options": ["speaking", "to speak", "speak"] },
+      { "id": "q5", "text": "I forgot ___ the front door before leaving this morning.", "correct": "to lock", "options": ["locking", "lock", "to lock"] },
+      { "id": "q6", "text": "The manager agreed ___ our team more time to finish the report.", "correct": "to give", "options": ["to give", "giving", "give"] },
+      { "id": "q7", "text": "My brother wants ___ an architect when he grows up.", "correct": "to become", "options": ["becoming", "to become", "become"] },
+      { "id": "q8", "text": "She refused ___ the contract without reading every page carefully.", "correct": "to sign", "options": ["signing", "sign", "to sign"] },
+      { "id": "q9", "text": "You need ___ a valid passport to travel internationally.", "correct": "to have", "options": ["to have", "having", "have"] },
+      { "id": "q10", "text": "We plan ___ early tomorrow morning to avoid the traffic.", "correct": "to leave", "options": ["leaving", "to leave", "leave"] }
+    ]
+  },
+  {
+    "id": "062",
+    "titre": "Relative Pronouns: Who, Which and That",
+    "definition": "Relative pronouns introduce relative clauses that give more information about a noun: use 'who' (or 'that') for people, and 'which' (or 'that') for animals and things.",
+    "examples": [
+      "The woman who lives next door is a doctor. / The book which I bought is very interesting."
+    ],
+    "exampleSentences": [
+      "The man who fixed our car was very polite.",
+      "This is the phone that I told you about.",
+      "The cake which she baked for the party was delicious."
+    ],
+    "instruction": "Choose the correct relative pronoun ('who', 'which', or 'that'):",
+    "questions": [
+      { "id": "q1", "text": "The teacher ___ teaches us English is from Canada.", "correct": "who", "options": ["which", "who", "what"] },
+      { "id": "q2", "text": "Where is the blue notebook ___ was on my desk?", "correct": "which", "options": ["who", "whom", "which"] },
+      { "id": "q3", "text": "I met a girl ___ speaks five different languages fluently.", "correct": "who", "options": ["who", "which", "whose"] },
+      { "id": "q4", "text": "The movie ___ we watched last night was really exciting.", "correct": "that", "options": ["who", "that", "where"] },
+      { "id": "q5", "text": "A pharmacist is a professional ___ prepares and sells medicines.", "correct": "who", "options": ["which", "who", "what"] },
+      { "id": "q6", "text": "The train ___ goes to Douala leaves from platform 2.", "correct": "which", "options": ["who", "whom", "which"] },
+      { "id": "q7", "text": "The students ___ passed the exam celebrated together.", "correct": "who", "options": ["who", "which", "what"] },
+      { "id": "q8", "text": "She lost the gold necklace ___ her grandmother gave her.", "correct": "that", "options": ["who", "that", "where"] },
+      { "id": "q9", "text": "Do you know the man ___ is standing near the entrance?", "correct": "who", "options": ["which", "what", "who"] },
+      { "id": "q10", "text": "The computer ___ I use at work is very fast.", "correct": "which", "options": ["which", "who", "whom"] }
+    ]
+  },
+  {
+    "id": "063",
+    "titre": "Object and Subject Questions",
+    "definition": "In object questions, the question word asks about the object, so we use an auxiliary verb ('Who did you call?'). In subject questions, 'Who' or 'What' is the subject of the verb, so we do NOT use 'do/does/did' ('Who called you?').",
+    "examples": [
+      "Subject question: Who broke the window? (Someone broke it.) / Object question: What did he break? (He broke something.)"
+    ],
+    "exampleSentences": [
+      "Who lives in that big house on the corner?",
+      "Who did you meet at the airport yesterday?",
+      "What happened at the meeting this morning?"
+    ],
+    "instruction": "Choose the correctly formed subject or object question:",
+    "questions": [
+      { "id": "q1", "text": "Someone left a package at the door. Ask about the person:", "correct": "Who left a package at the door?", "options": ["Who did leave a package at the door?", "Who left a package at the door?", "Who does left a package at the door?"] },
+      { "id": "q2", "text": "Sarah invited someone to the concert. Ask about that person:", "correct": "Who did Sarah invite to the concert?", "options": ["Who Sarah invited to the concert?", "Who invited Sarah to the concert?", "Who did Sarah invite to the concert?"] },
+      { "id": "q3", "text": "Something made a loud noise in the kitchen. Ask about it:", "correct": "What made a loud noise in the kitchen?", "options": ["What made a loud noise in the kitchen?", "What did make a loud noise in the kitchen?", "What was make a loud noise in the kitchen?"] },
+      { "id": "q4", "text": "Tom bought something at the electronics store. Ask about the item:", "correct": "What did Tom buy at the electronics store?", "options": ["What Tom bought at the electronics store?", "What did Tom buy at the electronics store?", "What bought Tom at the electronics store?"] },
+      { "id": "q5", "text": "Someone teaches advanced mathematics at this school. Ask about the person:", "correct": "Who teaches advanced mathematics at this school?", "options": ["Who does teach advanced mathematics at this school?", "Who teach advanced mathematics at this school?", "Who teaches advanced mathematics at this school?"] },
+      { "id": "q6", "text": "You called someone ten minutes ago. Ask about that person:", "correct": "Who did you call ten minutes ago?", "options": ["Who did you call ten minutes ago?", "Who called you ten minutes ago?", "Who you called ten minutes ago?"] },
+      { "id": "q7", "text": "Something happened while I was away. Ask about the event:", "correct": "What happened while I was away?", "options": ["What did happen while I was away?", "What happened while I was away?", "What was happened while I was away?"] },
+      { "id": "q8", "text": "They visited someone in the hospital yesterday. Ask about that person:", "correct": "Who did they visit in the hospital yesterday?", "options": ["Who visited they in the hospital yesterday?", "Who they visited in the hospital yesterday?", "Who did they visit in the hospital yesterday?"] },
+      { "id": "q9", "text": "Someone won first prize in the competition. Ask about the winner:", "correct": "Who won first prize in the competition?", "options": ["Who won first prize in the competition?", "Who did win first prize in the competition?", "Who was win first prize in the competition?"] },
+      { "id": "q10", "text": "She wrote something in her notebook. Ask about what she wrote:", "correct": "What did she write in her notebook?", "options": ["What wrote she in her notebook?", "What did she write in her notebook?", "What she wrote in her notebook?"] }
+    ]
+  },
+  {
+    "id": "064",
+    "titre": "Indefinite Pronouns: Someone, Anyone, No One and Everyone",
+    "definition": "Indefinite pronouns refer to people without naming them specifically and always take a singular verb: 'someone' (affirmative), 'anyone' (questions and negatives), 'no one' (affirmative verb with negative meaning), and 'everyone' (all people).",
+    "examples": [
+      "Someone is at the door. / Is anyone home? / No one knows the answer. / Everyone enjoys good music."
+    ],
+    "exampleSentences": [
+      "Everyone in the class passed the grammar test.",
+      "I knocked on the door, but no one answered.",
+      "Did anyone see where I put my umbrella?"
+    ],
+    "instruction": "Choose the correct indefinite pronoun ('someone', 'anyone', 'no one', or 'everyone'):",
+    "questions": [
+      { "id": "q1", "text": "Listen! ___ is knocking on the front door.", "correct": "Someone", "options": ["Anyone", "Someone", "No one"] },
+      { "id": "q2", "text": "The room is completely empty; there isn't ___ inside.", "correct": "anyone", "options": ["someone", "no one", "anyone"] },
+      { "id": "q3", "text": "___ in our family loves my grandmother's cooking.", "correct": "Everyone", "options": ["Everyone", "Anyone", "No one"] },
+      { "id": "q4", "text": "The secret is safe—___ knows about it except you and me.", "correct": "no one", "options": ["anyone", "no one", "everyone"] },
+      { "id": "q5", "text": "Did ___ call while I was out at lunch?", "correct": "anyone", "options": ["someone", "no one", "anyone"] },
+      { "id": "q6", "text": "I need ___ to help me carry this heavy table upstairs.", "correct": "someone", "options": ["someone", "anyone", "no one"] },
+      { "id": "q7", "text": "It was a difficult riddle, so ___ could solve it.", "correct": "no one", "options": ["someone", "no one", "everyone"] },
+{ "id": "q8", "text": "___ is ready to leave, so let's get into the car!", "correct": "Everyone", "options": ["Anyone", "No one", "Everyone"] },
+{ "id": "q9", "text": "She didn't tell ___ about her travel plans.", "correct": "anyone", "options": ["anyone", "no one", "someone"] },
+{ "id": "q10", "text": "___ left their umbrella under the chair in the meeting room.", "correct": "Someone", "options": ["Anyone", "Someone", "No one"] }
+]
+},
+{
+"id": "065",
+"titre": "Quantifiers: A Few, A Little, Few and Little",
+"definition": "Use 'a few' / 'few' with plural countable nouns and 'a little' / 'little' with uncountable nouns. 'A few' and 'a little' have a positive meaning (some, enough), whereas 'few' and 'little' have a negative meaning (almost none, not enough).",
+"examples": [
+"I have a few close friends (positive). / Few people came to the event (almost none). / Add a little salt (some). / We have little time left (almost none)."
+],
+"exampleSentences": [
+"There are a few apples left in the bowl.",
+"Could you pour a little milk into my coffee?",
+"Hurry up! We have very little time before the train leaves."
+],
+"instruction": "Choose the correct quantifier ('a few', 'a little', 'few', or 'little'):",
+"questions": [
+{ "id": "q1", "text": "Could you add ___ sugar to my tea, please?", "correct": "a little", "options": ["a few", "a little", "few"] },
+{ "id": "q2", "text": "I only need ___ minutes to finish packing my suitcase.", "correct": "a few", "options": ["a little", "little", "a few"] },
+{ "id": "q3", "text": "Unfortunately, very ___ people attended the outdoor concert because of the storm.", "correct": "few", "options": ["few", "a little", "little"] },
+{ "id": "q4", "text": "We have ___ money saved up, so we can afford a short weekend trip.", "correct": "a little", "options": ["a few", "a little", "few"] },
+{ "id": "q5", "text": "There is very ___ water left in the desert well; we must ration it carefully.", "correct": "little", "options": ["few", "a few", "little"] },
+{ "id": "q6", "text": "She bought ___ postcards at the museum gift shop.", "correct": "a few", "options": ["a few", "a little", "little"] },
+{ "id": "q7", "text": "He speaks ___ English, so he can easily ask for directions.", "correct": "a little", "options": ["a few", "a little", "few"] },
+{ "id": "q8", "text": "The island is so remote that ___ tourists ever visit it.", "correct": "few", "options": ["a little", "little", "few"] },
+{ "id": "q9", "text": "Let's wait ___ more minutes for Paul to arrive.", "correct": "a few", "options": ["a few", "a little", "little"] },
+{ "id": "q10", "text": "I'm sorry, I can't help you today because I have ___ free time.", "correct": "little", "options": ["a few", "little", "few"] }
+]
+},
+{
+    "id": "066",
+    "titre": "Prepositions of Movement and Direction",
+    "definition": "Prepositions of movement show motion from one place to another: 'to' (destination), 'into' (entering an enclosed space), 'out of' (exiting), 'across' (from one side to the other), 'through' (inside a tunnel/forest), 'up' (higher), and 'down' (lower).",
+    "examples": [
+      "walk to school, jump into the pool, run across the street, drive through the tunnel, climb up the stairs"
+    ],
+    "exampleSentences": [
+      "We walked across the bridge to reach the old town.",
+      "The train passed through a long dark tunnel.",
+      "She walked into the room and sat down."
+    ],
+    "instruction": "Choose the correct preposition of movement or direction:",
+    "questions": [
+      { "id": "q1", "text": "Look both ways before walking ___ the busy street.", "correct": "across", "options": ["through", "across", "into"] },
+      { "id": "q2", "text": "The children jumped happily ___ the swimming pool.", "correct": "into", "options": ["across", "through", "into"] },
+      { "id": "q3", "text": "The train went ___ the mountain tunnel at high speed.", "correct": "through", "options": ["through", "onto", "over"] },
+      { "id": "q4", "text": "She took her keys ___ her handbag and unlocked the door.", "correct": "out of", "options": ["into", "out of", "across"] },
+      { "id": "q5", "text": "We climbed ___ the hill to watch the sunrise from the top.", "correct": "up", "options": ["down", "into", "up"] },
+      { "id": "q6", "text": "Every morning, my brother walks ___ the bus stop at the corner.", "correct": "to", "options": ["to", "through", "into"] },
+      { "id": "q7", "text": "The cat jumped ___ the low garden wall.", "correct": "over", "options": ["through", "over", "into"] },
+      { "id": "q8", "text": "Be careful walking ___ the wet stairs so you don't slip.", "correct": "down", "options": ["into", "across", "down"] },
+      { "id": "q9", "text": "They drove ___ the forest on a narrow dirt road.", "correct": "through", "options": ["through", "onto", "up"] },
+      { "id": "q10", "text": "He walked ___ the classroom quietly because he was five minutes late.", "correct": "into", "options": ["across", "into", "out"] }
+    ]
+  },
+  {
+    "id": "067",
+    "titre": "Prepositions Followed by Nouns and Verbs",
+    "definition": "Many verbs and adjectives take fixed prepositions ('listen to', 'depend on', 'interested in', 'afraid of', 'good at'). When a verb follows a preposition, it always takes the '-ing' (gerund) form.",
+    "examples": [
+      "listen to music, depend on someone, interested in reading, afraid of flying, good at swimming"
+    ],
+    "exampleSentences": [
+      "She is very interested in learning foreign languages.",
+      "Thank you for inviting us to your birthday dinner.",
+      "He apologized for arriving late to the meeting."
+    ],
+    "instruction": "Choose the correct preposition or verb form after a preposition:",
+    "questions": [
+      { "id": "q1", "text": "My sister is very good ___ playing the violin.", "correct": "at", "options": ["in", "at", "on"] },
+      { "id": "q2", "text": "Thank you very much for ___ me with my luggage.", "correct": "helping", "options": ["help", "to help", "helping"] },
+      { "id": "q3", "text": "Are you interested ___ joining our school's debate club?", "correct": "in", "options": ["in", "on", "at"] },
+      { "id": "q4", "text": "Many young children are afraid ___ the dark.", "correct": "of", "options": ["from", "of", "with"] },
+      { "id": "q5", "text": "She left the office without ___ goodbye to anyone.", "correct": "saying", "options": ["say", "to say", "saying"] },
+      { "id": "q6", "text": "Our weekend picnic depends ___ the weather forecast.", "correct": "on", "options": ["on", "in", "at"] },
+      { "id": "q7", "text": "He apologized ___ breaking the glass.", "correct": "for", "options": ["to", "of", "for"] },
+      { "id": "q8", "text": "I am looking forward to ___ you next month!", "correct": "seeing", "options": ["seeing", "see", "saw"] },
+      { "id": "q9", "text": "Who does this blue umbrella belong ___?", "correct": "to", "options": ["at", "to", "for"] },
+      { "id": "q10", "text": "They succeeded in ___ the mountain peak before noon.", "correct": "reaching", "options": ["reach", "to reach", "reaching"] }
+    ]
+  },
+  {
+    "id": "068",
+    "titre": "First Conditional Sentences",
+    "definition": "First conditional sentences express real, likely situations in the present or future. They follow the structure: 'If + present simple, will + base verb'.",
+    "examples": [
+      "If it rains tomorrow, we will stay at home. / You will pass the exam if you study hard."
+    ],
+    "exampleSentences": [
+      "If we leave now, we will catch the early train.",
+      "She will be very happy if you call her on her birthday.",
+      "If he doesn't hurry, he will miss the bus."
+    ],
+    "instruction": "Choose the correct verb form to complete each first conditional sentence:",
+    "questions": [
+      { "id": "q1", "text": "If it ___ tomorrow, we will cancel the outdoor picnic.", "correct": "rains", "options": ["will rain", "rains", "rained"] },
+      { "id": "q2", "text": "If you study hard, you ___ the final exam easily.", "correct": "will pass", "options": ["pass", "would pass", "will pass"] },
+      { "id": "q3", "text": "She ___ late for work if she doesn't wake up soon.", "correct": "will be", "options": ["will be", "is", "was"] },
+      { "id": "q4", "text": "If they ___ us to the wedding, we will definitely go.", "correct": "invite", "options": ["will invite", "invite", "invited"] },
+      { "id": "q5", "text": "I will lend you my umbrella if you ___ yours at home.", "correct": "forget", "options": ["will forget", "forgot", "forget"] },
+      { "id": "q6", "text": "What ___ you ___ if the flight is delayed?", "correct": "will / do", "options": ["will / do", "do / do", "did / do"] },
+      { "id": "q7", "text": "If he ___ too much fast food, he will gain weight.", "correct": "eats", "options": ["will eat", "eats", "ate"] },
+      { "id": "q8", "text": "We ___ to the beach on Sunday if the weather is sunny.", "correct": "will go", "options": ["go", "went", "will go"] },
+      { "id": "q9", "text": "If you ___ that button, the machine will start automatically.", "correct": "press", "options": ["press", "will press", "pressed"] },
+      { "id": "q10", "text": "They won't catch the train unless they ___ a taxi.", "correct": "take", "options": ["will take", "take", "took"] }
+    ]
+  },
+  {
+    "id": "069",
+    "titre": "Basic Conjunctions of Reason, Time and Contrast",
+    "definition": "Subordinating and coordinating conjunctions connect clauses logically: 'because' expresses reason, 'when' / 'before' / 'after' / 'while' express time, and 'although' / 'but' express contrast.",
+    "examples": [
+      "I stayed home because I was sick. / Call me when you arrive. / Although it was cold, we went swimming."
+    ],
+    "exampleSentences": [
+      "Wash your hands before you eat dinner.",
+      "Although he was tired, he finished his homework.",
+      "She took an umbrella because the sky was cloudy."
+    ],
+    "instruction": "Choose the correct conjunction of reason, time, or contrast:",
+    "questions": [
+      { "id": "q1", "text": "We stayed indoors ___ it was raining heavily all afternoon.", "correct": "because", "options": ["although", "because", "before"] },
+      { "id": "q2", "text": "___ he studied very hard, he didn't pass the driving test.", "correct": "Although", "options": ["Because", "When", "Although"] },
+      { "id": "q3", "text": "Please send me a message ___ you arrive at the airport.", "correct": "when", "options": ["when", "because", "although"] },
+      { "id": "q4", "text": "Always check both directions ___ you cross the street.", "correct": "before", "options": ["after", "before", "because"] },
+      { "id": "q5", "text": "She felt much better ___ she took the medicine.", "correct": "after", "options": ["before", "although", "after"] },
+      { "id": "q6", "text": "___ the hotel was small, the rooms were spotless and comfortable.", "correct": "Although", "options": ["Although", "Because", "After"] },
+      { "id": "q7", "text": "I couldn't buy the concert tickets ___ they were already sold out.", "correct": "because", "options": ["although", "because", "before"] },
+      { "id": "q8", "text": "Someone knocked on the door ___ we were having dinner.", "correct": "while", "options": ["because", "before", "while"] },
+      { "id": "q9", "text": "Turn off all the lights ___ you leave the classroom.", "correct": "when", "options": ["when", "although", "because"] },
+      { "id": "q10", "text": "He went to work yesterday ___ he had a slight headache.", "correct": "although", "options": ["because", "although", "before"] }
+    ]
+  },
+  {
+    "id": "070",
+    "titre": "The Zero Conditional",
+    "definition": "The zero conditional is used for general truths, scientific facts, habits, and things that are always true when a condition is met. Both clauses use the present simple: 'If/When + present simple, present simple'.",
+    "examples": [
+      "If you heat ice, it melts. / If you mix blue and yellow, you get green. / Plants die if they don't get water."
+    ],
+    "exampleSentences": [
+      "If water reaches 100 degrees Celsius, it boils.",
+      "When the sun goes down, it gets dark.",
+      "If I drink coffee late at night, I can't sleep."
+    ],
+    "instruction": "Choose the correct verb form to complete each zero conditional sentence:",
+    "questions": [
+      { "id": "q1", "text": "If you heat ice, it ___ into water.", "correct": "melts", "options": ["will melt", "melts", "melted"] },
+      { "id": "q2", "text": "If you mix red and white paint, you ___ pink.", "correct": "get", "options": ["got", "will get", "get"] },
+{ "id": "q3", "text": "Plants ___ if they do not receive enough sunlight and water.", "correct": "die", "options": ["die", "died", "will dying"] },
+{ "id": "q4", "text": "If babies ___ hungry, they usually cry.", "correct": "are", "options": ["will be", "are", "were"] },
+{ "id": "q5", "text": "When you ___ water to 0 degrees Celsius, it freezes.", "correct": "cool", "options": ["will cool", "cooled", "cool"] },
+{ "id": "q6", "text": "If you touch fire, you ___ burned.", "correct": "get", "options": ["get", "got", "will getting"] },
+{ "id": "q7", "text": "My head hurts if I ___ too much time in front of a computer screen.", "correct": "spend", "options": ["will spend", "spend", "spent"] },
+{ "id": "q8", "text": "If you drop a glass on a hard floor, it ___.", "correct": "breaks", "options": ["broke", "will breaking", "breaks"] },
+{ "id": "q9", "text": "When it rains, the grass ___ wet.", "correct": "gets", "options": ["gets", "got", "will getting"] },
+{ "id": "q10", "text": "If people don't eat for several days, they ___ weak.", "correct": "feel", "options": ["felt", "feel", "will feeling"] }
+]
 }
 ]
