@@ -1818,5 +1818,525 @@
 { "id": "q9", "text": "When it rains, the grass ___ wet.", "correct": "gets", "options": ["gets", "got", "will getting"] },
 { "id": "q10", "text": "If people don't eat for several days, they ___ weak.", "correct": "feel", "options": ["felt", "feel", "will feeling"] }
 ]
+},
+{
+    "id": "071",
+    "titre": "The Present Perfect Continuous",
+    "definition": "The present perfect continuous tense emphasizes the duration of an action that started in the past and is still continuing now, or a recent continuous action with visible present results. It is formed with 'have/has + been + verb-ing'.",
+    "examples": [
+      "I have been studying for three hours. / She has been working here since 2021. / Why are your hands dirty? I have been gardening."
+    ],
+    "exampleSentences": [
+      "It has been raining continuously since early this morning.",
+      "We have been waiting for the bus for forty minutes.",
+      "He looks exhausted because he has been running."
+    ],
+    "instruction": "Choose the correct present perfect continuous verb form:",
+    "questions": [
+      { "id": "q1", "text": "She ___ French for two years and speaks it very well now.", "correct": "has been learning", "options": ["have been learning", "has been learning", "is learning"] },
+      { "id": "q2", "text": "We ___ for the train since 8:30 a.m.", "correct": "have been waiting", "options": ["has been waiting", "were waiting", "have been waiting"] },
+      { "id": "q3", "text": "Your eyes are red! ___ you ___?", "correct": "Have / been crying", "options": ["Have / been crying", "Has / been crying", "Did / crying"] },
+      { "id": "q4", "text": "My father ___ in that hospital for over twenty years.", "correct": "has been working", "options": ["have been working", "has been working", "was working"] },
+      { "id": "q5", "text": "They ___ tennis all afternoon and are completely exhausted.", "correct": "have been playing", "options": ["has been playing", "played", "have been playing"] },
+      { "id": "q6", "text": "How long ___ it ___ outside?", "correct": "has / been snowing", "options": ["has / been snowing", "have / been snowing", "is / been snowing"] },
+      { "id": "q7", "text": "I ___ to reach you on the phone all morning!", "correct": "have been trying", "options": ["has been trying", "have been trying", "am trying"] },
+      { "id": "q8", "text": "He ___ not ___ well lately because of work stress.", "correct": "has / been sleeping", "options": ["have / been sleeping", "did / been sleeping", "has / been sleeping"] },
+      { "id": "q9", "text": "The children ___ video games since they got home from school.", "correct": "have been playing", "options": ["have been playing", "has been playing", "were playing"] },
+      { "id": "q10", "text": "Sarah ___ her novel for six months and is nearly finished.", "correct": "has been writing", "options": ["have been writing", "has been writing", "wrote"] }
+    ]
+  },
+  {
+    "id": "072",
+    "titre": "Present Perfect Simple vs Present Perfect Continuous",
+    "definition": "Use the present perfect simple to focus on the completed result or quantity ('How many / How much'), and with state verbs ('know', 'like', 'own'). Use the present perfect continuous to focus on the ongoing activity and duration ('How long').",
+    "examples": [
+      "I have read three books this month (completed quantity). / I have been reading all afternoon (duration of activity)."
+    ],
+    "exampleSentences": [
+      "She has painted three rooms so far today.",
+      "She has been painting the living room all morning.",
+      "We have known each other since university."
+    ],
+    "instruction": "Choose between the present perfect simple and the present perfect continuous:",
+    "questions": [
+      { "id": "q1", "text": "I ___ five emails so far this morning.", "correct": "have written", "options": ["have been writing", "have written", "has written"] },
+      { "id": "q2", "text": "How long ___ you ___ for the bus?", "correct": "have / been waiting", "options": ["have / waited", "has / been waiting", "have / been waiting"] },
+      { "id": "q3", "text": "We ___ each other since we were children.", "correct": "have known", "options": ["have known", "have been knowing", "knew"] },
+      { "id": "q4", "text": "Look at the kitchen! Mom ___ cakes all morning.", "correct": "has been baking", "options": ["has baked", "has been baking", "have been baking"] },
+      { "id": "q5", "text": "He ___ already ___ his driving test twice.", "correct": "has / taken", "options": ["has / been taking", "have / taken", "has / taken"] },
+      { "id": "q6", "text": "They ___ in Yaoundé for ten years and love the city.", "correct": "have been living", "options": ["have been living", "are living", "lived"] },
+      { "id": "q7", "text": "She ___ that old car for fifteen years.", "correct": "has owned", "options": ["has been owning", "has owned", "have owned"] },
+      { "id": "q8", "text": "How many pages of the report ___ you ___?", "correct": "have / read", "options": ["have / been reading", "has / read", "have / read"] },
+      { "id": "q9", "text": "I am tired because I ___ the house all day.", "correct": "have been cleaning", "options": ["have been cleaning", "have cleaned", "cleaned"] },
+      { "id": "q10", "text": "Someone ___ all the orange juice—the carton is empty!", "correct": "has drunk", "options": ["has been drinking", "has drunk", "have drunk"] }
+    ]
+  },
+  {
+    "id": "073",
+    "titre": "The Past Perfect Simple",
+    "definition": "The past perfect simple describes an action that happened before another action or specific time in the past ('the past before the past'). It is formed with 'had + past participle' for all subjects.",
+    "examples": [
+      "When I arrived at the station, the train had already left. / She realized she had forgotten her keys."
+    ],
+    "exampleSentences": [
+      "By the time we got to the cinema, the movie had started.",
+      "He passed the exam easily because he had studied hard.",
+      "Had you ever visited Paris before your trip last year?"
+    ],
+    "instruction": "Choose the correct past perfect simple form:",
+    "questions": [
+      { "id": "q1", "text": "When we arrived at the party, most of the guests ___ already ___.", "correct": "had / left", "options": ["have / left", "had / left", "were / leaving"] },
+      { "id": "q2", "text": "She couldn't enter her apartment because she ___ her keys at the office.", "correct": "had forgotten", "options": ["has forgotten", "forgot", "had forgotten"] },
+      { "id": "q3", "text": "By the time the firefighters arrived, the neighbors ___ already ___ out the small fire.", "correct": "had / put", "options": ["had / put", "have / put", "were / putting"] },
+      { "id": "q4", "text": "I didn't want to see the film because I ___ it twice before.", "correct": "had seen", "options": ["have seen", "had seen", "saw"] },
+      { "id": "q5", "text": "___ he ever ___ sushi before he traveled to Tokyo?", "correct": "Had / eaten", "options": ["Has / eaten", "Did / eaten", "Had / eaten"] },
+      { "id": "q6", "text": "They were very hungry because they ___ anything all day.", "correct": "hadn't eaten", "options": ["hadn't eaten", "haven't eaten", "didn't ate"] },
+      { "id": "q7", "text": "After she ___ her homework, she went out to meet her friends.", "correct": "had finished", "options": ["has finished", "had finished", "finishes"] },
+      { "id": "q8", "text": "We realized we ___ the wrong turn at the crossroads.", "correct": "had taken", "options": ["have taken", "took", "had taken"] },
+      { "id": "q9", "text": "The ground was completely wet because it ___ heavily during the night.", "correct": "had rained", "options": ["had rained", "has rained", "rains"] },
+      { "id": "q10", "text": "Before 2020, my parents ___ never ___ abroad.", "correct": "had / traveled", "options": ["have / traveled", "had / traveled", "were / traveling"] }
+    ]
+  },
+  {
+    "id": "074",
+    "titre": "Past Perfect vs Past Simple",
+    "definition": "When narrating two past events, use the past perfect for the earlier action (what happened first) and the past simple for the later action (what happened second).",
+    "examples": [
+      "First: The plane took off. Second: We arrived. -> When we arrived at the airport, the plane had taken off."
+    ],
+    "exampleSentences": [
+      "She thanked me for the gift I had sent her.",
+      "When Paul called, Maria had already gone to bed.",
+      "I recognized him immediately because I had met him at a conference."
+    ],
+    "instruction": "Choose the correct combination of past simple and past perfect:",
+    "questions": [
+      { "id": "q1", "text": "When I ___ at the bus stop, the bus ___ already ___.", "correct": "arrived / had / left", "options": ["had arrived / left", "arrived / had / left", "arrived / has / left"] },
+      { "id": "q2", "text": "She ___ very tired because she ___ well the night before.", "correct": "was / hadn't slept", "options": ["had been / didn't sleep", "was / hasn't slept", "was / hadn't slept"] },
+      { "id": "q3", "text": "After they ___ dinner, they ___ for a walk along the beach.", "correct": "had eaten / went", "options": ["had eaten / went", "ate / had gone", "have eaten / went"] },
+      { "id": "q4", "text": "I ___ to open the door, but someone ___ it from the inside.", "correct": "tried / had locked", "options": ["had tried / locked", "tried / had locked", "tried / has locked"] },
+      { "id": "q5", "text": "By the time the doctor ___, the patient's fever ___.", "correct": "came / had dropped", "options": ["had come / dropped", "came / has dropped", "came / had dropped"] },
+      { "id": "q6", "text": "He ___ the book that I ___ him a week earlier.", "correct": "returned / had lent", "options": ["returned / had lent", "had returned / lent", "returned / have lent"] },
+      { "id": "q7", "text": "We ___ not hungry at 8 p.m. because we ___ a big lunch.", "correct": "were / had had", "options": ["had been / had", "were / had had", "were / have had"] },
+      { "id": "q8", "text": "As soon as she ___ the news, she ___ her parents.", "correct": "had heard / called", "options": ["heard / had called", "has heard / called", "had heard / called"] },
+{ "id": "q9", "text": "They ___ the match because they ___ hard all season.", "correct": "won / had trained", "options": ["won / had trained", "had won / trained", "won / have trained"] },
+{ "id": "q10", "text": "When I opened my bag, I ___ that I ___ my wallet at home.", "correct": "discovered / had left", "options": ["had discovered / left", "discovered / had left", "discovered / have left"] }
+]
+},
+{
+"id": "075",
+"titre": "The Future Continuous",
+"definition": "The future continuous tense describes an action that will be in progress at a specific moment in the future. It is formed with 'will be + verb-ing'.",
+"examples": [
+"This time tomorrow, I will be flying to Paris. / At 8 p.m. tonight, we will be watching the game."
+],
+"exampleSentences": [
+"Don't call between 2 and 3 p.m.; I will be having a meeting.",
+"Next week, they will be relaxing on the beach in Kribi.",
+"Will you be using the computer tonight?"
+],
+"instruction": "Choose the correct future continuous verb form:",
+"questions": [
+{ "id": "q1", "text": "This time next week, we ___ on a sunny beach!", "correct": "will be relaxing", "options": ["will relax", "will be relaxing", "are relax"] },
+{ "id": "q2", "text": "At 9:00 a.m. tomorrow, she ___ her final English exam.", "correct": "will be taking", "options": ["will be take", "takes", "will be taking"] },
+{ "id": "q3", "text": "Please don't phone me at 7 p.m. tonight because I ___ dinner with my family.", "correct": "will be having", "options": ["will be having", "will have had", "am have"] },
+{ "id": "q4", "text": "What ___ you ___ at this time tomorrow afternoon?", "correct": "will / be doing", "options": ["will / doing", "will / be doing", "are / be doing"] },
+{ "id": "q5", "text": "In two hours, our plane ___ over the Atlantic Ocean.", "correct": "will be flying", "options": ["will flying", "is fly", "will be flying"] },
+{ "id": "q6", "text": "They ___ not ___ tomorrow afternoon because the office is closed for maintenance.", "correct": "will / be working", "options": ["will / be working", "are / be working", "will / working"] },
+{ "id": "q7", "text": "When you arrive at the station tonight, I ___ for you near the main exit.", "correct": "will be waiting", "options": ["will waiting", "will be waiting", "am wait"] },
+{ "id": "q8", "text": "Next month, my brother ___ at a new hospital in Douala.", "correct": "will be working", "options": ["will working", "works", "will be working"] },
+{ "id": "q9", "text": "___ you ___ your car tonight, or can I borrow it?", "correct": "Will / be using", "options": ["Will / be using", "Are / be using", "Will / using"] },
+{ "id": "q10", "text": "By midnight, the children ___ soundly in their beds.", "correct": "will be sleeping", "options": ["will sleeping", "will be sleeping", "sleep"] }
+]
+},
+{
+    "id": "076",
+    "titre": "The Future Perfect Simple",
+    "definition": "The future perfect simple describes an action that will be completed before a specific time or another event in the future (often used with 'by', 'by the time', or 'before'). It is formed with 'will have + past participle'.",
+    "examples": [
+      "By 2030, I will have graduated from university. / She will have finished the report before noon."
+    ],
+    "exampleSentences": [
+      "By the time you arrive, we will have already eaten dinner.",
+      "Next month, my parents will have been married for twenty-five years.",
+      "Will you have completed the project by Friday?"
+    ],
+    "instruction": "Choose the correct future perfect simple verb form:",
+    "questions": [
+      { "id": "q1", "text": "By 6:00 p.m. tonight, I ___ all my assignments.", "correct": "will have finished", "options": ["will be finishing", "will have finished", "have finished"] },
+      { "id": "q2", "text": "By the time we get to the cinema, the movie ___ already ___.", "correct": "will / have started", "options": ["will / started", "has / started", "will / have started"] },
+      { "id": "q3", "text": "Next September, she ___ at this company for ten years.", "correct": "will have worked", "options": ["will have worked", "will be work", "has worked"] },
+      { "id": "q4", "text": "Do you think they ___ the new bridge before the rainy season begins?", "correct": "will have built", "options": ["will builded", "will have built", "have built"] },
+      { "id": "q5", "text": "By midnight, all the guests ___ home.", "correct": "will have gone", "options": ["will went", "are going", "will have gone"] },
+      { "id": "q6", "text": "She ___ not ___ her book by tomorrow; it has 800 pages!", "correct": "will / have finished", "options": ["will / have finished", "will / finished", "has / finished"] },
+      { "id": "q7", "text": "By the end of this year, I ___ enough money to buy a used car.", "correct": "will have saved", "options": ["will saving", "will have saved", "saved"] },
+      { "id": "q8", "text": "___ you ___ your breakfast by 8:00 a.m.?", "correct": "Will / have had", "options": ["Will / had", "Have / had", "Will / have had"] },
+      { "id": "q9", "text": "In two more hours, our flight ___ in Paris.", "correct": "will have landed", "options": ["will have landed", "will landing", "landed"] },
+      { "id": "q10", "text": "By the time he retires, he ___ thousands of students.", "correct": "will have taught", "options": ["will teached", "will have taught", "has taught"] }
+    ]
+  },
+  {
+    "id": "077",
+    "titre": "The Second Conditional",
+    "definition": "The second conditional expresses unreal, imaginary, or unlikely situations in the present or future. It follows the structure: 'If + past simple, would + base verb'. With 'to be', 'were' is commonly used for all subjects ('If I were you...').",
+    "examples": [
+      "If I won the lottery, I would travel around the world. / If I were you, I would accept the job offer."
+    ],
+    "exampleSentences": [
+      "If she spoke Japanese, she would apply for the job in Tokyo.",
+      "We would buy a bigger house if we had more money.",
+      "What would you do if you found a wallet in the street?"
+    ],
+    "instruction": "Choose the correct verb form to complete each second conditional sentence:",
+    "questions": [
+      { "id": "q1", "text": "If I ___ more free time, I would learn to play the guitar.", "correct": "had", "options": ["have", "had", "would have"] },
+      { "id": "q2", "text": "If I ___ you, I would apologize to him immediately.", "correct": "were", "options": ["am", "would be", "were"] },
+      { "id": "q3", "text": "She ___ around the world if she had enough money.", "correct": "would travel", "options": ["would travel", "will travel", "traveled"] },
+      { "id": "q4", "text": "If they ___ closer to the city center, we would visit them more often.", "correct": "lived", "options": ["live", "lived", "would live"] },
+      { "id": "q5", "text": "What ___ you ___ if you saw a bear while hiking?", "correct": "would / do", "options": ["will / do", "did / do", "would / do"] },
+      { "id": "q6", "text": "He wouldn't be so tired in class if he ___ to bed earlier.", "correct": "went", "options": ["went", "goes", "would go"] },
+      { "id": "q7", "text": "If we ___ a car, we wouldn't have to wait for the bus in the rain.", "correct": "owned", "options": ["own", "owned", "would own"] },
+      { "id": "q8", "text": "I ___ you with your project if I knew more about computer programming.", "correct": "would help", "options": ["will help", "helped", "would help"] },
+      { "id": "q9", "text": "If it ___ so expensive, I would buy that smartphone right now.", "correct": "weren't", "options": ["weren't", "isn't", "wouldn't be"] },
+      { "id": "q10", "text": "She ___ much happier if she changed her stressful job.", "correct": "would be", "options": ["will be", "would be", "was"] }
+    ]
+  },
+  {
+    "id": "078",
+    "titre": "The Third Conditional",
+    "definition": "The third conditional expresses imaginary or unreal situations in the past—things that did not happen, often to express regret or criticism. It follows the structure: 'If + past perfect (had + past participle), would have + past participle'.",
+    "examples": [
+      "If I had studied harder, I would have passed the exam. / If we had left earlier, we wouldn't have missed the flight."
+    ],
+    "exampleSentences": [
+      "If she had known you were in town, she would have invited you to dinner.",
+      "They would have won the match if their best player hadn't been injured.",
+      "What would you have done if you had missed the last train?"
+    ],
+    "instruction": "Choose the correct verb form to complete each third conditional sentence:",
+    "questions": [
+      { "id": "q1", "text": "If you ___ me earlier, I would have picked you up at the station.", "correct": "had called", "options": ["called", "had called", "would have called"] },
+      { "id": "q2", "text": "We ___ the train if we had woken up ten minutes earlier.", "correct": "would have caught", "options": ["will have caught", "caught", "would have caught"] },
+      { "id": "q3", "text": "If she ___ her umbrella, she wouldn't have gotten soaked in the rain.", "correct": "had taken", "options": ["had taken", "took", "would take"] },
+      { "id": "q4", "text": "I wouldn't have made that mistake if I ___ the instructions more carefully.", "correct": "had read", "options": ["read", "had read", "would have read"] },
+      { "id": "q5", "text": "If they ___ so much money on unnecessary things, they could have afforded a vacation.", "correct": "hadn't spent", "options": ["didn't spend", "wouldn't spend", "hadn't spent"] },
+      { "id": "q6", "text": "He ___ the job if he had arrived on time for the interview.", "correct": "would have gotten", "options": ["would have gotten", "will get", "had gotten"] },
+      { "id": "q7", "text": "If I ___ that it was your birthday yesterday, I would have bought you a gift.", "correct": "had known", "options": ["knew", "had known", "would know"] },
+      { "id": "q8", "text": "She ___ her ankle if she hadn't been running on the wet stairs.", "correct": "wouldn't have twisted", "options": ["didn't twist", "hadn't twisted", "wouldn't have twisted"] },
+      { "id": "q9", "text": "What ___ you ___ if you had been in my position yesterday?", "correct": "would / have done", "options": ["would / have done", "had / done", "will / do"] },
+      { "id": "q10", "text": "If the weather ___ better last weekend, we would have gone camping.", "correct": "had been", "options": ["was", "had been", "would be"] }
+    ]
+  },
+  {
+    "id": "079",
+    "titre": "Mixed Conditional Sentences: Basic Introduction",
+    "definition": "Mixed conditionals combine two different time frames in one conditional sentence, most commonly an unreal past condition ('If + past perfect') with an unreal present result ('would + base verb').",
+    "examples": [
+      "If I had gone to bed earlier last night (past), I wouldn't be so tired now (present)."
+    ],
+    "exampleSentences": [
+      "If she had accepted that job in London, she would live there now.",
+      "If we hadn't missed our flight yesterday, we would be on the beach right now.",
+      "He would speak fluent Spanish today if he had studied it in school."
+    ],
+    "instruction": "Choose the correct verb form to complete each mixed conditional sentence:",
+    "questions": [
+      { "id": "q1", "text": "If I ___ all my money yesterday, I could buy lunch today.", "correct": "hadn't spent", "options": ["didn't spend", "hadn't spent", "wouldn't spend"] },
+      { "id": "q2", "text": "If she had taken the medicine this morning, she ___ much better right now.", "correct": "would feel", "options": ["would have felt", "felt", "would feel"] },
+      { "id": "q3", "text": "We ___ lost right now if you had brought the map with you!", "correct": "wouldn't be", "options": ["wouldn't be", "wouldn't have been", "weren't"] },
+      { "id": "q4", "text": "If he ___ harder at university, he would have a much better job today.", "correct": "had studied", "options": ["studied", "had studied", "would study"] },
+      { "id": "q5", "text": "I wouldn't have a sore throat today if I ___ ice cream in the cold weather yesterday.", "correct": "hadn't eaten", "options": ["didn't eat", "wouldn't eat", "hadn't eaten"] },
+      { "id": "q6", "text": "If they had booked their tickets last month, they ___ on the plane right now.", "correct": "would be sitting", "options": ["would be sitting", "would have sat", "sat"] },
+      { "id": "q7", "text": "She ___ so stressed about tomorrow's exam if she had started revising last week.", "correct": "wouldn't feel", "options": ["didn't feel", "wouldn't feel", "hadn't felt"] },
+{ "id": "q8", "text": "If you ___ your umbrella on the bus yesterday, you wouldn't get wet today.", "correct": "hadn't left", "options": ["didn't leave", "wouldn't leave", "hadn't left"] },
+{ "id": "q9", "text": "He ___ rich today if he had invested in that company ten years ago.", "correct": "would be", "options": ["would be", "was", "would have been"] },
+{ "id": "q10", "text": "If we ___ the early bus this morning, we would already be at the beach.", "correct": "had caught", "options": ["caught", "had caught", "would catch"] }
+]
+},
+{
+"id": "080",
+"titre": "Modal Verbs of Deduction: Must, Might, May and Can't",
+"definition": "We use modal verbs to make logical deductions based on evidence: 'must' when we are almost 100% sure something is true, 'might / may / could' when something is possible (50% sure), and 'can't' when we are almost 100% sure something is impossible.",
+"examples": [
+"He has been working for 12 hours—he must be exhausted! / She isn't answering; she might be asleep. / That can't be true!"
+],
+"exampleSentences": [
+"The lights are on inside, so someone must be at home.",
+"Don't call him yet; his plane may still be in the air.",
+"You just ate a huge meal—you can't be hungry already!"
+],
+"instruction": "Choose the correct modal verb of deduction ('must', 'might', 'may', or 'can't'):",
+"questions": [
+{ "id": "q1", "text": "She has been studying all night without sleeping; she ___ be exhausted!", "correct": "must", "options": ["can't", "must", "might not"] },
+{ "id": "q2", "text": "That ___ be Paul at the door—he is currently on a flight to Canada!", "correct": "can't", "options": ["must", "may", "can't"] },
+{ "id": "q3", "text": "Where is my wallet? I'm not sure, it ___ be in my coat pocket.", "correct": "might", "options": ["might", "must", "can't"] },
+{ "id": "q4", "text": "You just drank two large bottles of water; you ___ be thirsty again!", "correct": "can't", "options": ["must", "can't", "may"] },
+{ "id": "q5", "text": "Look at all those luxury cars parked outside—that house ___ belong to someone very wealthy.", "correct": "must", "options": ["can't", "might not", "must"] },
+{ "id": "q6", "text": "Take an umbrella with you; the weather forecast said it ___ rain later.", "correct": "may", "options": ["may", "can't", "must"] },
+{ "id": "q7", "text": "He speaks with a strong Australian accent, so he ___ be from Sydney or Melbourne.", "correct": "must", "options": ["can't", "must", "might not"] },
+{ "id": "q8", "text": "This answer ___ be right—2 plus 2 never equals 5!", "correct": "can't", "options": ["must", "might", "can't"] },
+{ "id": "q9", "text": "Anna isn't at her desk; she ___ be having lunch in the cafeteria, or she might be in a meeting.", "correct": "could", "options": ["could", "must", "can't"] },
+{ "id": "q10", "text": "They won first prize in the national competition—their parents ___ be so proud of them!", "correct": "must", "options": ["can't", "must", "might not"] }
+]
+},
+{
+    "id": "081",
+    "titre": "Modal Verbs of Obligation, Prohibition and Necessity",
+    "definition": "Modal and semi-modal verbs express different degrees of obligation and necessity: 'must' and 'have to' show obligation, 'need to' expresses necessity, 'mustn't' indicates strict prohibition, and 'don't have to' / 'needn't' show that something is not necessary.",
+    "examples": [
+      "You must wear a helmet. / We have to submit the form today. / You mustn't park here. / You needn't bring anything."
+    ],
+    "exampleSentences": [
+      "All passengers must show a valid ticket before boarding.",
+      "You mustn't share your password with anyone.",
+      "She doesn't have to work on weekends."
+    ],
+    "instruction": "Choose the correct modal verb of obligation, prohibition, or necessity:",
+    "questions": [
+      { "id": "q1", "text": "You ___ enter this restricted area without special authorization.", "correct": "mustn't", "options": ["don't have to", "mustn't", "need to"] },
+      { "id": "q2", "text": "Entrance to the national museum is free today, so we ___ buy tickets.", "correct": "don't have to", "options": ["mustn't", "must", "don't have to"] },
+      { "id": "q3", "text": "If you want to renew your passport, you ___ fill out this official application form.", "correct": "need to", "options": ["need to", "mustn't", "needn't"] },
+      { "id": "q4", "text": "Drivers ___ use their mobile phones while driving; it is against the law.", "correct": "must not", "options": ["don't have to", "must not", "needn't"] },
+      { "id": "q5", "text": "Yesterday, I ___ stay late at the office to finish an urgent report.", "correct": "had to", "options": ["must", "have to", "had to"] },
+      { "id": "q6", "text": "You ___ water the garden today—it rained heavily all night!", "correct": "needn't", "options": ["needn't", "mustn't", "have to"] },
+      { "id": "q7", "text": "Every employee ___ attend the safety training session tomorrow morning.", "correct": "must", "options": ["mustn't", "must", "needn't"] },
+      { "id": "q8", "text": "We ___ rush; the train doesn't leave for another two hours.", "correct": "don't need to", "options": ["mustn't", "have to", "don't need to"] },
+      { "id": "q9", "text": "You ___ forget to lock the laboratory door when you leave at night.", "correct": "mustn't", "options": ["mustn't", "don't have to", "need to"] },
+      { "id": "q10", "text": "Does he ___ wear a tie at his new office?", "correct": "have to", "options": ["must", "have to", "has to"] }
+    ]
+  },
+  {
+    "id": "082",
+    "titre": "Modal Verbs for Past Ability and Possibility",
+    "definition": "Use 'could' for general ability in the past, and 'was/were able to' or 'managed to' for succeeding in a specific difficult situation. Use 'could have + past participle' or 'might have + past participle' for past possibility that did not happen or is uncertain.",
+    "examples": [
+      "She could swim at age four (general). / The fire was fierce, but everyone was able to escape (specific success). / We could have won!"
+    ],
+    "exampleSentences": [
+      "Despite the heavy traffic, we managed to reach the airport on time.",
+      "You were lucky—you could have hurt yourself badly!",
+      "He might have missed the early bus this morning."
+    ],
+    "instruction": "Choose the correct modal form for past ability or possibility:",
+    "questions": [
+      { "id": "q1", "text": "The exam was very difficult, but Sarah ___ pass it with a high score.", "correct": "was able to", "options": ["could to", "was able to", "might"] },
+      { "id": "q2", "text": "Why did you drive so fast? You ___ had a serious accident!", "correct": "could have", "options": ["can have", "were able", "could have"] },
+      { "id": "q3", "text": "When my father was young, he ___ speak four languages fluently.", "correct": "could", "options": ["could", "managed", "was able"] },
+      { "id": "q4", "text": "She isn't here yet; she ___ taken the later train.", "correct": "might have", "options": ["can have", "might have", "was able to"] },
+      { "id": "q5", "text": "We lost our house key, but fortunately we ___ climb in through an open window.", "correct": "managed to", "options": ["could to", "might", "managed to"] },
+      { "id": "q6", "text": "I ___ sleep at all last night because of the thunderstorm.", "correct": "couldn't", "options": ["couldn't", "wasn't able", "might not"] },
+      { "id": "q7", "text": "They ___ bought the tickets yesterday, but they waited until today and now it's sold out.", "correct": "could have", "options": ["managed to", "could have", "were able to"] },
+      { "id": "q8", "text": "Where did I put my glasses? I ___ left them on the kitchen counter.", "correct": "may have", "options": ["can have", "could to", "may have"] },
+      { "id": "q9", "text": "After hours of searching, the rescue team ___ find the lost hikers.", "correct": "was able to", "options": ["was able to", "could have", "might"] },
+      { "id": "q10", "text": "You ___ told me you were coming—I would have prepared dinner!", "correct": "could have", "options": ["was able to", "could have", "managed to"] }
+    ]
+  },
+  {
+    "id": "083",
+    "titre": "The Passive Voice in the Present and Past",
+    "definition": "We use the passive voice when the focus is on the action or the receiver of the action rather than who performs it. Form the present simple passive with 'am/is/are + past participle', and the past simple passive with 'was/were + past participle'.",
+    "examples": [
+      "English is spoken worldwide. / The letter was sent yesterday. / These houses were built in 1995."
+    ],
+    "exampleSentences": [
+      "Coffee and cocoa are grown in many regions of Cameroon.",
+      "The Mona Lisa was painted by Leonardo da Vinci.",
+      "Our classroom is cleaned every evening."
+    ],
+    "instruction": "Choose the correct present or past passive verb form:",
+    "questions": [
+      { "id": "q1", "text": "Millions of emails ___ every single minute around the world.", "correct": "are sent", "options": ["is sent", "are sent", "was sent"] },
+      { "id": "q2", "text": "This historic bridge ___ in 1925.", "correct": "was built", "options": ["is built", "were built", "was built"] },
+      { "id": "q3", "text": "French and English ___ in Canada.", "correct": "are spoken", "options": ["are spoken", "is spoken", "was spoken"] },
+      { "id": "q4", "text": "The stolen painting ___ by the police yesterday morning.", "correct": "was found", "options": ["is found", "was found", "were found"] },
+      { "id": "q5", "text": "Fresh bread ___ at this bakery every morning at 6:00 a.m.", "correct": "is baked", "options": ["was baked", "are baked", "is baked"] },
+      { "id": "q6", "text": "All the windows ___ before the storm hit last night.", "correct": "were closed", "options": ["were closed", "was closed", "are closed"] },
+      { "id": "q7", "text": "The telephone ___ by Alexander Graham Bell in 1876.", "correct": "was invented", "options": ["is invented", "was invented", "were invented"] },
+      { "id": "q8", "text": "Rice ___ in many Asian and African countries.", "correct": "is eaten", "options": ["are eaten", "were eaten", "is eaten"] },
+      { "id": "q9", "text": "The guests ___ warmly by the hotel manager when they arrived.", "correct": "were welcomed", "options": ["were welcomed", "was welcomed", "are welcomed"] },
+      { "id": "q10", "text": "My car ___ once a year at the local garage.", "correct": "is serviced", "options": ["was serviced", "is serviced", "are serviced"] }
+    ]
+  },
+  {
+    "id": "084",
+    "titre": "The Passive Voice in Different Tenses",
+    "definition": "The passive voice can be formed in any tense by conjugating the verb 'to be' in that tense followed by the past participle: present continuous ('is being done'), present perfect ('has been done'), future simple ('will be done'), and modals ('must be done').",
+    "examples": [
+      "The road is being repaired right now. / The report has been finished. / The results will be announced tomorrow."
+    ],
+    "exampleSentences": [
+      "A new hospital is being built near the university.",
+      "All the invitations have already been sent.",
+      "This form must be signed before Friday."
+    ],
+    "instruction": "Choose the correct passive verb form matching the tense of each sentence:",
+    "questions": [
+      { "id": "q1", "text": "Look! The street in front of our school ___ right now.", "correct": "is being repaired", "options": ["is repaired", "is being repaired", "has been repaired"] },
+      { "id": "q2", "text": "The winners of the competition ___ tomorrow morning.", "correct": "will be announced", "options": ["will announce", "have been announced", "will be announced"] },
+      { "id": "q3", "text": "Good news! Your loan application ___ already ___.", "correct": "has / been approved", "options": ["has / been approved", "is / being approved", "was / been approved"] },
+      { "id": "q4", "text": "All library books ___ returned before the end of the semester.", "correct": "must be", "options": ["must", "must be", "must being"] },
+      { "id": "q5", "text": "When we arrived at the garage, our car ___ still ___.", "correct": "was / being washed", "options": ["is / being washed", "has / been washed", "was / being washed"] },
+      { "id": "q6", "text": "Three new schools ___ in this region since 2022.", "correct": "have been opened", "options": ["have been opened", "has been opened", "are being opened"] },
+      { "id": "q7", "text": "The final decision ___ at next week's board meeting.", "correct": "will be made", "options": ["will make", "will be made", "is being made"] },
+      { "id": "q8", "text": "Dinner ___ in the dining room at the moment.", "correct": "is being served", "options": ["has been served", "was served", "is being served"] },
+{ "id": "q9", "text": "This medicine should ___ twice a day after meals.", "correct": "be taken", "options": ["be taken", "taken", "being taken"] },
+{ "id": "q10", "text": "By the time we got there, all the tickets ___ sold.", "correct": "had been", "options": ["have been", "had been", "were being"] }
+]
+},
+{
+"id": "085",
+"titre": "Reported Speech: Statements",
+"definition": "Reported speech tells what someone said without using their exact words. When the reporting verb is in the past ('said', 'told'), we usually shift the verb tense one step back (present -> past, past -> past perfect, will -> would) and adjust pronouns and time expressions.",
+"examples": [
+"'I am tired.' -> She said (that) she was tired. / 'I will call you.' -> He told me (that) he would call me."
+],
+"exampleSentences": [
+"Paul said that he lived in Douala.",
+"Maria told us that she had finished her project.",
+"They said they would arrive the next day."
+],
+"instruction": "Choose the correct reported statement:",
+"questions": [
+{ "id": "q1", "text": "Direct: 'I like classical music.' -> Reported: Anna said that she ___ classical music.", "correct": "liked", "options": ["likes", "liked", "has liked"] },
+{ "id": "q2", "text": "Direct: 'We are watching a movie.' -> Reported: They said that they ___ a movie.", "correct": "were watching", "options": ["are watching", "watched", "were watching"] },
+{ "id": "q3", "text": "Direct: 'I will help you tomorrow.' -> Reported: Tom told me that he ___ help me the next day.", "correct": "would", "options": ["would", "will", "can"] },
+{ "id": "q4", "text": "Direct: 'I have lost my keys.' -> Reported: Sarah said that she ___ her keys.", "correct": "had lost", "options": ["has lost", "had lost", "loses"] },
+{ "id": "q5", "text": "Choose the correct reporting verb: 'He ___ me that the meeting was canceled.'", "correct": "told", "options": ["said", "spoke", "told"] },
+{ "id": "q6", "text": "Direct: 'I can speak three languages.' -> Reported: She said she ___ speak three languages.", "correct": "could", "options": ["could", "can", "would"] },
+{ "id": "q7", "text": "Direct: 'We bought a new car yesterday.' -> Reported: They said they ___ a new car the day before.", "correct": "had bought", "options": ["bought", "had bought", "have bought"] },
+{ "id": "q8", "text": "Choose the correct reporting verb: 'Maria ___ that she was feeling much better.'", "correct": "said", "options": ["told", "asked", "said"] },
+{ "id": "q9", "text": "Direct: 'I am going to visit Paris.' -> Reported: Paul said he ___ going to visit Paris.", "correct": "was", "options": ["was", "is", "were"] },
+{ "id": "q10", "text": "Direct: 'I don't know the answer.' -> Reported: He told the teacher that he ___ know the answer.", "correct": "didn't", "options": ["doesn't", "didn't", "hadn't"] }
+]
+},
+ {
+    "id": "086",
+    "titre": "Reported Speech: Questions",
+    "definition": "In reported questions, we change the word order back to normal statement order (Subject + Verb) without question marks or 'do/does/did'. Use 'if' or 'whether' for Yes/No questions, and keep the Wh-word for Wh-questions.",
+    "examples": [
+      "'Are you ready?' -> He asked if I was ready. / 'Where do you live?' -> She asked where I lived."
+    ],
+    "exampleSentences": [
+      "The officer asked me if I had my passport with me.",
+      "She wanted to know what time the train left.",
+      "He asked whether we were coming to the party."
+    ],
+    "instruction": "Choose the correctly formed reported question:",
+    "questions": [
+      { "id": "q1", "text": "Direct: 'Do you speak French?' -> Reported: She asked me ___ French.", "correct": "if I spoke", "options": ["did I speak", "if I spoke", "if did I speak"] },
+      { "id": "q2", "text": "Direct: 'Where is the nearest bank?' -> Reported: The tourist asked where ___.", "correct": "the nearest bank was", "options": ["was the nearest bank", "is the nearest bank", "the nearest bank was"] },
+      { "id": "q3", "text": "Direct: 'Have you finished your lunch?' -> Reported: Mom asked if ___ our lunch.", "correct": "we had finished", "options": ["we had finished", "had we finished", "we have finished"] },
+      { "id": "q4", "text": "Direct: 'Why are you crying?' -> Reported: He asked the child why ___.", "correct": "she was crying", "options": ["was she crying", "she was crying", "she is crying"] },
+      { "id": "q5", "text": "Direct: 'Can you help me?' -> Reported: My neighbor asked ___ help him.", "correct": "whether I could", "options": ["could I", "if can I", "whether I could"] },
+      { "id": "q6", "text": "Direct: 'What time did the meeting start?' -> Reported: She asked what time ___.", "correct": "the meeting had started", "options": ["the meeting had started", "did the meeting start", "had the meeting started"] },
+      { "id": "q7", "text": "Direct: 'Will it rain tomorrow?' -> Reported: Paul asked if ___ the next day.", "correct": "it would rain", "options": ["would it rain", "it would rain", "it will rain"] },
+      { "id": "q8", "text": "Direct: 'Who gave you this book?' -> Reported: Anna asked me who ___ me that book.", "correct": "had given", "options": ["did give", "gives", "had given"] },
+      { "id": "q9", "text": "Direct: 'Are you enjoying the concert?' -> Reported: Tom asked us if ___ the concert.", "correct": "we were enjoying", "options": ["we were enjoying", "were we enjoying", "we are enjoying"] },
+      { "id": "q10", "text": "Direct: 'How much does this jacket cost?' -> Reported: I asked the clerk how much ___.", "correct": "that jacket cost", "options": ["did that jacket cost", "that jacket cost", "cost that jacket"] }
+    ]
+  },
+  {
+    "id": "087",
+    "titre": "Reported Speech: Commands and Requests",
+    "definition": "To report commands, orders, advice, or polite requests, we use a reporting verb ('tell', 'ask', 'order', 'advise', 'warn') + object + 'to + base verb' (or 'not to + base verb' for negative commands).",
+    "examples": [
+      "'Open the window!' -> She told me to open the window. / 'Don't be late!' -> He warned us not to be late."
+    ],
+    "exampleSentences": [
+      "The doctor advised him to drink more water.",
+      "Please ask Sarah to call me back.",
+      "The teacher told the students not to talk during the test."
+    ],
+    "instruction": "Choose the correctly formed reported command or request:",
+    "questions": [
+      { "id": "q1", "text": "Direct: 'Please close the door.' -> Reported: She asked me ___ the door.", "correct": "to close", "options": ["close", "to close", "closing"] },
+      { "id": "q2", "text": "Direct: 'Don't touch that hot pan!' -> Reported: Mom warned the child ___ that hot pan.", "correct": "not to touch", "options": ["to not touch", "don't touch", "not to touch"] },
+      { "id": "q3", "text": "Direct: 'Sit down and be quiet.' -> Reported: The teacher told the class ___ down and be quiet.", "correct": "to sit", "options": ["to sit", "sit", "sitting"] },
+      { "id": "q4", "text": "Direct: 'Could you help me carry these bags?' -> Reported: An elderly woman asked me ___ her carry her bags.", "correct": "to help", "options": ["help", "to help", "helped"] },
+      { "id": "q5", "text": "Direct: 'Don't forget to lock the gate.' -> Reported: Dad reminded us ___ to lock the gate.", "correct": "not to forget", "options": ["don't forget", "to not forget", "not to forget"] },
+      { "id": "q6", "text": "Direct: 'Take this medicine twice a day.' -> Reported: The doctor advised me ___ the medicine twice a day.", "correct": "to take", "options": ["to take", "take", "taking"] },
+      { "id": "q7", "text": "Direct: 'Stop making so much noise!' -> Reported: Our neighbor told us ___ making so much noise.", "correct": "to stop", "options": ["stop", "to stop", "stopped"] },
+      { "id": "q8", "text": "Direct: 'Don't park in front of the garage.' -> Reported: He asked the driver ___ in front of the garage.", "correct": "not to park", "options": ["no park", "don't park", "not to park"] },
+      { "id": "q9", "text": "Direct: 'Send me the report by Friday.' -> Reported: The manager instructed him ___ the report by Friday.", "correct": "to send", "options": ["to send", "send", "sending"] },
+      { "id": "q10", "text": "Direct: 'Please don't tell anyone my secret.' -> Reported: She begged me ___ anyone her secret.", "correct": "not to tell", "options": ["to not tell", "not to tell", "didn't tell"] }
+    ]
+  },
+  {
+    "id": "088",
+    "titre": "Reported Speech and Tense Changes",
+    "definition": "When reporting past speech, tenses and time/place markers shift systematically: 'today' -> 'that day', 'yesterday' -> 'the day before', 'tomorrow' -> 'the next/following day', 'now' -> 'then', 'here' -> 'there', and 'this' -> 'that'.",
+    "examples": [
+      "'I am leaving tomorrow.' -> He said he was leaving the next day. / 'I saw him yesterday.' -> She said she had seen him the day before."
+    ],
+    "exampleSentences": [
+      "Paul said he couldn't attend the meeting that day.",
+      "She explained that she had arrived in Yaoundé the week before.",
+      "They told us they would return there the following summer."
+    ],
+    "instruction": "Choose the correct backshifted tense and time/place expression in reported speech:",
+    "questions": [
+      { "id": "q1", "text": "Direct: 'I am very busy today.' -> Reported: She said she was very busy ___.", "correct": "that day", "options": ["today", "that day", "the next day"] },
+      { "id": "q2", "text": "Direct: 'We will visit the museum tomorrow.' -> Reported: They said they would visit the museum ___.", "correct": "the following day", "options": ["yesterday", "today", "the following day"] },
+      { "id": "q3", "text": "Direct: 'I met your brother here yesterday.' -> Reported: He said he had met my brother ___.", "correct": "there the day before", "options": ["there the day before", "here yesterday", "there tomorrow"] },
+      { "id": "q4", "text": "Direct: 'I must finish this project tonight.' -> Reported: Maria said she ___ finish that project that night.", "correct": "had to", "options": ["must", "had to", "has to"] },
+      { "id": "q5", "text": "Direct: 'We are moving to a new house next week.' -> Reported: They told me they were moving to a new house ___.", "correct": "the next week", "options": ["last week", "this week", "the next week"] },
+      { "id": "q6", "text": "Direct: 'I have been waiting for an hour.' -> Reported: Tom said he ___ waiting for an hour.", "correct": "had been", "options": ["had been", "has been", "was"] },
+      { "id": "q7", "text": "Direct: 'I can't come to the party now.' -> Reported: Sarah said she couldn't come to the party ___.", "correct": "then", "options": ["tomorrow", "then", "yesterday"] },
+      { "id": "q8", "text": "Direct: 'We bought these shoes last month.' -> Reported: They said they had bought ___ shoes the month before.", "correct": "those", "options": ["this", "these", "those"] },
+      { "id": "q9", "text": "Direct: 'I was sleeping when you called.' -> Reported: He said he ___ when I had called.", "correct": "had been sleeping", "options": ["had been sleeping", "is sleeping", "sleeps"] },
+      { "id": "q10", "text": "Direct: 'The Earth revolves around the Sun.' -> Reported: The teacher explained that the Earth ___ around the Sun (unchanged scientific truth).", "correct": "revolves", "options": ["revolved", "revolves", "had revolved"] }
+    ]
+  },
+  {
+    "id": "089",
+    "titre": "Defining Relative Clauses",
+    "definition": "Defining relative clauses give essential information that identifies exactly which person or thing we mean. They are not separated by commas, and 'that' can replace 'who' or 'which'. When the relative pronoun is the object, it can be omitted.",
+    "examples": [
+      "The woman who lives next door is a pilot. / The book (that) I bought yesterday is amazing."
+    ],
+    "exampleSentences": [
+      "A vegetarian is someone who doesn't eat meat.",
+      "This is the house that my grandfather built.",
+      "The keys I lost this morning were in my coat pocket."
+    ],
+    "instruction": "Choose the correct option for each defining relative clause:",
+    "questions": [
+      { "id": "q1", "text": "An architect is a person ___ designs buildings.", "correct": "who", "options": ["which", "who", "whose"] },
+      { "id": "q2", "text": "What is the name of the restaurant ___ serves traditional dishes?", "correct": "that", "options": ["who", "whom", "that"] },
+      { "id": "q3", "text": "The laptop ___ I bought last week is already broken.", "correct": "which", "options": ["which", "who", "where"] },
+      { "id": "q4", "text": "People ___ exercise regularly usually feel more energetic.", "correct": "who", "options": ["which", "who", "whom"] },
+{ "id": "q5", "text": "In which sentence can the relative pronoun be omitted because it is the object?", "correct": "The movie (that) we watched was fantastic.", "options": ["The man who called you is outside.", "The dog that barked all night belongs to Paul.", "The movie (that) we watched was fantastic."] },
+{ "id": "q6", "text": "The train ___ arrives at platform 4 comes from Douala.", "correct": "which", "options": ["which", "who", "whose"] },
+{ "id": "q7", "text": "Do you know the girl ___ won first prize in the science fair?", "correct": "who", "options": ["which", "who", "what"] },
+{ "id": "q8", "text": "Everything ___ she told us turned out to be completely true.", "correct": "that", "options": ["who", "whom", "that"] },
+{ "id": "q9", "text": "The hotel ___ we stayed at during our vacation was right by the beach.", "correct": "that", "options": ["that", "who", "whose"] },
+{ "id": "q10", "text": "Students ___ arrive late must sign in at the front office.", "correct": "who", "options": ["which", "who", "what"] }
+]
+},
+{
+"id": "090",
+"titre": "Non-Defining Relative Clauses",
+"definition": "Non-defining relative clauses add extra, non-essential information about a noun that is already clearly identified. They are always separated by commas, never use 'that', and never omit the relative pronoun.",
+"examples": [
+"My brother, who lives in Canada, is visiting us next month. / Paris, which is the capital of France, is famous for its museums."
+],
+"exampleSentences": [
+"Mr. Johnson, who teaches history, is retiring this year.",
+"Mount Cameroon, which is an active volcano, attracts many hikers.",
+"Her new car, which she bought last week, is electric."
+],
+"instruction": "Choose the correct option for each non-defining relative clause:",
+"questions": [
+{ "id": "q1", "text": "My grandmother, ___ is 88 years old, still loves gardening.", "correct": "who", "options": ["that", "who", "which"] },
+{ "id": "q2", "text": "London, ___ is the capital of the United Kingdom, has a population of over eight million.", "correct": "which", "options": ["that", "who", "which"] },
+{ "id": "q3", "text": "Choose the correctly punctuated non-defining relative clause:", "correct": "Paul, who speaks four languages, works as a translator.", "options": ["Paul, who speaks four languages, works as a translator.", "Paul, that speaks four languages, works as a translator.", "Paul who speaks four languages works as a translator."] },
+{ "id": "q4", "text": "Their house, ___ was built over a hundred years ago, has a beautiful stone garden.", "correct": "which", "options": ["that", "which", "who"] },
+{ "id": "q5", "text": "Dr. Martin, ___ office is on the second floor, is a very kind pediatrician.", "correct": "whose", "options": ["who", "which", "whose"] },
+{ "id": "q6", "text": "Which relative pronoun CANNOT be used in a non-defining relative clause?", "correct": "that", "options": ["that", "who", "which"] },
+{ "id": "q7", "text": "The Nile River, ___ flows through northeastern Africa, is one of the longest rivers on Earth.", "correct": "which", "options": ["who", "which", "that"] },
+{ "id": "q8", "text": "Sarah, ___ I met at university, is now a successful architect.", "correct": "whom / who", "options": ["which", "that", "whom / who"] },
+{ "id": "q9", "text": "Our new office building, ___ has solar panels on the roof, is very energy-efficient.", "correct": "which", "options": ["which", "that", "who"] },
+{ "id": "q10", "text": "My cousin David, ___ lives in Montreal, is coming to our wedding.", "correct": "who", "options": ["that", "who", "which"] }
+]
 }
 ]
