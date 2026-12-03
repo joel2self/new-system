@@ -128,5 +128,1175 @@
       { "id": "q9", "text": "Sie ___ immer eine warme Jacke im Winter.", "correct": "trägt", "options": ["trägt", "tragt", "tragen"] },
       { "id": "q10", "text": "Wir ___ uns morgen um zehn Uhr vor dem Bahnhof.", "correct": "treffen", "options": ["trifft", "treffen", "trefft"] }
     ]
-  }
+  },
+{
+    "id": "0006",
+    "titre": "Die Konjugation der Verben auf -e, -st, -t und -en",
+    "definition": "Im Deutschen richten sich die Verbendungen im Präsens nach dem Subjekt: ich (-e), du (-st), er/sie/es (-t), wir (-en), ihr (-t) und sie/Sie (-en). Endet der Verbstamm auf -t oder -d (z. B. arbeiten, finden), wird vor -st und -t ein zusätzliches -e- eingefügt.",
+    "examples": [
+      "fragen -> ich frage, du fragst, er fragt, wir fragen, ihr fragt, sie fragen / arbeiten -> du arbeitest, er arbeitet"
+    ],
+    "exampleSentences": [
+      "Ich kaufe frisches Obst auf dem Markt.",
+      "Wann arbeitest du diese Woche?",
+      "Wir besuchen am Sonntag unsere Großeltern."
+    ],
+    "instruction": "Wählen Sie die passende Verbendung bzw. konjugierte Form:",
+    "questions": [
+      { "id": "q1", "text": "Ich ___ meine Freunde jeden Freitagabend.", "correct": "besuche", "options": ["besuchst", "besuche", "besucht"] },
+      { "id": "q2", "text": "Warum ___ du so viele Fragen?", "correct": "stellst", "options": ["stelle", "stellt", "stellst"] },
+      { "id": "q3", "text": "Mein Onkel ___ bei einer großen Bank.", "correct": "arbeitet", "options": ["arbeitet", "arbeite", "arbeitst"] },
+      { "id": "q4", "text": "Wir ___ jeden Tag acht Gläser Wasser.", "correct": "trinken", "options": ["trinkt", "trinken", "trinke"] },
+      { "id": "q5", "text": "Kinder, ___ ihr bitte das Fenster?", "correct": "öffnet", "options": ["öffnen", "öffnest", "öffnet"] },
+      { "id": "q6", "text": "Wie ___ du diesen neuen Film, Paul?", "correct": "findest", "options": ["findest", "findet", "finde"] },
+      { "id": "q7", "text": "Frau Lange und Herr Berg ___ zusammen an einem Projekt.", "correct": "planen", "options": ["plant", "planen", "plane"] },
+      { "id": "q8", "text": "Der Bus ___ direkt vor der Universität.", "correct": "hält", "options": ["halte", "halten", "hält"] },
+      { "id": "q9", "text": "Ich ___ morgens immer zuerst die Nachrichten.", "correct": "höre", "options": ["höre", "hörst", "hört"] },
+      { "id": "q10", "text": "___ ihr schon auf den Zug nach Douala?", "correct": "Wartet", "options": ["Warten", "Wartet", "Wartest"] }
+    ]
+  },
+  {
+    "id": "0007",
+    "titre": "Die Satzstellung im Aussagesatz",
+    "definition": "Im deutschen Aussagesatz steht das konjugierte Verb immer an der zweiten Satzposition (V2-Regel). Steht das Subjekt auf Position 1, folgt das Verb direkt dahinter. Steht eine Zeit- oder Ortsangabe auf Position 1, rückt das Subjekt direkt hinter das Verb auf Position 3 (Inversion).",
+    "examples": [
+      "Ich (1) lerne (2) heute Deutsch. / Heute (1) lerne (2) ich (3) Deutsch."
+    ],
+    "exampleSentences": [
+      "Morgen fahren wir ans Meer.",
+      "Anna spielt am Nachmittag Klavier.",
+      "Im Sommer scheint die Sonne oft."
+    ],
+    "instruction": "Wählen Sie den Aussagesatz mit der richtigen Wortstellung:",
+    "questions": [
+      { "id": "q1", "text": "Ordnen Sie richtig: 'heute / ich / ins Kino / gehe'", "correct": "Heute gehe ich ins Kino.", "options": ["Heute ich gehe ins Kino.", "Heute gehe ich ins Kino.", "Gehe heute ich ins Kino."] },
+      { "id": "q2", "text": "Ordnen Sie richtig: 'kauft / im Supermarkt / Maria / Äpfel'", "correct": "Maria kauft im Supermarkt Äpfel.", "options": ["Maria im Supermarkt kauft Äpfel.", "Kauft Maria im Supermarkt Äpfel.", "Maria kauft im Supermarkt Äpfel."] },
+      { "id": "q3", "text": "Ordnen Sie richtig: 'am Wochenende / besuchen / wir / unsere Tante'", "correct": "Am Wochenende besuchen wir unsere Tante.", "options": ["Am Wochenende besuchen wir unsere Tante.", "Am Wochenende wir besuchen unsere Tante.", "Wir am Wochenende besuchen unsere Tante."] },
+      { "id": "q4", "text": "An welcher Position steht das konjugierte Verb in jedem deutschen Aussagesatz?", "correct": "an Position 2", "options": ["an Position 1", "an Position 2", "immer ganz am Ende"] },
+      { "id": "q5", "text": "Ordnen Sie richtig: 'in Berlin / wohnt / mein Bruder / seit zwei Jahren'", "correct": "Mein Bruder wohnt seit zwei Jahren in Berlin.", "options": ["Mein Bruder seit zwei Jahren wohnt in Berlin.", "In Berlin mein Bruder wohnt seit zwei Jahren.", "Mein Bruder wohnt seit zwei Jahren in Berlin."] },
+      { "id": "q6", "text": "Ordnen Sie richtig: 'um acht Uhr / beginnt / der Deutschkurs'", "correct": "Um acht Uhr beginnt der Deutschkurs.", "options": ["Um acht Uhr beginnt der Deutschkurs.", "Um acht Uhr der Deutschkurs beginnt.", "Beginnt um acht Uhr der Deutschkurs."] },
+      { "id": "q7", "text": "Ordnen Sie richtig: 'trinkt / morgens / er / immer Kaffee'", "correct": "Er trinkt morgens immer Kaffee.", "options": ["Er morgens trinkt immer Kaffee.", "Er trinkt morgens immer Kaffee.", "Morgens er trinkt immer Kaffee."] },
+      { "id": "q8", "text": "Ordnen Sie richtig: 'im Park / spielen / die Kinder / Fußball'", "correct": "Im Park spielen die Kinder Fußball.", "options": ["Im Park die Kinder spielen Fußball.", "Spielen im Park die Kinder Fußball.", "Im Park spielen die Kinder Fußball."] },
+      { "id": "q9", "text": "Ordnen Sie richtig: 'liest / im Zug / sie / gern Zeitungen'", "correct": "Sie liest im Zug gern Zeitungen.", "options": ["Sie liest im Zug gern Zeitungen.", "Sie im Zug liest gern Zeitungen.", "Im Zug sie liest gern Zeitungen."] },
+      { "id": "q10", "text": "Ordnen Sie richtig: 'morgen Abend / kochen / wir / zusammen'", "correct": "Morgen Abend kochen wir zusammen.", "options": ["Morgen Abend wir kochen zusammen.", "Morgen Abend kochen wir zusammen.", "Kochen morgen Abend wir zusammen."] }
+    ]
+  },
+  {
+    "id": "0008",
+    "titre": "Die Bildung von Fragesätzen",
+    "definition": "Im Deutschen gibt es zwei Grundtypen von Fragesätzen: Entscheidungsfragen (Ja/Nein-Fragen) beginnen direkt mit dem konjugierten Verb auf Position 1. Ergänzungsfragen (W-Fragen) beginnen mit einem Fragewort auf Position 1, gefolgt vom Verb auf Position 2.",
+    "examples": [
+      "Kommst du aus Deutschland? (Verb auf Position 1) / Woher kommst du? (W-Wort auf Position 1, Verb auf Position 2)"
+    ],
+    "exampleSentences": [
+      "Hast du morgen Zeit?",
+      "Wann beginnt der Film?",
+      "Spricht Ihr Bruder auch Französisch?"
+    ],
+    "instruction": "Wählen Sie den grammatikalisch richtig gebildeten Fragesatz:",
+    "questions": [
+      { "id": "q1", "text": "Bilden Sie eine Frage: 'du / Deutsch / lernst'", "correct": "Lernst du Deutsch?", "options": ["Du lernst Deutsch?", "Lernst du Deutsch?", "Deutsch lernst du?"] },
+      { "id": "q2", "text": "Bilden Sie eine Frage: 'wo / dein Onkel / wohnt'", "correct": "Wo wohnt dein Onkel?", "options": ["Wo dein Onkel wohnt?", "Wohnt wo dein Onkel?", "Wo wohnt dein Onkel?"] },
+      { "id": "q3", "text": "Bilden Sie eine Frage: 'ihr / heute Abend / ins Restaurant / geht'", "correct": "Geht ihr heute Abend ins Restaurant?", "options": ["Geht ihr heute Abend ins Restaurant?", "Ihr geht heute Abend ins Restaurant?", "Heute Abend ihr geht ins Restaurant?"] },
+      { "id": "q4", "text": "Bilden Sie eine Frage: 'was / zum Frühstück / isst / Anna'", "correct": "Was isst Anna zum Frühstück?", "options": ["Was Anna isst zum Frühstück?", "Was isst Anna zum Frühstück?", "Isst was Anna zum Frühstück?"] },
+      { "id": "q5", "text": "Bilden Sie eine Frage: 'Sie / einen Moment Zeit / haben'", "correct": "Haben Sie einen Moment Zeit?", "options": ["Sie haben einen Moment Zeit?", "Einen Moment Zeit Sie haben?", "Haben Sie einen Moment Zeit?"] },
+      { "id": "q6", "text": "Bilden Sie eine Frage: 'wann / der Zug / abfährt'", "correct": "Wann fährt der Zug ab?", "options": ["Wann fährt der Zug ab?", "Wann der Zug fährt ab?", "Fährt wann der Zug ab?"] },
+      { "id": "q7", "text": "Bilden Sie eine Frage: 'er / gern Musik / hört'", "correct": "Hört er gern Musik?", "options": ["Er hört gern Musik?", "Hört er gern Musik?", "Gern Musik er hört?"] },
+      { "id": "q8", "text": "Bilden Sie eine Frage: 'warum / du / so müde / bist'", "correct": "Warum bist du so müde?", "options": ["Warum du bist so müde?", "Bist warum du so müde?", "Warum bist du so müde?"] },
+      { "id": "q9", "text": "Bilden Sie eine Frage: 'die Kinder / schon / schlafen'", "correct": "Schlafen die Kinder schon?", "options": ["Schlafen die Kinder schon?", "Die Kinder schlafen schon?", "Schon die Kinder schlafen?"] },
+      { "id": "q10", "text": "Bilden Sie eine Frage: 'wie viel / dieses Buch / kostet'", "correct": "Wie viel kostet dieses Buch?", "options": ["Wie viel dieses Buch kostet?", "Wie viel kostet dieses Buch?", "Kostet wie viel dieses Buch?"] }
+    ]
+  },
+  {
+    "id": "0009",
+    "titre": "Ja/Nein-Fragen und W-Fragen",
+    "definition": "Auf eine Ja/Nein-Frage (Verb auf Position 1) antwortet man mit „Ja“, „Nein“ oder bei negierten Fragen mit „Doch“. Auf eine W-Frage (Fragewort auf Position 1) antwortet man mit einer konkreten Information (Ort, Zeit, Person, Grund).",
+    "examples": [
+      "Trinkst du Kaffee? — Ja, gern. / Nein, danke. / Hast du keinen Hunger? — Doch, ich habe großen Hunger! / Wo wohnst du? — In Yaoundé."
+    ],
+    "exampleSentences": [
+      "Kommst du heute zur Party? — Ja, ich komme gern.",
+      "Sprichst du kein Deutsch? — Doch, ich spreche ein bisschen Deutsch!",
+      "Wie heißt deine Lehrerin? — Sie heißt Frau Weber."
+    ],
+    "instruction": "Wählen Sie die passende Frage oder Antwort zu Ja/Nein-Fragen und W-Fragen:",
+    "questions": [
+      { "id": "q1", "text": "'Wohnst du in Douala?' — Welche Antwort passt zu dieser Ja/Nein-Frage?", "correct": "Ja, ich wohne seit drei Jahren hier.", "options": ["Am Montagmorgen.", "Ja, ich wohne seit drei Jahren hier.", "Mit dem Bus."] },
+      { "id": "q2", "text": "'Hast du keine Geschwister?' — Wie antwortet man positiv auf eine negative Frage?", "correct": "Doch, ich habe einen Bruder.", "options": ["Ja, ich habe keinen Bruder.", "Nein, ich habe einen Bruder.", "Doch, ich habe einen Bruder."] },
+{ "id": "q3", "text": "Welche Frage passt zur Antwort: 'Ich komme aus Kamerun.'?", "correct": "Woher kommst du?", "options": ["Woher kommst du?", "Kommst du aus Kamerun?", "Wann kommst du?"] },
+{ "id": "q4", "text": "'Geht ihr heute schwimmen?' — Welche Antwort passt?", "correct": "Nein, heute regnet es leider.", "options": ["Im Schwimmbad.", "Nein, heute regnet es leider.", "Um 15 Uhr."] },
+{ "id": "q5", "text": "Welche Frage passt zur Antwort: 'Der Kurs beginnt um neun Uhr.'?", "correct": "Wann beginnt der Kurs?", "options": ["Beginnt der Kurs um neun Uhr?", "Wo beginnt der Kurs?", "Wann beginnt der Kurs?"] },
+{ "id": "q6", "text": "'Kommt Paul heute nicht mit?' — ', er wartet schon draußen!'", "correct": "Doch", "options": ["Doch", "Ja", "Nein"] },
+{ "id": "q7", "text": "Welche Frage ist eine Ja/Nein-Frage?", "correct": "Hast du morgen frei?", "options": ["Wann hast du frei?", "Hast du morgen frei?", "Warum hast du frei?"] },
+{ "id": "q8", "text": "Welche Frage passt zur Antwort: 'Das ist mein Freund Lukas.'?", "correct": "Wer ist das?", "options": ["Was ist das?", "Wo ist das?", "Wer ist das?"] },
+{ "id": "q9", "text": "'Möchtest du noch ein Stück Kuchen?' — Welche Antwort passt?", "correct": "Ja, sehr gern!", "options": ["Ja, sehr gern!", "In der Bäckerei.", "Am Sonntag."] },
+{ "id": "q10", "text": "Welche Frage ist eine W-Frage?", "correct": "Wie alt bist du?", "options": ["Bist du zwanzig Jahre alt?", "Wie alt bist du?", "Hast du heute Geburtstag?"] }
+]
+},
+{
+"id": "0010",
+"titre": "Die W-Fragewörter: Wer, Was, Wo, Wann, Warum und Wie",
+"definition": "W-Fragewörter fragen nach bestimmten Informationen: Wer (Person), Was (Sache/Handlung), Wo (Ort), Wann (Zeitpunkt), Warum (Grund) und Wie (Art und Weise / Eigenschaft).",
+"examples": [
+"Wer ist das? / Was machst du? / Wo wohnst du? / Wann kommst du? / Warum lernst du Deutsch? / Wie geht es dir?"
+],
+"exampleSentences": [
+"Wer steht dort vor der Tür?",
+"Warum trägst du heute einen Regenschirm?",
+"Wie buchstabiert man Ihren Nachnamen?"
+],
+"instruction": "Wählen Sie das richtige W-Fragewort:",
+"questions": [
+{ "id": "q1", "text": " liegt deine Tasche? — Sie liegt unter dem Tisch.", "correct": "Wo", "options": ["Wann", "Wo", "Wer"] },
+{ "id": "q2", "text": "___ isst du gern zum Abendessen? — Ich esse gern Suppe und Brot.", "correct": "Was", "options": ["Wer", "Wo", "Was"] },
+{ "id": "q3", "text": "___ kommt heute Abend zu Besuch? — Meine Großeltern kommen.", "correct": "Wer", "options": ["Wer", "Was", "Wann"] },
+{ "id": "q4", "text": "___ fährt der nächste Bus nach Yaoundé? — In zehn Minuten.", "correct": "Wann", "options": ["Wo", "Wann", "Wie"] },
+{ "id": "q5", "text": "___ bleibst du heute zu Hause? — Weil ich leider erkältet bin.", "correct": "Warum", "options": ["Wie", "Was", "Warum"] },
+{ "id": "q6", "text": "___ geht es Ihnen heute, Herr Müller? — Danke, sehr gut!", "correct": "Wie", "options": ["Wie", "Wer", "Wo"] },
+{ "id": "q7", "text": "___ kostet diese blaue Jacke? — Sie kostet fünfzig Euro.", "correct": "Wie viel", "options": ["Wer", "Wie viel", "Wann"] },
+{ "id": "q8", "text": "___ arbeitet deine Schwester? — Sie arbeitet in einem Krankenhaus.", "correct": "Wo", "options": ["Wann", "Warum", "Wo"] },
+{ "id": "q9", "text": "___ hast du Geburtstag? — Im Oktober.", "correct": "Wann", "options": ["Wann", "Wer", "Was"] },
+{ "id": "q10", "text": "___ lernst du so fleißig Deutsch? — Weil ich in Deutschland studieren möchte.", "correct": "Warum", "options": ["Wo", "Warum", "Wer"] }
+]
+},
+{
+    "id": "0011",
+    "titre": "Bestimmte Artikel: der, die und das",
+    "definition": "Im Deutschen hat jedes Nomen ein grammatisches Geschlecht (Genus), das durch den bestimmten Artikel im Nominativ angezeigt wird: „der“ für maskuline Nomen, „die“ für feminine Nomen und „das“ für neutrale Nomen (sowie „die“ für alle Nomen im Plural).",
+    "examples": [
+      "der Tisch (maskulin), die Lampe (feminin), das Buch (neutral), die Bücher (Plural)"
+    ],
+    "exampleSentences": [
+      "Der Mann liest eine Zeitung.",
+      "Die Katze schläft auf dem Sofa.",
+      "Das Haus hat einen großen Garten."
+    ],
+    "instruction": "Wählen Sie den richtigen bestimmten Artikel („der“, „die“ oder „das“):",
+    "questions": [
+      { "id": "q1", "text": "___ Tisch im Wohnzimmer ist sehr groß.", "correct": "Der", "options": ["Die", "Der", "Das"] },
+      { "id": "q2", "text": "___ Sonne scheint heute den ganzen Tag.", "correct": "Die", "options": ["Der", "Das", "Die"] },
+      { "id": "q3", "text": "___ Kind spielt glücklich im Garten.", "correct": "Das", "options": ["Das", "Der", "Die"] },
+      { "id": "q4", "text": "___ Lehrerin erklärt die neue Grammatikregel.", "correct": "Die", "options": ["Der", "Die", "Das"] },
+      { "id": "q5", "text": "___ Auto vor dem Haus gehört meinem Vater.", "correct": "Das", "options": ["Der", "Die", "Das"] },
+      { "id": "q6", "text": "___ Apfel schmeckt süß und frisch.", "correct": "Der", "options": ["Der", "Das", "Die"] },
+      { "id": "q7", "text": "___ Schule beginnt morgens um halb acht.", "correct": "Die", "options": ["Das", "Die", "Der"] },
+      { "id": "q8", "text": "___ Wasser im Glas ist kalt.", "correct": "Das", "options": ["Der", "Die", "Das"] },
+      { "id": "q9", "text": "___ Bus nach Yaoundé fährt gleich ab.", "correct": "Der", "options": ["Der", "Die", "Das"] },
+      { "id": "q10", "text": "___ Kinder sind heute in der Bibliothek.", "correct": "Die", "options": ["Das", "Die", "Der"] }
+    ]
+  },
+  {
+    "id": "0012",
+    "titre": "Unbestimmte Artikel: ein und eine",
+    "definition": "Unbestimmte Artikel bezeichnen eine nicht näher bekannte Person oder Sache im Singular: „ein“ steht vor maskulinen (der) und neutralen (das) Nomen, „eine“ steht vor femininen (die) Nomen. Im Plural gibt es keinen unbestimmten Artikel.",
+    "examples": [
+      "ein Stuhl (der Stuhl), eine Tasche (die Tasche), ein Heft (das Heft)"
+    ],
+    "exampleSentences": [
+      "Auf dem Schreibtisch liegt ein Buch.",
+      "Ich habe eine Schwester und einen Bruder.",
+      "Dort steht ein neuer Computer."
+    ],
+    "instruction": "Wählen Sie den richtigen unbestimmten Artikel („ein“ oder „eine“):",
+    "questions": [
+      { "id": "q1", "text": "Das ist ___ schöner Garten.", "correct": "ein", "options": ["eine", "ein", "eines"] },
+      { "id": "q2", "text": "Maria hat ___ neue Tasche gekauft.", "correct": "eine", "options": ["ein", "einen", "eine"] },
+      { "id": "q3", "text": "Auf dem Tisch steht ___ Glas Wasser.", "correct": "ein", "options": ["ein", "eine", "einer"] },
+      { "id": "q4", "text": "Herr Klein ist ___ guter Arzt.", "correct": "ein", "options": ["eine", "ein", "eines"] },
+      { "id": "q5", "text": "In unserer Straße gibt es ___ Bäckerei.", "correct": "eine", "options": ["ein", "einen", "eine"] },
+      { "id": "q6", "text": "Das ist ___ interessantes Buch.", "correct": "ein", "options": ["ein", "eine", "einer"] },
+      { "id": "q7", "text": "Heute ist ___ warmer Tag.", "correct": "ein", "options": ["eine", "ein", "eines"] },
+      { "id": "q8", "text": "Dort sitzt ___ kleine Katze auf der Mauer.", "correct": "eine", "options": ["ein", "einen", "eine"] },
+      { "id": "q9", "text": "Mein Bruder hat ___ Fahrrad.", "correct": "ein", "options": ["ein", "eine", "einer"] },
+      { "id": "q10", "text": "Das ist ___ gute Idee!", "correct": "eine", "options": ["ein", "eine", "eines"] }
+    ]
+  },
+  {
+    "id": "0013",
+    "titre": "Die Negation mit „nicht“ und „kein“",
+    "definition": "Im Deutschen verneint man Nomen mit unbestimmtem Artikel oder ohne Artikel durch „kein/keine“ (wie ein Artikel dekliniert). Verben, Adjektive, Adverbien und Nomen mit bestimmtem Artikel verneint man mit „nicht“.",
+    "examples": [
+      "Ich habe kein Geld. / Sie hat keine Zeit. / Er kommt heute nicht. / Das Auto ist nicht teuer."
+    ],
+    "exampleSentences": [
+      "Ich trinke keinen Kaffee, sondern Tee.",
+      "Wir wohnen nicht in Douala.",
+      "Das ist kein Hund, das ist eine Katze."
+    ],
+    "instruction": "Wählen Sie die richtige Verneinung („nicht“, „kein“ oder „keine“):",
+    "questions": [
+      { "id": "q1", "text": "Ich habe heute leider ___ Zeit für einen Spaziergang.", "correct": "keine", "options": ["nicht", "keine", "kein"] },
+      { "id": "q2", "text": "Paul kommt heute ___ zur Arbeit, weil er krank ist.", "correct": "nicht", "options": ["kein", "keine", "nicht"] },
+      { "id": "q3", "text": "Das ist ___ Problem, ich helfe dir gern!", "correct": "kein", "options": ["kein", "nicht", "keine"] },
+      { "id": "q4", "text": "Diese Jacke gefällt mir ___.", "correct": "nicht", "options": ["kein", "nicht", "keine"] },
+      { "id": "q5", "text": "Wir haben ___ Kinder.", "correct": "keine", "options": ["nicht", "kein", "keine"] },
+      { "id": "q6", "text": "Der Film war ___ besonders spannend.", "correct": "nicht", "options": ["nicht", "kein", "keine"] },
+      { "id": "q7", "text": "Das ist ___ Banane, das ist eine Mango.", "correct": "keine", "options": ["kein", "keine", "nicht"] },
+      { "id": "q8", "text": "Er hat ___ Auto und fährt immer mit dem Bus.", "correct": "kein", "options": ["nicht", "keine", "kein"] },
+      { "id": "q9", "text": "Meine Schwester spricht ___ Spanisch.", "correct": "nicht", "options": ["nicht", "kein", "keine"] },
+      { "id": "q10", "text": "Im Kühlschrank ist ___ Milch mehr.", "correct": "keine", "options": ["kein", "keine", "nicht"] }
+    ]
+  },
+  {
+    "id": "0014",
+    "titre": "Das grammatische Geschlecht der Nomen",
+    "definition": "Das grammatische Geschlecht (maskulin, feminin, neutral) lässt sich oft an bestimmten Endungen oder Wortgruppen erkennen: Nomen auf -ung, -heit, -keit, -schaft, -tion sind immer feminin (die); Nomen auf -chen und -lein sind immer neutral (das); Wochentage, Monate und Jahreszeiten sind maskulin (der).",
+    "examples": [
+      "maskulin: der Montag, der Sommer, der Lehrer / feminin: die Zeitung, die Gesundheit, die Nation / neutral: das Mädchen, das Brötchen"
+    ],
+    "exampleSentences": [
+      "Die Wohnung im zweiten Stock ist sehr hell.",
+      "Das Mädchen liest ein Märchenbuch.",
+      "Der Herbst ist eine angenehme Jahreszeit."
+    ],
+    "instruction": "Wählen Sie das richtige grammatische Geschlecht bzw. den passenden Artikel:",
+    "questions": [
+      { "id": "q1", "text": "Welchen Artikel haben alle Nomen mit der Endung '-ung' (z. B. Zeitung, Wohnung)?", "correct": "die (feminin)", "options": ["der (maskulin)", "die (feminin)", "das (neutral)"] },
+      { "id": "q2", "text": "Welchen Artikel haben Verkleinerungsformen auf '-chen' (z. B. Mädchen, Brötchen)?", "correct": "das (neutral)", "options": ["die (feminin)", "der (maskulin)", "das (neutral)"] },
+      { "id": "q3", "text": "Welchen Artikel haben alle Wochentage, Monate und Jahreszeiten (z. B. Freitag, Mai, Winter)?", "correct": "der (maskulin)", "options": ["der (maskulin)", "die (feminin)", "das (neutral)"] },
+      { "id": "q4", "text": "Welcher Artikel gehört zu 'Freiheit' (Endung -heit)?", "correct": "die", "options": ["der", "die", "das"] },
+      { "id": "q5", "text": "Welcher Artikel gehört zu 'Frühling' (Jahreszeit / Endung -ling)?", "correct": "der", "options": ["das", "die", "der"] },
+      { "id": "q6", "text": "Welcher Artikel gehört zu 'Freundschaft' (Endung -schaft)?", "correct": "die", "options": ["die", "der", "das"] },
+      { "id": "q7", "text": "Welcher Artikel gehört zu 'Station' (Endung -tion)?", "correct": "die", "options": ["der", "die", "das"] },
+      { "id": "q8", "text": "Welcher Artikel gehört zu 'Tischlein' (Endung -lein)?", "correct": "das", "options": ["der", "die", "das"] },
+      { "id": "q9", "text": "Welcher Artikel gehört zu 'Bäcker' (männliche Berufsbezeichnung auf -er)?", "correct": "der", "options": ["der", "das", "die"] },
+      { "id": "q10", "text": "Welcher Artikel gehört zu 'Möglichkeit' (Endung -keit)?", "correct": "die", "options": ["das", "die", "der"] }
+    ]
+  },
+  {
+    "id": "0015",
+    "titre": "Die Pluralbildung der Nomen",
+    "definition": "Im Deutschen gibt es fünf typische Pluralendungen (-e, -en/-n, -er, -s oder keine Endung, oft mit Umlaut ä, ö, ü). Im Plural lautet der bestimmte Artikel für alle Geschlechter immer „die“.",
+    "examples": [
+      "der Tisch -> die Tische / die Frau -> die Frauen / das Kind -> die Kinder / das Auto -> die Autos / der Apfel -> die Äpfel"
+    ],
+    "exampleSentences": [
+      "Auf dem Markt kaufen wir frische Äpfel und Bananen.",
+      "Die Kinder spielen mit ihren neuen Büchern.",
+      "In dieser Straße stehen viele schöne Häuser."
+    ],
+    "instruction": "Wählen Sie die richtige Pluralform des Nomens:",
+    "questions": [
+      { "id": "q1", "text": "Wie lautet der Plural von 'das Kind'?", "correct": "die Kinder", "options": ["die Kinde", "die Kinder", "die Kinds"] },
+      { "id": "q2", "text": "Wie lautet der Plural von 'der Tisch'?", "correct": "die Tische", "options": ["die Tischs", "die Tischen", "die Tische"] },
+      { "id": "q3", "text": "Wie lautet der Plural von 'die Blume'?", "correct": "die Blumen", "options": ["die Blumen", "die Blumes", "die Blüme"] },
+      { "id": "q4", "text": "Wie lautet der Plural von 'das Auto'?", "correct": "die Autos", "options": ["die Autoe", "die Autos", "die Auter"] },
+      { "id": "q5", "text": "Wie lautet der Plural von 'der Apfel'?", "correct": "die Äpfel", "options": ["die Apfeln", "die Apfels", "die Äpfel"] },
+{ "id": "q6", "text": "Wie lautet der Plural von 'das Buch'?", "correct": "die Bücher", "options": ["die Bücher", "die Buche", "die Buchs"] },
+{ "id": "q7", "text": "Wie lautet der Plural von 'die Frau'?", "correct": "die Frauen", "options": ["die Fraue", "die Frauen", "die Fraus"] },
+{ "id": "q8", "text": "Wie lautet der Plural von 'der Stuhl'?", "correct": "die Stühle", "options": ["die Stuhlen", "die Stuhls", "die Stühle"] },
+{ "id": "q9", "text": "Wie lautet der Plural von 'das Haus'?", "correct": "die Häuser", "options": ["die Häuser", "die Hause", "die Hauss"] },
+{ "id": "q10", "text": "Wie lautet der Plural von 'der Lehrer'?", "correct": "die Lehrer", "options": ["die Lehrers", "die Lehrer", "die Lehrern"] }
+]
+},
+{
+    "id": "0016",
+    "titre": "Der Nominativ: Verwendung und Artikel",
+    "definition": "Der Nominativ ist der Grundfall (Wer- oder Was-Fall) im Deutschen. Er bezeichnet das Subjekt des Satzes sowie das Prädikatsnomen nach Verben wie „sein“, „werden“ und „bleiben“. Die Artikel im Nominativ lauten: der/ein (maskulin), die/eine (feminin), das/ein (neutral) und die/- (Plural).",
+    "examples": [
+      "Der Hund bellt. / Ein Mann wartet draußen. / Das ist meine Schwester. / Er wird ein guter Arzt."
+    ],
+    "exampleSentences": [
+      "Der Student liest ein interessantes Buch.",
+      "Meine Mutter ist Lehrerin.",
+      "Die Blumen auf dem Balkon blühen sehr schön."
+    ],
+    "instruction": "Wählen Sie die richtige Nominativform:",
+    "questions": [
+      { "id": "q1", "text": "___ neue Film im Kino ist sehr spannend.", "correct": "Der", "options": ["Den", "Der", "Dem"] },
+      { "id": "q2", "text": "Mit welchem Fragewort fragt man nach dem Subjekt im Nominativ (bei Personen)?", "correct": "Wer?", "options": ["Wen?", "Wem?", "Wer?"] },
+      { "id": "q3", "text": "Das ist ___ guter Freund von mir.", "correct": "ein", "options": ["ein", "einen", "einem"] },
+      { "id": "q4", "text": "___ Katze schläft ruhig auf dem Sessel.", "correct": "Die", "options": ["Der", "Die", "Den"] },
+      { "id": "q5", "text": "Mein Bruder wird nächstes Jahr ___ Ingenieur.", "correct": "ein", "options": ["einen", "einem", "ein"] },
+      { "id": "q6", "text": "___ Kind spielt mit seinem Ball im Garten.", "correct": "Das", "options": ["Das", "Den", "Dem"] },
+      { "id": "q7", "text": "Welches Satzglied steht im Satz 'Die Lehrerin erklärt die Aufgabe' im Nominativ?", "correct": "Die Lehrerin", "options": ["die Aufgabe", "Die Lehrerin", "erklärt"] },
+      { "id": "q8", "text": "Dort hinten steht ___ rotes Auto.", "correct": "ein", "options": ["einen", "eine", "ein"] },
+      { "id": "q9", "text": "___ Studenten lernen fleißig für die Prüfung.", "correct": "Die", "options": ["Die", "Den", "Dem"] },
+      { "id": "q10", "text": "Das ist ___ sehr bequeme Couch.", "correct": "eine", "options": ["ein", "eine", "einen"] }
+    ]
+  },
+  {
+    "id": "0017",
+    "titre": "Der Akkusativ: Verwendung und Artikel",
+    "definition": "Der Akkusativ ist der Wen- oder Was-Fall und bezeichnet das direkte Objekt eines Verbs (z. B. kaufen, essen, trinken, sehen, haben). Im Akkusativ ändern sich nur die maskulinen Artikel: „der“ wird zu „den“ und „ein“ wird zu „einen“ (feminin, neutral und Plural bleiben unverändert).",
+    "examples": [
+      "Ich kaufe den Tisch / einen Tisch (maskulin). / Ich kaufe die Lampe / eine Lampe. / Ich kaufe das Buch / ein Buch."
+    ],
+    "exampleSentences": [
+      "Er trinkt jeden Morgen einen Kaffee.",
+      "Wir besuchen heute den Onkel in Yaoundé.",
+      "Sie liest die Zeitung und isst einen Apfel."
+    ],
+    "instruction": "Wählen Sie den richtigen Artikel im Akkusativ:",
+    "questions": [
+      { "id": "q1", "text": "Ich sehe ___ Mann dort an der Bushaltestelle.", "correct": "den", "options": ["der", "den", "dem"] },
+      { "id": "q2", "text": "Wir kaufen heute ___ neuen Computer.", "correct": "einen", "options": ["ein", "eine", "einen"] },
+      { "id": "q3", "text": "Anna isst zum Frühstück ___ Banane.", "correct": "eine", "options": ["eine", "einen", "ein"] },
+      { "id": "q4", "text": "Hast du ___ Schlüssel für die Haustür?", "correct": "den", "options": ["der", "den", "das"] },
+      { "id": "q5", "text": "Er schreibt gerade ___ langen Brief an seine Eltern.", "correct": "einen", "options": ["ein", "einem", "einen"] },
+      { "id": "q6", "text": "Wir besuchen am Wochenende ___ Museum in der Stadt.", "correct": "das", "options": ["das", "den", "dem"] },
+      { "id": "q7", "text": "Trinkst du lieber ___ Tee oder einen Kaffee?", "correct": "einen", "options": ["ein", "einen", "eine"] },
+      { "id": "q8", "text": "Sie sucht ___ Brille im ganzen Zimmer.", "correct": "die", "options": ["der", "den", "die"] },
+      { "id": "q9", "text": "Mein Vater liest am Abend ___ Zeitung.", "correct": "die", "options": ["die", "den", "das"] },
+      { "id": "q10", "text": "Ich habe ___ Bruder und zwei Schwestern.", "correct": "einen", "options": ["ein", "einen", "einem"] }
+    ]
+  },
+  {
+    "id": "0018",
+    "titre": "Personalpronomen im Akkusativ",
+    "definition": "Personalpronomen im Akkusativ ersetzen das direkte Objekt im Satz: mich (ich), dich (du), ihn (er), sie (sie), es (es), uns (wir), euch (ihr) sowie sie/Sie (sie/Sie).",
+    "examples": [
+      "mich, dich, ihn, sie, es, uns, euch, sie, Sie / Ich sehe ihn. / Kannst du mich hören?"
+    ],
+    "exampleSentences": [
+      "Paul ist mein Freund; ich treffe ihn heute Nachmittag.",
+      "Maria, ich rufe dich morgen Abend an!",
+      "Wir warten schon auf euch vor dem Kino."
+    ],
+    "instruction": "Wählen Sie das richtige Personalpronomen im Akkusativ:",
+    "questions": [
+      { "id": "q1", "text": "Wo ist mein Kugelschreiber? Ich finde ___ nicht!", "correct": "ihn", "options": ["er", "ihn", "ihm"] },
+      { "id": "q2", "text": "Hallo Lukas! Ich habe ___ lange nicht gesehen!", "correct": "dich", "options": ["du", "dir", "dich"] },
+      { "id": "q3", "text": "Unsere Großeltern besuchen ___ am nächsten Sonntag.", "correct": "uns", "options": ["uns", "wir", "ihr"] },
+      { "id": "q4", "text": "Das ist meine neue Tasche. Findest du ___ schön?", "correct": "sie", "options": ["ihn", "sie", "es"] },
+      { "id": "q5", "text": "Können Sie ___ bitte kurz helfen, Frau Müller?", "correct": "mich", "options": ["ich", "mir", "mich"] },
+      { "id": "q6", "text": "Kinder, ich hole ___ um vier Uhr von der Schule ab.", "correct": "euch", "options": ["euch", "ihr", "uns"] },
+      { "id": "q7", "text": "Wo ist das Buch? — Ich habe ___ auf den Tisch gelegt.", "correct": "es", "options": ["ihn", "es", "sie"] },
+      { "id": "q8", "text": "Herr Weber, darf ich ___ etwas fragen?", "correct": "Sie", "options": ["ihnen", "euch", "Sie"] },
+      { "id": "q9", "text": "Kennst du meinen Bruder? — Nein, ich kenne ___ noch nicht.", "correct": "ihn", "options": ["ihn", "er", "sie"] },
+      { "id": "q10", "text": "Die Blumen sind sehr hübsch. Ich stelle ___ in die Vase.", "correct": "sie", "options": ["ihn", "sie", "es"] }
+    ]
+  },
+  {
+    "id": "0019",
+    "titre": "Possessivartikel im Nominativ und Akkusativ",
+    "definition": "Possessivartikel zeigen Besitz oder Zugehörigkeit an (mein, dein, sein, ihr, unser, euer, ihr/Ihr). Sie erhalten dieselben Endungen wie „ein/eine/kein“: im Nominativ haben maskulin und neutral keine Endung (mein Vater, mein Buch), feminin und Plural erhalten -e (meine Mutter, meine Bücher); im Akkusativ maskulin erhalten sie -en (meinen Vater).",
+    "examples": [
+      "Nominativ: mein Bruder, meine Schwester, mein Kind / Akkusativ: ich besuche meinen Bruder, meine Schwester, mein Kind"
+    ],
+    "exampleSentences": [
+      "Mein Vater arbeitet in Douala, und ich besuche meinen Vater oft.",
+      "Hast du deine Hausaufgaben schon gemacht?",
+      "Wir lieben unsere Familie sehr."
+    ],
+    "instruction": "Wählen Sie den richtigen Possessivartikel im Nominativ oder Akkusativ:",
+    "questions": [
+      { "id": "q1", "text": "Ich suche ___ Schlüssel (der Schlüssel). Hast du ihn gesehen?", "correct": "meinen", "options": ["mein", "meinen", "meine"] },
+      { "id": "q2", "text": "___ Schwester (die Schwester) studiert Medizin in Yaoundé.", "correct": "Meine", "options": ["Mein", "Meinen", "Meine"] },
+      { "id": "q3", "text": "Paul nimmt ___ neuen Rucksack (der Rucksack) mit in die Schule.", "correct": "seinen", "options": ["seinen", "sein", "seine"] },
+      { "id": "q4", "text": "Wir besuchen morgen ___ Großeltern (Plural).", "correct": "unsere", "options": ["unser", "unsere", "unseren"] },
+      { "id": "q5", "text": "Anna liebt ___ Hund (der Hund) über alles.", "correct": "ihren", "options": ["ihr", "ihre", "ihren"] },
+      { "id": "q6", "text": "Wo liegt ___ Handy (das Handy), Lukas?", "correct": "dein", "options": ["dein", "deine", "deinen"] },
+      { "id": "q7", "text": "Kinder, räumt bitte ___ Zimmer (das Zimmer) auf!", "correct": "euer", "options": ["eure", "euer", "euren"] },
+      { "id": "q8", "text": "Herr Becker, ist das ___ Auto (das Auto) vor der Tür?", "correct": "Ihr", "options": ["Ihre", "Ihren", "Ihr"] },
+      { "id": "q9", "text": "Er trinkt jeden Morgen ___ Kaffee (der Kaffee) ohne Zucker.", "correct": "seinen", "options": ["seinen", "sein", "seine"] },
+      { "id": "q10", "text": "Sie bringt ___ Freundin (die Freundin) mit zur Party.", "correct": "ihre", "options": ["ihr", "ihre", "ihren"] }
+    ]
+  },
+  {
+    "id": "0020",
+    "titre": "Demonstrativpronomen: dieser, diese und dieses",
+    "definition": "Mit „dieser“ (maskulin), „diese“ (feminin/Plural) und „dieses“ (neutral) weist man gezielt auf eine bestimmte Person oder Sache hin. Sie werden wie der bestimmte Artikel (der, die, das) dekliniert (im Akkusativ maskulin: diesen).",
+    "examples": [
+      "dieser Tisch, diese Lampe, dieses Buch, diese Schuhe / Akkusativ maskulin: Ich kaufe diesen Tisch."
+    ],
+    "exampleSentences": [
+      "Dieser Pullover gefällt mir sehr gut.",
+      "Ich möchte gerne diese Schuhe anprobieren.",
+      "Dieses Haus gehört unserer Familie."
+    ],
+    "instruction": "Wählen Sie die richtige Form von „dieser“, „diese“ oder „dieses“:",
+    "questions": [
+      { "id": "q1", "text": "___ Mantel (der Mantel) ist sehr warm und elegant.", "correct": "Dieser", "options": ["Diese", "Dieser", "Dieses"] },
+      { "id": "q2", "text": "Wie findest du ___ Tasche (die Tasche) hier?", "correct": "diese", "options": ["dieser", "dieses", "diese"] },
+      { "id": "q3", "text": "___ Buch (das Buch) ist wirklich spannend!", "correct": "Dieses", "options": ["Dieses", "Dieser", "Diese"] },
+{ "id": "q4", "text": "Ich kaufe ___ blauen Pullover (der Pullover, Akkusativ).", "correct": "diesen", "options": ["dieser", "diesen", "diesem"] },
+{ "id": "q5", "text": "___ Äpfel (Plural) auf dem Markt sind ganz frisch.", "correct": "Diese", "options": ["Dieser", "Dieses", "Diese"] },
+{ "id": "q6", "text": "Kennst du ___ Mann (der Mann, Akkusativ) dort drüben?", "correct": "diesen", "options": ["diesen", "dieser", "dieses"] },
+{ "id": "q7", "text": "___ Restaurant (das Restaurant) hat eine ausgezeichnete Küche.", "correct": "Dieses", "options": ["Dieser", "Dieses", "Diese"] },
+{ "id": "q8", "text": "Wir nehmen ___ Bus (der Bus, Akkusativ) ins Stadtzentrum.", "correct": "diesen", "options": ["dieser", "dieses", "diesen"] },
+{ "id": "q9", "text": "___ Blumen (Plural) riechen wunderbar!", "correct": "Diese", "options": ["Diese", "Dieser", "Dieses"] },
+{ "id": "q10", "text": "___ Film (der Film, Nominativ) läuft seit letzter Woche im Kino.", "correct": "Dieser", "options": ["Diesen", "Dieser", "Dieses"] }
+]
+},
+{
+    "id": "0021",
+    "titre": "Die Verben mit trennbaren Präfixen",
+    "definition": "Verben mit trennbaren Präfixen (z. B. ab-, an-, auf-, aus-, ein-, mit-, vor-, zu-, zurück-) werden im Präsens und im Imperativ getrennt: Der konjugierte Verbstamm steht auf Position 2, das betonte Präfix wandert ganz ans Satzende (Satzklammer).",
+    "examples": [
+      "aufstehen -> Ich stehe um 7 Uhr auf. / einkaufen -> Wir kaufen heute ein. / anrufen -> Ruf mich bitte an!"
+    ],
+    "exampleSentences": [
+      "Der Zug kommt pünktlich um 14:30 Uhr an.",
+      "Machst du bitte das Fenster auf?",
+      "Am Samstag kaufen meine Eltern im Supermarkt ein."
+    ],
+    "instruction": "Wählen Sie die richtige Form bzw. das passende trennbare Präfix:",
+    "questions": [
+      { "id": "q1", "text": "Ich ___ jeden Morgen um halb sieben ___ (aufstehen).", "correct": "stehe / auf", "options": ["aufstehe / -", "stehe / auf", "steht / auf"] },
+      { "id": "q2", "text": "Wann ___ der Zug in Yaoundé ___? (ankommen)", "correct": "kommt / an", "options": ["ankommt / -", "kommen / an", "kommt / an"] },
+      { "id": "q3", "text": "Wir ___ am Freitagabend unsere Freunde ___ (einladen).", "correct": "laden / ein", "options": ["laden / ein", "einladen / -", "ladet / ein"] },
+      { "id": "q4", "text": "Bitte ___ das Licht ___, wenn du das Zimmer verlässt! (ausmachen)", "correct": "mach / aus", "options": ["ausmach / -", "mach / aus", "macht / an"] },
+      { "id": "q5", "text": "Maria ___ ihre Mutter jeden Sonntag ___ (anrufen).", "correct": "ruft / an", "options": ["anruft / -", "rufe / an", "ruft / an"] },
+      { "id": "q6", "text": "___ ihr heute Abend auch ___? (mitkommen)", "correct": "Kommt / mit", "options": ["Kommt / mit", "Mitkommt / -", "Kommen / mit"] },
+      { "id": "q7", "text": "Der Unterricht ___ pünktlich um acht Uhr ___ (anfangen).", "correct": "fängt / an", "options": ["fangt / an", "fängt / an", "anfängt / -"] },
+      { "id": "q8", "text": "Am Wochenende ___ wir gemeinsam für die Party ___ (einkaufen).", "correct": "kaufen / ein", "options": ["einkaufen / -", "kauft / ein", "kaufen / ein"] },
+      { "id": "q9", "text": "Er ___ am Abend sehr gern ___ (fernsehen).", "correct": "sieht / fern", "options": ["sieht / fern", "fernsieht / -", "seht / fern"] },
+      { "id": "q10", "text": "Wann ___ du aus dem Urlaub ___? (zurückkommen)", "correct": "kommst / zurück", "options": ["zurückkommst / -", "kommst / zurück", "kommt / zurück"] }
+    ]
+  },
+  {
+    "id": "0022",
+    "titre": "Die Verben mit untrennbaren Präfixen",
+    "definition": "Verben mit untrennbaren Präfixen (be-, emp-, ent-, er-, ge-, miss-, ver-, zer-) bleiben im Präsens immer zusammen. Das Präfix ist unbetont und wandert nicht ans Satzende (z. B. verstehen -> ich verstehe, besuchen -> er besucht).",
+    "examples": [
+      "verstehen -> Ich verstehe die Frage. / besuchen -> Wir besuchen unseren Onkel. / bezahlen -> Er bezahlt die Rechnung."
+    ],
+    "exampleSentences": [
+      "Die Lehrerin erklärt die neue Grammatik sehr gut.",
+      "Ich bezahle den Einkauf mit meiner Karte.",
+      "Verstehst du dieses deutsche Wort?"
+    ],
+    "instruction": "Wählen Sie die richtige Form des Verbs mit untrennbarem Präfix:",
+    "questions": [
+      { "id": "q1", "text": "Ich ___ den Text sehr gut (verstehen).", "correct": "verstehe", "options": ["stehe ver", "verstehe", "versteht"] },
+      { "id": "q2", "text": "Herr Klein ___ die Rechnung im Restaurant (bezahlen).", "correct": "bezahlt", "options": ["zahlt be", "bezahle", "bezahlt"] },
+      { "id": "q3", "text": "Wir ___ am Sonntag unsere Großeltern auf dem Land (besuchen).", "correct": "besuchen", "options": ["besuchen", "suchen be", "besucht"] },
+      { "id": "q4", "text": "Der Professor ___ den Studenten die Aufgabe (erklären).", "correct": "erklärt", "options": ["klärt er", "erklärt", "erkläre"] },
+      { "id": "q5", "text": "Warum ___ du immer deinen Regenschirm im Bus? (vergessen)", "correct": "vergisst", "options": ["gisst ver", "vergesst", "vergisst"] },
+      { "id": "q6", "text": "Welches Präfix ist im Deutschen immer untrennbar?", "correct": "ver-", "options": ["ver-", "auf-", "ein-"] },
+      { "id": "q7", "text": "Dieses Buch ___ mir wirklich sehr gut (gefallen).", "correct": "gefällt", "options": ["fällt ge", "gefällt", "gefallt"] },
+      { "id": "q8", "text": "Die Kinder ___ eine spannende Geschichte (erzählen).", "correct": "erzählen", "options": ["zählen er", "erzählt", "erzählen"] },
+      { "id": "q9", "text": "Meine Schwester ___ heute ihren ersten Arbeitstag (beginnen).", "correct": "beginnt", "options": ["beginnt", "ginnt be", "beginne"] },
+      { "id": "q10", "text": "Was ___ der Kellner heute als Tagesgericht? (empfehlen)", "correct": "empfiehlt", "options": ["fiehlt emp", "empfiehlt", "empfehlt"] }
+    ]
+  },
+  {
+    "id": "0023",
+    "titre": "Modalverben: können, müssen und wollen",
+    "definition": "Modalverben verändern die Bedeutung eines Vollverbs und stehen konjugiert auf Position 2, während das Vollverb im Infinitiv am Satzende steht. In der 1. und 3. Person Singular haben sie keine Endung: können (Fähigkeit/Möglichkeit), müssen (Notwendigkeit/Pflicht), wollen (Wunsch/Absicht).",
+    "examples": [
+      "Ich kann schwimmen. / Er muss heute arbeiten. / Wir wollen nach Douala fahren."
+    ],
+    "exampleSentences": [
+      "Anna kann sehr gut Deutsch und Englisch sprechen.",
+      "Ich muss morgen früh um sechs Uhr aufstehen.",
+      "Am Wochenende wollen wir ins Kino gehen."
+    ],
+    "instruction": "Wählen Sie die richtige Form von „können“, „müssen“ oder „wollen“:",
+    "questions": [
+      { "id": "q1", "text": "Ich ___ sehr gut schwimmen und tauchen (Fähigkeit).", "correct": "kann", "options": ["kanne", "kann", "könne"] },
+      { "id": "q2", "text": "Morgen schreiben wir eine Prüfung, deshalb ___ ich heute viel lernen (Notwendigkeit).", "correct": "muss", "options": ["müsse", "musst", "muss"] },
+      { "id": "q3", "text": "___ ihr im Sommer nach Deutschland reisen? (Absicht)", "correct": "Wollt", "options": ["Wollt", "Wollen", "Willst"] },
+      { "id": "q4", "text": "Paul ___ leider nicht mitkommen, weil er krank ist (Möglichkeit).", "correct": "kann", "options": ["könnt", "kann", "kannst"] },
+      { "id": "q5", "text": "Wir ___ jetzt gehen, sonst verpassen wir den letzten Bus (Notwendigkeit).", "correct": "müssen", "options": ["müsst", "muss", "müssen"] },
+      { "id": "q6", "text": "Was ___ du später einmal werden, Lukas? (Wunsch)", "correct": "willst", "options": ["willst", "wollt", "will"] },
+      { "id": "q7", "text": "Meine kleine Schwester ___ schon bis hundert zählen (Fähigkeit).", "correct": "kann", "options": ["können", "kann", "kannst"] },
+      { "id": "q8", "text": "___ du am Samstag auch im Büro arbeiten? (Notwendigkeit)", "correct": "Musst", "options": ["Müsst", "Muss", "Musst"] },
+      { "id": "q9", "text": "Die Kinder ___ heute Abend lange aufbleiben (Wunsch).", "correct": "wollen", "options": ["wollen", "will", "wollt"] },
+      { "id": "q10", "text": "Entschuldigung, ___ Sie mir bitte den Weg zum Bahnhof erklären?", "correct": "können", "options": ["könnt", "können", "kann"] }
+    ]
+  },
+  {
+    "id": "0024",
+    "titre": "Modalverben: dürfen, sollen und mögen",
+    "definition": "„dürfen“ drückt eine Erlaubnis oder ein Verbot aus (ich darf, du darfst, er darf), „sollen“ drückt einen Auftrag, eine Empfehlung oder Pflicht durch andere aus (ich soll, du sollst, er soll), und „mögen“ drückt Zuneigung oder Vorlieben aus (ich mag, du magst, er mag).",
+    "examples": [
+      "Hier darf man nicht parken. / Der Arzt sagt, ich soll viel Wasser trinken. / Ich mag Schokolade."
+    ],
+    "exampleSentences": [
+      "Darf ich hier das Fenster öffnen?",
+      "Du sollst deine Hausaufgaben pünktlich machen.",
+      "Meine Katze mag keinen Regen."
+    ],
+    "instruction": "Wählen Sie die richtige Form von „dürfen“, „sollen“ oder „mögen“:",
+    "questions": [
+      { "id": "q1", "text": "Im Museum ___ man keine Fotos machen (Verbot).", "correct": "darf", "options": ["dürft", "darf", "darfst"] },
+      { "id": "q2", "text": "Der Arzt sagt, ich ___ eine Woche im Bett bleiben (Empfehlung).", "correct": "soll", "options": ["solle", "sollst", "soll"] },
+      { "id": "q3", "text": "___ du gern Mangos und Ananas? (Vorliebe)", "correct": "Magst", "options": ["Magst", "Mögt", "Mag"] },
+      { "id": "q4", "text": "Kinder, ihr ___ jetzt draußen im Garten spielen (Erlaubnis).", "correct": "dürft", "options": ["darf", "dürfen", "dürft"] },
+      { "id": "q5", "text": "Wir ___ morgen um acht Uhr im Büro sein (Auftrag).", "correct": "sollen", "options": ["sollen", "sollt", "soll"] },
+      { "id": "q6", "text": "Mein Bruder ___ überhaupt keine Suppe (Abneigung).", "correct": "mag", "options": ["möge", "mag", "magst"] },
+      { "id": "q7", "text": "Entschuldigung, ___ ich hier kurz Platz nehmen? (höfliche Bitte)", "correct": "darf", "options": ["darfst", "dürfen", "darf"] },
+      { "id": "q8", "text": "Was ___ ich für dich aus dem Supermarkt mitbringen?", "correct": "soll", "options": ["soll", "sollst", "sollen"] },
+      { "id": "q9", "text": "Unsere Freunde ___ klassische Musik sehr gern.", "correct": "mögen", "options": ["mag", "mögen", "mögt"] },
+      { "id": "q10", "text": "Ohne Führerschein ___ man kein Auto fahren (Verbot).", "correct": "darf", "options": ["darf", "dürft", "darfst"] }
+    ]
+  },
+  {
+    "id": "0025",
+    "titre": "Die Verben „möchten“ und „mögen“",
+    "definition": "„mögen“ (ich mag, du magst, er mag) drückt eine dauerhafte Vorliebe für Personen, Dinge oder Aktivitäten aus. „möchten“ (Konjunktiv II von mögen: ich möchte, du möchtest, er möchte) drückt einen aktuellen, höflichen Wunsch aus.",
+    "examples": [
+      "Ich mag Kaffee (allgemeine Vorliebe). / Ich möchte jetzt bitte einen Kaffee bestellen (aktueller Wunsch)."
+    ],
+    "exampleSentences": [
+      "Ich mag Hunde, aber ich habe selbst keinen.",
+"Im Restaurant: Ich möchte bitte eine Gemüsesuppe.",
+"Möchtest du heute Abend mit uns ins Theater gehen?"
+],
+"instruction": "Wählen Sie die passende Form von „möchten“ oder „mögen“:",
+"questions": [
+{ "id": "q1", "text": "Im Café: 'Guten Tag, ich ___ bitte einen Orangensaft.'", "correct": "möchte", "options": ["mag", "möchte", "möchtest"] },
+{ "id": "q2", "text": "Anna ___ sehr gern Erdbeeren und Schokolade.", "correct": "mag", "options": ["möchte", "magst", "mag"] },
+{ "id": "q3", "text": "Was ___ ihr am Wochenende unternehmen?", "correct": "möchtet", "options": ["möchtet", "mögt", "möchte"] },
+{ "id": "q4", "text": "Ich ___ keinen kalten Winter, ich liebe den Sommer!", "correct": "mag", "options": ["möchte", "mag", "magst"] },
+{ "id": "q5", "text": "___ Sie noch etwas Wasser, Herr Weber?", "correct": "Möchten", "options": ["Mögt", "Möchte", "Möchten"] },
+{ "id": "q6", "text": "Paul ___ nächstes Jahr in Deutschland studieren.", "correct": "möchte", "options": ["möchte", "mag", "möchten"] },
+{ "id": "q7", "text": "___ du deinen neuen Deutschlehrer? — Ja, er ist sehr freundlich!", "correct": "Magst", "options": ["Möchtest", "Mag", "Magst"] },
+{ "id": "q8", "text": "Wir ___ heute Abend lieber zu Hause bleiben und lesen.", "correct": "möchten", "options": ["mögen", "möchten", "möchtet"] },
+{ "id": "q9", "text": "Kinder ___ meistens keine bitteren Medikamente.", "correct": "mögen", "options": ["mögen", "möchten", "mag"] },
+{ "id": "q10", "text": "___ du ein Stück Apfelkuchen zum Kaffee?", "correct": "Möchtest", "options": ["Mag", "Möchtet", "Möchtest"] }
+]
+},
+{
+    "id": "0026",
+    "titre": "Die Imperativform",
+    "definition": "Mit dem Imperativ (Befehlsform) drückt man Bitten, Aufforderungen, Ratschläge oder Befehle aus. Er richtet sich an „du“ (Verbstamm ohne Endung, z. B. Komm!), „ihr“ (Verbstamm + -t, z. B. Kommt!) und „Sie“ (Infinitiv + Sie, z. B. Kommen Sie!). Bei „sein“ lauten die Formen: Sei! Seid! Seien Sie!",
+    "examples": [
+      "du: Lern fleißig! Lies das Buch! / ihr: Lernt fleißig! / Sie: Lernen Sie fleißig! / Sei pünktlich!"
+    ],
+    "exampleSentences": [
+      "Mach bitte die Tür zu, es ist kalt!",
+      "Kinder, seid bitte leise im Klassenzimmer!",
+      "Nehmen Sie bitte Platz, Frau Weber!"
+    ],
+    "instruction": "Wählen Sie die richtige Imperativform:",
+    "questions": [
+      { "id": "q1", "text": "Lukas, ___ bitte schneller, sonst verpassen wir den Bus! (gehen, du)", "correct": "geh", "options": ["gehst", "geh", "geht"] },
+      { "id": "q2", "text": "Kinder, ___ bitte eure Hausaufgaben! (machen, ihr)", "correct": "macht", "options": ["machen", "mach", "macht"] },
+      { "id": "q3", "text": "Herr Klein, ___ Sie bitte hier Ihren Namen! (schreiben, Sie)", "correct": "schreiben", "options": ["schreiben", "schreibt", "schreibe"] },
+      { "id": "q4", "text": "Anna, ___ nicht so viel Zucker! (essen, du)", "correct": "iss", "options": ["ess", "isst", "iss"] },
+      { "id": "q5", "text": "___ bitte pünktlich, Tom! (sein, du)", "correct": "Sei", "options": ["Bist", "Sei", "Seid"] },
+      { "id": "q6", "text": "Schüler, ___ bitte das Buch auf Seite zehn! (lesen, ihr)", "correct": "lest", "options": ["lest", "liest", "lesen"] },
+      { "id": "q7", "text": "Frau Berg, ___ Sie bitte einen Moment! (warten, Sie)", "correct": "warten", "options": ["wartet", "warte", "warten"] },
+      { "id": "q8", "text": "Paul, ___ mir bitte das Salz! (geben, du)", "correct": "gib", "options": ["geb", "gib", "gibt"] },
+      { "id": "q9", "text": "Freunde, ___ vorsichtig auf der nassen Straße! (sein, ihr)", "correct": "seid", "options": ["seid", "sind", "sei"] },
+      { "id": "q10", "text": "Maria, ___ morgen Abend um acht Uhr ___! (anrufen, du)", "correct": "ruf / an", "options": ["anruf / -", "ruft / an", "ruf / an"] }
+    ]
+  },
+  {
+    "id": "0027",
+    "titre": "Die Präpositionen des Ortes",
+    "definition": "Lokale Präpositionen geben an, wo sich jemand oder etwas befindet (Wo?) oder wohin sich jemand bewegt (Wohin?): „in“ (innen), „auf“ (Oberfläche), „unter“ (darunter), „über“ (darüber), „vor“ (vorderhalb), „hinter“ (rückseitig), „neben“ (daneben), „zwischen“ (in der Mitte von zwei) und „nach/zu“ (Richtung).",
+    "examples": [
+      "in der Schule, auf dem Tisch, unter dem Bett, neben der Bank, nach Deutschland, zu Hause"
+    ],
+    "exampleSentences": [
+      "Meine Bücher liegen auf dem Schreibtisch.",
+      "Wir fliegen im Sommer nach Deutschland.",
+      "Am Sonntag bleibe ich gern zu Hause."
+    ],
+    "instruction": "Wählen Sie die passende Ortspräposition:",
+    "questions": [
+      { "id": "q1", "text": "Die Milch steht ___ dem Kühlschrank.", "correct": "in", "options": ["auf", "in", "über"] },
+      { "id": "q2", "text": "Im Sommer reist meine Familie ___ Frankreich.", "correct": "nach", "options": ["in", "zu", "nach"] },
+      { "id": "q3", "text": "Die Katze schläft gemütlich ___ dem Tisch.", "correct": "unter", "options": ["unter", "nach", "aus"] },
+      { "id": "q4", "text": "Am Abend bin ich meistens ___ Hause.", "correct": "zu", "options": ["in", "zu", "nach"] },
+      { "id": "q5", "text": "Die Apotheke liegt ___ der Post und der Bäckerei.", "correct": "zwischen", "options": ["über", "unter", "zwischen"] },
+      { "id": "q6", "text": "Das Bild hängt ___ dem Sofa an der Wand.", "correct": "über", "options": ["über", "nach", "aus"] },
+      { "id": "q7", "text": "Bitte leg die Zeitung ___ den Tisch!", "correct": "auf", "options": ["zu", "auf", "aus"] },
+      { "id": "q8", "text": "Unser Garten liegt ___ dem Haus, man sieht ihn nicht von der Straße.", "correct": "hinter", "options": ["hinter", "auf", "nach"] },
+      { "id": "q9", "text": "Ich gehe heute Nachmittag ___ Arzt.", "correct": "zum (zu dem)", "options": ["nach", "zum (zu dem)", "aus"] },
+      { "id": "q10", "text": "Woher kommst du? — Ich komme ___ Kamerun.", "correct": "aus", "options": ["nach", "zu", "aus"] }
+    ]
+  },
+  {
+    "id": "0028",
+    "titre": "Die Präpositionen der Zeit",
+    "definition": "Temporale Präpositionen beantworten die Frage „Wann?“ oder „Wie lange?“: „um“ steht bei Uhrzeiten (um 8 Uhr), „am“ bei Wochentagen, Tageszeiten und Daten (am Montag, am Abend), „im“ bei Monaten und Jahreszeiten (im Mai, im Sommer), „seit“ bei einer Dauer ab der Vergangenheit bis jetzt, und „von … bis“ bei Zeitspannen.",
+    "examples": [
+      "um 9 Uhr, am Dienstag, am Morgen, am 10. Juni, im August, im Winter, seit zwei Jahren, von Montag bis Freitag"
+    ],
+    "exampleSentences": [
+      "Der Unterricht beginnt pünktlich um acht Uhr.",
+      "Am Wochenende besuchen wir unsere Verwandten.",
+      "Im Dezember ist es in Europa sehr kalt."
+    ],
+    "instruction": "Wählen Sie die richtige Zeitpräposition („um“, „am“, „im“, „seit“ oder „von … bis“):",
+    "questions": [
+      { "id": "q1", "text": "Der Zug nach Douala fährt ___ 7:30 Uhr ab.", "correct": "um", "options": ["am", "um", "im"] },
+      { "id": "q2", "text": "___ Samstag gehen wir zusammen auf den Markt.", "correct": "Am", "options": ["Im", "Um", "Am"] },
+      { "id": "q3", "text": "Meine Schwester hat ___ Oktober Geburtstag.", "correct": "im", "options": ["im", "am", "um"] },
+      { "id": "q4", "text": "___ Nachmittag trinke ich gern eine Tasse Tee.", "correct": "Am", "options": ["Um", "Am", "Im"] },
+      { "id": "q5", "text": "Ich lerne schon ___ einem Jahr Deutsch.", "correct": "seit", "options": ["um", "am", "seit"] },
+      { "id": "q6", "text": "___ Sommer scheinen die Tage besonders lang.", "correct": "Im", "options": ["Im", "Am", "Um"] },
+      { "id": "q7", "text": "Die Bank ist ___ 8 Uhr ___ 16 Uhr geöffnet.", "correct": "von / bis", "options": ["am / im", "von / bis", "um / seit"] },
+      { "id": "q8", "text": "___ 1. Mai ist in vielen Ländern ein Feiertag.", "correct": "Am", "options": ["Im", "Um", "Am"] },
+      { "id": "q9", "text": "___ der Nacht schlafen die meisten Menschen.", "correct": "In", "options": ["In", "Am", "Um"] },
+      { "id": "q10", "text": "Wir treffen uns morgen ___ halb drei vor dem Kino.", "correct": "um", "options": ["am", "um", "im"] }
+    ]
+  },
+  {
+    "id": "0029",
+    "titre": "Wechselpräpositionen: Einführung",
+    "definition": "Die neun Wechselpräpositionen (in, an, auf, über, unter, vor, hinter, neben, zwischen) verlangen den Dativ bei einer ruhigen Position (Frage: Wo?) und den Akkusativ bei einer Bewegung zu einem Ziel (Frage: Wohin?).",
+    "examples": [
+      "Wo? (Dativ): Das Buch liegt auf dem Tisch. / Wohin? (Akkusativ): Ich lege das Buch auf den Tisch."
+    ],
+    "exampleSentences": [
+      "Die Lampe steht auf dem Schreibtisch (Wo? -> Dativ).",
+      "Ich stelle die Lampe auf den Schreibtisch (Wohin? -> Akkusativ).",
+      "Wir gehen heute Abend ins (in das) Kino (Wohin? -> Akkusativ)."
+    ],
+    "instruction": "Entscheiden Sie zwischen Dativ (Wo?) und Akkusativ (Wohin?) nach Wechselpräpositionen:",
+    "questions": [
+      { "id": "q1", "text": "Wo ist Paul? — Er sitzt schon ___ Stuhl (der Stuhl, Wo? -> Dativ).", "correct": "auf dem", "options": ["auf den", "auf dem", "auf der"] },
+      { "id": "q2", "text": "Wohin legst du den Schlüssel? — Ich lege ihn ___ Tisch (der Tisch, Wohin? -> Akkusativ).", "correct": "auf den", "options": ["auf dem", "auf der", "auf den"] },
+      { "id": "q3", "text": "Die Kinder spielen fröhlich ___ Garten (der Garten, Wo? -> Dativ).", "correct": "im (in dem)", "options": ["im (in dem)", "in den", "ins"] },
+      { "id": "q4", "text": "Am Samstag gehen wir zusammen ___ Kino (das Kino, Wohin? -> Akkusativ).", "correct": "ins (in das)", "options": ["im (in dem)", "ins (in das)", "in den"] },
+      { "id": "q5", "text": "Das Auto parkt direkt ___ Haus (das Haus, Wo? -> Dativ).", "correct": "vor dem", "options": ["vor das", "vor den", "vor dem"] },
+      { "id": "q6", "text": "Anna hängt das Poster ___ Wand (die Wand, Wohin? -> Akkusativ).", "correct": "an die", "options": ["an die", "an der", "an dem"] },
+      { "id": "q7", "text": "Das Poster hängt jetzt schön ___ Wand (die Wand, Wo? -> Dativ).", "correct": "an der", "options": ["an die", "an der", "an den"] },
+      { "id": "q8", "text": "Der Hund läuft schnell ___ Garten (der Garten, Wohin? -> Akkusativ).", "correct": "in den", "options": ["im (in dem)", "in der", "in den"] },
+      { "id": "q9", "text": "Meine Schuhe stehen ___ Bett (das Bett, Wo? -> Dativ).", "correct": "unter dem", "options": ["unter dem", "unter das", "unter den"] },
+      { "id": "q10", "text": "Ich stelle meine Tasche ___ Stuhl (der Stuhl, Wohin? -> Akkusativ).", "correct": "neben den", "options": ["neben dem", "neben den", "neben der"] }
+    ]
+  },
+  {
+    "id": "0030",
+    "titre": "Die Präpositionen mit dem Dativ",
+    "definition": "Nach den festen Dativpräpositionen „aus, außer, bei, mit, nach, seit, von, zu“ steht das Nomen oder Pronomen immer im Dativ. Im Dativ werden „der“ und „das“ zu „dem“, „die“ (Singular) zu „der“ und „die“ (Plural) zu „den“ (+ -n am Nomen).",
+    "examples": [
+      "mit dem Bus, bei der Arbeit, nach dem Unterricht, aus dem Haus, zu meinen Eltern"
+    ],
+    "exampleSentences": [
+      "Ich fahre jeden Morgen mit dem Bus zur Schule.",
+      "Nach dem Essen trinken wir eine Tasse Kaffee.",
+      "Sie wohnt noch bei ihren Eltern."
+    ],
+    "instruction": "Wählen Sie die richtige Form im Dativ nach einer Dativpräposition:",
+    "questions": [
+      { "id": "q1", "text": "Mein Vater fährt jeden Tag mit ___ Auto (das Auto) zur Arbeit.", "correct": "dem", "options": ["das", "dem", "den"] },
+{ "id": "q2", "text": "Nach ___ Schule (die Schule) gehe ich in die Bibliothek.", "correct": "der", "options": ["die", "dem", "der"] },
+{ "id": "q3", "text": "Maria kommt gerade aus ___ Supermarkt (der Supermarkt).", "correct": "dem", "options": ["dem", "den", "der"] },
+{ "id": "q4", "text": "Ich wohne seit ___ Jahr (ein Jahr) in Yaoundé.", "correct": "einem", "options": ["ein", "einen", "einem"] },
+{ "id": "q5", "text": "Am Wochenende fahren wir zu ___ Großeltern (Plural).", "correct": "unseren", "options": ["unsere", "unserem", "unseren"] },
+{ "id": "q6", "text": "Das Geschenk ist von ___ Tante (meine Tante).", "correct": "meiner", "options": ["meiner", "meine", "meinem"] },
+{ "id": "q7", "text": "Lukas arbeitet bei ___ großen Firma (eine große Firma).", "correct": "einer", "options": ["eine", "einer", "einem"] },
+{ "id": "q8", "text": "Ich gehe gern mit ___ Freunden (meine Freunde, Plural) ins Kino.", "correct": "meinen", "options": ["meine", "meinem", "meinen"] },
+{ "id": "q9", "text": "Wir fahren mit ___ Zug (der Zug) nach Douala.", "correct": "dem", "options": ["dem", "den", "der"] },
+{ "id": "q10", "text": "Außer ___ Bruder (mein Bruder) sind heute alle zu Hause.", "correct": "meinem", "options": ["mein", "meinen", "meinem"] }
+]
+},
+{
+    "id": "0031",
+    "titre": "Die Präpositionen mit dem Akkusativ",
+    "definition": "Nach den festen Akkusativpräpositionen „durch, für, gegen, ohne, um“ steht das Nomen oder Pronomen immer im Akkusativ. Im Akkusativ ändern sich nur die maskulinen Artikel: „der“ wird zu „den“ und „ein“ wird zu „einen“ (feminin, neutral und Plural bleiben unverändert).",
+    "examples": [
+      "durch den Park, für meinen Vater, gegen die Wand, ohne einen Schirm, um acht Uhr"
+    ],
+    "exampleSentences": [
+      "Dieses Geschenk ist für meinen Bruder.",
+      "Wir gehen gern durch den großen Stadtpark spazieren.",
+      "Ohne meinen Regenschirm gehe ich heute nicht aus dem Haus."
+    ],
+    "instruction": "Wählen Sie die richtige Form im Akkusativ nach einer Akkusativpräposition:",
+    "questions": [
+      { "id": "q1", "text": "Dieses schöne Buch ist für ___ Vater (mein Vater).", "correct": "meinen", "options": ["mein", "meinen", "meinem"] },
+      { "id": "q2", "text": "Wir laufen jeden Morgen durch ___ Park (der Park).", "correct": "den", "options": ["der", "dem", "den"] },
+      { "id": "q3", "text": "Ohne ___ Schlüssel (der Schlüssel) kann ich die Tür nicht öffnen.", "correct": "den", "options": ["den", "der", "dem"] },
+      { "id": "q4", "text": "Am Samstag spielt unsere Mannschaft gegen ___ Meister (der Meister).", "correct": "den", "options": ["der", "den", "dem"] },
+      { "id": "q5", "text": "Die Kinder sitzen fröhlich um ___ Tisch (der Tisch).", "correct": "den", "options": ["dem", "der", "den"] },
+      { "id": "q6", "text": "Paul kauft Blumen für ___ Mutter (seine Mutter).", "correct": "seine", "options": ["seine", "seiner", "seinen"] },
+      { "id": "q7", "text": "Ich trinke meinen Kaffee immer ohne ___ Zucker (der Zucker).", "correct": "den", "options": ["dem", "den", "der"] },
+      { "id": "q8", "text": "Der Fluss fließt mitten durch ___ Stadt (die Stadt).", "correct": "die", "options": ["der", "dem", "die"] },
+      { "id": "q9", "text": "Wir haben eine Überraschung für ___ Kind (das Kind).", "correct": "das", "options": ["das", "den", "dem"] },
+      { "id": "q10", "text": "Er fährt leider ohne ___ Führerschein (ein Führerschein) Auto.", "correct": "einen", "options": ["ein", "einen", "einem"] }
+    ]
+  },
+  {
+    "id": "0032",
+    "titre": "Die Adjektive im einfachen Gebrauch",
+    "definition": "Steht ein Adjektiv nach den Verben „sein“, „werden“ oder „bleiben“ (prädikativer Gebrauch) oder beschreibt es ein Verb (adverbialer Gebrauch), bleibt es im Deutschen unverändert und erhält keine Endung.",
+    "examples": [
+      "Der Mann ist groß. / Die Frau ist groß. / Das Kind ist groß. / Er läuft schnell."
+    ],
+    "exampleSentences": [
+      "Das Wetter ist heute sehr angenehm.",
+      "Die Häuser in dieser Straße sind alt, aber schön.",
+      "Meine Schwester spricht sehr deutlich und langsam."
+    ],
+    "instruction": "Wählen Sie das passende Adjektiv bzw. Gegenteil im einfachen Gebrauch:",
+    "questions": [
+      { "id": "q1", "text": "Was ist das Gegenteil von 'groß' im Satz: 'Das Haus ist nicht groß, es ist ___.'?", "correct": "klein", "options": ["lang", "klein", "schwer"] },
+      { "id": "q2", "text": "Der Koffer wiegt dreißig Kilo. Er ist sehr ___.", "correct": "schwer", "options": ["leicht", "schmal", "schwer"] },
+      { "id": "q3", "text": "Welche Form ist richtig? 'Die neuen Schuhe sind sehr ___.'", "correct": "bequem", "options": ["bequem", "bequeme", "bequemen"] },
+      { "id": "q4", "text": "Was ist das Gegenteil von 'billig' im Satz: 'Dieser Mantel ist nicht billig, er ist sehr ___.'?", "correct": "teuer", "options": ["kalt", "teuer", "leer"] },
+      { "id": "q5", "text": "Ein Gepard läuft nicht langsam, sondern sehr ___.", "correct": "schnell", "options": ["leise", "dunkel", "schnell"] },
+      { "id": "q6", "text": "Welche Form ist richtig? 'Das Wasser im See ist im Sommer ___.'", "correct": "warm", "options": ["warm", "warme", "warmes"] },
+      { "id": "q7", "text": "Was ist das Gegenteil von 'sauber' im Satz: 'Die Hände sind nach der Gartenarbeit ___.'?", "correct": "schmutzig", "options": ["pünktlich", "schmutzig", "freundlich"] },
+      { "id": "q8", "text": "Die Prüfung war überhaupt nicht schwer, sie war ganz ___.", "correct": "leicht (einfach)", "options": ["dick", "müde", "leicht (einfach)"] },
+      { "id": "q9", "text": "Welche Form ist richtig? 'Unsere Nachbarn sind immer sehr ___.'", "correct": "freundlich", "options": ["freundlich", "freundliche", "freundlichen"] },
+      { "id": "q10", "text": "Im Winter wird es abends schon um siebzehn Uhr ___.", "correct": "dunkel", "options": ["hell", "dunkel", "süß"] }
+    ]
+  },
+  {
+    "id": "0033",
+    "titre": "Die Adverbien der Häufigkeit und Zeit",
+    "definition": "Adverbien der Häufigkeit (immer, oft, manchmal, selten, nie) zeigen an, wie oft etwas geschieht. Adverbien der Zeit (heute, gestern, morgen, jetzt, bald, früh, spät) geben den Zeitpunkt an. Sie verändern ihre Form nicht.",
+    "examples": [
+      "immer (100 %), oft (70 %), manchmal (40 %), selten (15 %), nie (0 %) / heute, gestern, morgen, jetzt, bald"
+    ],
+    "exampleSentences": [
+      "Ich trinke morgens immer eine Tasse Tee.",
+      "Gestern waren wir im Museum, und morgen fahren wir ans Meer.",
+      "Er kommt selten zu spät zur Arbeit."
+    ],
+    "instruction": "Wählen Sie das passende Häufigkeits- oder Zeitadverb:",
+    "questions": [
+      { "id": "q1", "text": "Paul hasst Kaffee; er trinkt ___ Kaffee (0 %).", "correct": "nie", "options": ["immer", "nie", "oft"] },
+      { "id": "q2", "text": "Heute ist Mittwoch. Welcher Tag war ___?", "correct": "gestern (Dienstag)", "options": ["morgen", "übermorgen", "gestern (Dienstag)"] },
+      { "id": "q3", "text": "Die Sonne geht ___ im Osten auf — jeden einzelnen Tag!", "correct": "immer", "options": ["immer", "selten", "nie"] },
+      { "id": "q4", "text": "Wir fahren nicht jede Woche ans Meer, nur ___ im Sommer.", "correct": "manchmal", "options": ["nie", "manchmal", "immer"] },
+      { "id": "q5", "text": "Beeil dich, der Film fängt ___ in fünf Minuten an!", "correct": "bald (gleich)", "options": ["gestern", "damals", "bald (gleich)"] },
+      { "id": "q6", "text": "Heute ist Freitag. Welcher Tag ist ___?", "correct": "morgen (Samstag)", "options": ["morgen (Samstag)", "gestern", "vorgestern"] },
+      { "id": "q7", "text": "In der Wüste regnet es fast gar nicht — es regnet dort sehr ___.", "correct": "selten", "options": ["oft", "selten", "immer"] },
+      { "id": "q8", "text": "Was machst du gerade ___ in diesem Moment?", "correct": "jetzt", "options": ["morgen", "gestern", "jetzt"] },
+      { "id": "q9", "text": "Anna treibt viermal pro Woche Sport; sie geht sehr ___ joggen.", "correct": "oft", "options": ["oft", "nie", "selten"] },
+      { "id": "q10", "text": "Der Unterricht beginnt um acht Uhr, aber Lukas kommt schon um halb acht — er ist sehr ___ da.", "correct": "früh", "options": ["spät", "früh", "nie"] }
+    ]
+  },
+  {
+    "id": "0034",
+    "titre": "Die Konjunktionen: und, oder, aber und denn",
+    "definition": "Die koordinierenden Konjunktionen „und“ (Aufzählung/Ergänzung), „oder“ (Alternative/Wahl), „aber“ (Gegensatz/Einschränkung) und „denn“ (Begründung) verbinden zwei Hauptsätze miteinander. Sie stehen auf Position 0 und verändern die Wortstellung im zweiten Hauptsatz nicht (das Verb bleibt auf Position 2).",
+    "examples": [
+      "Ich lerne Deutsch und mein Bruder lernt Englisch. / Möchtest du Tee oder Kaffee? / Er ist müde, aber er arbeitet weiter. / Ich bleibe zu Hause, denn ich bin krank."
+    ],
+    "exampleSentences": [
+      "Wir kaufen Äpfel und Bananen auf dem Markt.",
+      "Das Hotel ist klein, aber es ist sehr sauber.",
+      "Sie nimmt einen Regenschirm mit, denn es regnet draußen."
+    ],
+    "instruction": "Wählen Sie die richtige Konjunktion („und“, „oder“, „aber“ oder „denn“):",
+    "questions": [
+      { "id": "q1", "text": "Möchtest du lieber einen Tee ___ einen Kaffee trinken?", "correct": "oder", "options": ["aber", "oder", "denn"] },
+      { "id": "q2", "text": "Ich gehe heute nicht zur Arbeit, ___ ich habe hohes Fieber.", "correct": "denn", "options": ["oder", "und", "denn"] },
+      { "id": "q3", "text": "Der Mantel ist sehr elegant, ___ er ist leider zu teuer für mich.", "correct": "aber", "options": ["aber", "denn", "oder"] },
+      { "id": "q4", "text": "Meine Schwester spielt Klavier ___ mein Bruder spielt Gitarre.", "correct": "und", "options": ["denn", "und", "oder"] },
+      { "id": "q5", "text": "Wir müssen uns beeilen, ___ der Zug fährt gleich ab!", "correct": "denn", "options": ["aber", "oder", "denn"] },
+      { "id": "q6", "text": "Fahren wir am Wochenende ans Meer ___ bleiben wir in der Stadt?", "correct": "oder", "options": ["oder", "denn", "aber"] },
+      { "id": "q7", "text": "Er lernt erst seit drei Monaten Deutsch, ___ er spricht schon sehr gut.", "correct": "aber", "options": ["denn", "aber", "oder"] },
+      { "id": "q8", "text": "Paul kauft Brot, Käse ___ frische Tomaten.", "correct": "und", "options": ["aber", "denn", "und"] },
+      { "id": "q9", "text": "Nimm bitte eine warme Jacke mit, ___ draußen ist es sehr windig.", "correct": "denn", "options": ["denn", "oder", "aber"] },
+      { "id": "q10", "text": "Das Restaurant ist oft voll, ___ das Essen schmeckt dort ausgezeichnet.", "correct": "aber", "options": ["oder", "aber", "denn"] }
+    ]
+  },
+  {
+    "id": "0035",
+    "titre": "Die Satzstellung mit Modalverben",
+    "definition": "In Sätzen mit einem Modalverb (können, müssen, wollen, dürfen, sollen, möchten) bilden die Verben eine Satzklammer: Das konjugierte Modalverb steht auf Position 2 (in Ja/Nein-Fragen auf Position 1), und das Vollverb steht unverändert im Infinitiv ganz am Satzende.",
+    "examples": [
+      "Aussagesatz: Ich (1) möchte (2) heute Abend ins Kino gehen (Ende). / Frage: Kannst (1) du mir bitte helfen (Ende)?"
+    ],
+    "exampleSentences": [
+"Wir müssen morgen früh um sieben Uhr aufstehen.",
+"Kann dein Bruder gut Fußball spielen?",
+"Am Wochenende wollen meine Eltern ihre Freunde besuchen."
+],
+"instruction": "Wählen Sie den Satz mit der richtigen Wortstellung bei Modalverben:",
+"questions": [
+{ "id": "q1", "text": "Ordnen Sie richtig: 'Deutsch / ich / gut / lernen / möchte'", "correct": "Ich möchte gut Deutsch lernen.", "options": ["Ich gut Deutsch lernen möchte.", "Ich möchte gut Deutsch lernen.", "Möchte ich gut Deutsch lernen."] },
+{ "id": "q2", "text": "Ordnen Sie richtig: 'morgen / wir / früh / aufstehen / müssen'", "correct": "Wir müssen morgen früh aufstehen.", "options": ["Wir müssen aufstehen morgen früh.", "Morgen wir müssen früh aufstehen.", "Wir müssen morgen früh aufstehen."] },
+{ "id": "q3", "text": "Ordnen Sie die Frage richtig: 'du / schwimmen / gut / kannst'", "correct": "Kannst du gut schwimmen?", "options": ["Kannst du gut schwimmen?", "Du kannst gut schwimmen?", "Kannst gut schwimmen du?"] },
+{ "id": "q4", "text": "Wo steht das Vollverb im Infinitiv in einem deutschen Aussagesatz mit Modalverb?", "correct": "ganz am Satzende", "options": ["direkt hinter dem Modalverb auf Position 3", "ganz am Satzende", "auf Position 1"] },
+{ "id": "q5", "text": "Ordnen Sie richtig: 'am Samstag / Anna / ins Museum / gehen / will'", "correct": "Am Samstag will Anna ins Museum gehen.", "options": ["Am Samstag Anna will ins Museum gehen.", "Am Samstag will ins Museum gehen Anna.", "Am Samstag will Anna ins Museum gehen."] },
+{ "id": "q6", "text": "Ordnen Sie richtig: 'hier / man / nicht / parken / darf'", "correct": "Hier darf man nicht parken.", "options": ["Hier darf man nicht parken.", "Hier man darf nicht parken.", "Darf hier man nicht parken."] },
+{ "id": "q7", "text": "Ordnen Sie die W-Frage richtig: 'was / ihr / am Wochenende / machen / wollt'", "correct": "Was wollt ihr am Wochenende machen?", "options": ["Was ihr wollt am Wochenende machen?", "Was wollt ihr am Wochenende machen?", "Was wollt machen ihr am Wochenende?"] },
+{ "id": "q8", "text": "Ordnen Sie richtig: 'der Arzt / sagt, / viel Wasser / ich / trinken / soll'", "correct": "Ich soll viel Wasser trinken.", "options": ["Ich trinken soll viel Wasser.", "Viel Wasser ich soll trinken.", "Ich soll viel Wasser trinken."] },
+{ "id": "q9", "text": "Ordnen Sie die höfliche Bitte richtig: 'Sie / mir / helfen / können / bitte'", "correct": "Können Sie mir bitte helfen?", "options": ["Können Sie mir bitte helfen?", "Sie können mir bitte helfen?", "Können helfen Sie mir bitte?"] },
+{ "id": "q10", "text": "Ordnen Sie richtig: 'wir / heute Abend / zusammen / kochen / möchten'", "correct": "Wir möchten heute Abend zusammen kochen.", "options": ["Wir heute Abend möchten zusammen kochen.", "Wir möchten heute Abend zusammen kochen.", "Wir möchten kochen heute Abend zusammen."] }
+]
+},
+{
+    "id": "0036",
+    "titre": "Der Dativ: Verwendung und Artikel",
+    "definition": "Der Dativ ist der Wem-Fall und bezeichnet meist den Empfänger einer Handlung (indirektes Objekt) oder steht nach Dativpräpositionen und Dativverben. Im Dativ ändern sich alle Artikel: maskulin „dem/einem“, feminin „der/einer“, neutral „dem/einem“ und Plural „den/-“ (plus Endung -n am Pluralnomen).",
+    "examples": [
+      "dem Mann / einem Mann, der Frau / einer Frau, dem Kind / einem Kind, den Kindern"
+    ],
+    "exampleSentences": [
+      "Ich gebe dem Kind einen Apfel.",
+      "Wir helfen einer alten Nachbarin.",
+      "Die Lehrerin erklärt den Schülern die Regel."
+    ],
+    "instruction": "Wählen Sie den richtigen Artikel im Dativ:",
+    "questions": [
+      { "id": "q1", "text": "Ich schenke ___ Freund (der Freund) ein interessantes Buch.", "correct": "dem", "options": ["den", "dem", "der"] },
+      { "id": "q2", "text": "Die Mutter gibt ___ Kind (das Kind) ein Glas Milch.", "correct": "dem", "options": ["das", "den", "dem"] },
+      { "id": "q3", "text": "Wir danken ___ Lehrerin (die Lehrerin) für ihre Hilfe.", "correct": "der", "options": ["der", "die", "dem"] },
+      { "id": "q4", "text": "Er hilft ___ älteren Mann (ein älterer Mann) über die Straße.", "correct": "einem", "options": ["einen", "einem", "einer"] },
+      { "id": "q5", "text": "Mit welchem Fragewort fragt man nach einer Person im Dativ?", "correct": "Wem?", "options": ["Wen?", "Wer?", "Wem?"] },
+      { "id": "q6", "text": "Das Geschenk gehört ___ Kindern (die Kinder, Plural).", "correct": "den", "options": ["den", "die", "dem"] },
+      { "id": "q7", "text": "Sie antwortet ___ Kollegin (eine Kollegin) sofort per E-Mail.", "correct": "einer", "options": ["eine", "einer", "einem"] },
+      { "id": "q8", "text": "Der Kaffee schmeckt ___ Gast (der Gast) ausgezeichnet.", "correct": "dem", "options": ["den", "der", "dem"] },
+      { "id": "q9", "text": "Ich gratuliere ___ Mädchen (das Mädchen) zum Geburtstag.", "correct": "dem", "options": ["dem", "das", "der"] },
+      { "id": "q10", "text": "Der Chef erklärt ___ Mitarbeitern (die Mitarbeiter, Plural) den neuen Plan.", "correct": "den", "options": ["die", "den", "dem"] }
+    ]
+  },
+  {
+    "id": "0037",
+    "titre": "Personalpronomen im Dativ",
+    "definition": "Personalpronomen im Dativ ersetzen das indirekte Objekt im Satz: mir (ich), dir (du), ihm (er), ihr (sie), ihm (es), uns (wir), euch (ihr) sowie ihnen/Ihnen (sie/Sie).",
+    "examples": [
+      "mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen / Wie geht es dir? / Ich helfe ihm."
+    ],
+    "exampleSentences": [
+      "Kannst du mir bitte kurz das Salz reichen?",
+      "Der neue Mantel steht ihr wirklich sehr gut.",
+      "Wir danken Ihnen herzlich für die Einladung, Frau Becker."
+    ],
+    "instruction": "Wählen Sie das richtige Personalpronomen im Dativ:",
+    "questions": [
+      { "id": "q1", "text": "Hallo Anna, wie geht es ___ heute?", "correct": "dir", "options": ["dich", "dir", "du"] },
+      { "id": "q2", "text": "Paul hat morgen Geburtstag. Ich schenke ___ eine Uhr.", "correct": "ihm", "options": ["ihn", "er", "ihm"] },
+      { "id": "q3", "text": "Können Sie ___ bitte sagen, wie spät es ist?", "correct": "mir", "options": ["mir", "mich", "ich"] },
+      { "id": "q4", "text": "Das ist meine Schwester. Diese Tasche gehört ___.", "correct": "ihr", "options": ["sie", "ihr", "ihm"] },
+      { "id": "q5", "text": "Unsere Nachbarn ziehen um, deshalb helfen wir ___ am Samstag.", "correct": "ihnen", "options": ["sie", "euch", "ihnen"] },
+      { "id": "q6", "text": "Kinder, schmeckt ___ der Kuchen?", "correct": "euch", "options": ["euch", "ihr", "uns"] },
+      { "id": "q7", "text": "Unser Lehrer erklärt ___ die Grammatik sehr geduldig.", "correct": "uns", "options": ["wir", "uns", "ihnen"] },
+      { "id": "q8", "text": "Herr Schmidt, passt ___ der Termin am Donnerstag um zehn Uhr?", "correct": "Ihnen", "options": ["Sie", "euch", "Ihnen"] },
+      { "id": "q9", "text": "Das Baby weint; die Mutter gibt ___ seine Flasche.", "correct": "ihm", "options": ["ihm", "es", "ihr"] },
+      { "id": "q10", "text": "Ich danke ___ sehr für deine schnelle Antwort, Lukas!", "correct": "dir", "options": ["dich", "dir", "ihm"] }
+    ]
+  },
+  {
+    "id": "0038",
+    "titre": "Possessivartikel im Dativ",
+    "definition": "Im Dativ erhalten die Possessivartikel (mein, dein, sein, ihr, unser, euer, ihr/Ihr) die gleichen Endungen wie der bestimmte Artikel: -em bei maskulin und neutral (meinem Vater, meinem Kind), -er bei feminin (meiner Mutter) und -en bei Plural (meinen Freunden + -n am Nomen).",
+    "examples": [
+      "mit meinem Bruder, mit meiner Schwester, mit meinem Kind, mit meinen Freunden"
+    ],
+    "exampleSentences": [
+      "Ich fahre am Wochenende zu meinen Eltern.",
+      "Sie spricht gerade mit ihrer Lehrerin.",
+      "Wir helfen unserem Nachbarn im Garten."
+    ],
+    "instruction": "Wählen Sie den richtigen Possessivartikel im Dativ:",
+    "questions": [
+      { "id": "q1", "text": "Ich gehe heute Nachmittag mit ___ Freund (mein Freund) ins Kino.", "correct": "meinem", "options": ["meinen", "meinem", "meiner"] },
+      { "id": "q2", "text": "Anna wohnt noch bei ___ Eltern (ihre Eltern, Plural).", "correct": "ihren", "options": ["ihre", "ihrem", "ihren"] },
+      { "id": "q3", "text": "Paul hilft ___ Schwester (seine Schwester) bei den Hausaufgaben.", "correct": "seiner", "options": ["seiner", "seine", "seinem"] },
+      { "id": "q4", "text": "Wir danken ___ Lehrer (unser Lehrer) für den tollen Unterricht.", "correct": "unserem", "options": ["unseren", "unserem", "unserer"] },
+      { "id": "q5", "text": "Wie geht es ___ Großmutter (deine Großmutter), Lukas?", "correct": "deiner", "options": ["deine", "deinem", "deiner"] },
+      { "id": "q6", "text": "Das Spielzeug gehört ___ Kind (ihr Kind, neutral).", "correct": "ihrem", "options": ["ihrem", "ihren", "ihrer"] },
+      { "id": "q7", "text": "Kinder, fahrt ihr mit ___ Vater (euer Vater) nach Douala?", "correct": "eurem", "options": ["euren", "eurem", "eurer"] },
+      { "id": "q8", "text": "Frau Weber, ich gratuliere ___ Sohn (Ihr Sohn) herzlich zur Prüfung!", "correct": "Ihrem", "options": ["Ihren", "Ihrer", "Ihrem"] },
+      { "id": "q9", "text": "Er spielt oft mit ___ Hund (sein Hund) im Park.", "correct": "seinem", "options": ["seinem", "seinen", "seiner"] },
+      { "id": "q10", "text": "Wir treffen uns morgen bei ___ Freunden (unsere Freunde, Plural).", "correct": "unseren", "options": ["unsere", "unseren", "unserem"] }
+    ]
+  },
+  {
+    "id": "0039",
+    "titre": "Die Wechselpräpositionen mit Dativ und Akkusativ",
+    "definition": "Wechselpräpositionen (in, an, auf, über, unter, vor, hinter, neben, zwischen) stehen mit dem Dativ bei statischen Verben des Ortes (liegen, stehen, sitzen, hängen — Frage: Wo?) und mit dem Akkusativ bei Verben der gerichteten Bewegung (legen, stellen, setzen, hängen — Frage: Wohin?).",
+    "examples": [
+      "Wo? (Dativ): Die Tasse steht auf dem Tisch. / Wohin? (Akkusativ): Ich stelle die Tasse auf den Tisch."
+    ],
+    "exampleSentences": [
+      "Der Schlüssel liegt neben dem Telefon (Wo? -> Dativ).",
+      "Ich lege den Schlüssel neben das Telefon (Wohin? -> Akkusativ).",
+      "Die Kinder setzen sich auf das Sofa (Wohin? -> Akkusativ)."
+    ],
+    "instruction": "Wählen Sie den richtigen Kasus (Dativ oder Akkusativ) nach einer Wechselpräposition:",
+    "questions": [
+      { "id": "q1", "text": "Ich stelle die Blumen ___ Tisch (der Tisch, Wohin? -> Akkusativ).", "correct": "auf den", "options": ["auf dem", "auf den", "auf der"] },
+      { "id": "q2", "text": "Die Blumen stehen jetzt schön ___ Tisch (der Tisch, Wo? -> Dativ).", "correct": "auf dem", "options": ["auf den", "auf der", "auf dem"] },
+      { "id": "q3", "text": "Wir hängen den neuen Spiegel ___ Wand (die Wand, Wohin? -> Akkusativ).", "correct": "an die", "options": ["an die", "an der", "an dem"] },
+      { "id": "q4", "text": "Der Spiegel hängt schon ___ Wand (die Wand, Wo? -> Dativ).", "correct": "an der", "options": ["an die", "an der", "an den"] },
+      { "id": "q5", "text": "Paul legt sein Heft ___ Tasche (seine Tasche, Wohin? -> Akkusativ).", "correct": "in seine", "options": ["in seiner", "in seinem", "in seine"] },
+      { "id": "q6", "text": "Das Heft liegt noch ___ Tasche (seine Tasche, Wo? -> Dativ).", "correct": "in seiner", "options": ["in seiner", "in seine", "in seinen"] },
+      { "id": "q7", "text": "Die Katze springt schnell ___ Bett (das Bett, Wohin? -> Akkusativ).", "correct": "unter das", "options": ["unter dem", "unter das", "unter den"] },
+      { "id": "q8", "text": "Jetzt schläft die Katze ruhig ___ Bett (das Bett, Wo? -> Dativ).", "correct": "unter dem", "options": ["unter das", "unter den", "unter dem"] },
+      { "id": "q9", "text": "Bitte setz dich ___ Stuhl (dieser Stuhl, Wohin? -> Akkusativ)!", "correct": "auf diesen", "options": ["auf diesen", "auf diesem", "auf dieser"] },
+      { "id": "q10", "text": "Der Gast sitzt bequem ___ Sessel (der Sessel, Wo? -> Dativ).", "correct": "in dem (im)", "options": ["in den", "in dem (im)", "ins"] }
+    ]
+  },
+  {
+    "id": "0040",
+    "titre": "Die Verben mit Dativ",
+    "definition": "Einige wichtige deutsche Verben verlangen immer ein Objekt im Dativ (Wem?), auch wenn im Französischen oder Englischen ein direktes Objekt steht. Dazu gehören: helfen, danken, gefallen, gehören, schmecken, passen, gratulieren, antworten und folgen.",
+    "examples": [
+      "helfen (Ich helfe dir), danken (Wir danken Ihnen), gefallen (Das Bild gefällt mir), gehören (Das Auto gehört meinem Vater)"
+    ],
+    "exampleSentences": [
+      "Kannst du mir bitte beim Tragen helfen?",
+      "Diese Musik gefällt unseren Gästen sehr gut.",
+      "Wem gehört dieser rote Regenschirm?"
+    ],
+    "instruction": "Wählen Sie die richtige Dativform nach einem Dativverb:",
+    "questions": [
+{ "id": "q1", "text": "Diese neue Jacke gefällt ___ (ich) wirklich sehr gut!", "correct": "mir", "options": ["mich", "mir", "ich"] },
+{ "id": "q2", "text": "Wir gratulieren ___ (unsere Freundin) herzlich zum Examen.", "correct": "unserer Freundin", "options": ["unsere Freundin", "unseren Freundin", "unserer Freundin"] },
+{ "id": "q3", "text": "Schmeckt ___ (ihr) das Essen in diesem Restaurant?", "correct": "euch", "options": ["euch", "ihr", "uns"] },
+{ "id": "q4", "text": "Der blaue Rucksack gehört ___ (der Schüler) dort.", "correct": "dem Schüler", "options": ["den Schüler", "dem Schüler", "der Schüler"] },
+{ "id": "q5", "text": "Warum antwortest du ___ (dein Bruder) nicht?", "correct": "deinem Bruder", "options": ["deinen Bruder", "dein Bruder", "deinem Bruder"] },
+{ "id": "q6", "text": "Die neuen Schuhe passen ___ (sie, Singular) perfekt.", "correct": "ihr", "options": ["ihr", "sie", "ihm"] },
+{ "id": "q7", "text": "Der Hund folgt ___ (sein Herrchen, neutral) auf Schritt und Tritt.", "correct": "seinem Herrchen", "options": ["sein Herrchen", "seinem Herrchen", "seinen Herrchen"] },
+{ "id": "q8", "text": "Wir danken ___ (Sie, Höflichkeitsform) vielmals für Ihre Geduld.", "correct": "Ihnen", "options": ["Sie", "euch", "Ihnen"] },
+{ "id": "q9", "text": "Kannst du ___ (wir) morgen beim Umzug helfen?", "correct": "uns", "options": ["uns", "wir", "ihnen"] },
+{ "id": "q10", "text": "Das kalte Wetter schadet ___ (die Pflanzen, Plural) auf dem Balkon.", "correct": "den Pflanzen", "options": ["die Pflanzen", "dem Pflanzen", "den Pflanzen"] }
+]
+},
+{
+    "id": "0041",
+    "titre": "Die Verben mit Akkusativ und Dativ",
+    "definition": "Verben des Gebens, Mitteilens und Erklärens (z. B. geben, schenken, schicken, zeigen, kaufen, erklären, empfehlen) verlangen zwei Objekte: den Empfänger im Dativ (Wem?) und die Sache im Akkusativ (Was?). Bei zwei Nomen steht Dativ vor Akkusativ; ist das Akkusativobjekt ein Pronomen, steht es vor dem Dativ.",
+    "examples": [
+      "Ich schenke meinem Bruder (Dativ) ein Buch (Akkusativ). / Ich schenke es (Akkusativ) ihm (Dativ)."
+    ],
+    "exampleSentences": [
+      "Die Lehrerin erklärt den Schülern die neue Regel.",
+      "Kannst du mir bitte den Weg zum Bahnhof zeigen?",
+      "Mein Onkel schickt uns aus Deutschland ein Paket."
+    ],
+    "instruction": "Wählen Sie die richtige Kombination aus Dativ und Akkusativ:",
+    "questions": [
+      { "id": "q1", "text": "Ich kaufe ___ (meine Mutter, Dativ) ___ (ein Blumenstrauß, Akkusativ).", "correct": "meiner Mutter einen Blumenstrauß", "options": ["meine Mutter ein Blumenstrauß", "meiner Mutter einen Blumenstrauß", "meinem Mutter einen Blumenstrauß"] },
+      { "id": "q2", "text": "Der Kellner bringt ___ (der Gast, Dativ) ___ (die Speisekarte, Akkusativ).", "correct": "dem Gast die Speisekarte", "options": ["den Gast die Speisekarte", "dem Gast der Speisekarte", "dem Gast die Speisekarte"] },
+      { "id": "q3", "text": "Kannst du ___ (ich, Dativ) bitte ___ (dein Kugelschreiber, Akkusativ) leihen?", "correct": "mir deinen Kugelschreiber", "options": ["mir deinen Kugelschreiber", "mich dein Kugelschreiber", "mir dein Kugelschreiber"] },
+      { "id": "q4", "text": "Paul zeigt ___ (seine Freunde, Plural Dativ) ___ (das neue Foto, Akkusativ).", "correct": "seinen Freunden das neue Foto", "options": ["seine Freunde das neue Foto", "seinen Freunden das neue Foto", "seinem Freunden den neuen Foto"] },
+      { "id": "q5", "text": "Welcher Satz hat die richtige Wortstellung bei Pronomen? ('das Buch' = es, 'der Freund' = ihm)", "correct": "Ich gebe es ihm morgen.", "options": ["Ich gebe ihm es morgen.", "Ich gebe es ihm morgen.", "Ich gebe es ihn morgen."] },
+      { "id": "q6", "text": "Wir empfehlen ___ (die Touristen, Plural Dativ) ___ (dieses Restaurant, Akkusativ).", "correct": "den Touristen dieses Restaurant", "options": ["die Touristen dieses Restaurant", "dem Touristen diesem Restaurant", "den Touristen dieses Restaurant"] },
+      { "id": "q7", "text": "Die Großmutter erzählt ___ (das Kind, Dativ) ___ (eine Geschichte, Akkusativ).", "correct": "dem Kind eine Geschichte", "options": ["dem Kind eine Geschichte", "das Kind eine Geschichte", "den Kind einen Geschichte"] },
+      { "id": "q8", "text": "Ich schreibe ___ (du, Dativ) heute Abend ___ (eine lange E-Mail, Akkusativ).", "correct": "dir eine lange E-Mail", "options": ["dich eine lange E-Mail", "dir eine lange E-Mail", "dir einen langen E-Mail"] },
+      { "id": "q9", "text": "Herr Klein schickt ___ (seine Chefin, Dativ) ___ (der Bericht, Akkusativ).", "correct": "seiner Chefin den Bericht", "options": ["seine Chefin der Bericht", "seiner Chefin dem Bericht", "seiner Chefin den Bericht"] },
+      { "id": "q10", "text": "Der Vater schenkt ___ (sein Sohn, Dativ) ___ (ein Fahrrad, Akkusativ).", "correct": "seinem Sohn ein Fahrrad", "options": ["seinem Sohn ein Fahrrad", "seinen Sohn ein Fahrrad", "seiner Sohn einen Fahrrad"] }
+    ]
+  },
+  {
+    "id": "0042",
+    "titre": "Das Perfekt mit „haben“",
+    "definition": "Das Perfekt ist die wichtigste Vergangenheitsform in der gesprochenen deutschen Sprache. Die meisten Verben—darunter alle transitiven Verben (mit Akkusativobjekt), alle reflexiven Verben und alle Modalverben—bilden das Perfekt mit dem Hilfsverb „haben“ im Präsens + Partizip II am Satzende.",
+    "examples": [
+      "Ich habe gestern Deutsch gelernt. / Wir haben einen Film gesehen. / Hast du gut geschlafen?"
+    ],
+    "exampleSentences": [
+      "Am Wochenende haben wir unsere Großeltern besucht.",
+      "Paul hat gestern eine leckere Suppe gekocht.",
+      "Ich habe das Buch schon zu Ende gelesen."
+    ],
+    "instruction": "Wählen Sie die richtige Perfektform mit dem Hilfsverb „haben“:",
+    "questions": [
+      { "id": "q1", "text": "Gestern ___ ich den ganzen Nachmittag für die Prüfung ___ (lernen).", "correct": "habe / gelernt", "options": ["bin / gelernt", "habe / gelernt", "habe / lernen"] },
+      { "id": "q2", "text": "Was ___ ihr am Samstagabend im Kino ___? (sehen)", "correct": "habt / gesehen", "options": ["seid / gesehen", "haben / geseht", "habt / gesehen"] },
+      { "id": "q3", "text": "Anna ___ gestern einen langen Brief an ihre Tante ___ (schreiben).", "correct": "hat / geschrieben", "options": ["hat / geschrieben", "ist / geschrieben", "hat / geschreibt"] },
+      { "id": "q4", "text": "Wir ___ heute Morgen frisches Obst auf dem Markt ___ (kaufen).", "correct": "haben / gekauft", "options": ["sind / gekauft", "haben / gekauft", "habt / gekaufen"] },
+      { "id": "q5", "text": "___ du schon dein Frühstück ___? (essen)", "correct": "Hast / gegessen", "options": ["Bist / gegessen", "Hast / geesst", "Hast / gegessen"] },
+      { "id": "q6", "text": "Meine Eltern ___ letztes Jahr ein neues Haus ___ (bauen).", "correct": "haben / gebaut", "options": ["haben / gebaut", "sind / gebaut", "haben / gebauen"] },
+      { "id": "q7", "text": "Lukas ___ mir bei den Hausaufgaben ___ (helfen).", "correct": "hat / geholfen", "options": ["ist / geholfen", "hat / geholfen", "hat / gehelft"] },
+      { "id": "q8", "text": "Ich ___ leider meine Schlüssel zu Hause ___ (vergessen).", "correct": "habe / vergessen", "options": ["bin / vergessen", "habe / gevergessen", "habe / vergessen"] },
+      { "id": "q9", "text": "Die Kinder ___ gestern sehr lange ___ (schlafen).", "correct": "haben / geschlafen", "options": ["haben / geschlafen", "sind / geschlafen", "haben / geschlaft"] },
+      { "id": "q10", "text": "Warum ___ er so laut ___? (lachen)", "correct": "hat / gelacht", "options": ["ist / gelacht", "hat / gelacht", "hat / gelachen"] }
+    ]
+  },
+  {
+    "id": "0043",
+    "titre": "Das Perfekt mit „sein“",
+    "definition": "Verben, die eine Ortsveränderung (Bewegung von A nach B: gehen, fahren, fliegen, laufen, kommen, reisen) oder eine Zustandsveränderung (aufwachen, einschlafen, wachsen, sterben) ausdrücken, sowie die Verben „sein“, „werden“ und „bleiben“ bilden das Perfekt mit „sein“ im Präsens + Partizip II am Satzende.",
+    "examples": [
+      "Ich bin nach Douala gefahren. / Er ist früh aufgewacht. / Wir sind drei Tage in Kribi geblieben."
+    ],
+    "exampleSentences": [
+      "Letzten Sommer sind wir mit dem Flugzeug nach Paris geflogen.",
+      "Der Zug ist pünktlich um acht Uhr angekommen.",
+      "Wo seid ihr am Wochenende gewesen?"
+    ],
+    "instruction": "Wählen Sie die richtige Perfektform mit dem Hilfsverb „sein“:",
+    "questions": [
+      { "id": "q1", "text": "Letzte Woche ___ meine Familie nach Yaoundé ___ (fahren).", "correct": "ist / gefahren", "options": ["hat / gefahren", "ist / gefahren", "ist / gefahrt"] },
+      { "id": "q2", "text": "Wann ___ du heute Morgen ___? (aufwachen)", "correct": "bist / aufgewacht", "options": ["hast / aufgewacht", "bist / aufgewachen", "bist / aufgewacht"] },
+      { "id": "q3", "text": "Wir ___ am Sonntag im Stadtpark spazieren ___ (gehen).", "correct": "sind / gegangen", "options": ["sind / gegangen", "haben / gegangen", "sind / gegangt"] },
+      { "id": "q4", "text": "Der kleine Junge ___ sehr schnell ___ (wachsen).", "correct": "ist / gewachsen", "options": ["hat / gewachsen", "ist / gewachsen", "ist / gewachst"] },
+      { "id": "q5", "text": "Wie lange ___ ihr in Berlin ___? (bleiben)", "correct": "seid / geblieben", "options": ["habt / geblieben", "seid / gebleibt", "seid / geblieben"] },
+      { "id": "q6", "text": "Gestern ___ ich sehr müde ___ (sein).", "correct": "bin / gewesen", "options": ["bin / gewesen", "habe / gewesen", "bin / gesein"] },
+      { "id": "q7", "text": "Das Flugzeug ___ um 10:15 Uhr in Frankfurt ___ (landen).", "correct": "ist / gelandet", "options": ["hat / gelandet", "ist / gelandet", "ist / gelanden"] },
+      { "id": "q8", "text": "Die Kinder ___ sofort im Auto ___ (einschlafen).", "correct": "sind / eingeschlafen", "options": ["haben / eingeschlafen", "sind / eingeschlaft", "sind / eingeschlafen"] },
+      { "id": "q9", "text": "Paul ___ gestern fünf Kilometer im Park ___ (laufen).", "correct": "ist / gelaufen", "options": ["ist / gelaufen", "hat / gelaufen", "ist / gelauft"] },
+      { "id": "q10", "text": "Meine Schwester ___ letztes Jahr Ärztin ___ (werden).", "correct": "ist / geworden", "options": ["hat / geworden", "ist / gewerdet", "ist / geworden"] }
+    ]
+  },
+  {
+    "id": "0044",
+    "titre": "Die Bildung des Partizip II",
+    "definition": "Das Partizip II wird meist mit der Vorsilbe „ge-“ gebildet: Bei regelmäßigen Verben lautet die Formel ge- + Stamm + -(e)t (gemacht, gearbeitet); bei unregelmäßigen Verben meist ge- + Stamm + -en (gesehen, getrunken). Bei trennbaren Verben steht „ge-“ zwischen Präfix und Stamm (eingekauft), bei untrennbaren Verben und Verben auf „-ieren“ entfällt „ge-“ (besucht, studiert).",
+    "examples": [
+      "machen -> gemacht / trinken -> getrunken / einkaufen -> eingekauft / besuchen -> besucht / telefonieren -> telefoniert"
+    ],
+    "exampleSentences": [
+      "Ich habe gestern lange mit meiner Freundin telefoniert.",
+      "Hast du die Aufgabe schon verstanden?",
+      "Wir haben am Morgen im Supermarkt eingekauft."
+    ],
+    "instruction": "Wählen Sie das korrekt gebildete Partizip II:",
+    "questions": [
+      { "id": "q1", "text": "Wie lautet das Partizip II von 'studieren' (Endung -ieren -> ohne ge-)?", "correct": "studiert", "options": ["gestudiert", "studiert", "studieren"] },
+{ "id": "q2", "text": "Wie lautet das Partizip II von 'aufstehen' (trennbares Präfix auf-)?", "correct": "aufgestanden", "options": ["geaufstanden", "aufgesteht", "aufgestanden"] },
+{ "id": "q3", "text": "Wie lautet das Partizip II von 'verstehen' (untrennbares Präfix ver-)?", "correct": "verstanden", "options": ["verstanden", "geverstanden", "vergestanden"] },
+{ "id": "q4", "text": "Wie lautet das Partizip II von 'arbeiten' (Stamm auf -t)?", "correct": "gearbeitet", "options": ["gearbeitt", "gearbeitet", "arbeiteten"] },
+{ "id": "q5", "text": "Wie lautet das Partizip II von 'anrufen' (trennbares Präfix an-)?", "correct": "angerufen", "options": ["geanrufen", "angeruft", "angerufen"] },
+{ "id": "q6", "text": "Wie lautet das Partizip II von 'bezahlen' (untrennbares Präfix be-)?", "correct": "bezahlt", "options": ["bezahlt", "gebezahlt", "begzahlt"] },
+{ "id": "q7", "text": "Wie lautet das Partizip II von 'fotografieren' (Endung -ieren)?", "correct": "fotografiert", "options": ["gefotografiert", "fotografiert", "fotografieren"] },
+{ "id": "q8", "text": "Wie lautet das Partizip II von 'mitbringen' (trennbares Präfix mit-)?", "correct": "mitgebracht", "options": ["gemitbracht", "mitgebringt", "mitgebracht"] },
+{ "id": "q9", "text": "Wie lautet das Partizip II von 'erklären' (untrennbares Präfix er-)?", "correct": "erklärt", "options": ["erklärt", "geerklärt", "ergeklärt"] },
+{ "id": "q10", "text": "Wie lautet das Partizip II von 'öffnen'?", "correct": "geöffnet", "options": ["geöffnt", "geöffnet", "öffnete"] }
+]
+},
+{
+"id": "0045",
+"titre": "Regelmäßige und unregelmäßige Partizipien",
+"definition": "Regelmäßige (schwache) Verben enden im Partizip II immer auf „-t“ ohne Vokalwechsel (gespielt, gekauft, gefragt). Unregelmäßige (starke) Verben enden auf „-en“ und ändern oft den Stammvokal (trinken -> getrunken, sprechen -> gesprochen, finden -> gefunden). Mischverben enden auf „-t“ mit Vokalwechsel (denken -> gedacht, wissen -> gewusst).",
+"examples": [
+"regelmäßig: spielen -> gespielt, wohnen -> gewohnt / unregelmäßig: trinken -> getrunken, nehmen -> genommen / Mischverb: bringen -> gebracht"
+],
+"exampleSentences": [
+"Wir haben viel Wasser getrunken und frisches Brot gegessen.",
+"Hast du deinen verlorenen Schlüssel wiedergefunden?",
+"Er hat an alles gedacht."
+],
+"instruction": "Wählen Sie das richtige regelmäßige oder unregelmäßige Partizip II:",
+"questions": [
+{ "id": "q1", "text": "Wie lautet das Partizip II von 'trinken'?", "correct": "getrunken", "options": ["getrinkt", "getrunken", "getranken"] },
+{ "id": "q2", "text": "Wie lautet das Partizip II von 'nehmen'?", "correct": "genommen", "options": ["genehmt", "genahmen", "genommen"] },
+{ "id": "q3", "text": "Wie lautet das Partizip II von 'finden'?", "correct": "gefunden", "options": ["gefunden", "gefindet", "gefanden"] },
+{ "id": "q4", "text": "Wie lautet das Partizip II von 'denken' (Mischverb)?", "correct": "gedacht", "options": ["gedenkt", "gedacht", "gedenken"] },
+{ "id": "q5", "text": "Wie lautet das Partizip II von 'sprechen'?", "correct": "gesprochen", "options": ["gesprecht", "gesprachen", "gesprochen"] },
+{ "id": "q6", "text": "Wie lautet das Partizip II von 'kaufen' (regelmäßig)?", "correct": "gekauft", "options": ["gekauft", "gekaufen", "gekieft"] },
+{ "id": "q7", "text": "Wie lautet das Partizip II von 'wissen' (Mischverb)?", "correct": "gewusst", "options": ["gewisst", "gewusst", "gewissen"] },
+{ "id": "q8", "text": "Wie lautet das Partizip II von 'schwimmen'?", "correct": "geschwommen", "options": ["geschwimmt", "geschwammen", "geschwommen"] },
+{ "id": "q9", "text": "Wie lautet das Partizip II von 'bringen' (Mischverb)?", "correct": "gebracht", "options": ["gebracht", "gebringt", "gebrungen"] },
+{ "id": "q10", "text": "Wie lautet das Partizip II von 'lesen'?", "correct": "gelesen", "options": ["gelest", "gelesen", "gelasen"] }
+]
+},
+{
+    "id": "0046",
+    "titre": "Das Präteritum von „sein“ und „haben“",
+    "definition": "Auch in der gesprochenen Sprache verwendet man für die Verben „sein“ und „haben“ in der Vergangenheit meistens das Präteritum statt des Perfekts: sein -> ich war, du warst, er/sie/es war, wir waren, ihr wart, sie/Sie waren; haben -> ich hatte, du hattest, er/sie/es hatte, wir hatten, ihr hattet, sie/Sie hatten.",
+    "examples": [
+      "Gestern war ich müde. / Wir waren im Kino. / Er hatte keine Zeit. / Hattet ihr Spaß?"
+    ],
+    "exampleSentences": [
+      "Letztes Wochenende waren wir am Strand in Kribi.",
+      "Ich hatte gestern leider keinen Regenschirm dabei.",
+      "Wo warst du gestern Abend?"
+    ],
+    "instruction": "Wählen Sie die richtige Präteritumform von „sein“ oder „haben“:",
+    "questions": [
+      { "id": "q1", "text": "Gestern ___ das Wetter wunderbar warm und sonnig.", "correct": "war", "options": ["wart", "war", "waren"] },
+      { "id": "q2", "text": "Wir ___ letzte Woche viel Arbeit im Büro.", "correct": "hatten", "options": ["hattet", "hatte", "hatten"] },
+      { "id": "q3", "text": "Wo ___ du gestern Nachmittag, Lukas?", "correct": "warst", "options": ["warst", "wart", "war"] },
+      { "id": "q4", "text": "Anna ___ am Montag leider Fieber und blieb im Bett.", "correct": "hatte", "options": ["hatten", "hatte", "hattest"] },
+      { "id": "q5", "text": "Kinder, ___ ihr gestern pünktlich in der Schule?", "correct": "wart", "options": ["waren", "warst", "wart"] },
+      { "id": "q6", "text": "Ich ___ als Kind einen kleinen weißen Hund.", "correct": "hatte", "options": ["hatte", "hattest", "hatten"] },
+      { "id": "q7", "text": "Meine Eltern ___ im Sommer zwei Wochen in Deutschland.", "correct": "waren", "options": ["war", "waren", "wart"] },
+      { "id": "q8", "text": "___ ihr am Wochenende schönes Wetter?", "correct": "Hattet", "options": ["Hatten", "Hattest", "Hattet"] },
+      { "id": "q9", "text": "Ich ___ gestern Abend sehr müde und bin früh schlafen gegangen.", "correct": "war", "options": ["war", "warst", "waren"] },
+      { "id": "q10", "text": "Herr Klein, ___ Sie früher auch ein Fahrrad?", "correct": "hatten", "options": ["hatte", "hattet", "hatten"] }
+    ]
+  },
+  {
+    "id": "0047",
+    "titre": "Das Präteritum der Modalverben",
+    "definition": "Modalverben bilden das Präteritum ohne Umlaut mit der Endung -te: können -> ich konnte, müssen -> ich musste, wollen -> ich wollte, dürfen -> ich durfte, sollen -> ich sollte, mögen -> ich mochte. In der 1. und 3. Person Singular sind die Formen identisch.",
+    "examples": [
+      "ich konnte, du konntest, er konnte / ich musste, wir mussten / ich wollte, sie wollten / ich durfte / ich sollte"
+    ],
+    "exampleSentences": [
+      "Gestern konnte ich nicht kommen, weil ich arbeiten musste.",
+      "Als Kind wollte mein Bruder immer Pilot werden.",
+      "Früher durften die Kinder nicht so lange fernsehen."
+    ],
+    "instruction": "Wählen Sie die richtige Präteritumform des Modalverbs:",
+    "questions": [
+      { "id": "q1", "text": "Gestern ___ ich leider nicht ins Kino mitkommen, weil ich lernen musste.", "correct": "konnte", "options": ["könnte", "konnte", "konnten"] },
+      { "id": "q2", "text": "Wir ___ gestern früh aufstehen, um den ersten Zug zu erreichen.", "correct": "mussten", "options": ["müssten", "musstet", "mussten"] },
+      { "id": "q3", "text": "Als Kind ___ Anna immer Ärztin werden.", "correct": "wollte", "options": ["wollte", "willte", "wollten"] },
+      { "id": "q4", "text": "Hier ___ man früher nicht parken.", "correct": "durfte", "options": ["dürfte", "durftest", "durfte"] },
+      { "id": "q5", "text": "___ du als Kind gern Spinat und Brokkoli?", "correct": "Mochtest", "options": ["Mögtest", "Mochtest", "Mochte"] },
+      { "id": "q6", "text": "Der Arzt sagte, ich ___ drei Tage im Bett bleiben.", "correct": "sollte", "options": ["sollte", "sollten", "solltest"] },
+      { "id": "q7", "text": "Warum ___ ihr gestern so schnell nach Hause gehen?", "correct": "musstet", "options": ["mussten", "müsstet", "musstet"] },
+      { "id": "q8", "text": "Paul ___ schon mit fünf Jahren sehr gut schwimmen.", "correct": "konnte", "options": ["konnte", "könnte", "konntest"] },
+      { "id": "q9", "text": "Die Touristen ___ das Museum besuchen, aber es war geschlossen.", "correct": "wollten", "options": ["wollte", "wollten", "wolltet"] },
+      { "id": "q10", "text": "Als Schüler ___ wir im Unterricht kein Handy benutzen.", "correct": "durften", "options": ["dürften", "durftet", "durften"] }
+    ]
+  },
+  {
+    "id": "0048",
+    "titre": "Der Vergleich zwischen Perfekt und Präteritum",
+    "definition": "Perfekt und Präteritum drücken beide abgeschlossene Handlungen in der Vergangenheit aus. Das Perfekt verwendet man vor allem in Gesprächen, E-Mails und im Alltag; das Präteritum verwendet man in Romanen, Zeitungsartikeln, Berichten sowie bei „sein“, „haben“ und den Modalverben.",
+    "examples": [
+      "Mündlich (Perfekt): Gestern habe ich einen Film gesehen. / Schriftlich (Präteritum): Gestern sah ich einen Film. / Immer Präteritum: Ich war krank."
+    ],
+    "exampleSentences": [
+      "Im Gespräch: Was hast du am Wochenende gemacht? — Ich war im Stadion.",
+      "In der Zeitung: Der Präsident eröffnete gestern die neue Brücke.",
+      "Gestern hatte ich keine Zeit, deshalb habe ich nicht angerufen."
+    ],
+    "instruction": "Wählen Sie die passende Vergangenheitsform (Perfekt oder Präteritum):",
+    "questions": [
+      { "id": "q1", "text": "Im Alltagsgespräch: 'Was ___ du gestern Abend ___?'", "correct": "hast / gemacht", "options": ["machtest / -", "hast / gemacht", "bist / gemacht"] },
+      { "id": "q2", "text": "Welche Form benutzt man auch im gesprochenen Deutsch fast immer für 'sein'?", "correct": "das Präteritum (ich war)", "options": ["das Futur I", "das Plusquamperfekt", "das Präteritum (ich war)"] },
+      { "id": "q3", "text": "In einem Märchenbuch: 'Es ___ einmal ein alter König, der drei Töchter ___.'", "correct": "war / hatte", "options": ["war / hatte", "ist gewesen / hat gehabt", "war / hat gehabt"] },
+      { "id": "q4", "text": "Im Gespräch mit Freunden: 'Letzten Sommer ___ wir nach Douala ___.'", "correct": "sind / gefahren", "options": ["fuhren / -", "sind / gefahren", "haben / gefahren"] },
+      { "id": "q5", "text": "In einem Zeitungsbericht: 'Viele Menschen ___ gestern an der Veranstaltung ___.'", "correct": "nahmen / teil", "options": ["haben / teilgenommen", "nahmen / teil", "sind / teilgenommen"] },
+      { "id": "q6", "text": "Im Gespräch: 'Ich ___ gestern leider nicht kommen, weil ich krank ___.'", "correct": "konnte / war", "options": ["habe gekonnt / bin gewesen", "konnte / bin gewesen", "konnte / war"] },
+      { "id": "q7", "text": "Wo wird das Präteritum bei Vollverben hauptsächlich verwendet?", "correct": "in geschriebenen Texten wie Romanen, Märchen und Zeitungsartikeln", "options": ["in geschriebenen Texten wie Romanen, Märchen und Zeitungsartikeln", "nur bei Fragen", "ausschließlich in der Zukunft"] },
+      { "id": "q8", "text": "Im Gespräch: 'Hast du das Buch schon ___?' — 'Ja, ich fand es super!'", "correct": "gelesen", "options": ["las", "gelesen", "lesen"] },
+      { "id": "q9", "text": "Gestern ___ wir großen Hunger und ___ eine Pizza bestellt.", "correct": "hatten / haben", "options": ["haben gehabt / hatten", "hatten / sind", "hatten / haben"] },
+      { "id": "q10", "text": "Welcher Satz klingt im mündlichen Gespräch am natürlichsten?", "correct": "Ich habe gestern meine Oma besucht.", "options": ["Ich habe gestern meine Oma besucht.", "Ich besuchte gestern meine Oma.", "Ich bin gestern meine Oma besucht."] }
+    ]
+  },
+  {
+    "id": "0049",
+    "titre": "Das Futur I",
+    "definition": "Das Futur I wird mit dem konjugierten Hilfsverb „werden“ (ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie/Sie werden) auf Position 2 und dem Infinitiv des Vollverbs am Satzende gebildet. Es drückt Pläne, Absichten, Vorhersagen oder Vermutungen aus.",
+    "examples": [
+      "Ich werde morgen nach Berlin fliegen. / Es wird bald regnen. / Wirst du uns besuchen?"
+    ],
+    "exampleSentences": [
+      "Nächstes Jahr werde ich an der Universität studieren.",
+      "Die Prüfung wird sicher nicht zu schwer sein.",
+      "Wir werden dir bei dem Umzug helfen."
+    ],
+    "instruction": "Wählen Sie die richtige Form des Futur I:",
+    "questions": [
+      { "id": "q1", "text": "Morgen ___ ich meinen Großvater im Krankenhaus ___ (besuchen).", "correct": "werde / besuchen", "options": ["wird / besuchen", "werde / besuchen", "werde / besucht"] },
+      { "id": "q2", "text": "Schau die dunklen Wolken an! Es ___ gleich stark ___ (regnen).", "correct": "wird / regnen", "options": ["werde / regnen", "werden / regnet", "wird / regnen"] },
+      { "id": "q3", "text": "___ du uns am Wochenende in Yaoundé ___? (besuchen)", "correct": "Wirst / besuchen", "options": ["Wirst / besuchen", "Werdst / besuchen", "Wird / besuchen"] },
+      { "id": "q4", "text": "Wir ___ nächstes Jahr eine neue Wohnung ___ (suchen).", "correct": "werden / suchen", "options": ["werdet / suchen", "werden / suchen", "wird / suchen"] },
+      { "id": "q5", "text": "Kinder, ___ ihr mir bitte beim Aufräumen ___? (helfen)", "correct": "werdet / helfen", "options": ["werden / helfen", "wirst / helfen", "werdet / helfen"] },
+      { "id": "q6", "text": "Paul ___ bestimmt die Prüfung ___ (bestehen).", "correct": "wird / bestehen", "options": ["wird / bestehen", "werde / bestehen", "wirst / bestanden"] },
+      { "id": "q7", "text": "Wo steht der Infinitiv in einem Hauptsatz im Futur I?", "correct": "ganz am Satzende", "options": ["auf Position 1", "direkt hinter 'werden'", "ganz am Satzende"] },
+      { "id": "q8", "text": "Meine Eltern ___ im August nach Kamerun ___ (reisen).", "correct": "werden / reisen", "options": ["werden / reisen", "wird / reisen", "werdet / gereist"] },
+{ "id": "q9", "text": "Ich verspreche dir, ich ___ immer pünktlich ___ (sein).", "correct": "werde / sein", "options": ["wird / sein", "werde / sein", "werde / gewesen"] },
+{ "id": "q10", "text": "Wann ___ das neue Museum in der Stadt ___? (eröffnen)", "correct": "wird / eröffnen", "options": ["werden / eröffnen", "wirst / eröffnen", "wird / eröffnen"] }
+]
+},
+{
+"id": "0050",
+"titre": "Die reflexiven Verben im Präsens",
+"definition": "Reflexive Verben beziehen sich auf das Subjekt zurück und stehen mit einem Reflexivpronomen (mich, dich, sich, uns, euch, sich). Typische reflexive Verben im Alltag sind: sich freuen, sich beeilen, sich ausruhen, sich treffen, sich interessieren für und sich erinnern an.",
+"examples": [
+"Ich freue mich. / Du beeilst dich. / Er ruht sich aus. / Wir treffen uns. / Ihr erinnert euch. / Sie interessieren sich."
+],
+"exampleSentences": [
+"Ich freue mich sehr auf die Sommerferien.",
+"Beeil dich bitte, der Bus kommt gleich!",
+"Am Wochenende ruhen wir uns zu Hause aus."
+],
+"instruction": "Wählen Sie das richtige Reflexivpronomen im Präsens:",
+"questions": [
+{ "id": "q1", "text": "Ich freue ___ sehr über dein schönes Geschenk!", "correct": "mich", "options": ["mir", "mich", "sich"] },
+{ "id": "q2", "text": "Paul interessiert ___ sehr für Geschichte und Musik.", "correct": "sich", "options": ["ihn", "ihm", "sich"] },
+{ "id": "q3", "text": "Wir treffen ___ morgen um drei Uhr vor dem Café.", "correct": "uns", "options": ["uns", "euch", "sich"] },
+{ "id": "q4", "text": "Warum beeilst du ___ nicht? Wir sind schon spät dran!", "correct": "dich", "options": ["dir", "dich", "sich"] },
+{ "id": "q5", "text": "Kinder, setzt ___ bitte auf eure Plätze!", "correct": "euch", "options": ["uns", "sich", "euch"] },
+{ "id": "q6", "text": "Nach der langen Wanderung ruht sie ___ auf dem Sofa aus.", "correct": "sich", "options": ["sich", "ihr", "sie"] },
+{ "id": "q7", "text": "Erinnerst du ___ noch an unseren ersten Schultag?", "correct": "dich", "options": ["sich", "dich", "mich"] },
+{ "id": "q8", "text": "Herr Weber, fühlen ___ heute schon etwas besser?", "correct": "Sie sich", "options": ["Sie euch", "ihr euch", "Sie sich"] },
+{ "id": "q9", "text": "Die Studenten bereiten ___ intensiv auf die Prüfung vor.", "correct": "sich", "options": ["sich", "uns", "ihnen"] },
+{ "id": "q10", "text": "Ich ärgere ___ manchmal über den starken Straßenverkehr.", "correct": "mich", "options": ["sich", "mich", "dich"] }
+]
+}
 ]
