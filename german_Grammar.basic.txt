@@ -1,188 +1,132 @@
 [
-{
-  "titre": "English Exercise 1",
-  "id": "exercise-1",
-  "slug": "exercise-1",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-1"
-},
-{
-  "titre": "English Exercise 2",
-  "id": "exercise-2",
-  "slug": "exercise-2",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/Vocab-2"
-},
-{
-  "titre": "English Exercise 3",
-  "id": "exercise-3",
-  "slug": "exercise-3",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-3"
-},
-{
-  "titre": "English Exercise 4",
-  "id": "exercise-4",
-  "slug": "exercise-4",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/Vocab-4"
-},
-{
-  "titre": "English Exercise 5",
-  "id": "exercise-5",
-  "slug": "exercise-5",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-5"
-},
-{
-  "titre": "English Exercise 6",
-  "id": "exercise-6",
-  "slug": "exercise-6",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-6"
-},
-{
-  "titre": "English Exercise 7",
-  "id": "exercise-7",
-  "slug": "exercise-7",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-7"
-},
-{
-  "titre": "English Exercise 8",
-  "id": "exercise-8",
-  "slug": "exercise-8",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-8"
-},
-{
-  "titre": "English Exercise 9",
-  "id": "exercise-9",
-  "slug": "exercise-9",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-9"
-},
-{
-  "titre": "English Exercise 10",
-  "id": "exercise-10",
-  "slug": "exercise-10",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-10"
-},
-{
-  "titre": "English Exercise 11",
-  "id": "exercise-11",
-  "slug": "exercise-11",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-11"
-},
-{
-  "titre": "English Exercise 12",
-  "id": "exercise-12",
-  "slug": "exercise-12",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-12"
-},
-{
-  "titre": "English Exercise 13",
-  "id": "exercise-13",
-  "slug": "exercise-13",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-13"
-},
-{
-  "titre": "English Exercise 14",
-  "id": "exercise-14",
-  "slug": "exercise-14",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-14"
-},
-{
-  "titre": "English Exercise 15",
-  "id": "exercise-15",
-  "slug": "exercise-15",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-15"
-},
-{
-  "titre": "English Exercise 16",
-  "id": "exercise-16",
-  "slug": "exercise-16",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-16"
-},
-{
-  "titre": "English Exercise 17",
-  "id": "exercise-17",
-  "slug": "exercise-17",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-17"
-},
-{
-  "titre": "English Exercise 18",
-  "id": "exercise-18",
-  "slug": "exercise-18",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-18"
-},
-{
-  "titre": "English Exercise 19",
-  "id": "exercise-19",
-  "slug": "exercise-19",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-19"
-},
-{
-  "titre": "English Exercise 20",
-  "id": "exercise-20",
-  "slug": "exercise-20",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-20"
-},
-{
-  "titre": "English Exercise 21",
-  "id": "exercise-21",
-  "slug": "exercise-21",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-21"
-},
- {
-    "titre": "English Exercise 22",
-    "id": "exercise-22",
-    "slug": "exercise-22",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-22"
+  {
+    "id": "0001",
+    "titre": "Personalpronomen im Nominativ",
+    "definition": "Personalpronomen im Nominativ ersetzen das Subjekt eines Satzes und zeigen an, wer oder was eine Handlung ausführt: ich, du, er, sie, es (Singular) sowie wir, ihr, sie, Sie (Plural und Höflichkeitsform).",
+    "examples": [
+      "ich, du, er, sie, es, wir, ihr, sie, Sie"
+    ],
+    "exampleSentences": [
+      "Ich lerne jeden Tag Deutsch.",
+      "Woher kommst du?",
+      "Frau Müller, sprechen Sie Englisch?"
+    ],
+    "instruction": "Wählen Sie das richtige Personalpronomen im Nominativ:",
+    "questions": [
+      { "id": "q1", "text": "___ heiße Lukas und wohne in Berlin.", "correct": "Ich", "options": ["Du", "Ich", "Er"] },
+      { "id": "q2", "text": "Das ist Anna. ___ kommt aus München.", "correct": "Sie", "options": ["Er", "Es", "Sie"] },
+      { "id": "q3", "text": "Paul und ich sind Freunde. ___ spielen oft zusammen Fußball.", "correct": "Wir", "options": ["Wir", "Ihr", "Sie"] },
+      { "id": "q4", "text": "Kinder, wo seid ___? Das Essen ist fertig!", "correct": "ihr", "options": ["wir", "ihr", "du"] },
+      { "id": "q5", "text": "Das ist mein Auto. ___ ist neu und sehr schnell.", "correct": "Es", "options": ["Er", "Sie", "Es"] },
+      { "id": "q6", "text": "Herr Schmidt, haben ___ heute Nachmittag Zeit?", "correct": "Sie", "options": ["Sie", "ihr", "du"] },
+      { "id": "q7", "text": "Tom und Lisa sind nicht hier. ___ sind im Kino.", "correct": "Sie", "options": ["Wir", "Sie", "Er"] },
+      { "id": "q8", "text": "Wo wohnst ___, Maria?", "correct": "du", "options": ["er", "ihr", "du"] },
+      { "id": "q9", "text": "Das ist mein Bruder Max. ___ arbeitet als Ingenieur.", "correct": "Er", "options": ["Er", "Sie", "Es"] },
+      { "id": "q10", "text": "Das Kind schläft. ___ ist sehr müde.", "correct": "Es", "options": ["Er", "Es", "Sie"] }
+    ]
   },
   {
-    "titre": "English Exercise 23",
-    "id": "exercise-23",
-    "slug": "exercise-23",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-23"
+    "id": "0002",
+    "titre": "Das Verb „sein“ im Präsens",
+    "definition": "Das unregelmäßige Verb „sein“ beschreibt Zustände, Eigenschaften, Berufe, Herkunft und Identität. Im Präsens lautet die Konjugation: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.",
+    "examples": [
+      "ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind"
+    ],
+    "exampleSentences": [
+      "Ich bin Studentin an der Universität.",
+      "Wir sind heute sehr glücklich.",
+      "Seid ihr bereit für die Prüfung?"
+    ],
+    "instruction": "Wählen Sie die richtige Form des Verbs „sein“ im Präsens:",
+    "questions": [
+      { "id": "q1", "text": "Ich ___ zwanzig Jahre alt.", "correct": "bin", "options": ["bist", "bin", "ist"] },
+      { "id": "q2", "text": "Du ___ mein bester Freund!", "correct": "bist", "options": ["bin", "ist", "bist"] },
+      { "id": "q3", "text": "Das Wetter ___ heute warm und sonnig.", "correct": "ist", "options": ["ist", "sind", "seid"] },
+      { "id": "q4", "text": "Wir ___ aus Kamerun.", "correct": "sind", "options": ["seid", "sind", "ist"] },
+      { "id": "q5", "text": "Ihr ___ heute aber früh in der Schule!", "correct": "seid", "options": ["sind", "bist", "seid"] },
+      { "id": "q6", "text": "Meine Eltern ___ im Urlaub in Spanien.", "correct": "sind", "options": ["sind", "ist", "seid"] },
+      { "id": "q7", "text": "Herr Weber, ___ Sie der neue Deutschlehrer?", "correct": "sind", "options": ["seid", "sind", "ist"] },
+      { "id": "q8", "text": "Sarah ___ Ärztin von Beruf.", "correct": "ist", "options": ["bist", "bin", "ist"] },
+      { "id": "q9", "text": "Warum ___ du so traurig, Lisa?", "correct": "bist", "options": ["bist", "ist", "seid"] },
+      { "id": "q10", "text": "Die Bücher ___ auf dem Tisch.", "correct": "sind", "options": ["ist", "sind", "seid"] }
+    ]
   },
   {
-    "titre": "English Exercise 24",
-    "id": "exercise-24",
-    "slug": "exercise-24",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-24"
+    "id": "0003",
+    "titre": "Das Verb „haben“ im Präsens",
+    "definition": "Das Verb „haben“ drückt Besitz, Beziehungen und Zustände aus. Im Präsens ändern sich die Formen in der 2. und 3. Person Singular: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben.",
+    "examples": [
+      "ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben"
+    ],
+    "exampleSentences": [
+      "Ich habe zwei Brüder und eine Schwester.",
+      "Er hat ein neues Fahrrad.",
+      "Habt ihr heute Zeit?"
+    ],
+    "instruction": "Wählen Sie die richtige Form des Verbs „haben“ im Präsens:",
+    "questions": [
+      { "id": "q1", "text": "Ich ___ einen großen Hund und zwei Katzen.", "correct": "habe", "options": ["hast", "habe", "hat"] },
+      { "id": "q2", "text": "___ du einen Kugelschreiber für mich?", "correct": "Hast", "options": ["Habt", "Hat", "Hast"] },
+      { "id": "q3", "text": "Meine Schwester ___ lange braune Haare.", "correct": "hat", "options": ["hat", "habe", "habt"] },
+      { "id": "q4", "text": "Wir ___ morgen eine wichtige Deutschprüfung.", "correct": "haben", "options": ["habt", "haben", "hat"] },
+      { "id": "q5", "text": "Kinder, ___ ihr schon Hunger?", "correct": "habt", "options": ["haben", "hast", "habt"] },
+      { "id": "q6", "text": "Frau Klein, ___ Sie Kinder?", "correct": "haben", "options": ["haben", "hat", "habt"] },
+      { "id": "q7", "text": "Paul ___ heute leider keine Zeit.", "correct": "hat", "options": ["habe", "hat", "haben"] },
+      { "id": "q8", "text": "Die Studenten ___ viele Hausaufgaben.", "correct": "haben", "options": ["hat", "habt", "haben"] },
+      { "id": "q9", "text": "Das Haus ___ einen schönen Garten.", "correct": "hat", "options": ["hat", "haben", "hast"] },
+      { "id": "q10", "text": "Warum ___ du so viele Taschen dabei?", "correct": "hast", "options": ["habe", "hast", "habt"] }
+    ]
   },
   {
-    "titre": "English Exercise 25",
-    "id": "exercise-25",
-    "slug": "exercise-25",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-25"
+    "id": "0004",
+    "titre": "Regelmäßige Verben im Präsens",
+    "definition": "Regelmäßige (schwache) Verben behalten im Präsens ihren Verbstamm unverändert und erhalten die Endungen -e, -st, -t, -en, -t, -en (z. B. lernen: ich lerne, du lernst, er lernt, wir lernen, ihr lernt, sie lernen).",
+    "examples": [
+      "machen -> ich mache, du machst, er macht / wohnen -> wir wohnen, ihr wohnt, sie wohnen"
+    ],
+    "exampleSentences": [
+      "Wir wohnen in einer ruhigen Straße.",
+      "Er spielt sehr gut Klavier.",
+      "Was machst du am Wochenende?"
+    ],
+    "instruction": "Wählen Sie die richtige Verbform im Präsens:",
+    "questions": [
+      { "id": "q1", "text": "Meine Familie ___ seit fünf Jahren in Yaoundé.", "correct": "wohnt", "options": ["wohne", "wohnt", "wohnen"] },
+      { "id": "q2", "text": "Ich ___ gern klassische Musik.", "correct": "höre", "options": ["hörst", "hört", "höre"] },
+      { "id": "q3", "text": "___ du am Samstag Tennis mit mir?", "correct": "Spielst", "options": ["Spielst", "Spielt", "Spiele"] },
+      { "id": "q4", "text": "Wir ___ zusammen für die Prüfung.", "correct": "lernen", "options": ["lernt", "lernen", "lerne"] },
+      { "id": "q5", "text": "Was ___ ihr am Abend?", "correct": "kocht", "options": ["koche", "kochen", "kocht"] },
+      { "id": "q6", "text": "Herr Bauer ___ im Büro am Computer.", "correct": "arbeitet", "options": ["arbeitet", "arbeite", "arbeiten"] },
+      { "id": "q7", "text": "Die Kinder ___ im Garten.", "correct": "spielen", "options": ["spielt", "spielen", "spielst"] },
+      { "id": "q8", "text": "Du ___ sehr gut Deutsch!", "correct": "verstehst", "options": ["versteht", "verstehe", "verstehst"] },
+      { "id": "q9", "text": "Ich ___ morgens immer eine Tasse Tee.", "correct": "trinke", "options": ["trinke", "trinkt", "trinkst"] },
+      { "id": "q10", "text": "Der Zug ___ pünktlich um acht Uhr.", "correct": "kommt", "options": ["komme", "kommt", "kommen"] }
+    ]
   },
   {
-    "titre": "English Exercise 26",
-    "id": "exercise-26",
-    "slug": "exercise-26",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-26"
-  },
-  {
-    "titre": "English Exercise 27",
-    "id": "exercise-27",
-    "slug": "exercise-27",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-27"
-  },
-  {
-    "titre": "English Exercise 28",
-    "id": "exercise-28",
-    "slug": "exercise-28",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-28"
-  },
-  {
-    "titre": "English Exercise 29",
-    "id": "exercise-29",
-    "slug": "exercise-29",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-29"
-  },
-  {
-    "titre": "English Exercise 30",
-    "id": "exercise-30",
-    "slug": "exercise-30",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-30"
-  },
-  {
-    "titre": "English Exercise 31",
-    "id": "exercise-31",
-    "slug": "exercise-31",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab31"
+    "id": "0005",
+    "titre": "Unregelmäßige Verben im Präsens",
+    "definition": "Viele starke (unregelmäßige) Verben wechseln im Präsens in der 2. und 3. Person Singular (du, er/sie/es) den Stammvokal: e -> i/ie (sprechen -> du sprichst, lesen -> er liest) oder a -> ä (fahren -> du fährst, schlafen -> sie schläft).",
+    "examples": [
+      "sprechen -> du sprichst, er spricht / lesen -> du liest, er liest / fahren -> du fährst, er fährt"
+    ],
+    "exampleSentences": [
+      "Er liest jeden Abend ein Buch.",
+      "Fährst du mit dem Bus zur Arbeit?",
+      "Maria spricht fließend Deutsch und Französisch."
+    ],
+    "instruction": "Wählen Sie die richtige Form des unregelmäßigen Verbs im Präsens:",
+    "questions": [
+      { "id": "q1", "text": "Mein Vater ___ jeden Tag mit dem Zug nach Douala.", "correct": "fährt", "options": ["fahrt", "fährt", "fahren"] },
+      { "id": "q2", "text": "Welche Sprachen ___ du?", "correct": "sprichst", "options": ["sprechst", "spricht", "sprichst"] },
+      { "id": "q3", "text": "Anna ___ gern spannende Romane.", "correct": "liest", "options": ["liest", "lest", "lesen"] },
+      { "id": "q4", "text": "Das Baby ___ noch im Kinderzimmer.", "correct": "schläft", "options": ["schlaft", "schläft", "schlafen"] },
+      { "id": "q5", "text": "Was ___ du heute zu Mittag?", "correct": "isst", "options": ["esst", "essen", "isst"] },
+      { "id": "q6", "text": "Er ___ mir morgen sein neues Fahrrad.", "correct": "gibt", "options": ["gibt", "gebt", "geben"] },
+      { "id": "q7", "text": "___ ihr heute Abend den neuen Film im Kino?", "correct": "Seht", "options": ["Sieht", "Seht", "Siehst"] },
+      { "id": "q8", "text": "Tim ___ sehr schnell und gewinnt das Rennen.", "correct": "läuft", "options": ["lauft", "laufen", "läuft"] },
+      { "id": "q9", "text": "Sie ___ immer eine warme Jacke im Winter.", "correct": "trägt", "options": ["trägt", "tragt", "tragen"] },
+      { "id": "q10", "text": "Wir ___ uns morgen um zehn Uhr vor dem Bahnhof.", "correct": "treffen", "options": ["trifft", "treffen", "trefft"] }
+    ]
   }
 ]
