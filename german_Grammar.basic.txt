@@ -1558,5 +1558,1045 @@
 { "id": "q9", "text": "Aus ___ Glas (das Glas, Dativ) trinkt nur mein Großvater.", "correct": "diesem", "options": ["diesem", "dieses", "dieser"] },
 { "id": "q10", "text": "Ich finde ___ Buch (das Buch, Akkusativ) wirklich sehr hilfreich.", "correct": "dieses", "options": ["dieser", "diesem", "dieses"] }
 ]
+},
+{
+    "id": "0061",
+    "titre": "Die Relativpronomen im Nominativ und Akkusativ",
+    "definition": "Relativsätze beschreiben ein Nomen aus dem Hauptsatz genauer und werden durch ein Komma abgetrennt. Das Relativpronomen (der, die, das, den) richtet sich in Genus (Geschlecht) und Numerus (Zahl) nach dem Bezugswort im Hauptsatz, sein Kasus (Nominativ oder Akkusativ) hängt aber von seiner Funktion im Relativsatz ab. Das konjugierte Verb steht im Relativsatz am Ende.",
+    "examples": [
+      "Der Mann, der (Nominativ) dort steht, ist mein Lehrer. / Der Mann, den (Akkusativ) ich sehe, ist mein Lehrer."
+    ],
+    "exampleSentences": [
+      "Das Buch, das auf dem Tisch liegt, gehört mir.",
+      "Die Frau, die wir gestern getroffen haben, kommt aus Yaoundé.",
+      "Der Film, den ich mir angesehen habe, war sehr spannend."
+    ],
+    "instruction": "Wählen Sie das richtige Relativpronomen im Nominativ oder Akkusativ:",
+    "questions": [
+      { "id": "q1", "text": "Das ist der Student, ___ (der Student, Nominativ) sehr gut Deutsch spricht.", "correct": "der", "options": ["den", "der", "dem"] },
+      { "id": "q2", "text": "Wo ist der Kugelschreiber, ___ (der Kugelschreiber, Akkusativ) ich dir geliehen habe?", "correct": "den", "options": ["der", "dem", "den"] },
+      { "id": "q3", "text": "Die Stadt, ___ (die Stadt, Nominativ) mir am besten gefällt, heißt Kribi.", "correct": "die", "options": ["die", "der", "das"] },
+      { "id": "q4", "text": "Das Kind, ___ (das Kind, Nominativ) dort im Garten spielt, ist mein Neffe.", "correct": "das", "options": ["der", "das", "die"] },
+      { "id": "q5", "text": "Die Bücher, ___ (die Bücher, Plural Akkusativ) wir gekauft haben, sind sehr teuer.", "correct": "die", "options": ["den", "der", "die"] },
+      { "id": "q6", "text": "Kennst du den Arzt, ___ (der Arzt, Akkusativ) Anna gestern besucht hat?", "correct": "den", "options": ["den", "der", "dem"] },
+      { "id": "q7", "text": "Das Handy, ___ (das Handy, Akkusativ) ich mir wünsche, hat eine tolle Kamera.", "correct": "das", "options": ["der", "das", "den"] },
+      { "id": "q8", "text": "Die Lehrerin, ___ (die Lehrerin, Nominativ) unsere Klasse unterrichtet, ist sehr geduldig.", "correct": "die", "options": ["der", "den", "die"] },
+      { "id": "q9", "text": "Der Kuchen, ___ (der Kuchen, Akkusativ) meine Mutter gebacken hat, schmeckt köstlich.", "correct": "den", "options": ["den", "der", "das"] },
+      { "id": "q10", "text": "Die Freunde, ___ (die Freunde, Plural Nominativ) uns am Wochenende besuchen, kommen aus Douala.", "correct": "die", "options": ["denen", "die", "der"] }
+    ]
+  },
+  {
+    "id": "0062",
+    "titre": "Die Nebensätze mit „weil“",
+    "definition": "Kausale Nebensätze mit der Konjunktion „weil“ geben einen Grund oder eine Ursache an und beantworten die Frage „Warum?“. Nach „weil“ steht das konjugierte Verb immer ganz am Ende des Nebensatzes (Nebensatzstellung). Zwischen Hauptsatz und Nebensatz steht immer ein Komma.",
+    "examples": [
+      "Ich bleibe heute zu Hause, weil ich krank bin. / Weil es regnet, nehme ich einen Regenschirm mit."
+    ],
+    "exampleSentences": [
+      "Er lernt Deutsch, weil er in Deutschland studieren möchte.",
+      "Wir fahren mit dem Bus, weil unser Auto kaputt ist.",
+      "Anna ist glücklich, weil sie die Prüfung bestanden hat."
+    ],
+    "instruction": "Wählen Sie den Nebensatz mit „weil“ in der richtigen Wortstellung:",
+    "questions": [
+      { "id": "q1", "text": "Ich gehe heute früh ins Bett, weil ich ___.", "correct": "sehr müde bin", "options": ["bin sehr müde", "sehr müde bin", "sehr bin müde"] },
+      { "id": "q2", "text": "Paul kommt nicht mit ins Kino, weil er ___.", "correct": "für die Prüfung lernen muss", "options": ["muss für die Prüfung lernen", "für die Prüfung muss lernen", "für die Prüfung lernen muss"] },
+      { "id": "q3", "text": "Wo steht das konjugierte Verb in einem Nebensatz mit 'weil'?", "correct": "ganz am Ende des Nebensatzes", "options": ["ganz am Ende des Nebensatzes", "direkt hinter 'weil'", "an zweiter Stelle"] },
+      { "id": "q4", "text": "Wir essen heute im Restaurant, weil niemand ___.", "correct": "kochen möchte", "options": ["möchte kochen", "kochen möchte", "kocht möchte"] },
+      { "id": "q5", "text": "Sie nimmt eine warme Jacke mit, weil es draußen ___.", "correct": "ziemlich kalt ist", "options": ["ist ziemlich kalt", "ziemlich ist kalt", "ziemlich kalt ist"] },
+      { "id": "q6", "text": "Lukas kauft ein neues Fahrrad, weil sein altes Fahrrad ___.", "correct": "gestohlen worden ist", "options": ["gestohlen worden ist", "ist gestohlen worden", "worden gestohlen ist"] },
+      { "id": "q7", "text": "Ich trinke keinen Kaffee, weil ich ___.", "correct": "Tee lieber mag", "options": ["mag lieber Tee", "Tee lieber mag", "lieber mag Tee"] },
+      { "id": "q8", "text": "Die Kinder freuen sich sehr, weil morgen ___.", "correct": "die Sommerferien beginnen", "options": ["beginnen die Sommerferien", "die Sommerferien beginnen", "die Sommerferien beginnt"] },
+      { "id": "q9", "text": "Welcher Satz ist grammatikalisch richtig?", "correct": "Er arbeitet am Sonntag, weil er viel zu tun hat.", "options": ["Er arbeitet am Sonntag, weil er hat viel zu tun.", "Er arbeitet am Sonntag, weil hat er viel zu tun.", "Er arbeitet am Sonntag, weil er viel zu tun hat."] },
+      { "id": "q10", "text": "Wir haben den Zug verpasst, weil wir ___.", "correct": "zu spät aufgestanden sind", "options": ["zu spät aufgestanden sind", "sind zu spät aufgestanden", "aufgestanden zu spät sind"] }
+    ]
+  },
+  {
+    "id": "0063",
+    "titre": "Die Nebensätze mit „dass“",
+    "definition": "Die Konjunktion „dass“ leitet einen Objektsatz (Inhaltssatz) nach Verben des Sagens, Denkens, Meinens, Glaubens oder Wissens ein (z. B. sagen, denken, glauben, hoffen, wissen, finden). Das konjugierte Verb steht im dass-Satz am Satzende; vor „dass“ steht immer ein Komma.",
+    "examples": [
+      "Ich glaube, dass er morgen kommt. / Wir hoffen, dass das Wetter schön bleibt."
+    ],
+    "exampleSentences": [
+      "Die Lehrerin sagt, dass wir nächste Woche einen Test schreiben.",
+      "Ich weiß, dass du sehr fleißig lernst.",
+      "Es freut mich, dass ihr uns besuchen kommt!"
+    ],
+    "instruction": "Wählen Sie die richtige Form bzw. Wortstellung im Nebensatz mit „dass“:",
+    "questions": [
+      { "id": "q1", "text": "Ich hoffe sehr, ___ du morgen zur Party kommst.", "correct": "dass", "options": ["das", "dass", "weil"] },
+      { "id": "q2", "text": "Meine Eltern wissen, dass ich jeden Tag ___.", "correct": "Deutsch übe", "options": ["übe Deutsch", "Deutsch übe", "Deutsch übt"] },
+      { "id": "q3", "text": "Maria sagt, dass sie am Wochenende ___.", "correct": "nach Douala fahren will", "options": ["will nach Douala fahren", "nach Douala will fahren", "nach Douala fahren will"] },
+      { "id": "q4", "text": "Ich finde es toll, ___ ihr uns bei dem Projekt helft!", "correct": "dass", "options": ["dass", "das", "denn"] },
+      { "id": "q5", "text": "Der Wetterbericht meldet, dass es morgen ___.", "correct": "den ganzen Tag regnet", "options": ["regnet den ganzen Tag", "den ganzen Tag regnet", "den ganzen Tag regnen"] },
+      { "id": "q6", "text": "Glaubst du, dass Paul die richtige Adresse ___?", "correct": "gefunden hat", "options": ["hat gefunden", "findet hat", "gefunden hat"] },
+      { "id": "q7", "text": "Welches Wort verbindet Hauptsatz und Nebensatz richtig? 'Ich denke, ___ dieser Film sehr interessant ist.'", "correct": "dass", "options": ["dass", "das", "aber"] },
+      { "id": "q8", "text": "Herr Klein erklärt, dass der Zug leider ___.", "correct": "zwanzig Minuten Verspätung hat", "options": ["hat zwanzig Minuten Verspätung", "zwanzig Minuten Verspätung hat", "zwanzig Minuten hat Verspätung"] },
+      { "id": "q9", "text": "Wir freuen uns sehr darüber, dass unsere Großeltern ___.", "correct": "gesund und munter sind", "options": ["sind gesund und munter", "gesund und munter sind", "gesund sind und munter"] },
+      { "id": "q10", "text": "Weißt du schon, ___ Anna nächstes Jahr in Berlin studiert?", "correct": "dass", "options": ["das", "oder", "dass"] }
+    ]
+  },
+  {
+    "id": "0064",
+    "titre": "Die Nebensätze mit „wenn“",
+    "definition": "Die Konjunktion „wenn“ hat zwei Hauptbedeutungen: 1) konditional (Bedingung: „falls“ -> Wenn es regnet, bleiben wir zu Hause) und 2) temporal (wiederholte Handlung in Gegenwart/Vergangenheit oder Zeitpunkt in der Zukunft: „immer wenn“ -> Wenn ich müde bin, trinke ich Tee). Im wenn-Satz steht das konjugierte Verb am Ende.",
+    "examples": [
+      "Wenn ich Zeit habe, besuche ich dich. / Wenn die Sonne scheint, gehen wir spazieren."
+    ],
+    "exampleSentences": [
+      "Wenn du Hilfe brauchst, ruf mich einfach an!",
+      "Immer wenn ich nach Yaoundé fahre, besuche ich meine Tante.",
+      "Wenn wir genug Geld gespart haben, machen wir eine Reise."
+    ],
+    "instruction": "Wählen Sie die richtige Form bzw. Wortstellung im Nebensatz mit „wenn“:",
+    "questions": [
+      { "id": "q1", "text": "___ ich am Morgen aufwache, trinke ich zuerst ein Glas Wasser.", "correct": "Wenn", "options": ["Weil", "Wenn", "Dass"] },
+      { "id": "q2", "text": "Wir gehen am Sonntag schwimmen, wenn das Wetter ___.", "correct": "schön und warm ist", "options": ["ist schön und warm", "schön und warm ist", "schön ist und warm"] },
+      { "id": "q3", "text": "Wenn du die Prüfung bestehen willst, musst du ___.", "correct": "regelmäßig lernen", "options": ["regelmäßig lernen", "lernst regelmäßig", "regelmäßig lernst"] },
+      { "id": "q4", "text": "___ es stark regnet, nehmen wir lieber ein Taxi.", "correct": "Wenn", "options": ["Dass", "Aber", "Wenn"] },
+      { "id": "q5", "text": "Immer wenn Anna frei hat, ___ sie spannende Romane.", "correct": "liest", "options": ["liest", "sie liest", "lesen"] },
+{ "id": "q6", "text": "Ich freue mich immer, wenn meine Freunde ___.", "correct": "mir schreiben", "options": ["schreiben mir", "mir schreiben", "mir schreibt"] },
+{ "id": "q7", "text": "Wenn ihr morgen pünktlich ___, erreichen wir den ersten Bus.", "correct": "aufsteht", "options": ["aufsteht", "steht auf", "aufstehen"] },
+{ "id": "q8", "text": "Sag mir bitte Bescheid, wenn der Zug .", "correct": "angekommen ist", "options": ["ist angekommen", "angekommen ist", "kommt an"] },
+{ "id": "q9", "text": " man krank ist, sollte man viel Wasser trinken und sich ausruhen.", "correct": "Wenn", "options": ["Dass", "Denn", "Wenn"] },
+{ "id": "q10", "text": "Wenn ich im Lotto ___, würde ich eine Weltreise machen.", "correct": "gewinnen würde (gewänne)", "options": ["würde gewinnen", "gewinnen würde (gewänne)", "gewinne"] }
+]
+},
+{
+"id": "0065",
+"titre": "Die Satzstellung in Haupt- und Nebensätzen",
+"definition": "Im Hauptsatz steht das konjugierte Verb an Position 2; im Nebensatz (nach weil, dass, wenn, obwohl, als) wandert das konjugierte Verb ans Satzende. Steht der Nebensatz vor dem Hauptsatz auf Position 1, beginnt der Hauptsatz direkt mit dem konjugierten Verb (Verb-Verb-Stellung nach dem Komma).",
+"examples": [
+"Hauptsatz + Nebensatz: Ich lerne Deutsch, weil ich in Berlin arbeiten möchte. / Nebensatz + Hauptsatz: Weil ich in Berlin arbeiten möchte, lerne ich Deutsch."
+],
+"exampleSentences": [
+"Obwohl es regnet, gehen wir im Park spazieren.",
+"Wenn du fertig bist, können wir zusammen essen.",
+"Da er keine Zeit hat, bleibt er heute im Büro."
+],
+"instruction": "Wählen Sie den Satz mit der korrekten Wortstellung in Haupt- und Nebensatz:",
+"questions": [
+{ "id": "q1", "text": "Setzen Sie den Hauptsatz richtig fort: 'Weil ich morgen eine Prüfung schreibe, ___.'", "correct": "lerne ich heute Abend", "options": ["ich lerne heute Abend", "lerne ich heute Abend", "heute Abend ich lerne"] },
+{ "id": "q2", "text": "Setzen Sie den Hauptsatz richtig fort: 'Wenn das Wetter am Wochenende schön ist, ___.'", "correct": "fahren wir ans Meer", "options": ["wir fahren ans Meer", "ans Meer wir fahren", "fahren wir ans Meer"] },
+{ "id": "q3", "text": "Welcher Satz zeigt die richtige 'Verb-Verb-Stellung' beim Komma?", "correct": "Obwohl er müde ist, arbeitet er weiter.", "options": ["Obwohl er müde ist, arbeitet er weiter.", "Obwohl er müde ist, er arbeitet weiter.", "Obwohl ist er müde, arbeitet er weiter."] },
+{ "id": "q4", "text": "Setzen Sie den Nebensatz richtig fort: 'Anna geht nicht zur Party, weil ___.'", "correct": "sie Kopfschmerzen hat", "options": ["sie hat Kopfschmerzen", "sie Kopfschmerzen hat", "hat sie Kopfschmerzen"] },
+{ "id": "q5", "text": "Setzen Sie den Hauptsatz richtig fort: 'Dass du die Prüfung bestanden hast, ___.'", "correct": "freut mich wirklich sehr", "options": ["es freut mich wirklich sehr", "mich freut wirklich sehr", "freut mich wirklich sehr"] },
+{ "id": "q6", "text": "Welcher Satz ist grammatikalisch richtig?", "correct": "Nachdem wir gegessen hatten, gingen wir spazieren.", "options": ["Nachdem wir gegessen hatten, gingen wir spazieren.", "Nachdem wir gegessen hatten, wir gingen spazieren.", "Nachdem hatten wir gegessen, gingen wir spazieren."] },
+{ "id": "q7", "text": "Setzen Sie den Nebensatz richtig fort: 'Ich weiß nicht, ob ___.'", "correct": "der Bus schon abgefahren ist", "options": ["ist der Bus schon abgefahren", "der Bus schon abgefahren ist", "der Bus ist schon abgefahren"] },
+{ "id": "q8", "text": "Setzen Sie den Hauptsatz richtig fort: 'Als ich gestern nach Hause kam, ___.'", "correct": "klingelte gerade das Telefon", "options": ["das Telefon klingelte gerade", "klingelte gerade das Telefon", "gerade das Telefon klingelte"] },
+{ "id": "q9", "text": "Bei trennbaren Verben im Nebensatz: 'Ich rufe dich an, sobald ich ___ (ankommen).'", "correct": "ankomme", "options": ["komme an", "ankomme", "an komme"] },
+{ "id": "q10", "text": "Welcher Satz hat die richtige Wortstellung?", "correct": "Wenn ihr Hilfe braucht, helfen wir euch gern.", "options": ["Wenn ihr braucht Hilfe, wir helfen euch gern.", "Wenn ihr Hilfe braucht, wir helfen euch gern.", "Wenn ihr Hilfe braucht, helfen wir euch gern."] }
+]
+},
+{
+    "id": "0066",
+    "titre": "Die Konjunktionen „deshalb“, „trotzdem“ und „darum“",
+    "definition": "Die Konjunktionaladverbien „deshalb“ und „darum“ drücken eine logische Folge oder Konsequenz aus (Grund -> Folge), während „trotzdem“ einen unerwarteten Gegensatz (Konzession) ausdrückt. Im Gegensatz zu „weil“ oder „obwohl“ leiten sie einen Hauptsatz ein: Sie stehen auf Position 1, und das konjugierte Verb folgt direkt auf Position 2 (Inversion: Adverb + Verb + Subjekt).",
+    "examples": [
+      "Ich bin krank, deshalb bleibe ich zu Hause. / Es regnet stark, trotzdem gehen wir spazieren. / Der Bus hatte Verspätung, darum kam ich zu spät."
+    ],
+    "exampleSentences": [
+      "Morgen schreibe ich eine wichtige Prüfung, deshalb lerne ich heute den ganzen Abend.",
+      "Paul war sehr müde, trotzdem hat er das Projekt pünktlich beendet.",
+      "Das Restaurant ist sehr beliebt, darum sollten wir vorher einen Tisch reservieren."
+    ],
+    "instruction": "Wählen Sie das passende Konjunktionaladverb („deshalb“, „trotzdem“ oder „darum“) bzw. die richtige Wortstellung:",
+    "questions": [
+      { "id": "q1", "text": "Anna hat hohes Fieber, ___ geht sie heute nicht zur Universität.", "correct": "deshalb (darum)", "options": ["trotzdem", "deshalb (darum)", "obwohl"] },
+      { "id": "q2", "text": "Es regnet draußen in Strömen, ___ spielen die Kinder fröhlich im Garten.", "correct": "trotzdem", "options": ["deshalb", "darum", "trotzdem"] },
+      { "id": "q3", "text": "Welcher Satz hat die richtige Wortstellung nach 'deshalb'?", "correct": "Ich habe Hunger, deshalb koche ich jetzt etwas.", "options": ["Ich habe Hunger, deshalb koche ich jetzt etwas.", "Ich habe Hunger, deshalb ich koche jetzt etwas.", "Ich habe Hunger, deshalb ich jetzt etwas koche."] },
+      { "id": "q4", "text": "Der Mantel war sehr teuer, ___ hat ihn Maria sofort gekauft.", "correct": "trotzdem", "options": ["darum", "trotzdem", "deshalb"] },
+      { "id": "q5", "text": "Wir wollen pünktlich am Flughafen sein, ___ fahren wir schon um fünf Uhr los.", "correct": "darum (deshalb)", "options": ["trotzdem", "aber", "darum (deshalb)"] },
+      { "id": "q6", "text": "Lukas hat kaum für den Test gelernt, ___ hat er eine gute Note bekommen!", "correct": "trotzdem", "options": ["trotzdem", "deshalb", "darum"] },
+      { "id": "q7", "text": "Welcher Satz hat die richtige Wortstellung nach 'trotzdem'?", "correct": "Er war krank, trotzdem kam er zur Besprechung.", "options": ["Er war krank, trotzdem er kam zur Besprechung.", "Er war krank, trotzdem kam er zur Besprechung.", "Er war krank, trotzdem zur Besprechung er kam."] },
+      { "id": "q8", "text": "Im Kühlschrank ist keine Milch mehr, ___ muss ich noch schnell einkaufen gehen.", "correct": "deshalb", "options": ["trotzdem", "obwohl", "deshalb"] },
+      { "id": "q9", "text": "Die Straßen waren glatt und vereist, ___ fuhr der Busfahrer besonders vorsichtig.", "correct": "darum", "options": ["trotzdem", "darum", "denn"] },
+      { "id": "q10", "text": "Sie spricht erst seit wenigen Monaten Deutsch, ___ versteht sie schon fast alles.", "correct": "trotzdem", "options": ["deshalb", "darum", "trotzdem"] }
+    ]
+  },
+  {
+    "id": "0067",
+    "titre": "Die Infinitivkonstruktionen mit „zu“",
+    "definition": "Nach vielen Verben (z. B. anfangen, aufhören, versuchen, vergessen, planen, hoffen, empfehlen) sowie nach Ausdrücken mit „es ist + Adjektiv“ (Es ist wichtig / schön / schwer) und „haben + Nomen“ (Zeit / Lust haben) steht ein zweites Verb im Infinitiv mit „zu“ am Satzende. Bei trennbaren Verben steht „zu“ zwischen Präfix und Verbstamm (aufzustehen, einzukaufen).",
+    "examples": [
+      "Ich habe keine Zeit, heute ins Kino zu gehen. / Es ist wichtig, jeden Tag Vokabeln zu lernen. / Vergiss nicht, mich anzurufen!"
+    ],
+    "exampleSentences": [
+      "Wir planen, im Sommer nach Deutschland zu reisen.",
+      "Es ist gesund, viel Wasser zu trinken.",
+      "Er hat vergessen, die Haustür abzuschließen."
+    ],
+    "instruction": "Wählen Sie die richtige Infinitivkonstruktion mit „zu“:",
+    "questions": [
+      { "id": "q1", "text": "Ich habe heute Abend große Lust, einen spannenden Film ___.", "correct": "zu sehen", "options": ["sehen", "zu sehen", "gesehen"] },
+      { "id": "q2", "text": "Es ist sehr wichtig, vor einer Prüfung genug ___.", "correct": "zu schlafen", "options": ["schlafen", "geschlafen", "zu schlafen"] },
+      { "id": "q3", "text": "Vergiss bitte nicht, deine Großmutter am Sonntag ___ (anrufen, trennbar)!", "correct": "anzurufen", "options": ["zu anrufen", "anzurufen", "anrufen zu"] },
+      { "id": "q4", "text": "Paul versucht, jeden Morgen pünktlich um sechs Uhr ___ (aufstehen, trennbar).", "correct": "aufzustehen", "options": ["aufzustehen", "zu aufstehen", "aufgestanden"] },
+      { "id": "q5", "text": "Nach welchem Verb steht der Infinitiv OHNE 'zu'?", "correct": "können (Modalverb: Ich kann gut schwimmen.)", "options": ["versuchen", "können (Modalverb: Ich kann gut schwimmen.)", "hoffen"] },
+      { "id": "q6", "text": "Wir haben beschlossen, am Wochenende im Supermarkt ___ (einkaufen, trennbar).", "correct": "einzukaufen", "options": ["zu einkaufen", "einkaufen zu", "einzukaufen"] },
+      { "id": "q7", "text": "Der Arzt empfiehlt mir, regelmäßig Sport ___.", "correct": "zu treiben", "options": ["zu treiben", "treiben", "getrieben"] },
+      { "id": "q8", "text": "Es macht mir großen Spaß, neue Sprachen ___.", "correct": "zu lernen", "options": ["lernen", "zu lernen", "gelernt"] },
+      { "id": "q9", "text": "Hast du morgen Zeit, mir beim Umzug ___?", "correct": "zu helfen", "options": ["helfen", "geholfen", "zu helfen"] },
+      { "id": "q10", "text": "Anna hat angefangen, ein interessantes Buch ___.", "correct": "zu lesen", "options": ["zu lesen", "lesen", "gelesen"] }
+    ]
+  },
+  {
+    "id": "0068",
+    "titre": "Die Verben mit festen Präpositionen",
+    "definition": "Viele deutsche Verben verlangen eine bestimmte feste Präposition und einen festgelegten Kasus (Akkusativ oder Dativ): z. B. warten auf (+ Akkusativ), sich freuen auf/über (+ Akkusativ), denken an (+ Akkusativ), sprechen mit (+ Dativ), fragen nach (+ Dativ), träumen von (+ Dativ) und sich interessieren für (+ Akkusativ).",
+    "examples": [
+      "warten auf den Bus (Akk.) / sich interessieren für Musik (Akk.) / sprechen mit dem Lehrer (Dat.) / träumen von einer Reise (Dat.)"
+    ],
+    "exampleSentences": [
+      "Wir warten schon seit zehn Minuten auf den Zug.",
+      "Mein Bruder interessiert sich sehr für Informatik.",
+      "Ich habe gestern lange mit meiner Freundin telefoniert."
+    ],
+    "instruction": "Wählen Sie die richtige feste Präposition zum jeweiligen Verb:",
+    "questions": [
+      { "id": "q1", "text": "Ich warte an der Haltestelle ___ den Bus nach Yaoundé.", "correct": "auf", "options": ["für", "auf", "mit"] },
+      { "id": "q2", "text": "Anna interessiert sich sehr ___ moderne Kunst und Fotografie.", "correct": "für", "options": ["an", "von", "für"] },
+      { "id": "q3", "text": "Wir freuen uns schon sehr ___ die kommenden Sommerferien!", "correct": "auf", "options": ["auf", "mit", "nach"] },
+      { "id": "q4", "text": "Der Tourist fragt den Polizisten ___ dem Weg zum Bahnhof.", "correct": "nach", "options": ["über", "nach", "an"] },
+      { "id": "q5", "text": "Paul denkt oft ___ seine Familie in Kamerun.", "correct": "an", "options": ["mit", "von", "an"] },
+      { "id": "q6", "text": "Die Studentin spricht nach dem Unterricht ___ dem Professor.", "correct": "mit", "options": ["mit", "auf", "für"] },
+      { "id": "q7", "text": "Viele junge Leute träumen ___ einer langen Weltreise.", "correct": "von", "options": ["an", "für", "von"] },
+      { "id": "q8", "text": "Ich bedanke mich herzlich ___ Ihnen für Ihre schnelle Hilfe!", "correct": "bei", "options": ["an", "bei", "auf"] },
+      { "id": "q9", "text": "Die Kinder lachen laut ___ den lustigen Clown im Zirkus.", "correct": "über", "options": ["über", "mit", "nach"] },
+      { "id": "q10", "text": "Der Erfolg des Projekts hängt ___ einer guten Vorbereitung ab.", "correct": "von", "options": ["auf", "von", "für"] }
+    ]
+  },
+  {
+    "id": "0069",
+    "titre": "Die Indefinitpronomen: jemand, niemand, etwas und nichts",
+    "definition": "Indefinitpronomen bezeichnen unbestimmte Personen oder Sachen: „jemand“ (irgendeine Person) und sein Gegenteil „niemand“ (keine Person) stehen für Menschen; „etwas“ (irgendeine Sache) und sein Gegenteil „nichts“ (keine Sache) stehen für Dinge oder abstrakte Inhalte. Sie stehen immer im Singular.",
+    "examples": [
+      "Jemand klopft an die Tür. / Niemand weiß die Antwort. / Möchtest du etwas trinken? / Ich habe heute nichts gegessen."
+    ],
+    "exampleSentences": [
+      "Ist jemand zu Hause?",
+      "Leider hat niemand meine Frage verstanden.",
+      "Hast du etwas Schönes auf dem Markt gefunden?"
+    ],
+    "instruction": "Wählen Sie das passende Indefinitpronomen („jemand“, „niemand“, „etwas“ oder „nichts“):",
+    "questions": [
+      { "id": "q1", "text": "Hör mal! ___ klopft gerade an der Haustür.", "correct": "Jemand", "options": ["Etwas", "Jemand", "Nichts"] },
+      { "id": "q2", "text": "Das Zimmer ist völlig leer; es ist ___ darin.", "correct": "niemand", "options": ["jemand", "etwas", "niemand"] },
+      { "id": "q3", "text": "Hast du Durst? Möchtest du ___ trinken?", "correct": "etwas", "options": ["etwas", "jemand", "niemand"] },
+      { "id": "q4", "text": "Der Kühlschrank ist leer — wir haben überhaupt ___ mehr zu essen!", "correct": "nichts", "options": ["niemand", "nichts", "jemand"] },
+      { "id": "q5", "text": "Kann mir bitte ___ bei dieser schweren Kiste helfen?", "correct": "jemand", "options": ["etwas", "nichts", "jemand"] },
+      { "id": "q6", "text": "Das Geheimnis ist sicher, denn ___ außer uns weiß davon.", "correct": "niemand", "options": ["niemand", "nichts", "etwas"] },
+{ "id": "q7", "text": "Ich muss dir ___ Wichtiges erzählen!", "correct": "etwas", "options": ["jemand", "etwas", "niemand"] },
+{ "id": "q8", "text": "Es war so dunkel im Keller, dass ich ___ sehen konnte.", "correct": "nichts", "options": ["niemand", "jemand", "nichts"] },
+{ "id": "q9", "text": "Hat ___ meinen blauen Regenschirm gesehen?", "correct": "jemand", "options": ["jemand", "etwas", "nichts"] },
+{ "id": "q10", "text": "Ohne Fleiß erreicht man ___ im Leben.", "correct": "nichts", "options": ["niemand", "nichts", "jemand"] }
+]
+},
+{
+"id": "0070",
+"titre": "Die Mengenangaben: viel, wenig, einige und mehrere",
+"definition": "Mengenangaben bezeichnen unbestimmte Mengen: „viel“ (große Menge) und „wenig“ (geringe Menge) stehen vor unzählbaren Nomen im Singular meist ohne Endung (viel Zeit, wenig Geld), im Plural erhalten sie Endungen (viele Bücher, wenige Fehler). „einige“ und „mehrere“ stehen nur bei zählbaren Nomen im Plural und bedeuten „ein paar / mehr als zwei“.",
+"examples": [
+"viel Wasser, wenig Zeit (Singular, unverändert) / viele Freunde, wenige Autos, einige Fragen, mehrere Tage (Plural)"
+],
+"exampleSentences": [
+"Im Sommer sollte man viel Wasser trinken.",
+"Paul hat leider nur wenig Zeit für seine Hobbys.",
+"Wir bleiben noch einige Tage in Douala."
+],
+"instruction": "Wählen Sie die richtige Mengenangabe („viel/viele“, „wenig/wenige“, „einige“ oder „mehrere“):",
+"questions": [
+{ "id": "q1", "text": "Beeil dich, wir haben leider nur ___ Zeit bis zur Abfahrt!", "correct": "wenig", "options": ["wenige", "wenig", "mehrere"] },
+{ "id": "q2", "text": "Auf dem Konzert waren gestern sehr ___ Menschen.", "correct": "viele", "options": ["viel", "wenig", "viele"] },
+{ "id": "q3", "text": "Der Arzt sagt, ich soll jeden Tag ___ frisches Obst essen.", "correct": "viel", "options": ["viel", "viele", "mehrere"] },
+{ "id": "q4", "text": "Ich habe noch ___ Fragen zur deutschen Grammatik (Plural).", "correct": "einige", "options": ["viel", "wenig", "einige"] },
+{ "id": "q5", "text": "Anna hat den Text sehr gut geschrieben; sie hat nur ___ Fehler gemacht (Plural).", "correct": "wenige", "options": ["wenig", "wenige", "viel"] },
+{ "id": "q6", "text": "Mein Onkel spricht ___ Fremdsprachen fließend: Deutsch, Englisch, Französisch und Spanisch.", "correct": "mehrere", "options": ["mehrere", "viel", "wenig"] },
+{ "id": "q7", "text": "In dieser trockenen Region fällt im Jahr nur sehr ___ Regen.", "correct": "wenig", "options": ["wenige", "wenig", "einige"] },
+{ "id": "q8", "text": "Wir wünschen euch ___ Glück und Erfolg bei der Prüfung!", "correct": "viel", "options": ["viele", "einige", "viel"] },
+{ "id": "q9", "text": "Vor dem Kino warten schon ___ Studenten auf den Einlass (Plural).", "correct": "mehrere", "options": ["mehrere", "viel", "wenig"] },
+{ "id": "q10", "text": "In der Bibliothek stehen ___ interessante Bücher über Geschichte.", "correct": "viele", "options": ["viel", "viele", "wenig"] }
+]
+},
+{
+    "id": "0071",
+    "titre": "Das Plusquamperfekt",
+    "definition": "Das Plusquamperfekt drückt die Vorvergangenheit aus – also eine Handlung, die vor einem anderen Zeitpunkt in der Vergangenheit stattgefunden hat. Es wird mit dem Präteritum von „haben“ (hatte) oder „sein“ (war) und dem Partizip II am Satzende gebildet.",
+    "examples": [
+      "Nachdem ich gegessen hatte, ging ich spazieren. / Als wir am Bahnhof ankamen, war der Zug schon abgefahren."
+    ],
+    "exampleSentences": [
+      "Bevor er nach Deutschland zog, hatte er zwei Jahre lang Deutsch gelernt.",
+      "Sie war sehr müde, weil sie die ganze Nacht gearbeitet hatte.",
+      "Als ich aufwachte, war die Sonne bereits aufgegangen."
+    ],
+    "instruction": "Wählen Sie die richtige Form des Plusquamperfekts:",
+    "questions": [
+      { "id": "q1", "text": "Als wir im Kino ankamen, ___ der Film schon ___ (anfangen).", "correct": "hatte / angefangen", "options": ["ist / angefangen", "hatte / angefangen", "hat / angefangen"] },
+      { "id": "q2", "text": "Nachdem Paul seine Hausaufgaben ___ ___, traf er seine Freunde (machen).", "correct": "gemacht / hatte", "options": ["gemacht / war", "macht / hatte", "gemacht / hatte"] },
+      { "id": "q3", "text": "Maria konnte die Tür nicht öffnen, weil sie ihren Schlüssel ___ ___ (vergessen).", "correct": "vergessen / hatte", "options": ["vergessen / hatte", "vergessen / war", "vergas / hatte"] },
+      { "id": "q4", "text": "Als ich gestern nach Hause kam, ___ meine Eltern schon ___ (einschlafen).", "correct": "waren / eingeschlafen", "options": ["hatten / eingeschlafen", "waren / eingeschlafen", "sind / eingeschlafen"] },
+      { "id": "q5", "text": "Bevor Anna nach Yaoundé reiste, ___ sie noch nie dort ___ (sein).", "correct": "war / gewesen", "options": ["hatte / gewesen", "ist / gewesen", "war / gewesen"] },
+      { "id": "q6", "text": "Er bestand die Prüfung leicht, weil er sich gut ___ ___ (vorbereiten).", "correct": "vorbereitet / hatte", "options": ["vorbereitet / hatte", "vorbereitet / war", "vorbereitete / hatte"] },
+      { "id": "q7", "text": "Nachdem der Regen ___ ___, schien wieder die Sonne (aufhören).", "correct": "aufgehört / hatte", "options": ["aufgehört / war", "aufhörte / hatte", "aufgehört / hatte"] },
+      { "id": "q8", "text": "Wir kamen zu spät zur Besprechung, weil der Bus im Stau ___ ___ (stehen).", "correct": "gestanden / hatte", "options": ["gestanden / war", "gestanden / hatte", "stand / hatte"] },
+      { "id": "q9", "text": "Als der Arzt eintraf, ___ das Fieber des Patienten schon ___ (sinken).", "correct": "war / gesunken", "options": ["war / gesunken", "hatte / gesunken", "ist / gesunken"] },
+      { "id": "q10", "text": "Sie dankte mir für das Buch, das ich ihr letzte Woche ___ ___ (schenken).", "correct": "geschenkt / hatte", "options": ["geschenkt / war", "schenkte / hatte", "geschenkt / hatte"] }
+    ]
+  },
+  {
+    "id": "0072",
+    "titre": "Die Zeitformen: Präsens, Perfekt, Präteritum und Plusquamperfekt",
+    "definition": "Die vier zentralen deutschen Zeitformen ordnen Ereignisse zeitlich ein: Präsens (Gegenwart und allgemeine Wahrheiten), Perfekt (abgeschlossene Vergangenheit in Gesprächen), Präteritum (Vergangenheit in Erzählungen, Berichten und bei Hilfs-/Modalverben) und Plusquamperfekt (Vorvergangenheit vor einem anderen Vergangenheitsereignis).",
+    "examples": [
+      "Präsens: Ich lerne Deutsch. / Perfekt: Gestern habe ich gelernt. / Präteritum: Damals lernte ich viel. / Plusquamperfekt: Vorher hatte ich nichts gelernt."
+    ],
+    "exampleSentences": [
+      "Heute arbeite ich im Büro, aber gestern habe ich von zu Hause aus gearbeitet.",
+      "Als ich das Haus verließ, hatte es bereits aufgehört zu schneien.",
+      "Die Erde dreht sich um die Sonne."
+    ],
+    "instruction": "Wählen Sie die zeitlich und grammatikalisch passende Verbform:",
+    "questions": [
+      { "id": "q1", "text": "Welche Zeitform drückt eine Handlung aus, die noch vor einer anderen Handlung in der Vergangenheit geschah?", "correct": "das Plusquamperfekt", "options": ["das Präsens", "das Plusquamperfekt", "das Perfekt"] },
+      { "id": "q2", "text": "Jetzt ___ ich in Douala, aber letztes Jahr ___ ich noch in Berlin (wohnen).", "correct": "wohne / wohnte", "options": ["wohnte / wohne", "wohne / hatte gewohnt", "wohne / wohnte"] },
+      { "id": "q3", "text": "Nachdem wir die Tickets ___ ___, stiegen wir in den Zug ein (kaufen).", "correct": "gekauft hatten", "options": ["gekauft hatten", "kauften", "kaufen"] },
+      { "id": "q4", "text": "Im Alltagsgespräch: 'Was ___ du gestern Abend im Fernsehen ___?' (sehen)", "correct": "hast / gesehen", "options": ["hattest / gesehen", "hast / gesehen", "siehst / -"] },
+      { "id": "q5", "text": "Gestern ___ ich keine Zeit, weil ich lange im Labor arbeiten musste (haben).", "correct": "hatte", "options": ["habe", "hatte", "hatte gehabt"] },
+      { "id": "q6", "text": "Wasser ___ bei hundert Grad Celsius (kochen, allgemeine Tatsache).", "correct": "kocht", "options": ["kochte", "hat gekocht", "kocht"] },
+      { "id": "q7", "text": "Als Lukas am Bahnhof ankam, ___ der letzte Zug leider schon ___ (abfahren).", "correct": "war / abgefahren", "options": ["war / abgefahren", "ist / abgefahren", "fährt / ab"] },
+      { "id": "q8", "text": "Vor zwei Jahren ___ meine Schwester ihr Medizinstudium erfolgreich ___ (abschließen).", "correct": "hat / abgeschlossen", "options": ["hatte / abgeschlossen", "hat / abgeschlossen", "schließt / ab"] },
+      { "id": "q9", "text": "In einem historischen Bericht: 'Im Jahr 1960 ___ Kamerun seine Unabhängigkeit.' (erlangen)", "correct": "erlangte", "options": ["erlangt", "hatte erlangt", "erlangte"] },
+      { "id": "q10", "text": "Ich war gestern sehr satt, weil ich mittags schon viel ___ ___ (essen).", "correct": "gegessen hatte", "options": ["gegessen hatte", "esse", "gegessen bin"] }
+    ]
+  },
+  {
+    "id": "0073",
+    "titre": "Das Futur I: Erweiterte Verwendung",
+    "definition": "Neben Plänen und Vorhersagen für die Zukunft verwendet man das Futur I auch für Vermutungen über die Gegenwart (oft mit Partikeln wie „wohl“, „sicher“, „bestimmt“) sowie für nachdrückliche Versprechen, Warnungen und Aufforderungen.",
+    "examples": [
+      "Vermutung (Gegenwart): Paul ist nicht da — er wird wohl noch im Stau stehen. / Versprechen: Ich werde dir bestimmt helfen!"
+    ],
+    "exampleSentences": [
+      "Es klingelt an der Tür; das wird sicher der Briefträger sein.",
+      "Du wirst dich sofort bei deinem Bruder entschuldigen!",
+      "Morgen wird das Wetter im ganzen Land sonnig bleiben."
+    ],
+    "instruction": "Wählen Sie die passende Form oder Bedeutung des Futur I:",
+    "questions": [
+      { "id": "q1", "text": "Maria antwortet nicht am Telefon. Sie ___ wohl gerade im Unterricht ___ (sein).", "correct": "wird / sein", "options": ["werde / sein", "wird / sein", "wird / gewesen"] },
+      { "id": "q2", "text": "Welche Bedeutung hat das Futur I im Satz: 'Es ist schon 23 Uhr; die Kinder werden längst schlafen.'?", "correct": "eine Vermutung über die Gegenwart", "options": ["ein Ereignis in der Vorvergangenheit", "eine historische Tatsache", "eine Vermutung über die Gegenwart"] },
+      { "id": "q3", "text": "Ich verspreche dir hoch und heilig: Ich ___ dein Geheimnis niemandem ___ (verraten)!", "correct": "werde / verraten", "options": ["werde / verraten", "wird / verraten", "werde / verriet"] },
+      { "id": "q4", "text": "Herr Klein hat heute frei. Er ___ bestimmt im Garten ___ (arbeiten).", "correct": "wird / arbeiten", "options": ["werden / arbeiten", "wird / arbeiten", "wirst / arbeiten"] },
+      { "id": "q5", "text": "Nachdrückliche Aufforderung: 'Du ___ jetzt sofort deine Hausaufgaben ___!' (machen)", "correct": "wirst / machen", "options": ["werde / machen", "wird / machen", "wirst / machen"] },
+      { "id": "q6", "text": "Die Straßen sind ganz nass. Es ___ wohl vor Kurzem geregnet ___ (haben, Vermutung).", "correct": "wird / haben", "options": ["wird / haben", "werde / haben", "wird / sein"] },
+      { "id": "q7", "text": "Keine Sorge, wir ___ den Weg zum Hotel schon ___ (finden)!", "correct": "werden / finden", "options": ["werdet / finden", "werden / finden", "wird / finden"] },
+      { "id": "q8", "text": "Welches Adverb verstärkt oft eine Vermutung im Futur I?", "correct": "wohl (sicher / bestimmt)", "options": ["gestern", "damals", "wohl (sicher / bestimmt)"] },
+      { "id": "q9", "text": "Warnung: 'Wenn du ohne Jacke rausgehst, ___ du dich sicher ___!' (erkälten)", "correct": "wirst / erkälten", "options": ["wirst / erkälten", "werde / erkälten", "wird / erkältet"] },
+      { "id": "q10", "text": "Wo ist mein Schlüssel? — Er ___ bestimmt auf dem Küchentisch ___ (liegen).", "correct": "wird / liegen", "options": ["werden / liegen", "wird / liegen", "wirst / gelegen"] }
+    ]
+  },
+  {
+    "id": "0074",
+    "titre": "Das Futur II",
+    "definition": "Das Futur II drückt aus, dass eine Handlung zu einem bestimmten Zeitpunkt in der Zukunft abgeschlossen sein wird (oft mit „bis“), oder formuliert eine Vermutung über ein vergangenes Ereignis. Es wird mit „werden“ + Partizip II + „haben“ oder „sein“ am Satzende gebildet.",
+    "examples": [
+      "Bis morgen Abend werde ich den Bericht geschrieben haben. / Er wird den Zug wohl verpasst haben (Vermutung)."
+    ],
+    "exampleSentences": [
+      "Bis nächstes Jahr wird sie ihr Studium abgeschlossen haben.",
+      "Um 18 Uhr werden unsere Gäste bereits angekommen sein.",
+      "Anna sieht sehr glücklich aus — sie wird die Prüfung sicher bestanden haben."
+    ],
+    "instruction": "Wählen Sie die richtige Form des Futur II:",
+    "questions": [
+      { "id": "q1", "text": "Bis Freitagabend ___ ich alle E-Mails ___ ___ (beantworten).", "correct": "werde / beantwortet haben", "options": ["werde / beantwortet sein", "werde / beantwortet haben", "wird / beantworten haben"] },
+{ "id": "q2", "text": "Bis morgen Mittag ___ das Flugzeug in Douala ___ ___ (landen).", "correct": "wird / gelandet sein", "options": ["wird / gelandet haben", "werde / gelandet sein", "wird / gelandet sein"] },
+{ "id": "q3", "text": "Paul ist noch nicht da. Er ___ den Bus wohl ___ ___ (verpassen, Vermutung).", "correct": "wird / verpasst haben", "options": ["wird / verpasst haben", "wird / verpasst sein", "werde / verpasst haben"] },
+{ "id": "q4", "text": "Bis Ende des Monats ___ wir in unsere neue Wohnung ___ ___ (umziehen).", "correct": "werden / umgezogen sein", "options": ["werden / umgezogen haben", "werden / umgezogen sein", "werdet / umgezogen sein"] },
+{ "id": "q5", "text": "Wie wird das Futur II im Deutschen gebildet?", "correct": "werden (konjugiert) + Partizip II + haben/sein", "options": ["haben/sein + Partizip II + werden", "würde + Infinitiv + haben", "werden (konjugiert) + Partizip II + haben/sein"] },
+{ "id": "q6", "text": "Bis zum Beginn der Konferenz ___ der Techniker den Projektor ___ ___ (reparieren).", "correct": "wird / repariert haben", "options": ["wird / repariert haben", "wird / repariert sein", "werden / repariert haben"] },
+{ "id": "q7", "text": "Die Straßen sind völlig trocken; es ___ heute Nacht wohl nicht ___ ___ (regnen).", "correct": "wird / geregnet haben", "options": ["wird / geregnet sein", "wird / geregnet haben", "werde / geregnet haben"] },
+{ "id": "q8", "text": "Bis acht Uhr ___ die Kinder hoffentlich schon ___ ___ (einschlafen).", "correct": "werden / eingeschlafen sein", "options": ["werden / eingeschlafen haben", "wird / eingeschlafen sein", "werden / eingeschlafen sein"] },
+{ "id": "q9", "text": "___ du bis morgen deine Präsentation ___ ___? (vorbereiten)", "correct": "Wirst / vorbereitet haben", "options": ["Wirst / vorbereitet haben", "Wirst / vorbereitet sein", "Wird / vorbereitet haben"] },
+{ "id": "q10", "text": "Nächstes Jahr um diese Zeit ___ mein Bruder sein Diplom ___ ___ (erhalten).", "correct": "wird / erhalten haben", "options": ["wird / erhalten sein", "wird / erhalten haben", "werde / erhalten haben"] }
+]
+},
+{
+"id": "0075",
+"titre": "Der Konjunktiv II in der Gegenwart",
+"definition": "Der Konjunktiv II in der Gegenwart drückt irreale Wünsche, Träume, Hypothesen und Ratschläge aus. Bei „sein“ (wäre), „haben“ (hätte), „werden“ (würde), den Modalverben (könnte, müsste, dürfte, sollte, wollte) und einigen starken Verben (käme, ginge, wüsste) nutzt man die echten Konjunktiv-II-Formen; bei den meisten anderen Verben verwendet man „würde + Infinitiv“.",
+"examples": [
+"Wenn ich mehr Zeit hätte, würde ich mehr reisen. / An deiner Stelle wäre ich vorsichtig. / Ich könnte dir helfen."
+],
+"exampleSentences": [
+"Wenn ich reich wäre, würde ich ein großes Haus am Meer kaufen.",
+"Du solltest mehr Wasser trinken und dich ausruhen.",
+"Wenn er hier wäre, wüsste er sofort die Lösung."
+],
+"instruction": "Wählen Sie die richtige Form des Konjunktiv II in der Gegenwart:",
+"questions": [
+{ "id": "q1", "text": "Wenn ich mehr Geld ___, würde ich eine Weltreise machen (haben).", "correct": "hätte", "options": ["hatte", "hätte", "habe"] },
+{ "id": "q2", "text": "An deiner Stelle ___ ich heute nicht so lange arbeiten (sein).", "correct": "wäre", "options": ["war", "wäre", "würde"] },
+{ "id": "q3", "text": "Wenn es nicht regnen würde, ___ wir im Park spazieren ___ (gehen).", "correct": "würden / gehen", "options": ["werden / gehen", "würden / gehen", "würden / gegangen"] },
+{ "id": "q4", "text": "Du siehst sehr müde aus. Du ___ heute früh schlafen gehen (sollen).", "correct": "solltest", "options": ["sollst", "sollten", "solltest"] },
+{ "id": "q5", "text": "Wenn Anna besser Deutsch sprechen ___, würde sie in Berlin studieren (können).", "correct": "könnte", "options": ["konnte", "könnte", "kann"] },
+{ "id": "q6", "text": "Ich ___ gern mehr Zeit für meine Hobbys (haben).", "correct": "hätte", "options": ["hätte", "hatte", "hättest"] },
+{ "id": "q7", "text": "Wenn wir ein Auto ___, müssten wir nicht auf den Bus warten (haben).", "correct": "hätten", "options": ["hatten", "haben", "hätten"] },
+{ "id": "q8", "text": "Was ___ du tun, wenn du im Lotto gewinnen würdest? (werden)", "correct": "würdest", "options": ["wirst", "würdest", "wurdest"] },
+{ "id": "q9", "text": "Ohne deine Hilfe ___ ich diese schwierige Aufgabe nicht lösen (können).", "correct": "könnte", "options": ["könnte", "konnte", "kann"] },
+{ "id": "q10", "text": "Es ___ wunderbar, wenn wir uns bald wiedersehen könnten (sein)!", "correct": "wäre", "options": ["war", "ist", "wäre"] }
+]
+},
+{
+    "id": "0076",
+    "titre": "Der Konjunktiv II in der Vergangenheit",
+    "definition": "Der Konjunktiv II in der Vergangenheit beschreibt irreale Handlungen oder Situationen in der Vergangenheit, die nicht mehr geändert werden können (z. B. Bedauern oder Kritik). Er wird mit „hätte“ oder „wäre“ (Konjunktiv II von haben/sein) und dem Partizip II am Satzende gebildet.",
+    "examples": [
+      "Wenn ich mehr gelernt hätte, hätte ich die Prüfung bestanden. / Wenn wir früher losgefahren wären, wären wir pünktlich angekommen."
+    ],
+    "exampleSentences": [
+      "Hätte ich doch meinen Regenschirm mitgenommen!",
+      "Ohne deine Hilfe wäre ich gestern nicht rechtzeitig fertig geworden.",
+      "Sie hätte gern an der Konferenz teilgenommen, aber sie war krank."
+    ],
+    "instruction": "Wählen Sie die richtige Form des Konjunktiv II in der Vergangenheit:",
+    "questions": [
+      { "id": "q1", "text": "Wenn ich gestern mehr Zeit ___ ___, hätte ich dich besucht (haben).", "correct": "gehabt / hätte", "options": ["gehabt / hatte", "gehabt / hätte", "hatte / gehabt"] },
+      { "id": "q2", "text": "Wenn wir fünf Minuten früher aufgestanden ___, ___ wir den Zug noch erreicht (sein).", "correct": "wären / hätten", "options": ["waren / hatten", "hätten / wären", "wären / hätten"] },
+      { "id": "q3", "text": "Anna ___ gern nach Yaoundé ___, aber sie musste arbeiten (fahren).", "correct": "wäre / gefahren", "options": ["wäre / gefahren", "hätte / gefahren", "war / gefahren"] },
+      { "id": "q4", "text": "Ohne deinen guten Rat ___ ich einen großen Fehler ___ (machen).", "correct": "hätte / gemacht", "options": ["wäre / gemacht", "hätte / gemacht", "hatte / gemacht"] },
+      { "id": "q5", "text": "Wie bildet man den Konjunktiv II der Vergangenheit im Deutschen?", "correct": "hätte oder wäre + Partizip II", "options": ["würde + Infinitiv + haben", "hatte oder war + Partizip II", "hätte oder wäre + Partizip II"] },
+      { "id": "q6", "text": "Wenn Paul die Adresse richtig ___ ___, hätte er sich nicht verfahren (notieren).", "correct": "notiert / hätte", "options": ["notiert / hätte", "notiert / wäre", "notierte / hätte"] },
+      { "id": "q7", "text": "Gestern ___ es fast zu einem Unfall ___, aber der Fahrer bremste rechtzeitig (kommen).", "correct": "wäre / gekommen", "options": ["hätte / gekommen", "wäre / gekommen", "war / gekommen"] },
+      { "id": "q8", "text": "Ich ___ das Buch nicht ___, wenn du es mir nicht empfohlen hättest (lesen).", "correct": "hätte / gelesen", "options": ["wäre / gelesen", "hatte / gelesen", "hätte / gelesen"] },
+      { "id": "q9", "text": "Wenn ihr langsamer ___ ___, wäre das Glas nicht heruntergefallen (laufen).", "correct": "gelaufen / wäret", "options": ["gelaufen / wäret", "gelaufen / hättet", "liefet / wäret"] },
+      { "id": "q10", "text": "Was ___ du an meiner Stelle gestern ___? (tun)", "correct": "hättest / getan", "options": ["wärest / getan", "hättest / getan", "hattest / getan"] }
+    ]
+  },
+  {
+    "id": "0077",
+    "titre": "Höfliche Bitten und Wünsche mit Konjunktiv II",
+    "definition": "Im Alltag und im Berufsleben klingt der Konjunktiv II (könnte, würde, hätte, wäre, dürfte) viel höflicher und freundlicher als der Imperativ oder der Indikativ. Irreale Wünsche formuliert man oft mit „Ich wäre froh, wenn…“, „Ich hätte gern…“ oder mit „doch / nur / bloß“.",
+    "examples": [
+      "Könnten Sie mir bitte helfen? / Würden Sie bitte das Fenster schließen? / Ich hätte gern einen Kaffee. / Wäre doch schon Wochenende!"
+    ],
+    "exampleSentences": [
+      "Könntest du mir bitte kurz deinen Kugelschreiber leihen?",
+      "Ich wäre sehr dankbar, wenn Sie mir bald antworten würden.",
+      "Hätte ich doch bloß mehr Geduld!"
+    ],
+    "instruction": "Wählen Sie die höflichste oder grammatikalisch passende Konjunktiv-II-Form:",
+    "questions": [
+      { "id": "q1", "text": "Höfliche Bitte im Büro: '___ Sie mir bitte diese E-Mail weiterleiten?'", "correct": "Könnten", "options": ["Können", "Könnten", "Konnten"] },
+      { "id": "q2", "text": "Im Restaurant: 'Guten Abend, wir ___ gern einen Tisch für zwei Personen.'", "correct": "hätten", "options": ["hatten", "haben", "hätten"] },
+      { "id": "q3", "text": "Höfliche Aufforderung: '___ Sie bitte einen Moment im Wartezimmer Platz nehmen?'", "correct": "Würden", "options": ["Würden", "Werden", "Wurden"] },
+      { "id": "q4", "text": "Höfliche Frage: '___ ich Sie kurz etwas fragen, Herr Professor?'", "correct": "Dürfte", "options": ["Darf", "Dürfte", "Durfte"] },
+      { "id": "q5", "text": "Irrealer Wunsch mit Partikel: '___ es heute doch nicht so heiß!'", "correct": "Wäre", "options": ["War", "Ist", "Wäre"] },
+      { "id": "q6", "text": "Höfliche Bitte an einen Freund: '___ du mir bitte beim Tragen der Koffer helfen?'", "correct": "Könntest", "options": ["Könntest", "Kannst", "Konntest"] },
+      { "id": "q7", "text": "Am Fahrkartenschalter: 'Ich ___ gern eine Rückfahrkarte nach Douala.'", "correct": "hätte", "options": ["habe", "hätte", "hatte"] },
+      { "id": "q8", "text": "Irrealer Wunsch: 'Wenn ich doch nur fließend Deutsch sprechen ___!'", "correct": "könnte", "options": ["kann", "konnte", "könnte"] },
+      { "id": "q9", "text": "Höfliche Bitte am Telefon: '___ Sie bitte etwas lauter sprechen? Die Verbindung ist schlecht.'", "correct": "Würden", "options": ["Würden", "Werden", "Wollen"] },
+      { "id": "q10", "text": "Es ___ sehr nett von dir, wenn du mir morgen Bescheid geben könntest.", "correct": "wäre", "options": ["war", "wäre", "ist"] }
+    ]
+  },
+  {
+    "id": "0078",
+    "titre": "Die Konditionalsätze mit „wenn“",
+    "definition": "Konditionalsätze geben eine Bedingung an und werden meist mit „wenn“ oder „falls“ eingeleitet. Bei realen Bedingungen (erfüllbar) stehen Haupt- und Nebensatz im Indikativ (Präsens oder Futur I). Im Nebensatz steht das konjugierte Verb am Ende; steht der wenn-Satz vorn, beginnt der Hauptsatz mit dem Verb.",
+    "examples": [
+      "Wenn es morgen nicht regnet, machen wir einen Ausflug. / Falls du Fragen hast, melde dich gern bei mir."
+    ],
+    "exampleSentences": [
+      "Wenn du regelmäßig übst, wirst du die Prüfung problemlos bestehen.",
+      "Ich helfe dir gern, wenn ich am Nachmittag Zeit habe.",
+      "Falls der Zug Verspätung hat, rufe ich dich sofort an."
+    ],
+    "instruction": "Wählen Sie die richtige Form oder Satzstellung im Konditionalsatz mit „wenn“ oder „falls“:",
+    "questions": [
+      { "id": "q1", "text": "Wenn du jetzt sofort losgehst, ___ du den Bus noch (erreichen).", "correct": "erreichst", "options": ["erreichen", "erreichst", "du erreichst"] },
+      { "id": "q2", "text": "Wir können am Samstag grillen, ___ das Wetter trocken bleibt.", "correct": "wenn (falls)", "options": ["weil", "obwohl", "wenn (falls)"] },
+      { "id": "q3", "text": "___ du noch Hunger hast, ist im Kühlschrank noch Suppe.", "correct": "Falls (Wenn)", "options": ["Falls (Wenn)", "Obwohl", "Nachdem"] },
+      { "id": "q4", "text": "Wenn ihr euch gut ___, bekommt ihr sicher sehr gute Noten (vorbereiten).", "correct": "vorbereitet", "options": ["bereitet vor", "vorbereitet", "vorbereiten"] },
+      { "id": "q5", "text": "Welcher Konditionalsatz ist grammatikalisch richtig?", "correct": "Wenn ich das Geld habe, kaufe ich mir ein Laptop.", "options": ["Wenn ich habe das Geld, kaufe ich mir ein Laptop.", "Wenn ich das Geld habe, ich kaufe mir ein Laptop.", "Wenn ich das Geld habe, kaufe ich mir ein Laptop."] },
+      { "id": "q6", "text": "Du darfst fernsehen, wenn du zuvor deine Hausaufgaben ___ ___ (machen).", "correct": "gemacht hast", "options": ["gemacht hast", "hast gemacht", "machst"] },
+      { "id": "q7", "text": "Falls niemand ans Telefon ___, hinterlasse bitte eine kurze Nachricht (gehen).", "correct": "geht", "options": ["gehe", "geht", "gehen"] },
+      { "id": "q8", "text": "Wenn man Wasser auf hundert Grad ___, fängt es an zu kochen (erhitzen).", "correct": "erhitzt", "options": ["erhitze", "erhitzen", "erhitzt"] },
+      { "id": "q9", "text": "___ wir genug Teilnehmer finden, findet der Sprachkurs ab Montag statt.", "correct": "Wenn", "options": ["Wenn", "Dass", "Denn"] },
+      { "id": "q10", "text": "Wenn Sie einen Termin vereinbaren ___, rufen Sie bitte unser Sekretariat an (möchten).", "correct": "möchten", "options": ["möchtet", "möchten", "möchte"] }
+    ]
+  },
+  {
+    "id": "0079",
+    "titre": "Die irrealen Bedingungssätze",
+    "definition": "Irreale Bedingungssätze drücken Bedingungen aus, die in der Gegenwart unmöglich/unwahrscheinlich sind oder in der Vergangenheit nicht eingetreten sind. Sowohl im wenn-Satz als auch im Hauptsatz steht der Konjunktiv II (Gegenwart: wäre/hätte/würde + Infinitiv; Vergangenheit: wäre/hätte + Partizip II). Ohne „wenn“ steht das konjugierte Verb auf Position 1.",
+    "examples": [
+      "Gegenwart: Wenn ich fliegen könnte, würde ich die ganze Welt sehen. / Ohne 'wenn': Hätte ich mehr Zeit, käme ich mit."
+    ],
+    "exampleSentences": [
+      "Wenn ich du wäre, würde ich dieses Stellenangebot sofort annehmen.",
+      "Hätten wir früher gebucht, wären die Flugtickets viel billiger gewesen.",
+      "Wenn es heute nicht so kalt wäre, könnten wir draußen frühstücken."
+    ],
+    "instruction": "Wählen Sie die richtige Form für den irrealen Bedingungssatz:",
+    "questions": [
+      { "id": "q1", "text": "Wenn ich ein Vogel ___, würde ich hoch über die Berge fliegen (sein, Gegenwart).", "correct": "wäre", "options": ["bin", "wäre", "war"] },
+      { "id": "q2", "text": "Wenn du gestern nicht so spät ins Bett ___ ___, wärst du heute nicht so müde (gehen).", "correct": "gegangen / wärst", "options": ["gegangen / hättest", "gegangen / wärst", "gingst / wärst"] },
+      { "id": "q3", "text": "Irrealer Bedingungssatz ohne 'wenn': '___ ich deine Telefonnummer gehabt, hätte ich dich angerufen.'", "correct": "Hätte", "options": ["Hätte", "Hatte", "Würde"] },
+{ "id": "q4", "text": "Wenn Anna mehr Geduld , würde sie sich nicht so oft ärgern (haben, Gegenwart).", "correct": "hätte", "options": ["hat", "hatte", "hätte"] },
+{ "id": "q5", "text": "Wir ___ uns nicht verlaufen, wenn wir einen Stadtplan mitgenommen hätten.", "correct": "hätten", "options": ["wären", "hatten", "hätten"] },
+{ "id": "q6", "text": "Irrealer Bedingungssatz ohne 'wenn': ' das Wetter heute schöner, gingen wir wandern.'", "correct": "Wäre", "options": ["Wäre", "War", "Ist"] },
+{ "id": "q7", "text": "Wenn Paul den Wecker gestellt ___, hätte er heute Morgen nicht verschlafen (haben).", "correct": "hätte", "options": ["wäre", "hatte", "hätte"] },
+{ "id": "q8", "text": "An deiner Stelle ___ ich sofort zum Arzt gehen, wenn die Schmerzen nicht aufhören.", "correct": "würde", "options": ["werde", "würde", "wurde"] },
+{ "id": "q9", "text": "Wenn wir mehr Platz in der Wohnung ___, könnten wir einen großen Hund halten (haben).", "correct": "hätten", "options": ["hätten", "hatten", "haben"] },
+{ "id": "q10", "text": "Sie ___ die Stelle bekommen, wenn sie im Vorstellungsgespräch sicherer aufgetreten wäre.", "correct": "hätte", "options": ["wäre", "hatte", "hätte"] }
+]
+},
+{
+"id": "0080",
+"titre": "Die indirekte Rede: Grundlagen",
+"definition": "Mit der indirekten Rede gibt man Aussagen, Fragen oder Gedanken anderer Personen sinngemäß wieder, ohne wörtliche Anführungszeichen zu verwenden. Dabei passen sich die Personalpronomen und Orts-/Zeitangaben der Perspektive des Sprechers an; Aussagesätze werden mit „dass“ oder einem Hauptsatz eingeleitet, Ja/Nein-Fragen mit „ob“ und W-Fragen mit dem jeweiligen W-Wort.",
+"examples": [
+"Direkt: Anna sagt: 'Ich bin müde.' -> Indirekt: Anna sagt, dass sie müde sei (ist). / Direkt: 'Kommst du?' -> Er fragt, ob ich komme."
+],
+"exampleSentences": [
+"Paul erklärt, dass er morgen leider keine Zeit habe.",
+"Die Touristin fragt, wo der nächste Bahnhof sei.",
+"Meine Mutter wollte wissen, ob wir schon gegessen hätten."
+],
+"instruction": "Wählen Sie die richtige Form oder Einleitekonjunktion für die indirekte Rede:",
+"questions": [
+{ "id": "q1", "text": "Direkte Rede: Lukas sagt: 'Ich lerne gern Deutsch.' -> Indirekte Rede: Lukas sagt, dass ___ gern Deutsch lerne.", "correct": "er", "options": ["ich", "er", "du"] },
+{ "id": "q2", "text": "Mit welcher Konjunktion leitet man eine indirekte Ja/Nein-Frage ein? ('Kommt Maria heute?' -> Er fragt, ___ Maria heute komme.)", "correct": "ob", "options": ["dass", "wenn", "ob"] },
+{ "id": "q3", "text": "Direkte Rede: 'Wann fährt der Zug ab?' -> Indirekte Rede: Der Reisende fragt, ___.", "correct": "wann der Zug abfahre", "options": ["wann der Zug abfahre", "ob der Zug abfahre", "wann fährt der Zug ab"] },
+{ "id": "q4", "text": "Direkte Rede: Anna sagt zu mir: 'Ich helfe dir morgen.' -> Indirekte Rede: Anna sagt, dass sie ___ am nächsten Tag helfe.", "correct": "mir", "options": ["dir", "ihm", "mir"] },
+{ "id": "q5", "text": "Wo steht das konjugierte Verb in einem indirekten Fragesatz nach 'ob' oder 'wo'?", "correct": "am Ende des Nebensatzes", "options": ["an erster Stelle", "an zweiter Stelle", "am Ende des Nebensatzes"] },
+{ "id": "q6", "text": "Direkte Rede: Die Kinder rufen: 'Wir haben Hunger!' -> Indirekte Rede: Die Kinder rufen, dass ___ Hunger hätten.", "correct": "sie", "options": ["sie", "wir", "ihr"] },
+{ "id": "q7", "text": "Direkte Rede: 'Hast du meinen Schlüssel gesehen?' -> Indirekte Rede: Paul fragt mich, ___.", "correct": "ob ich seinen Schlüssel gesehen habe", "options": ["dass ich seinen Schlüssel gesehen habe", "ob ich seinen Schlüssel gesehen habe", "hast du seinen Schlüssel gesehen"] },
+{ "id": "q8", "text": "Wie verändert sich das Zeitadverb 'gestern' typischerweise in der indirekten Rede?", "correct": "zu 'am Vortag' (am Tag zuvor)", "options": ["zu 'morgen'", "zu 'heute'", "zu 'am Vortag' (am Tag zuvor)"] },
+{ "id": "q9", "text": "Direkte Rede: Herr Weber sagt: 'Mein Büro ist im zweiten Stock.' -> Indirekte Rede: Herr Weber sagt, ___ Büro sei im zweiten Stock.", "correct": "sein", "options": ["sein", "mein", "ihr"] },
+{ "id": "q10", "text": "Direkte Rede: 'Warum bist du so spät?' -> Indirekte Rede: Der Lehrer fragt den Schüler, ___.", "correct": "warum er so spät sei", "options": ["ob er so spät sei", "warum er so spät sei", "warum sei er so spät"] }
+]
+},
+ {
+    "id": "0081",
+    "titre": "Die indirekte Rede mit Konjunktiv I",
+    "definition": "In Nachrichten, Zeitungsartikeln und formellen Berichten wird die indirekte Rede mit dem Konjunktiv I gebildet, um Distanz und Neutralität auszudrücken. Der Konjunktiv I wird vom Infinitivstamm + -e abgeleitet (besonders in der 3. Person Singular: er gehe, sie habe, es sei, er könne).",
+    "examples": [
+      "Der Minister erklärte, die Wirtschaft wachse weiter. / Sie sagte, sie sei sehr zufrieden. / Er betonte, er habe keine Zeit."
+    ],
+    "exampleSentences": [
+      "Die Sprecherin teilte mit, der Zug habe zwanzig Minuten Verspätung.",
+      "Der Arzt sagte, der Patient müsse sich noch einige Tage ausruhen.",
+      "Paul behauptet, er wisse die genaue Antwort."
+    ],
+    "instruction": "Wählen Sie die richtige Form des Konjunktiv I in der indirekten Rede:",
+    "questions": [
+      { "id": "q1", "text": "Anna sagt: 'Ich bin heute müde.' -> Anna sagt, sie ___ heute müde.", "correct": "sei", "options": ["ist", "sei", "wäre"] },
+      { "id": "q2", "text": "Paul erklärt: 'Ich habe morgen einen Termin.' -> Paul erklärt, er ___ morgen einen Termin.", "correct": "habe", "options": ["hat", "hatte", "habe"] },
+      { "id": "q3", "text": "Der Wetterbericht meldet: 'Es regnet am Nachmittag.' -> Der Wetterbericht meldet, es ___ am Nachmittag.", "correct": "regne", "options": ["regne", "regnet", "regnete"] },
+      { "id": "q4", "text": "Die Ärztin sagt: 'Der Patient muss viel Wasser trinken.' -> Die Ärztin sagt, der Patient ___ viel Wasser trinken.", "correct": "müsse", "options": ["muss", "musste", "müsse"] },
+      { "id": "q5", "text": "Der Zeuge berichtet: 'Der Fahrer fuhr zu schnell.' -> Der Zeuge berichtet, der Fahrer ___ zu schnell gefahren.", "correct": "sei", "options": ["ist", "sei", "habe"] },
+      { "id": "q6", "text": "Maria sagt: 'Ich kann dir leider nicht helfen.' -> Maria sagt, sie ___ mir leider nicht helfen.", "correct": "könne", "options": ["könne", "kann", "konnte"] },
+      { "id": "q7", "text": "Der Direktor betont: 'Die Schule bekommt neue Computer.' -> Der Direktor betont, die Schule ___ neue Computer.", "correct": "bekomme", "options": ["bekommt", "bekam", "bekomme"] },
+      { "id": "q8", "text": "Wo wird der Konjunktiv I im Deutschen besonders häufig verwendet?", "correct": "in Nachrichten, Zeitungsartikeln und offiziellen Berichten", "options": ["nur in kurzen Befehlen", "ausschließlich in Märchen", "in Nachrichten, Zeitungsartikeln und offiziellen Berichten"] },
+      { "id": "q9", "text": "Lukas sagt: 'Ich gehe jetzt nach Hause.' -> Lukas sagt, er ___ jetzt nach Hause.", "correct": "gehe", "options": ["gehe", "geht", "ging"] },
+      { "id": "q10", "text": "Die Ministerin erklärte: 'Das Projekt wird nächstes Jahr fertig.' -> Die Ministerin erklärte, das Projekt ___ nächstes Jahr fertig.", "correct": "werde", "options": ["wird", "wurde", "werde"] }
+    ]
+  },
+  {
+    "id": "0082",
+    "titre": "Die indirekte Rede mit Konjunktiv II",
+    "definition": "Wenn die Form des Konjunktiv I mit dem Indikativ Präsens übereinstimmt (vor allem bei „ich“, „wir“, „ihr“ und „sie“ Plural, z. B. sie haben / sie gehen), weicht man in der indirekten Rede als Ersatzform auf den Konjunktiv II aus (sie hätten / sie gingen / würden gehen), damit die indirekte Rede eindeutig erkennbar bleibt.",
+    "examples": [
+      "Direkt: Die Studenten sagen: 'Wir haben keine Zeit.' -> Indirekt: Die Studenten sagen, sie hätten keine Zeit (statt: haben)."
+    ],
+    "exampleSentences": [
+      "Die Nachbarn erzählten, sie wären im Sommer in Kamerun gewesen.",
+      "Meine Freunde sagten, sie kämen morgen Abend vorbei.",
+      "Die Mitarbeiter erklärten, sie würden das Projekt pünktlich abschließen."
+    ],
+    "instruction": "Wählen Sie die passende Konjunktiv-II-Ersatzform in der indirekten Rede:",
+    "questions": [
+      { "id": "q1", "text": "Die Gäste sagen: 'Wir sind sehr zufrieden.' -> Die Gäste sagen, sie ___ sehr zufrieden (Ersatz für 'seien' oder Plural).", "correct": "wären", "options": ["sind", "wären", "waren"] },
+      { "id": "q2", "text": "Meine Eltern sagten: 'Wir haben viel Arbeit.' -> Meine Eltern sagten, sie ___ viel Arbeit.", "correct": "hätten", "options": ["haben", "hatten", "hätten"] },
+      { "id": "q3", "text": "Wann ersetzt der Konjunktiv II den Konjunktiv I in der indirekten Rede?", "correct": "wenn der Konjunktiv I identisch mit dem Indikativ Präsens ist", "options": ["wenn der Konjunktiv I identisch mit dem Indikativ Präsens ist", "immer in der 3. Person Singular", "niemals"] },
+      { "id": "q4", "text": "Die Kinder riefen: 'Wir gehen jetzt spielen!' -> Die Kinder riefen, sie ___ jetzt spielen.", "correct": "gingen (würden gehen)", "options": ["gehen", "gingen (würden gehen)", "gegangen"] },
+      { "id": "q5", "text": "Die Touristen berichteten: 'Wir konnten das Museum nicht finden.' -> Sie berichteten, sie ___ das Museum nicht finden können.", "correct": "hätten", "options": ["haben", "hatten", "hätten"] },
+      { "id": "q6", "text": "Unsere Kollegen meinten: 'Wir wissen die Lösung noch nicht.' -> Sie meinten, sie ___ die Lösung noch nicht.", "correct": "wüssten", "options": ["wüssten", "wissen", "wussten"] },
+      { "id": "q7", "text": "Die Nachbarn sagten: 'Wir fahren morgen ans Meer.' -> Die Nachbarn sagten, sie ___ am nächsten Tag ans Meer.", "correct": "führen (würden fahren)", "options": ["fahren", "führen (würden fahren)", "gefahren"] },
+      { "id": "q8", "text": "Die Schüler erklärten: 'Wir müssen noch viel lernen.' -> Sie erklärten, sie ___ noch viel lernen.", "correct": "müssten", "options": ["müssen", "mussten", "müssten"] },
+      { "id": "q9", "text": "Ich sagte ihm: 'Ich komme um acht Uhr.' -> Ich sagte ihm, ich ___ um acht Uhr.", "correct": "käme (würde kommen)", "options": ["käme (würde kommen)", "komme", "kam"] },
+      { "id": "q10", "text": "Die Sportler betonten: 'Wir wollen das Finale gewinnen.' -> Sie betonten, sie ___ das Finale gewinnen.", "correct": "wollten", "options": ["wollen", "wollten", "wollt"] }
+    ]
+  },
+  {
+    "id": "0083",
+    "titre": "Das Passiv im Präsens",
+    "definition": "Das Vorgangspassiv betont die Handlung selbst und nicht die handelnde Person. Im Präsens wird es mit dem konjugierten Hilfsverb „werden“ (ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie/Sie werden) und dem Partizip II am Satzende gebildet.",
+    "examples": [
+      "Das Haus wird gebaut. / Die Briefe werden geschrieben. / Hier wird Deutsch gesprochen."
+    ],
+    "exampleSentences": [
+      "In dieser Bäckerei wird jeden Morgen frisches Brot gebacken.",
+      "Die Patienten werden vom Arzt gründlich untersucht.",
+      "Das Klassenzimmer wird jeden Abend geputzt."
+    ],
+    "instruction": "Wählen Sie die richtige Form des Passivs im Präsens:",
+    "questions": [
+      { "id": "q1", "text": "In unserem Büro ___ jeden Tag viele E-Mails ___ (schreiben).", "correct": "werden / geschrieben", "options": ["wird / geschrieben", "werden / geschrieben", "sind / geschrieben"] },
+      { "id": "q2", "text": "Das Auto ___ gerade in der Werkstatt ___ (reparieren).", "correct": "wird / repariert", "options": ["wird / reparieren", "werden / repariert", "wird / repariert"] },
+      { "id": "q3", "text": "In Kamerun ___ Französisch und Englisch ___ (sprechen).", "correct": "wird / gesprochen", "options": ["wird / gesprochen", "werden / gesprecht", "ist / gesprochen"] },
+      { "id": "q4", "text": "Die Fenster ___ einmal im Monat ___ (putzen).", "correct": "werden / geputzt", "options": ["wird / geputzt", "werden / geputzt", "werden / geputzen"] },
+      { "id": "q5", "text": "Der verletzte Spieler ___ sofort ins Krankenhaus ___ (bringen).", "correct": "wird / gebracht", "options": ["wird / gebracht", "wird / gebringt", "werden / gebracht"] },
+      { "id": "q6", "text": "Wir ___ von unseren Freunden herzlich zum Essen ___ (einladen).", "correct": "werden / eingeladen", "options": ["werdet / eingeladen", "werden / eingeladen", "wird / eingeladen"] },
+      { "id": "q7", "text": "Die neuen Bücher ___ in der Bibliothek ___ (bestellen).", "correct": "werden / bestellt", "options": ["wird / bestellt", "werden / bestellen", "werden / bestellt"] },
+      { "id": "q8", "text": "Im Unterricht ___ keine Handys ___ (benutzen).", "correct": "werden / benutzt", "options": ["werden / benutzt", "wird / benutzt", "sind / benutzt"] },
+      { "id": "q9", "text": "Das Essen ___ frisch in der Küche ___ (zubereiten).", "correct": "wird / zubereitet", "options": ["werden / zubereitet", "wird / zubereitet", "wird / zu bereiten"] },
+      { "id": "q10", "text": "Du ___ morgen vom Direktor im Büro ___ (erwarten).", "correct": "wirst / erwartet", "options": ["wird / erwartet", "werdest / erwartet", "wirst / erwartet"] }
+    ]
+  },
+  {
+    "id": "0084",
+    "titre": "Das Passiv im Präteritum und Perfekt",
+    "definition": "Das Passiv im Präteritum bildet man mit „wurde / wurden“ + Partizip II am Satzende (Das Haus wurde gebaut). Das Passiv im Perfekt bildet man mit „ist / sind“ + Partizip II + „worden“ am Satzende (Das Haus ist gebaut worden — ohne „ge-“ bei worden!).",
+    "examples": [
+      "Präteritum: Die Brücke wurde 1990 gebaut. / Perfekt: Die Brücke ist schon repariert worden."
+    ],
+    "exampleSentences": [
+      "Gestern wurde ein neuer Supermarkt in unserer Straße eröffnet.",
+      "Die Rechnung ist bereits bezahlt worden.",
+      "Alle Gäste wurden freundlich begrüßt."
+    ],
+    "instruction": "Wählen Sie die richtige Passivform im Präteritum oder Perfekt:",
+    "questions": [
+      { "id": "q1", "text": "Passiv Präteritum: 'Diese Kirche ___ im 19. Jahrhundert ___.' (bauen)", "correct": "wurde / gebaut", "options": ["war / gebaut", "wurde / gebaut", "ist / gebaut"] },
+{ "id": "q2", "text": "Passiv Perfekt: 'Der Brief ___ gestern ___ ___.' (abschicken)", "correct": "ist / abgeschickt worden", "options": ["hat / abgeschickt worden", "ist / abgeschickt geworden", "ist / abgeschickt worden"] },
+{ "id": "q3", "text": "Passiv Präteritum: 'Alle Tickets für das Konzert ___ innerhalb einer Stunde ___.' (verkaufen)", "correct": "wurden / verkauft", "options": ["wurden / verkauft", "wurde / verkauft", "waren / verkauft"] },
+{ "id": "q4", "text": "Passiv Perfekt: 'Die neuen Computer ___ schon ___ ___.' (liefern)", "correct": "sind / geliefert worden", "options": ["haben / geliefert worden", "sind / geliefert worden", "sind / geliefert geworden"] },
+{ "id": "q5", "text": "Welche Form steht beim Passiv im Perfekt ganz am Satzende?", "correct": "worden (ohne ge-)", "options": ["geworden", "gewesen", "worden (ohne ge-)"] },
+{ "id": "q6", "text": "Passiv Präteritum: 'Paul ___ gestern vom Arzt gründlich ___.' (untersuchen)", "correct": "wurde / untersucht", "options": ["wurde / untersucht", "wurden / untersucht", "ist / untersucht"] },
+{ "id": "q7", "text": "Passiv Perfekt: 'Unser Auto ___ heute Morgen endlich ___ ___.' (reparieren)", "correct": "ist / repariert worden", "options": ["hat / repariert worden", "ist / repariert worden", "wurde / repariert worden"] },
+{ "id": "q8", "text": "Passiv Präteritum: 'Wir ___ am Flughafen von unserem Onkel ___.' (abholen)", "correct": "wurden / abgeholt", "options": ["wurdet / abgeholt", "wurde / abgeholt", "wurden / abgeholt"] },
+{ "id": "q9", "text": "Passiv Perfekt: 'Die Fenster ___ noch nicht ___ ___.' (putzen)", "correct": "sind / geputzt worden", "options": ["sind / geputzt worden", "haben / geputzt worden", "sind / geputzt geworden"] },
+{ "id": "q10", "text": "Passiv Präteritum: 'Das Telefon ___ von Alexander Graham Bell ___.' (erfinden)", "correct": "wurde / erfunden", "options": ["war / erfunden", "wurde / erfunden", "ist / erfunden"] }
+]
+},
+{
+"id": "0085",
+"titre": "Die Umwandlung von Aktiv in Passiv",
+"definition": "Bei der Umwandlung vom Aktiv ins Passiv wird das Akkusativobjekt des Aktivsatzes zum neuen Subjekt im Nominativ. Das Subjekt des Aktivsatzes kann weggelassen werden oder mit „von + Dativ“ (bei Personen/Institutionen) bzw. „durch + Akkusativ“ (bei Mitteln/Ursachen) genannt werden.",
+"examples": [
+"Aktiv: Der Koch kocht die Suppe. -> Passiv: Die Suppe wird (vom Koch) gekocht."
+],
+"exampleSentences": [
+"Aktiv: Der Mechaniker repariert den Wagen. -> Passiv: Der Wagen wird vom Mechaniker repariert.",
+"Aktiv: Ein Sturm zerstörte das Dach. -> Passiv: Das Dach wurde durch einen Sturm zerstört.",
+"Aktiv: Man spricht hier Deutsch. -> Passiv: Hier wird Deutsch gesprochen."
+],
+"instruction": "Wählen Sie die richtige Passivumwandlung oder Präposition („von“ / „durch“):",
+"questions": [
+{ "id": "q1", "text": "Aktiv: 'Die Lehrerin korrigiert die Tests.' -> Wie lautet der richtige Passivsatz?", "correct": "Die Tests werden von der Lehrerin korrigiert.", "options": ["Die Tests wird von der Lehrerin korrigiert.", "Die Tests werden von der Lehrerin korrigiert.", "Die Lehrerin wird die Tests korrigiert."] },
+{ "id": "q2", "text": "Aktiv: 'Paul trinkt den Kaffee.' -> Was wird im Passivsatz zum Subjekt im Nominativ?", "correct": "Der Kaffee", "options": ["Paul", "trinkt", "Der Kaffee"] },
+{ "id": "q3", "text": "Mit welcher Präposition nennt man im Passiv die handelnde Person (den Urheber)?", "correct": "von (+ Dativ)", "options": ["von (+ Dativ)", "für (+ Akkusativ)", "ohne (+ Akkusativ)"] },
+{ "id": "q4", "text": "Aktiv: 'Man baut hier eine neue Schule.' -> Wie lautet der Passivsatz ohne 'man'?", "correct": "Hier wird eine neue Schule gebaut.", "options": ["Hier werden eine neue Schule gebaut.", "Hier wird eine neue Schule gebaut.", "Hier ist eine neue Schule gebaut."] },
+{ "id": "q5", "text": "Der Brief wurde ___ meinem Bruder (der Bruder, Dativ) geschrieben.", "correct": "von", "options": ["durch", "für", "von"] },
+{ "id": "q6", "text": "Aktiv: 'Der Arzt untersucht das Kind.' -> Passiv:", "correct": "Das Kind wird vom Arzt untersucht.", "options": ["Das Kind wird vom Arzt untersucht.", "Das Kind wurde vom Arzt untersuchen.", "Der Arzt wird das Kind untersucht."] },
+{ "id": "q7", "text": "Viele Häuser wurden ___ das starke Erdbeben (das Erdbeben, Akkusativ) beschädigt.", "correct": "durch", "options": ["von", "durch", "mit"] },
+{ "id": "q8", "text": "Aktiv: 'Meine Mutter backt einen Kuchen.' -> Passiv:", "correct": "Ein Kuchen wird von meiner Mutter gebacken.", "options": ["Einen Kuchen wird von meiner Mutter gebacken.", "Ein Kuchen werden von meiner Mutter gebacken.", "Ein Kuchen wird von meiner Mutter gebacken."] },
+{ "id": "q9", "text": "Aktiv: 'Die Polizei fand das gestohlene Fahrrad.' -> Passiv Präteritum:", "correct": "Das gestohlene Fahrrad wurde von der Polizei gefunden.", "options": ["Das gestohlene Fahrrad wurde von der Polizei gefunden.", "Das gestohlene Fahrrad wird von der Polizei gefunden.", "Die Polizei wurde das gestohlene Fahrrad gefunden."] },
+{ "id": "q10", "text": "Was passiert mit dem Pronomen 'man' bei der Umwandlung vom Aktiv ins Passiv?", "correct": "es fällt im Passiv komplett weg", "options": ["es wird zu 'von man'", "es fällt im Passiv komplett weg", "es wird zum Subjekt"] }
+]
+},
+{
+    "id": "0086",
+    "titre": "Die Relativsätze im Nominativ, Akkusativ und Dativ",
+    "definition": "Relativpronomen richten sich in Genus und Numerus nach dem Bezugswort im Hauptsatz, während ihr Kasus durch das Verb im Relativsatz bestimmt wird. Im Dativ lauten die Relativpronomen: „dem“ (maskulin und neutral), „der“ (feminin) und „denen“ (Plural).",
+    "examples": [
+      "Der Mann, dem (Dativ) ich helfe, ist mein Nachbar. / Die Kinder, denen (Plural Dativ) wir das Buch schenken, freuen sich."
+    ],
+    "exampleSentences": [
+      "Die Kollegin, der ich gestern geholfen habe, hat mir gedankt.",
+      "Das ist das Kind, dem der rote Ball gehört.",
+      "Kennst du die Leute, denen wir im Park begegnet sind?"
+    ],
+    "instruction": "Wählen Sie das richtige Relativpronomen im Nominativ, Akkusativ oder Dativ:",
+    "questions": [
+      { "id": "q1", "text": "Das ist der Freund, ___ (der Freund, Dativ: helfen) ich beim Umzug geholfen habe.", "correct": "dem", "options": ["den", "dem", "der"] },
+      { "id": "q2", "text": "Wie heißt die Frau, ___ (die Frau, Dativ: gehören) dieses schöne Auto gehört?", "correct": "der", "options": ["die", "dem", "der"] },
+      { "id": "q3", "text": "Die Studenten, ___ (die Studenten, Plural Dativ: erklären) der Professor die Aufgabe erklärt, hören aufmerksam zu.", "correct": "denen", "options": ["denen", "die", "den"] },
+      { "id": "q4", "text": "Das Mädchen, ___ (das Mädchen, Dativ: gratulieren) wir zum Geburtstag gratulieren, wird zehn Jahre alt.", "correct": "dem", "options": ["das", "dem", "der"] },
+      { "id": "q5", "text": "Der Film, ___ (der Film, Akkusativ: sehen) wir gestern gesehen haben, war sehr lustig.", "correct": "den", "options": ["der", "dem", "den"] },
+      { "id": "q6", "text": "Ist das der Arzt, ___ (der Arzt, Nominativ: untersuchen) dich gestern untersucht hat?", "correct": "der", "options": ["der", "den", "dem"] },
+      { "id": "q7", "text": "Die Nachbarn, ___ (die Nachbarn, Plural Dativ: danken) wir für die Blumen danken, sind sehr freundlich.", "correct": "denen", "options": ["die", "denen", "den"] },
+      { "id": "q8", "text": "Die Tasche, ___ (die Tasche, Akkusativ: suchen) Anna sucht, liegt im Wohnzimmer.", "correct": "die", "options": ["der", "den", "die"] },
+      { "id": "q9", "text": "Der Junge, ___ (der Junge, Dativ: schmecken) die Suppe nicht schmeckt, isst lieber Brot.", "correct": "dem", "options": ["dem", "den", "der"] },
+      { "id": "q10", "text": "Das Hotel, ___ (das Hotel, Nominativ: liegen) direkt am Strand liegt, ist ausgebucht.", "correct": "das", "options": ["dem", "das", "den"] }
+    ]
+  },
+  {
+    "id": "0087",
+    "titre": "Die Relativsätze mit Präpositionen",
+    "definition": "Verlangt das Verb im Relativsatz eine Präposition, steht diese Präposition direkt vor dem Relativpronomen am Anfang des Relativsatzes. Der Kasus des Relativpronomens richtet sich nach dieser Präposition (z. B. mit + Dativ, für + Akkusativ, auf + Akkusativ/Dativ).",
+    "examples": [
+      "Der Freund, mit dem ich spreche, kommt aus Yaoundé. / Das Thema, über das wir diskutieren, ist wichtig."
+    ],
+    "exampleSentences": [
+      "Die Stadt, in der ich wohne, liegt an der Küste.",
+      "Der Bus, auf den wir warten, hat leider Verspätung.",
+      "Das sind die Kollegen, mit denen ich zusammenarbeite."
+    ],
+    "instruction": "Wählen Sie die richtige Kombination aus Präposition und Relativpronomen:",
+    "questions": [
+      { "id": "q1", "text": "Das ist der Freund, ___ ich gestern lange telefoniert habe (mit + der Freund, Dativ).", "correct": "mit dem", "options": ["mit den", "mit dem", "mit der"] },
+      { "id": "q2", "text": "Wo ist der Zug, ___ wir schon seit zwanzig Minuten warten? (auf + der Zug, Akkusativ)", "correct": "auf den", "options": ["auf dem", "auf der", "auf den"] },
+      { "id": "q3", "text": "Die Wohnung, ___ meine Familie wohnt, hat einen großen Balkon (in + die Wohnung, Dativ).", "correct": "in der", "options": ["in der", "in die", "in dem"] },
+      { "id": "q4", "text": "Das ist das Geschenk, ___ ich mich am meisten gefreut habe (über + das Geschenk, Akkusativ).", "correct": "über das", "options": ["über dem", "über das", "über den"] },
+      { "id": "q5", "text": "Die Freunde, ___ wir ans Meer fahren, haben ein großes Auto (mit + die Freunde, Plural Dativ).", "correct": "mit denen", "options": ["mit die", "mit den", "mit denen"] },
+      { "id": "q6", "text": "Der Beruf, ___ sich meine Schwester interessiert, erfordert viel Geduld (für + der Beruf, Akkusativ).", "correct": "für den", "options": ["für den", "für dem", "für der"] },
+      { "id": "q7", "text": "Das Haus, ___ der große Baum steht, gehört unseren Großeltern (vor + das Haus, Wo? -> Dativ).", "correct": "vor dem", "options": ["vor das", "vor dem", "vor den"] },
+      { "id": "q8", "text": "Die Prüfung, ___ wir uns intensiv vorbereiten, findet am Montag statt (auf + die Prüfung, Akkusativ).", "correct": "auf die", "options": ["auf der", "auf dem", "auf die"] },
+      { "id": "q9", "text": "Der Stuhl, ___ der Gast sitzt, ist sehr bequem (auf + der Stuhl, Wo? -> Dativ).", "correct": "auf dem", "options": ["auf dem", "auf den", "auf der"] },
+      { "id": "q10", "text": "Das Thema, ___ wir gestern gesprochen haben, war sehr spannend (über + das Thema, Akkusativ).", "correct": "über das", "options": ["über dem", "über das", "über den"] }
+    ]
+  },
+  {
+    "id": "0088",
+    "titre": "Die Relativpronomen im Genitiv",
+    "definition": "Relativpronomen im Genitiv drücken Besitz oder Zugehörigkeit aus und stehen direkt vor einem Nomen ohne Artikel: „dessen“ (für maskuline und neutrale Bezugswörter im Singular) und „deren“ (für feminine Bezugswörter im Singular sowie für alle Bezugswörter im Plural).",
+    "examples": [
+      "Der Mann, dessen Auto kaputt ist, nimmt den Bus. / Die Frau, deren Tasche gestohlen wurde, geht zur Polizei."
+    ],
+    "exampleSentences": [
+      "Das Kind, dessen Eltern im Ausland arbeiten, wohnt bei seiner Großmutter.",
+      "Die Nachbarn, deren Hund oft bellt, haben sich entschuldigt.",
+      "Kennst du die Autorin, deren neuer Roman ein Bestseller ist?"
+    ],
+    "instruction": "Wählen Sie das richtige Relativpronomen im Genitiv („dessen“ oder „deren“):",
+    "questions": [
+      { "id": "q1", "text": "Das ist mein Kollege, ___ (der Kollege, maskulin) Schwester in Berlin studiert.", "correct": "dessen", "options": ["deren", "dessen", "dem"] },
+      { "id": "q2", "text": "Die Frau, ___ (die Frau, feminin) Kind im Garten spielt, ist unsere neue Nachbarin.", "correct": "deren", "options": ["dessen", "der", "deren"] },
+      { "id": "q3", "text": "Die Studenten, ___ (die Studenten, Plural) Prüfungsnoten sehr gut sind, erhalten ein Stipendium.", "correct": "deren", "options": ["deren", "dessen", "denen"] },
+      { "id": "q4", "text": "Das Restaurant, ___ (das Restaurant, neutral) Küche in der ganzen Stadt berühmt ist, ist immer voll.", "correct": "dessen", "options": ["deren", "dessen", "dem"] },
+      { "id": "q5", "text": "Für welche Bezugswörter verwendet man das Relativpronomen 'dessen'?", "correct": "für maskuline und neutrale Nomen im Singular", "options": ["für feminine Nomen und Plural", "nur für den Plural", "für maskuline und neutrale Nomen im Singular"] },
+      { "id": "q6", "text": "Paul hilft dem alten Mann, ___ (der Mann, maskulin) Koffer sehr schwer ist.", "correct": "dessen", "options": ["dessen", "deren", "den"] },
+      { "id": "q7", "text": "Die Stadt, ___ (die Stadt, feminin) Strände viele Touristen anziehen, liegt am Ozean.", "correct": "deren", "options": ["dessen", "deren", "die"] },
+      { "id": "q8", "text": "Die Eltern, ___ (die Eltern, Plural) Sohn einen Preis gewonnen hat, sind sehr stolz.", "correct": "deren", "options": ["dessen", "denen", "deren"] },
+      { "id": "q9", "text": "Das Mädchen, ___ (das Mädchen, neutral) Fahrrad kaputt ist, geht heute zu Fuß zur Schule.", "correct": "dessen", "options": ["dessen", "deren", "das"] },
+      { "id": "q10", "text": "Wir besuchen unsere Tante, ___ (die Tante, feminin) Garten voller Mangobäume ist.", "correct": "deren", "options": ["dessen", "deren", "der"] }
+    ]
+  },
+  {
+    "id": "0089",
+    "titre": "Die Genitivbildung und der Genitivgebrauch",
+    "definition": "Der Genitiv (Wessen-Fall) drückt vor allem Besitz oder Zugehörigkeit zwischen zwei Nomen aus. Im Genitiv lauten die Artikel „des / eines“ (maskulin und neutral) sowie „der / einer“ (feminin und Plural). Maskuline und neutrale Nomen erhalten zusätzlich die Endung „-s“ oder „-es“ (des Mannes, des Kindes, des Autos).",
+    "examples": [
+      "das Auto des Vaters / die Tasche der Mutter / das Spielzeug des Kindes / die Bücher der Studenten"
+    ],
+    "exampleSentences": [
+      "Das Büro des Direktors befindet sich im dritten Stock.",
+      "Die Hauptstadt Kameruns ist Yaoundé.",
+      "Die Farbe des neuen Kleides gefällt mir sehr."
+    ],
+    "instruction": "Wählen Sie die richtige Genitivform:",
+    "questions": [
+      { "id": "q1", "text": "Das ist das neue Fahrrad ___ (mein Bruder, maskulin).", "correct": "meines Bruders", "options": ["meinem Bruder", "meines Bruders", "meinen Bruder"] },
+      { "id": "q2", "text": "Die Tür ___ (das Haus, neutral) ist frisch gestrichen.", "correct": "des Hauses", "options": ["dem Haus", "der Haus", "des Hauses"] },
+      { "id": "q3", "text": "Wie heißt die Lehrerin ___ (deine Schwester, feminin)?", "correct": "deiner Schwester", "options": ["deiner Schwester", "deine Schwester", "deinem Schwester"] },
+      { "id": "q4", "text": "Die Eltern ___ (die Kinder, Plural) warten vor der Schule.", "correct": "der Kinder", "options": ["den Kindern", "des Kinders", "der Kinder"] },
+      { "id": "q5", "text": "Mit welchem Fragewort fragt man im Deutschen nach dem Genitiv?", "correct": "Wessen?", "options": ["Wem?", "Wessen?", "Wen?"] }
+{ "id": "q6", "text": "Der Preis ___ (dieses Buch, neutral) ist wirklich fair.", "correct": "dieses Buches", "options": ["dieses Buches", "diesem Buch", "diesen Buches"] },
+{ "id": "q7", "text": "Am Ende ___ (der Tag, maskulin) bin ich immer sehr müde.", "correct": "des Tages", "options": ["dem Tag", "des Tages", "den Tag"] },
+{ "id": "q8", "text": "Die Meinung ___ (unsere Kollegen, Plural) ist uns sehr wichtig.", "correct": "unserer Kollegen", "options": ["unseren Kollegen", "unserem Kollegen", "unserer Kollegen"] },
+{ "id": "q9", "text": "Das ist der Schreibtisch ___ (eine Ärztin, feminin).", "correct": "einer Ärztin", "options": ["einer Ärztin", "eines Ärztin", "einem Ärztin"] },
+{ "id": "q10", "text": "Bei Eigennamen ohne Artikel hängt man im Genitiv ein '-s' an: 'Das ist ___ Tasche (Anna).'", "correct": "Annas", "options": ["Anna", "Annas", "Annas'"] }
+]
+},
+{
+"id": "0090",
+"titre": "Die Präpositionen mit dem Genitiv",
+"definition": "Nach den wichtigen Genitivpräpositionen „während“ (temporal: im Verlauf von), „wegen“ (kausal: aufgrund von), „trotz“ (konzessiv: ungeachtet) und „(an)statt“ (alternativ: anstelle von) steht das nachfolgende Nomen im Genitiv.",
+"examples": [
+"während des Unterrichts, wegen des Regens, trotz der Kälte, statt eines Kaffees"
+],
+"exampleSentences": [
+"Während der Sommerferien reisen viele Familien ans Meer.",
+"Wegen des starken Verkehrs kam der Bus zwanzig Minuten zu spät.",
+"Trotz des schlechten Wetters gingen wir im Park spazieren."
+],
+"instruction": "Wählen Sie die richtige Genitivpräposition oder die passende Genitivform:",
+"questions": [
+{ "id": "q1", "text": "___ des Unterrichts (der Unterricht) darf man nicht mit dem Handy spielen.", "correct": "Während", "options": ["Trotz", "Während", "Statt"] },
+{ "id": "q2", "text": "Wegen ___ (das schlechte Wetter, neutral) blieb das Flugzeug am Boden.", "correct": "des schlechten Wetters", "options": ["dem schlechten Wetter", "das schlechte Wetter", "des schlechten Wetters"] },
+{ "id": "q3", "text": "___ seiner starken Erkältung ging Paul zur wichtigen Prüfung.", "correct": "Trotz", "options": ["Trotz", "Während", "Wegen"] },
+{ "id": "q4", "text": "___ eines Tees trinke ich heute Morgen lieber einen frisch gepressten Saft.", "correct": "Statt (Anstatt)", "options": ["Wegen", "Statt (Anstatt)", "Während"] },
+{ "id": "q5", "text": "Trotz ___ (die hohe Preise, Plural) war das Konzert völlig ausverkauft.", "correct": "der hohen Preise", "options": ["den hohen Preisen", "die hohen Preise", "der hohen Preise"] },
+{ "id": "q6", "text": "___ des Sturms blieben alle Schulen in der Region geschlossen.", "correct": "Wegen", "options": ["Wegen", "Während", "Statt"] },
+{ "id": "q7", "text": "Während ___ (eine lange Reise, feminin) lese ich immer mehrere Bücher.", "correct": "einer langen Reise", "options": ["eine lange Reise", "einer langen Reise", "einem langen Reise"] },
+{ "id": "q8", "text": "Statt ___ (der Bus, maskulin) nehmen wir heute das Fahrrad.", "correct": "des Busses", "options": ["dem Bus", "den Bus", "des Busses"] },
+{ "id": "q9", "text": "Welchen Kasus verlangen die Präpositionen 'während', 'wegen', 'trotz' und 'statt' standardsprachlich?", "correct": "den Genitiv", "options": ["den Genitiv", "den Nominativ", "den Akkusativ"] },
+{ "id": "q10", "text": "Trotz ___ (alle Schwierigkeiten, Plural) haben wir das Projekt erfolgreich beendet.", "correct": "aller Schwierigkeiten", "options": ["allen Schwierigkeiten", "aller Schwierigkeiten", "alle Schwierigkeiten"] }
+]
+},
+{
+    "id": "0091",
+    "titre": "Die zweiteiligen Konjunktionen: entweder…oder, weder…noch und sowohl…als auch",
+    "definition": "Zweiteilige (paarige) Konjunktionen verbinden gleichrangige Satzteile oder Hauptsätze präzise miteinander: „entweder … oder“ (ausschließende Alternative: nur eins von beiden), „weder … noch“ (doppelte Verneinung: keins von beiden) und „sowohl … als auch“ (Aufzählung/Ergänzung: beides zusammen).",
+    "examples": [
+      "Wir fahren entweder nach Douala oder nach Kribi. / Er trinkt weder Kaffee noch Tee. / Anna spricht sowohl Deutsch als auch Englisch."
+    ],
+    "exampleSentences": [
+      "Entweder wir nehmen jetzt das Taxi, oder wir verpassen den Zug.",
+      "Das Hotel hat weder ein Schwimmbad noch ein Restaurant.",
+      "Mein Bruder spielt sowohl Klavier als auch Gitarre."
+    ],
+    "instruction": "Wählen Sie die passende zweiteilige Konjunktion:",
+    "questions": [
+      { "id": "q1", "text": "Paul mag keine Heißgetränke; er trinkt ___ Kaffee ___ Tee (keins von beiden).", "correct": "weder / noch", "options": ["entweder / oder", "weder / noch", "sowohl / als auch"] },
+      { "id": "q2", "text": "Maria ist sehr sprachbegabt: Sie spricht ___ Deutsch ___ Französisch fließend (beides).", "correct": "sowohl / als auch", "options": ["weder / noch", "entweder / oder", "sowohl / als auch"] },
+      { "id": "q3", "text": "Wir müssen uns entscheiden: ___ bleiben wir zu Hause, ___ wir gehen ins Kino (eine der beiden Möglichkeiten).", "correct": "Entweder / oder", "options": ["Entweder / oder", "Weder / noch", "Sowohl / als auch"] },
+      { "id": "q4", "text": "Lukas hat heute ___ Zeit ___ Lust auf eine lange Einkaufstour (doppelte Verneinung).", "correct": "weder / noch", "options": ["sowohl / als auch", "weder / noch", "entweder / oder"] },
+      { "id": "q5", "text": "Für diese Stelle braucht man ___ einen Universitätsabschluss ___ praktische Berufserfahrung (beides zusammen).", "correct": "sowohl / als auch", "options": ["entweder / oder", "weder / noch", "sowohl / als auch"] },
+      { "id": "q6", "text": "Du kannst das Formular ___ online ausfüllen ___ direkt im Büro abgeben (Wahlmöglichkeit).", "correct": "entweder / oder", "options": ["entweder / oder", "weder / noch", "sowohl / als auch"] },
+      { "id": "q7", "text": "Das Wetter war im Urlaub schrecklich: Es gab ___ Sonne ___ warme Temperaturen.", "correct": "weder / noch", "options": ["sowohl / als auch", "entweder / oder", "weder / noch"] },
+      { "id": "q8", "text": "___ die Lehrer ___ die Schüler haben sich sehr über das Schulfest gefreut (alle zusammen).", "correct": "Sowohl / als auch", "options": ["Weder / noch", "Sowohl / als auch", "Entweder / oder"] },
+      { "id": "q9", "text": "___ du entschuldigst dich jetzt, ___ ich rede nicht mehr mit dir!", "correct": "Entweder / oder", "options": ["Weder / noch", "Sowohl / als auch", "Entweder / oder"] },
+      { "id": "q10", "text": "Welche zweiteilige Konjunktion drückt aus, dass keine der beiden genannten Möglichkeiten zutrifft?", "correct": "weder … noch", "options": ["weder … noch", "sowohl … als auch", "entweder … oder"] }
+    ]
+  },
+  {
+    "id": "0092",
+    "titre": "Die Nebensätze mit „obwohl“",
+    "definition": "Konzessive Nebensätze mit der Konjunktion „obwohl“ drücken einen Widerspruch oder eine unerwartete Einschränkung aus (im Gegensatz zu einer logischen Erwartung). Wie in jedem Nebensatz steht das konjugierte Verb nach „obwohl“ ganz am Ende; zwischen Hauptsatz und Nebensatz steht ein Komma.",
+    "examples": [
+      "Obwohl es stark regnet, gehen wir spazieren. / Er hat die Prüfung bestanden, obwohl er wenig gelernt hat."
+    ],
+    "exampleSentences": [
+      "Obwohl Anna sehr müde war, hat sie das Buch noch zu Ende gelesen.",
+      "Wir fahren ans Meer, obwohl das Wasser noch ziemlich kalt ist.",
+      "Paul trägt keinen Mantel, obwohl draußen Minusgrade herrschen."
+    ],
+    "instruction": "Wählen Sie die richtige Form oder Wortstellung im Nebensatz mit „obwohl“:",
+    "questions": [
+      { "id": "q1", "text": "___ er große Kopfschmerzen hatte, kam er pünktlich zur Besprechung.", "correct": "Obwohl", "options": ["Weil", "Obwohl", "Damit"] },
+      { "id": "q2", "text": "Sie kaufte das elegante Kleid, obwohl es ___.", "correct": "ziemlich teuer war", "options": ["war ziemlich teuer", "ziemlich teuer war", "ziemlich war teuer"] },
+      { "id": "q3", "text": "Setzen Sie den Hauptsatz richtig fort: 'Obwohl der Bus Verspätung hatte, ___.'", "correct": "erreichten wir den Zug noch", "options": ["wir erreichten den Zug noch", "erreichten wir den Zug noch", "den Zug wir noch erreichten"] },
+      { "id": "q4", "text": "Lukas spricht schon sehr fließend Deutsch, ___ er erst seit einem Jahr lernt.", "correct": "obwohl", "options": ["weil", "deshalb", "obwohl"] },
+      { "id": "q5", "text": "Obwohl meine Großmutter schon achtzig Jahre alt ___, geht sie jeden Tag wandern.", "correct": "ist", "options": ["ist", "warst", "sein"] },
+      { "id": "q6", "text": "Welcher Satz ist grammatikalisch richtig?", "correct": "Wir grillen im Garten, obwohl der Himmel bewölkt ist.", "options": ["Wir grillen im Garten, obwohl ist der Himmel bewölkt.", "Wir grillen im Garten, obwohl der Himmel bewölkt ist.", "Wir grillen im Garten, obwohl der Himmel ist bewölkt."] },
+      { "id": "q7", "text": "___ ich zwei Wecker gestellt hatte, habe ich heute Morgen verschlafen.", "correct": "Obwohl", "options": ["Nachdem", "Damit", "Obwohl"] },
+      { "id": "q8", "text": "Die Mannschaft hat das Spiel verloren, obwohl sie ___.", "correct": "sehr gut gespielt hat", "options": ["sehr gut gespielt hat", "hat sehr gut gespielt", "sehr gut hat gespielt"] },
+      { "id": "q9", "text": "Welche Bedeutung drückt ein Nebensatz mit 'obwohl' aus?", "correct": "einen unerwarteten Gegensatz (Einräumung / Konzession)", "options": ["einen zeitlichen Ablauf", "einen unerwarteten Gegensatz (Einräumung / Konzession)", "einen Zweck oder ein Ziel"] },
+      { "id": "q10", "text": "Obwohl das Restaurant etwas versteckt ___, finden es viele Touristen.", "correct": "liegt", "options": ["liegen", "liegt", "liege"] }
+    ]
+  },
+  {
+    "id": "0093",
+    "titre": "Die Nebensätze mit „bevor“, „nachdem“ und „während“",
+    "definition": "Temporale Nebensätze ordnen Handlungen zeitlich zueinander: „während“ drückt Gleichzeitigkeit aus (beide Sätze in derselben Zeitform); „bevor“ drückt Nachzeitigkeit des Nebensatzes aus (Hauptsatz geschieht zuerst); „nachdem“ drückt Vorzeitigkeit aus (Nebensatz geschieht zuerst und steht meist eine Zeitstufe weiter zurück, z. B. Plusquamperfekt + Präteritum oder Perfekt + Präsens).",
+    "examples": [
+      "Gleichzeitigkeit: Während ich koche, hört er Musik. / Vorzeitigkeit: Nachdem wir gegessen hatten, gingen wir spazieren. / Bevor du gehst, mach bitte das Licht aus."
+    ],
+    "exampleSentences": [
+      "Putz dir die Zähne, bevor du ins Bett gehst!",
+      "Nachdem Anna die Prüfung bestanden hatte, feierte sie mit ihren Freunden.",
+      "Während der Lehrer erklärt, machen sich die Schüler Notizen."
+    ],
+    "instruction": "Wählen Sie die passende temporale Konjunktion („bevor“, „nachdem“ oder „während“) bzw. Zeitform:",
+    "questions": [
+      { "id": "q1", "text": "___ du das Haus verlässt, solltest du alle Fenster schließen (zuerst Fenster schließen, dann gehen).", "correct": "Bevor", "options": ["Nachdem", "Bevor", "Während"] },
+      { "id": "q2", "text": "___ wir im Restaurant zu Abend gegessen hatten, machten wir einen Spaziergang (zuerst essen, dann spazieren).", "correct": "Nachdem", "options": ["Bevor", "Während", "Nachdem"] },
+      { "id": "q3", "text": "___ ich am Schreibtisch lerne, hört meine Schwester im Nebenzimmer Musik (gleichzeitig).", "correct": "Während", "options": ["Während", "Nachdem", "Bevor"] },
+      { "id": "q4", "text": "Zeitenfolge nach 'nachdem': 'Nachdem Paul das Paket ___ ___, öffnete er es sofort.' (erhalten)", "correct": "erhalten hatte", "options": ["erhielt", "erhalten hatte", "erhält"] },
+      { "id": "q5", "text": "Wasch dir bitte gründlich die Hände, ___ du dich an den Esstisch setzt!", "correct": "bevor", "options": ["nachdem", "während", "bevor"] },
+      { "id": "q6", "text": "___ der Zug durch die Berge fuhr, schauten die Reisenden begeistert aus dem Fenster.", "correct": "Während", "options": ["Während", "Bevor", "Nachdem"] },
+      { "id": "q7", "text": "Zeitenfolge nach 'nachdem' (Gegenwart): 'Nachdem du deine Hausaufgaben ___ ___, darfst du spielen.' (machen)", "correct": "gemacht hast", "options": ["machtest", "gemacht hast", "machen wirst"] },
+      { "id": "q8", "text": "___ der Film anfängt, kaufen wir uns noch schnell Popcorn und Wasser.", "correct": "Bevor", "options": ["Nachdem", "Während", "Bevor"] },
+      { "id": "q9", "text": "___ die Sonne untergegangen war, wurde es schnell kühl am Strand.", "correct": "Nachdem", "options": ["Nachdem", "Bevor", "Während"] },
+      { "id": "q10", "text": "Welche Konjunktion verwendet man für zwei Handlungen, die genau zur gleichen Zeit ablaufen?", "correct": "während", "options": ["bevor", "während", "nachdem"] }
+    ]
+  },
+  {
+    "id": "0094",
+    "titre": "Die Nebensätze mit „damit“ und „um…zu“",
+    "definition": "Finalsätze drücken ein Ziel, einen Zweck oder eine Absicht aus (Frage: Wozu?). Sind die Subjekte im Haupt- und Nebensatz identisch, verwendet man bevorzugt die Infinitivkonstruktion „um … zu + Infinitiv“ (ohne eigenes Subjekt). Sind die Subjekte unterschiedlich (oder auch bei gleichen Subjekten), verwendet man einen Nebensatz mit „damit“ (Subjekt + Verb am Ende).",
+    "examples": [
+      "Gleiches Subjekt: Ich lerne Deutsch, um in Berlin zu studieren. / Unterschiedliche Subjekte: Ich spreche langsam, damit du mich gut verstehst."
+    ],
+    "exampleSentences": [
+      "Er spart Geld, um sich ein neues Auto zu kaufen.",
+      "Die Mutter erklärt die Aufgabe noch einmal, damit das Kind sie versteht.",
+"Wir fahren früh los, um nicht in den Stau zu geraten."
+],
+"instruction": "Wählen Sie die richtige finale Konstruktion („um … zu“ oder „damit“):",
+"questions": [
+{ "id": "q1", "text": "Unterschiedliche Subjekte: 'Ich gebe dir meine Telefonnummer, ___ du mich jederzeit anrufen kannst.'", "correct": "damit", "options": ["um", "damit", "zu"] },
+{ "id": "q2", "text": "Gleiches Subjekt: 'Anna geht in die Bibliothek, ___ in Ruhe für die Prüfung ___ ___.' (lernen)", "correct": "um / zu lernen", "options": ["damit / zu lernen", "um / lernen", "um / zu lernen"] },
+{ "id": "q3", "text": "Unterschiedliche Subjekte: 'Der Lehrer schreibt das Wort an die Tafel, ___ alle Schüler es richtig ___.' (abschreiben)", "correct": "damit / abschreiben", "options": ["damit / abschreiben", "um / abzuschreiben", "damit / abzuschreiben"] },
+{ "id": "q4", "text": "Gleiches Subjekt mit trennbarem Verb: 'Ich stelle den Wecker, ___ morgen pünktlich ___.' (aufstehen)", "correct": "um / aufzustehen", "options": ["damit / aufzustehen", "um / aufzustehen", "um / zu aufstehen"] },
+{ "id": "q5", "text": "Wann darf man die Infinitivkonstruktion 'um … zu' NICHT verwenden?", "correct": "wenn Haupt- und Nebensatz unterschiedliche Subjekte haben", "options": ["wenn beide Sätze dasselbe Subjekt haben", "bei trennbaren Verben", "wenn Haupt- und Nebensatz unterschiedliche Subjekte haben"] },
+{ "id": "q6", "text": "Wir machen regelmäßig Sport, ___ gesund und fit ___ ___ (bleiben).", "correct": "um / zu bleiben", "options": ["um / zu bleiben", "damit / zu bleiben", "um / bleiben"] },
+{ "id": "q7", "text": "Paul öffnet das Fenster weit, ___ frische Luft ins Zimmer ___ (kommen).", "correct": "damit / kommt", "options": ["um / zu kommen", "damit / kommt", "damit / kommen"] },
+{ "id": "q8", "text": "Er nimmt ein Taxi zum Flughafen, ___ seinen Flug nicht ___ ___ (verpassen).", "correct": "um / zu verpassen", "options": ["damit / zu verpassen", "um / verpassen", "um / zu verpassen"] },
+{ "id": "q9", "text": "Die Eltern arbeiten hart, ___ ihre Kinder eine gute Ausbildung ___ (bekommen).", "correct": "damit / bekommen", "options": ["damit / bekommen", "um / zu bekommen", "damit / zu bekommen"] },
+{ "id": "q10", "text": "Ich mache mir Notizen, ___ ich die wichtigen Termine nicht ___ (vergessen, gleiches Subjekt -> um … zu).", "correct": "um / zu vergessen", "options": ["damit / zu vergessen", "um / zu vergessen", "um / vergessen"] }
+]
+},
+{
+"id": "0095",
+"titre": "Die Nebensätze mit „sodass“ und „so…dass“",
+"definition": "Konsekutivsätze drücken eine unmittelbare Folge oder Wirkung aus. „sodass“ (auch: „so dass“) steht zusammen am Anfang des Nebensatzes und beschreibt die Folge der gesamten Hauptsatzhandlung. Bei „so … dass“ steht „so“ im Hauptsatz direkt vor einem Adjektiv oder Adverb, um dessen Intensität zu betonen.",
+"examples": [
+"Es regnete den ganzen Tag, sodass wir zu Hause blieben. / Es war so kalt, dass der See zufror."
+],
+"exampleSentences": [
+"Der Koffer war so schwer, dass ich ihn kaum heben konnte.",
+"Sie sprach sehr deutlich, sodass alle im Saal sie gut verstanden.",
+"Der Film war so spannend, dass niemand auf die Uhr schaute."
+],
+"instruction": "Wählen Sie die richtige konsekutive Verbindung („sodass“ oder „so … dass“):",
+"questions": [
+{ "id": "q1", "text": "Mit Adjektiv im Hauptsatz: 'Die Musik war ___ laut, ___ man sein eigenes Wort nicht verstand.'", "correct": "so / dass", "options": ["sodass / -", "so / dass", "damit / dass"] },
+{ "id": "q2", "text": "Ohne Adjektiv vor dem Komma: 'Der Bus hatte eine Panne, ___ wir zu Fuß gehen mussten.'", "correct": "sodass", "options": ["obwohl", "damit", "sodass"] },
+{ "id": "q3", "text": "Das Buch war ___ interessant, ___ ich es in zwei Tagen durchgelesen habe.", "correct": "so / dass", "options": ["so / dass", "sodass / dass", "so / sodass"] },
+{ "id": "q4", "text": "Paul hatte seine Brille vergessen, ___ er die Tafel nicht lesen konnte.", "correct": "sodass", "options": ["weil", "sodass", "obwohl"] },
+{ "id": "q5", "text": "Wo steht das konjugierte Verb in einem Nebensatz mit 'sodass' oder 'so … dass'?", "correct": "ganz am Ende des Nebensatzes", "options": ["direkt hinter 'dass'", "auf Position 2", "ganz am Ende des Nebensatzes"] },
+{ "id": "q6", "text": "Anna lief ___ schnell, ___ sie den Zug gerade noch erreichte.", "correct": "so / dass", "options": ["so / dass", "sodass / -", "so / ob"] },
+{ "id": "q7", "text": "Es schneite über Nacht sehr stark, ___ alle Straßen am Morgen weiß waren.", "correct": "sodass", "options": ["trotzdem", "sodass", "bevor"] },
+{ "id": "q8", "text": "Der Kaffee war ___ heiß, ___ ich ihn erst nach zehn Minuten trinken konnte.", "correct": "so / dass", "options": ["sodass / -", "so / als", "so / dass"] },
+{ "id": "q9", "text": "Wir haben die Wohnung gründlich aufgeräumt, ___ jetzt alles blitzblank aussieht.", "correct": "sodass", "options": ["sodass", "obwohl", "während"] },
+{ "id": "q10", "text": "Er war ___ müde nach der Reise, ___ er sofort auf dem Sofa einschlief.", "correct": "so / dass", "options": ["so / denn", "so / dass", "sodass / dass"] }
+]
+},
+ {
+    "id": "0096",
+    "titre": "Die Infinitivkonstruktionen mit „ohne…zu“ und „statt…zu“",
+    "definition": "Wenn Haupt- und Nebensatz dasselbe Subjekt haben, verwendet man „ohne … zu + Infinitiv“ (für eine fehlende Begleithandlung, statt „ohne dass“) und „(an)statt … zu + Infinitiv“ (für eine Ersatzhandlung anstelle einer erwarteten Handlung, statt „(an)statt dass“). Bei trennbaren Verben steht „zu“ zwischen Präfix und Stamm.",
+    "examples": [
+      "Er ging aus dem Haus, ohne sich zu verabschieden. / Statt zu lernen, spielte er Videospiele."
+    ],
+    "exampleSentences": [
+      "Sie unterschrieb den Vertrag, ohne ihn vorher genau durchzulesen.",
+      "Anstatt mit dem Bus zu fahren, gingen wir zu Fuß.",
+      "Paul verließ den Raum, ohne ein Wort zu sagen."
+    ],
+    "instruction": "Wählen Sie die richtige Infinitivkonstruktion mit „ohne … zu“ oder „(an)statt … zu“:",
+    "questions": [
+      { "id": "q1", "text": "Lukas ging einfach weg, ___ sich bei uns ___ ___ (verabschieden).", "correct": "ohne / zu verabschieden", "options": ["statt / zu verabschieden", "ohne / zu verabschieden", "ohne / verabschieden"] },
+      { "id": "q2", "text": "___ für die morgige Prüfung ___ ___, schaut Anna den ganzen Abend fern (lernen).", "correct": "Statt / zu lernen", "options": ["Ohne / zu lernen", "Statt / lernen", "Statt / zu lernen"] },
+      { "id": "q3", "text": "Man kann keine Fremdsprache meistern, ___ regelmäßig Vokabeln ___ ___ (üben).", "correct": "ohne / zu üben", "options": ["ohne / zu üben", "statt / zu üben", "ohne / geübt"] },
+      { "id": "q4", "text": "Trennbare Verben: 'Er verließ das Zimmer, ohne das Licht ___.' (ausmachen)", "correct": "auszumachen", "options": ["zu ausmachen", "ausmachen zu", "auszumachen"] },
+      { "id": "q5", "text": "___ sofort einen Arzt ___ ___, wartete er tagelang ab (aufsuchen, trennbar).", "correct": "Anstatt / aufzusuchen", "options": ["Ohne / aufzusuchen", "Anstatt / aufzusuchen", "Anstatt / zu aufsuchen"] },
+      { "id": "q6", "text": "Wann darf man 'ohne … zu' oder 'statt … zu' anstelle von 'ohne dass' / 'statt dass' benutzen?", "correct": "nur wenn beide Teilsätze dasselbe Subjekt haben", "options": ["nur wenn beide Teilsätze dasselbe Subjekt haben", "wenn die Subjekte unterschiedlich sind", "nur im Passiv"] },
+      { "id": "q7", "text": "Sie half mir bei dem schweren Koffer, ___ lange ___ ___ (überlegen).", "correct": "ohne / zu überlegen", "options": ["statt / zu überlegen", "ohne / überlegen", "ohne / zu überlegen"] },
+      { "id": "q8", "text": "___ sich über das schlechte Wetter ___ ___, machten wir das Beste aus dem Tag (ärgern).", "correct": "Statt / zu ärgern", "options": ["Statt / zu ärgern", "Ohne / zu ärgern", "Statt / ärgern"] },
+      { "id": "q9", "text": "Paul überquerte die Straße, ___ nach links und rechts ___ ___ (schauen).", "correct": "ohne / zu schauen", "options": ["statt / zu schauen", "ohne / schauen", "ohne / zu schauen"] },
+      { "id": "q10", "text": "___ ein teures Taxi ___ ___, fuhren die Touristen mit der Straßenbahn (nehmen).", "correct": "Anstatt / zu nehmen", "options": ["Ohne / zu nehmen", "Anstatt / nehmen", "Anstatt / zu nehmen"] }
+    ]
+  },
+  {
+    "id": "0097",
+    "titre": "Die Partizipien I und II als Adjektive",
+    "definition": "Partizipien können wie normale Adjektive vor einem Nomen stehen und werden entsprechend dekliniert. Das Partizip I (Infinitiv + -d: lachend, schlafend) drückt eine gleichzeitige, aktive Handlung aus; das Partizip II (geöffnet, repariert, gebacken) drückt meist eine abgeschlossene Handlung oder einen passiven Zustand aus.",
+    "examples": [
+      "Partizip I (aktiv): das schlafende Kind / der bellende Hund / Partizip II (passiv/abgeschlossen): das geöffnete Fenster / der reparierte Wagen"
+    ],
+    "exampleSentences": [
+      "Die Mutter deckt das schlafende Baby behutsam zu.",
+      "Wir essen zum Frühstück frisch gebackenes Brot.",
+      "Die lachenden Kinder spielten auf dem Schulhof."
+    ],
+    "instruction": "Wählen Sie das passende Partizip I oder Partizip II als Adjektiv:",
+    "questions": [
+      { "id": "q1", "text": "Partizip I (aktiv, gleichzeitig): 'Der ___ Hund (bellen, Nominativ maskulin) weckte die Nachbarn.'", "correct": "bellende", "options": ["gebellte", "bellende", "bellenden"] },
+      { "id": "q2", "text": "Partizip II (abgeschlossener Zustand): 'Durch das ___ Fenster (öffnen, Akkusativ neutral) kam frische Luft herein.'", "correct": "geöffnete", "options": ["öffnende", "geöffneten", "geöffnete"] },
+      { "id": "q3", "text": "Partizip I: 'Die ___ Reisenden (warten, Nominativ Plural) schauten ungeduldig auf die Uhr.'", "correct": "wartenden", "options": ["wartenden", "gewarteten", "wartende"] },
+      { "id": "q4", "text": "Partizip II: 'Ich habe meinen ___ Schlüssel (verlieren, Akkusativ maskulin) endlich wiedergefunden!'", "correct": "verlorenen", "options": ["verlierenden", "verlorene", "verlorenen"] },
+      { "id": "q5", "text": "Welche Bedeutung hat das Partizip I vor einem Nomen ('das lesende Mädchen')?", "correct": "eine aktive und gleichzeitige Handlung", "options": ["eine passive und abgeschlossene Handlung", "eine aktive und gleichzeitige Handlung", "eine irreale Bedingung"] },
+      { "id": "q6", "text": "Partizip II: 'Der Mechaniker übergab dem Kunden das ___ Auto (reparieren, Akkusativ neutral).'", "correct": "reparierte", "options": ["reparierende", "reparierten", "reparierte"] },
+      { "id": "q7", "text": "Partizip I: 'Bei ___ Sonne (scheinen, Dativ feminin) machten wir einen langen Spaziergang.'", "correct": "scheinender", "options": ["scheinender", "geschienener", "scheinende"] },
+      { "id": "q8", "text": "Partizip II: 'In der Bäckerei duftet es herrlich nach frisch ___ Brötchen (backen, Dativ Plural).'", "correct": "gebackenen", "options": ["backenden", "gebackene", "gebackenen"] },
+      { "id": "q9", "text": "Partizip I: 'Ein ___ Wasserhahn (tropfen, Nominativ maskulin) verbraucht unnötig viel Wasser.'", "correct": "tropfender", "options": ["getropfter", "tropfender", "tropfende"] },
+      { "id": "q10", "text": "Partizip II: 'Die Lehrerin lobte den gut ___ Aufsatz (schreiben, Akkusativ maskulin).'", "correct": "geschriebenen", "options": ["schreibenden", "geschriebene", "geschriebenen"] }
+    ]
+  },
+  {
+    "id": "0098",
+    "titre": "Die Nominalisierung von Verben und Adjektiven",
+    "definition": "Im Deutschen kann man aus Verben im Infinitiv sowie aus Adjektiven und Partizipien Nomen bilden, die immer großgeschrieben werden. Nominalisierte Verben sind immer neutral (das Lesen, beim Kochen, zum Lernen); nominalisierte Adjektive für Personen richten sich nach dem Geschlecht (der Kranke, die Kranke, die Kranken), für Abstraktes sind sie neutral (etwas Neues, alles Gute).",
+    "examples": [
+      "Verben: das Schwimmen, beim Essen, zum Schreiben / Adjektive: der Deutsche, die Reisende, etwas Interessantes, nichts Schlimmes"
+    ],
+    "exampleSentences": [
+      "Das Lernen einer Fremdsprache erfordert Geduld und Ausdauer.",
+      "Beim Kochen höre ich immer gern Musik.",
+      "Wir wünschen dir zum Geburtstag alles Gute!"
+    ],
+    "instruction": "Wählen Sie die richtig geschriebene und dekliniert nominalisierte Form:",
+    "questions": [
+      { "id": "q1", "text": "Welches grammatische Geschlecht haben alle nominalisierten Verben im Infinitiv (z. B. Lesen, Wandern)?", "correct": "neutral (das Lesen, das Wandern)", "options": ["maskulin (der Lesen)", "neutral (das Lesen, das Wandern)", "feminin (die Lesen)"] },
+      { "id": "q2", "text": "Ich wünsche dir für die Zukunft alles ___ (gut, nominalisiert)!", "correct": "Gute", "options": ["gute", "Gutes", "Gute"] },
+      { "id": "q3", "text": "___ (reisen, nominalisiert) bildet und erweitert den Horizont.", "correct": "Das Reisen", "options": ["Der Reisen", "Die Reisen", "Das Reisen"] },
+      { "id": "q4", "text": "Hast du heute in der Zeitung etwas ___ (interessant, nach 'etwas') gelesen?", "correct": "Interessantes", "options": ["Interessante", "Interessantes", "interessantes"] },
+      { "id": "q5", "text": "Die Ärztin untersucht ___ (der krank, maskulin Singular).", "correct": "den Kranken", "options": ["der Kranke", "den Kranken", "dem Kranken"] },
+      { "id": "q6", "text": "___ (essen, mit 'beim' = bei dem) soll man nicht gleichzeitig auf das Handy schauen.", "correct": "Beim Essen", "options": ["Beim Essen", "Beim essen", "Bei der Essen"] },
+      { "id": "q7", "text": "Glücklicherweise ist bei dem kleinen Unfall nichts ___ (schlimm, nach 'nichts') passiert.", "correct": "Schlimmes", "options": ["Schlimme", "schlimmes", "Schlimmes"] },
+      { "id": "q8", "text": "Viele ___ (jugendlich, Nominativ Plural) engagieren sich für den Umweltschutz.", "correct": "Jugendliche", "options": ["Jugendliche", "Jugendlichen", "jugendliche"] },
+      { "id": "q9", "text": "Dieser Stift eignet sich besonders gut ___ (schreiben, mit 'zum' = zu dem).", "correct": "zum Schreiben", "options": ["zur Schreiben", "zum Schreiben", "zum schreiben"] },
+      { "id": "q10", "text": "Der ___ (bekannt, maskulin Singular) meines Bruders arbeitet als Architekt in Douala.", "correct": "Bekannte", "options": ["Bekannte", "Bekannten", "Bekannter"] }
+    ]
+  },
+  {
+    "id": "0099",
+    "titre": "Die Erweiterte Satzstellung und die Satzklammer",
+    "definition": "Ein typisches Merkmal der deutschen Syntax ist die Satzklammer: Im Hauptsatz bildet das konjugierte Verb (Position 2) zusammen mit dem zweiten Verbteil am Satzende (Infinitiv, Partizip II oder trennbares Präfix) eine Klammer um das Mittelfeld. Im Mittelfeld gilt für Angaben oft die Reihenfolge Te-Ka-Mo-Lo (Temporal – Kausal – Modal – Lokal).",
+    "examples": [
+      "Ich (Vorfeld) habe (linke Klammer) gestern wegen des Regens schnell nach Hause (Mittelfeld) gehen müssen (rechte Klammer)."
+    ],
+    "exampleSentences": [
+      "Wir sind gestern wegen des Staus mit dem Zug nach Yaoundé gefahren.",
+"Am Montag möchte Anna im Büro einen wichtigen Bericht schreiben.",
+"Er hat mir das Buch am Wochenende freundlich zurückgegeben."
+],
+"instruction": "Wählen Sie den Satz mit der richtigen Satzklammer und Mittelfeld-Reihenfolge (Te-Ka-Mo-Lo):",
+"questions": [
+{ "id": "q1", "text": "Wofür steht die Merkregel 'Te-Ka-Mo-Lo' für Angaben im deutschen Mittelfeld?", "correct": "Temporal (Zeit) – Kausal (Grund) – Modal (Art/Weise) – Lokal (Ort)", "options": ["Temporal – Kausal – Modal – Lokal", "Technik – Karte – Motor – Lokomotive", "Text – Kasus – Modus – Logik"] },
+{ "id": "q2", "text": "Ordnen Sie nach Te-Ka-Mo-Lo: 'Paul fährt ___ (Lokal: nach Douala / Temporal: morgen / Modal: mit dem Bus).'", "correct": "morgen mit dem Bus nach Douala", "options": ["nach Douala morgen mit dem Bus", "morgen mit dem Bus nach Douala", "mit dem Bus nach Douala morgen"] },
+{ "id": "q3", "text": "Wo steht das Partizip II in einem Hauptsatz im Perfekt?", "correct": "in der rechten Satzklammer ganz am Satzende", "options": ["direkt nach dem Subjekt", "in der rechten Satzklammer ganz am Satzende", "im Vorfeld auf Position 1"] },
+{ "id": "q4", "text": "Ordnen Sie richtig: 'Wir / gestern / wegen des Wetters / zu Hause / geblieben sind'", "correct": "Wir sind gestern wegen des Wetters zu Hause geblieben.", "options": ["Wir sind geblieben gestern wegen des Wetters zu Hause.", "Wir gestern wegen des Wetters zu Hause geblieben sind.", "Wir sind gestern wegen des Wetters zu Hause geblieben."] },
+{ "id": "q5", "text": "Welche Satzglieder bilden im Satz 'Ich rufe dich morgen Abend an' die Satzklammer?", "correct": "'rufe' (Position 2) und 'an' (Satzende)", "options": ["'rufe' (Position 2) und 'an' (Satzende)", "'Ich' und 'dich'", "'morgen' und 'Abend'"] },
+{ "id": "q6", "text": "Ordnen Sie nach Te-Ka-Mo-Lo: 'Anna lernt ___ (Lokal: in der Bibliothek / Temporal: jeden Nachmittag / Modal: konzentriert).'", "correct": "jeden Nachmittag konzentriert in der Bibliothek", "options": ["in der Bibliothek jeden Nachmittag konzentriert", "konzentriert in der Bibliothek jeden Nachmittag", "jeden Nachmittag konzentriert in der Bibliothek"] },
+{ "id": "q7", "text": "Wie viele Satzglieder dürfen im deutschen Aussagesatz im Vorfeld (vor dem konjugierten Verb) stehen?", "correct": "genau ein Satzglied (oder ein ganzer Nebensatz)", "options": ["beliebig viele", "genau ein Satzglied (oder ein ganzer Nebensatz)", "gar keins"] },
+{ "id": "q8", "text": "Ordnen Sie richtig mit zwei Infinitiven am Ende: 'Er / morgen / das Auto / reparieren lassen / muss'", "correct": "Er muss morgen das Auto reparieren lassen.", "options": ["Er muss reparieren lassen morgen das Auto.", "Er muss morgen das Auto reparieren lassen.", "Morgen er muss das Auto reparieren lassen."] },
+{ "id": "q9", "text": "Wo steht im Nebensatz das konjugierte Hilfsverb bei doppeltem Infinitiv ('weil er hat kommen müssen')?", "correct": "vor den beiden Infinitiven am Satzende", "options": ["vor den beiden Infinitiven am Satzende", "direkt hinter 'weil'", "ganz am Anfang"] },
+{ "id": "q10", "text": "Ordnen Sie richtig: 'Am Samstag / möchten / wir / mit unseren Freunden / im Park / grillen'", "correct": "Am Samstag möchten wir mit unseren Freunden im Park grillen.", "options": ["Am Samstag wir möchten mit unseren Freunden im Park grillen.", "Am Samstag möchten wir grillen mit unseren Freunden im Park.", "Am Samstag möchten wir mit unseren Freunden im Park grillen."] }
+]
+},
+{
+"id": "0100",
+"titre": "Die Konnektoren für Begründung, Folge, Gegensatz und Einschränkung",
+"definition": "Konnektoren verknüpfen Sätze logisch miteinander und gehören zu drei syntaktischen Gruppen: 1) Koordinierende Konjunktionen auf Position 0 (denn, aber, sondern – kein Einfluss auf die Wortstellung), 2) Subjunktionen, die einen Nebensatz mit Verb am Ende einleiten (weil, da, obwohl, während), und 3) Konjunktionaladverbien auf Position 1 mit Verb auf Position 2 (deshalb, daher, folglich, trotzdem, dennoch, allerdings).",
+"examples": [
+"Begründung: weil / da / denn | Folge: deshalb / daher / sodass | Gegensatz & Einschränkung: aber / obwohl / trotzdem / dennoch / allerdings"
+],
+"exampleSentences": [
+"Da es bereits dunkel wurde, kehrten wir ins Hotel zurück.",
+"Das Angebot ist attraktiv; allerdings müssen wir noch die Kosten prüfen.",
+"Er hat viel trainiert; dennoch reichte es nicht für den ersten Platz."
+],
+"instruction": "Wählen Sie den logisch und grammatikalisch passenden Konnektor:",
+"questions": [
+{ "id": "q1", "text": "Welcher Konnektor leitet einen Nebensatz (Verb am Ende) für eine Begründung ein, besonders am Satzanfang?", "correct": "Da", "options": ["Denn", "Da", "Deshalb"] },
+{ "id": "q2", "text": "Einschränkung (Position 1 + Verb auf Position 2): 'Das Hotel liegt direkt am Strand; ___ sind die Zimmer ziemlich klein.'", "correct": "allerdings", "options": ["obwohl", "weil", "allerdings"] },
+{ "id": "q3", "text": "Konzessives Adverb (trotz eines Hindernisses): 'Der Weg war steil und steinig; ___ erreichten alle Wanderer den Gipfel.'", "correct": "dennoch (trotzdem)", "options": ["dennoch (trotzdem)", "folglich", "da"] },
+{ "id": "q4", "text": "Nach einer Verneinung (Berichtigung): 'Wir fahren nicht nach Yaoundé, ___ nach Kribi.'", "correct": "sondern", "options": ["aber", "sondern", "denn"] },
+{ "id": "q5", "text": "Logische Schlussfolgerung: 'Alle Züge fallen wegen des Sturms aus; ___ müssen wir heute hier übernachten.'", "correct": "folglich (daher / deshalb)", "options": ["obwohl", "dennoch", "folglich (daher / deshalb)"] },
+{ "id": "q6", "text": "Gegenüberstellung zweier Sachverhalte (Nebensatz): '___ mein Bruder gern Sport treibt, lese ich lieber Bücher.'", "correct": "Während", "options": ["Deshalb", "Während", "Denn"] },
+{ "id": "q7", "text": "Welcher Konnektor steht auf Position 0 und verändert die Wortstellung im Hauptsatz NICHT?", "correct": "denn", "options": ["denn", "weil", "deshalb"] },
+{ "id": "q8", "text": "___ wir keine Reservierung hatten, bekamen wir sofort einen schönen Tisch am Fenster.", "correct": "Obwohl", "options": ["Da", "Obwohl", "Folglich"] },
+{ "id": "q9", "text": "Die Prüfung war sehr anspruchsvoll; ___ haben fast alle Teilnehmer bestanden.", "correct": "trotzdem (dennoch)", "options": ["trotzdem (dennoch)", "daher", "weil"] },
+{ "id": "q10", "text": "___ du dich so gut auf das Vorstellungsgespräch vorbereitet hast, wirst du sicher überzeugen.", "correct": "Da", "options": ["Aber", "Trotzdem", "Da"] }
+]
 }
 ]
