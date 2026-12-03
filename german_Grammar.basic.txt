@@ -1298,5 +1298,265 @@
 { "id": "q9", "text": "Die Studenten bereiten ___ intensiv auf die Prüfung vor.", "correct": "sich", "options": ["sich", "uns", "ihnen"] },
 { "id": "q10", "text": "Ich ärgere ___ manchmal über den starken Straßenverkehr.", "correct": "mich", "options": ["sich", "mich", "dich"] }
 ]
+},
+{
+    "id": "0051",
+    "titre": "Die reflexiven Verben mit Akkusativ",
+    "definition": "Wenn ein reflexives Verb kein weiteres direktes Akkusativobjekt hat, steht das Reflexivpronomen im Akkusativ: mich (ich), dich (du), sich (er/sie/es), uns (wir), euch (ihr), sich (sie/Sie). Typische Beispiele sind: sich waschen, sich duschen, sich anziehen, sich kämmen, sich entschuldigen und sich vorstellen.",
+    "examples": [
+      "Ich dusche mich. / Du ziehst dich an. / Er wäscht sich. / Wir entschuldigen uns. / Ihr kämmt euch."
+    ],
+    "exampleSentences": [
+      "Morgens dusche ich mich zuerst und ziehe mich dann schnell an.",
+      "Darf ich mich kurz vorstellen? Ich heiße Paul.",
+      "Wir müssen uns für die Verspätung entschuldigen."
+    ],
+    "instruction": "Wählen Sie das richtige Reflexivpronomen im Akkusativ:",
+    "questions": [
+      { "id": "q1", "text": "Ich wasche ___ jeden Morgen mit kaltem Wasser.", "correct": "mich", "options": ["mir", "mich", "sich"] },
+      { "id": "q2", "text": "Zieh ___ bitte warm an, draußen ist es sehr windig!", "correct": "dich", "options": ["dir", "sich", "dich"] },
+      { "id": "q3", "text": "Anna kämmt ___ vor dem großen Badezimmerspiegel.", "correct": "sich", "options": ["sich", "ihr", "sie"] },
+      { "id": "q4", "text": "Wir bedanken ___ herzlich für Ihre freundliche Einladung.", "correct": "uns", "options": ["euch", "uns", "sich"] },
+      { "id": "q5", "text": "Kinder, habt ihr ___ schon die Hände gewaschen? (ohne weiteres Objekt: waschen)", "correct": "euch", "options": ["uns", "sich", "euch"] },
+      { "id": "q6", "text": "Der neue Kollege stellt ___ dem ganzen Team vor.", "correct": "sich", "options": ["sich", "ihn", "ihm"] },
+      { "id": "q7", "text": "Ich habe ___ gestern beim Kochen leicht in den Finger geschnitten.", "correct": "mich", "options": ["mir", "mich", "sich"] },
+      { "id": "q8", "text": "Nach dem Fußballspiel duschen ___ alle Spieler in der Kabine.", "correct": "sich", "options": ["ihnen", "uns", "sich"] },
+      { "id": "q9", "text": "Setzt ___ bitte auf das Sofa, der Tee ist gleich fertig!", "correct": "euch", "options": ["euch", "ihr", "sich"] },
+      { "id": "q10", "text": "Entschuldigst du ___ bei deiner Schwester?", "correct": "dich", "options": ["dir", "dich", "sich"] }
+    ]
+  },
+  {
+    "id": "0052",
+    "titre": "Die Adjektivdeklination nach bestimmten Artikeln",
+    "definition": "Nach bestimmten Artikeln (der, die, das, den, dem, des) sowie nach „dieser/jeder/welcher“ erhält das attributive Adjektiv im Singular fast immer die Endung „-e“ (Nominativ Singular alle Geschlechter sowie Akkusativ feminin und neutral) oder „-en“ (Akkusativ maskulin, gesamter Dativ, gesamter Genitiv und gesamter Plural).",
+    "examples": [
+      "Nominativ: der alte Tisch, die neue Lampe, das kleine Kind, die schönen Blumen / Akkusativ maskulin: den alten Tisch"
+    ],
+    "exampleSentences": [
+      "Der rote Apfel schmeckt sehr süß.",
+      "Ich kaufe den blauen Mantel.",
+      "Wir wohnen in dem großen Haus am Park."
+    ],
+    "instruction": "Wählen Sie die richtige Adjektivendung nach dem bestimmten Artikel:",
+    "questions": [
+      { "id": "q1", "text": "Der ___ Hund (jung, Nominativ maskulin) spielt im Garten.", "correct": "junge", "options": ["junger", "junge", "jungen"] },
+      { "id": "q2", "text": "Ich lese gerade das ___ Buch (spannend, Akkusativ neutral).", "correct": "spannende", "options": ["spannendes", "spannenden", "spannende"] },
+      { "id": "q3", "text": "Wir besuchen heute den ___ Freund (alt, Akkusativ maskulin) meines Vaters.", "correct": "alten", "options": ["alten", "alte", "alter"] },
+      { "id": "q4", "text": "Die ___ Blumen (frisch, Nominativ Plural) stehen auf dem Tisch.", "correct": "frischen", "options": ["frische", "frischer", "frischen"] },
+      { "id": "q5", "text": "Anna trinkt den Tee aus der ___ Tasse (weiß, Dativ feminin).", "correct": "weißen", "options": ["weiße", "weißen", "weißer"] },
+      { "id": "q6", "text": "Die ___ Lehrerin (freundlich, Nominativ feminin) erklärt die Übung.", "correct": "freundliche", "options": ["freundliche", "freundlichen", "freundlicher"] },
+      { "id": "q7", "text": "Paul fährt mit dem ___ Fahrrad (neu, Dativ neutral) zur Universität.", "correct": "neuen", "options": ["neue", "neues", "neuen"] },
+      { "id": "q8", "text": "Wie findest du diese ___ Schuhe (schwarz, Akkusativ Plural)?", "correct": "schwarzen", "options": ["schwarze", "schwarzer", "schwarzen"] },
+      { "id": "q9", "text": "Das ___ Auto (schnell, Nominativ neutral) gehört unserem Nachbarn.", "correct": "schnelle", "options": ["schnelle", "schnelles", "schnellen"] },
+      { "id": "q10", "text": "Ich helfe dem ___ Mann (müde, Dativ maskulin) mit seinem Koffer.", "correct": "müden", "options": ["müde", "müden", "müder"] }
+    ]
+  },
+  {
+    "id": "0053",
+    "titre": "Die Adjektivdeklination nach unbestimmten Artikeln",
+    "definition": "Nach unbestimmten Artikeln (ein, eine, einen, einem, einer) sowie nach Possessivartikeln (mein, dein...) und „kein“ übernimmt das Adjektiv im Nominativ Singular das fehlende Geschlechtsmerkmal: -er (maskulin: ein guter Freund), -e (feminin: eine gute Freundin), -es (neutral: ein gutes Buch). Im Akkusativ maskulin sowie im gesamten Dativ und Plural steht „-en“.",
+    "examples": [
+      "ein schöner Tag, eine schöne Stadt, ein schönes Haus / Akkusativ maskulin: einen schönen Tag / Dativ: einem schönen Tag"
+    ],
+    "exampleSentences": [
+      "Das ist ein sehr interessanter Film.",
+      "Meine Schwester hat eine kleine Wohnung in Douala.",
+      "Ich habe gestern einen netten Kollegen kennengelernt."
+    ],
+    "instruction": "Wählen Sie die richtige Adjektivendung nach dem unbestimmten Artikel oder Possessivartikel:",
+    "questions": [
+      { "id": "q1", "text": "Das ist ein ___ Tisch (groß, Nominativ maskulin).", "correct": "großer", "options": ["große", "großer", "großen"] },
+      { "id": "q2", "text": "Wir wohnen in einem ___ Haus (hell, Dativ neutral).", "correct": "hellen", "options": ["helles", "helle", "hellen"] },
+      { "id": "q3", "text": "Maria hat eine ___ Tasche (teuer, Akkusativ feminin) gekauft.", "correct": "teure", "options": ["teure", "teuren", "teurer"] },
+      { "id": "q4", "text": "Auf dem Schreibtisch liegt ein ___ Heft (neu, Nominativ neutral).", "correct": "neues", "options": ["neue", "neuer", "neues"] },
+      { "id": "q5", "text": "Ich suche einen ___ Kugelschreiber (blau, Akkusativ maskulin).", "correct": "blauen", "options": ["blauer", "blauen", "blaue"] },
+      { "id": "q6", "text": "Herr Becker ist ein ___ Arzt (erfahren, Nominativ maskulin).", "correct": "erfahrener", "options": ["erfahrener", "erfahrene", "erfahrenes"] },
+      { "id": "q7", "text": "Sie spricht mit einer ___ Freundin (alt, Dativ feminin).", "correct": "alten", "options": ["alte", "alter", "alten"] },
+      { "id": "q8", "text": "Lukas hat ein ___ Fahrrad (modern, Akkusativ neutral).", "correct": "modernes", "options": ["moderne", "modernes", "modernen"] },
+      { "id": "q9", "text": "Unsere ___ Nachbarn (freundlich, Nominativ Plural) laden uns zum Essen ein.", "correct": "freundlichen", "options": ["freundlichen", "freundliche", "freundlicher"] },
+      { "id": "q10", "text": "Das ist keine ___ Idee (schlecht, Nominativ feminin)!", "correct": "schlechte", "options": ["schlechter", "schlechte", "schlechten"] }
+    ]
+  },
+  {
+    "id": "0054",
+    "titre": "Die Adjektivdeklination ohne Artikel",
+    "definition": "Steht vor einem Nomen kein Artikel (Nullartikel, z. B. bei unzählbaren Stoffen wie Wasser/Kaffee oder im unbestimmten Plural), erhält das Adjektiv direkt die Endung des bestimmten Artikels: Nominativ -er (maskulin), -e (feminin), -es (neutral), -e (Plural); Akkusativ maskulin -en; Dativ -em (maskulin/neutral), -er (feminin), -en (Plural).",
+    "examples": [
+      "kaltes Wasser, frischer Kaffee, warme Milch, gute Freunde (Plural) / mit kaltem Wasser"
+    ],
+    "exampleSentences": [
+      "Morgens trinke ich gern heißen Kaffee.",
+      "Auf dem Tisch steht frisches Obst.",
+      "Gute Freunde helfen einander immer."
+    ],
+    "instruction": "Wählen Sie die richtige Adjektivendung ohne Artikel:",
+    "questions": [
+      { "id": "q1", "text": "Ich trinke am liebsten ___ Wasser (kalt, Akkusativ neutral).", "correct": "kaltes", "options": ["kalte", "kaltes", "kalten"] },
+      { "id": "q2", "text": "___ Kaffee (frisch, Nominativ maskulin) duftet am Morgen wunderbar.", "correct": "Frischer", "options": ["Frische", "Frisches", "Frischer"] },
+      { "id": "q3", "text": "___ Freunde (gut, Nominativ Plural) sind im Leben sehr wichtig.", "correct": "Gute", "options": ["Gute", "Guten", "Guter"] },
+      { "id": "q4", "text": "Das Baby trinkt jeden Abend ___ Milch (warm, Akkusativ feminin).", "correct": "warme", "options": ["warmer", "warmen", "warme"] },
+      { "id": "q5", "text": "Man sollte Wunden immer mit ___ Wasser (sauber, Dativ neutral) reinigen.", "correct": "sauberem", "options": ["sauberes", "sauberen", "sauberem"] },
+      { "id": "q6", "text": "In diesem Laden verkauft man ___ Brot (frisch, Akkusativ neutral).", "correct": "frisches", "options": ["frisches", "frische", "frischer"] },
+      { "id": "q7", "text": "Wir essen gern Salat mit ___ Öl (gut, Dativ neutral) und Zitrone.", "correct": "gutem", "options": ["gutes", "gutem", "guten"] },
+      { "id": "q8", "text": "Bei ___ Wetter (schön, Dativ neutral) machen wir einen Ausflug.", "correct": "schönem", "options": ["schönes", "schöner", "schönem"] },
+      { "id": "q9", "text": "Auf dem Markt gibt es heute ___ Tomaten (reif, Akkusativ Plural).", "correct": "reife", "options": ["reife", "reifen", "reifer"] },
+      { "id": "q10", "text": "Er isst zum Frühstück Brot mit ___ Käse (französisch, Dativ maskulin).", "correct": "französischem", "options": ["französischer", "französisches", "französischem"] }
+    ]
+  },
+  {
+    "id": "0055",
+    "titre": "Die Komparation der Adjektive",
+"definition": "Adjektive haben im Deutschen drei Vergleichsstufen: Positiv (Grundform mit „so … wie“ bei Gleichheit), Komparativ (Endung „-er“ + „als“ bei Ungleichheit) und Superlativ („am … -sten“ oder „der/die/das … -ste“).",
+"examples": [
+"Positiv: so schnell wie / Komparativ: schneller als / Superlativ: am schnellsten (der schnellste)"
+],
+"exampleSentences": [
+"Paul ist genauso groß wie sein Bruder.",
+"Ein Flugzeug ist viel schneller als ein Zug.",
+"Der Mount Cameroon ist der höchste Berg in Kamerun."
+],
+"instruction": "Wählen Sie die richtige Vergleichsform bzw. Vergleichspartikel („wie“ oder „als“):",
+"questions": [
+{ "id": "q1", "text": "Mein Bruder ist zwei Jahre älter ___ ich.", "correct": "als", "options": ["wie", "als", "denn"] },
+{ "id": "q2", "text": "Anna läuft genauso schnell ___ ihre Schwester.", "correct": "wie", "options": ["als", "than", "wie"] },
+{ "id": "q3", "text": "Dieses Buch ist viel ___ als der Film (interessant).", "correct": "interessanter", "options": ["interessanter", "interessanteste", "am interessantesten"] },
+{ "id": "q4", "text": "Im Sommer ist es in Yaoundé wärmer ___ im Winter in Berlin.", "correct": "als", "options": ["wie", "als", "so"] },
+{ "id": "q5", "text": "Welche Vergleichspartikel steht nach dem Positiv bei Gleichheit ('so schnell ___')?", "correct": "wie", "options": ["als", "ob", "wie"] },
+{ "id": "q6", "text": "Die neue Wohnung ist ___ als unsere alte Wohnung (klein).", "correct": "kleiner", "options": ["kleiner", "kleinste", "am kleinsten"] },
+{ "id": "q7", "text": "Heute ist das Wetter nicht so kalt ___ gestern.", "correct": "wie", "options": ["als", "wie", "wenn"] },
+{ "id": "q8", "text": "Welche Vergleichspartikel steht immer nach einem Komparativ ('größer ___')?", "correct": "als", "options": ["wie", "so", "als"] },
+{ "id": "q9", "text": "Deutsch zu sprechen ist leichter, ___ viele denken!", "correct": "als", "options": ["als", "wie", "ob"] },
+{ "id": "q10", "text": "Dieser Koffer ist genauso schwer ___ dein Rucksack.", "correct": "wie", "options": ["als", "wie", "denn"] }
+]
+},
+{
+    "id": "0056",
+    "titre": "Der Komparativ und der Superlativ",
+    "definition": "Im Komparativ erhalten kurze einsilbige Adjektive mit a, o oder u oft einen Umlaut (alt -> älter, jung -> jünger, groß -> größer). Im Superlativ bildet man prädikativ „am … -sten“ (am ältesten, am schönsten) und attributiv vor einem Nomen „der/die/das … -ste“ (der älteste Bruder). Endet das Adjektiv auf -t, -d, -s, -ß, -z, wird im Superlativ ein -e- eingeschoben (am kürzesten).",
+    "examples": [
+      "alt -> älter -> am ältesten (der älteste) / kurz -> kürzer -> am kürzesten / schön -> schöner -> am schönsten"
+    ],
+    "exampleSentences": [
+      "Mein Großvater ist der älteste Mensch in unserer Familie.",
+      "Im Juli sind die Tage in Europa am längsten.",
+      "Diese Übung ist am leichtesten."
+    ],
+    "instruction": "Wählen Sie die richtige Komparativ- oder Superlativform:",
+    "questions": [
+      { "id": "q1", "text": "Der Mount Cameroon ist ___ Berg in Kamerun (hoch, Superlativ mit Artikel).", "correct": "der höchste", "options": ["der hocheste", "der höchste", "am höchsten"] },
+      { "id": "q2", "text": "Welches Tier läuft ___? Der Gepard! (schnell, prädikativer Superlativ)", "correct": "am schnellsten", "options": ["der schnellste", "schneller", "am schnellsten"] },
+      { "id": "q3", "text": "Der Februar ist ___ Monat des Jahres (kurz, Superlativ mit Artikel).", "correct": "der kürzeste", "options": ["der kürzeste", "der kurzste", "am kürzesten"] },
+      { "id": "q4", "text": "Meine Schwester ist drei Jahre ___ als ich (jung, Komparativ).", "correct": "jünger", "options": ["junger", "jünger", "am jüngsten"] },
+      { "id": "q5", "text": "Im Winter sind die Nächte ___ (lang, prädikativer Superlativ).", "correct": "am längsten", "options": ["am langsten", "die längsten", "am längsten"] },
+      { "id": "q6", "text": "Das ist ___ Restaurant in der ganzen Stadt (teuer, Superlativ mit Artikel).", "correct": "das teuerste", "options": ["das teuerste", "das teurere", "am teuersten"] },
+      { "id": "q7", "text": "Welcher Fluss ist ___ als der Rhein? Der Nil! (lang, Komparativ)", "correct": "länger", "options": ["langer", "länger", "am längsten"] },
+      { "id": "q8", "text": "Diese Frage war ___ von allen (leicht, prädikativer Superlativ).", "correct": "am leichtesten", "options": ["am leichtsten", "am leichtsten", "die leichteste"] },
+      { "id": "q9", "text": "Paul ist ___ Schüler in unserer Klasse (groß, Superlativ mit Artikel).", "correct": "der größte", "options": ["der großte", "am größten", "der größte"] },
+      { "id": "q10", "text": "Im Sommer ist es im Norden ___ als an der Küste (warm, Komparativ).", "correct": "wärmer", "options": ["wärmer", "warmer", "am wärmsten"] }
+    ]
+  },
+  {
+    "id": "0057",
+    "titre": "Die Steigerung unregelmäßiger Adjektive",
+    "definition": "Einige häufige deutsche Adjektive und Adverbien bilden den Komparativ und Superlativ völlig unregelmäßig: gut -> besser -> am besten; viel -> mehr -> am meisten; gern -> lieber -> am liebsten; hoch -> höher -> am höchsten; nah -> näher -> am nächsten.",
+    "examples": [
+      "gut -> besser -> am besten / viel -> mehr -> am meisten / gern -> lieber -> am liebsten / hoch -> höher -> am höchsten"
+    ],
+    "exampleSentences": [
+      "Ich trinke gern Tee, aber noch lieber trinke ich frischen Mangosaft.",
+      "Dein Deutsch wird jeden Tag besser!",
+      "Am meisten freue ich mich auf die Ferien."
+    ],
+    "instruction": "Wählen Sie die richtige unregelmäßige Steigerungsform:",
+    "questions": [
+      { "id": "q1", "text": "Dieser Kuchen schmeckt gut, aber Omas Kuchen schmeckt noch ___!", "correct": "besser", "options": ["guter", "besser", "am besten"] },
+      { "id": "q2", "text": "Ich spiele gern Fußball, aber ___ spiele ich Basketball (gern, Superlativ).", "correct": "am liebsten", "options": ["am gernsten", "lieber", "am liebsten"] },
+      { "id": "q3", "text": "Im August regnet es in dieser Region ___ (viel, Superlativ).", "correct": "am meisten", "options": ["am meisten", "am vielsten", "mehr"] },
+      { "id": "q4", "text": "Welches Gebäude in der Stadt ist ___? (hoch, Superlativ)", "correct": "am höchsten", "options": ["am hochsten", "höher", "am höchsten"] },
+      { "id": "q5", "text": "Heute habe ich ___ Zeit zum Lesen als gestern (viel, Komparativ).", "correct": "mehr", "options": ["vieler", "mehr", "am meisten"] },
+      { "id": "q6", "text": "Wo ist ___ Bushaltestelle? (nah, Superlativ mit Artikel)", "correct": "die nächste", "options": ["die nächste", "die nahste", "am nächsten"] },
+      { "id": "q7", "text": "Anna spricht ___ Deutsch in der ganzen Gruppe (gut, Superlativ).", "correct": "am besten", "options": ["am gutsten", "besser", "am besten"] },
+      { "id": "q8", "text": "Fährst du ___ mit dem Zug oder mit dem Flugzeug? (gern, Komparativ)", "correct": "lieber", "options": ["gerner", "am liebsten", "lieber"] },
+      { "id": "q9", "text": "Der Eiffelturm ist ___ als das Brandenburger Tor (hoch, Komparativ).", "correct": "höher", "options": ["höher", "hocher", "am höchsten"] },
+      { "id": "q10", "text": "Unser neues Haus liegt ___ am Bahnhof als unsere alte Wohnung (nah, Komparativ).", "correct": "näher", "options": ["naher", "näher", "am nächsten"] }
+    ]
+  },
+  {
+    "id": "0058",
+    "titre": "Die Personalpronomen im Nominativ, Akkusativ und Dativ",
+    "definition": "Personalpronomen verändern ihre Form je nach Kasus im Satz: Nominativ (Subjekt: ich, du, er, sie, es, wir, ihr, sie/Sie), Akkusativ (direktes Objekt: mich, dich, ihn, sie, es, uns, euch, sie/Sie) und Dativ (indirektes Objekt: mir, dir, ihm, ihr, ihm, uns, euch, ihnen/Ihnen).",
+    "examples": [
+      "Nominativ: Er ruft an. / Akkusativ: Ich rufe ihn an. / Dativ: Ich helfe ihm."
+    ],
+    "exampleSentences": [
+      "Kannst du mir (Dativ) bitte helfen? Ich verstehe dich (Akkusativ) nicht.",
+      "Sie (Nominativ) schenkt ihm (Dativ) eine neue Uhr.",
+      "Wir (Nominativ) besuchen euch (Akkusativ) morgen."
+    ],
+    "instruction": "Wählen Sie das richtige Personalpronomen im Nominativ, Akkusativ oder Dativ:",
+    "questions": [
+      { "id": "q1", "text": "Paul ist krank. Ich besuche ___ (Akkusativ) heute Nachmittag.", "correct": "ihn", "options": ["ihm", "ihn", "er"] },
+      { "id": "q2", "text": "Meine Schwester hat Geburtstag. Ich kaufe ___ (Dativ) ein Buch.", "correct": "ihr", "options": ["sie", "ihm", "ihr"] },
+      { "id": "q3", "text": "___ (Nominativ) fahren morgen zusammen nach Douala.", "correct": "Wir", "options": ["Wir", "Uns", "Euch"] },
+      { "id": "q4", "text": "Können Sie ___ (Dativ) bitte den Weg zum Museum erklären?", "correct": "mir", "options": ["mich", "mir", "ich"] },
+      { "id": "q5", "text": "Kinder, wo seid ___ (Nominativ)? Ich sehe ___ (Akkusativ) nicht!", "correct": "ihr / euch", "options": ["euch / ihr", "ihr / euch", "ihr / ihnen"] },
+      { "id": "q6", "text": "Herr Klein, wir danken ___ (Dativ) herzlich für Ihre Unterstützung.", "correct": "Ihnen", "options": ["Sie", "euch", "Ihnen"] },
+      { "id": "q7", "text": "Das ist mein neuer Mantel. Gefällt ___ (Nominativ) ___ (Dativ)?", "correct": "er / dir", "options": ["er / dir", "ihn / dich", "er / dich"] },
+      { "id": "q8", "text": "Unsere Freunde kommen zu Besuch; wir holen ___ (Akkusativ) vom Flughafen ab.", "correct": "sie", "options": ["ihnen", "sie", "euch"] },
+      { "id": "q9", "text": "Wie geht es ___ (Dativ), Lukas? — Danke, ___ (Dativ) geht es prima!", "correct": "dir / mir", "options": ["dich / mich", "dir / mir", "du / ich"] },
+      { "id": "q10", "text": "Das Kind weint. Die Mutter nimmt ___ (Akkusativ) in den Arm.", "correct": "es", "options": ["ihm", "ihn", "es"] }
+    ]
+  },
+  {
+    "id": "0059",
+    "titre": "Die Possessivpronomen",
+    "definition": "Possessivpronomen (meiner, meine, meines; deiner, deine, deines; seiner, ihrer, unserer, eurer, ihrer/Ihrer) stehen allein ohne Nomen und ersetzen ein bereits genanntes Nomen mit Possessivartikel. Im Nominativ Singular erhalten maskulin „-er“ und neutral „-(e)s“ (anders als beim Possessivartikel!).",
+    "examples": [
+      "Ist das dein Stift? — Ja, das ist meiner. / Ist das dein Auto? — Ja, das ist meines (meins). / Ist das deine Tasche? — Ja, das ist meine."
+    ],
+    "exampleSentences": [
+      "Ich habe meinen Schlüssel vergessen; kannst du mir deinen leihen?",
+      "Unser Garten ist groß, aber eurer ist noch größer!",
+      "Wem gehört dieses Handy? — Das ist meines."
+    ],
+    "instruction": "Wählen Sie das richtige alleinstehende Possessivpronomen:",
+    "questions": [
+      { "id": "q1", "text": "Ist das dein Kugelschreiber (der Kugelschreiber, Nominativ)? — Ja, das ist ___.", "correct": "meiner", "options": ["mein", "meiner", "meines"] },
+      { "id": "q2", "text": "Wem gehört diese Jacke (die Jacke, Nominativ)? — Das ist ___ (Anna).", "correct": "ihre", "options": ["ihrer", "ihres", "ihre"] },
+      { "id": "q3", "text": "Ist das euer Auto (das Auto, Nominativ)? — Nein, ___ steht dort drüben.", "correct": "unseres (unsers)", "options": ["unseres (unsers)", "unserer", "unsere"] },
+      { "id": "q4", "text": "Ich finde meinen Regenschirm (der Regenschirm, Akkusativ) nicht. Kannst du mir ___ leihen?", "correct": "deinen", "options": ["deiner", "deinen", "deinem"] },
+      { "id": "q5", "text": "Sind das deine Schuhe (Plural, Nominativ)? — Ja, das sind ___.", "correct": "meine", "options": ["meiner", "meines", "meine"] },
+      { "id": "q6", "text": "Paul hat sein Buch vergessen, deshalb liest er heute in ___ (mein Buch, Dativ).", "correct": "meinem", "options": ["meinem", "meines", "meiner"] },
+      { "id": "q7", "text": "Mein Bruder hat ein neues Fahrrad, und ___ (ich, das Fahrrad, Nominativ) ist schon alt.", "correct": "meines (meins)", "options": ["meiner", "meines (meins)", "meine"] },
+{ "id": "q8", "text": "Frau Weber, ist das Ihr Koffer (der Koffer, Nominativ)? — Ja, vielen Dank, das ist ___.", "correct": "meiner", "options": ["mein", "meine", "meiner"] },
+{ "id": "q9", "text": "Wir fahren mit unserem Auto, und unsere Freunde fahren mit ___ (ihr Auto, Dativ).", "correct": "ihrem", "options": ["ihrem", "ihres", "ihrer"] },
+{ "id": "q10", "text": "Hast du eine Kamera dabei? — Nein, ich habe ___ (die Kamera, Akkusativ) zu Hause gelassen.", "correct": "meine", "options": ["meiner", "meine", "meines"] }
+]
+},
+{
+"id": "0060",
+"titre": "Die Demonstrativpronomen im Akkusativ und Dativ",
+"definition": "Demonstrativpronomen (dieser/diese/dieses sowie der/die/das als betonte Zeigewörter) folgen den Endungen des bestimmten Artikels. Im Akkusativ maskulin lautet die Form „diesen / den“; im Dativ lautet sie „diesem / dem“ (maskulin/neutral), „dieser / der“ (feminin) und „diesen / denen“ (Plural).",
+"examples": [
+"Akkusativ: Ich kaufe diesen Mantel. / Dativ: In diesem Haus wohne ich. / Mit diesen Freunden (Plural Dativ)."
+],
+"exampleSentences": [
+"Diesen spannenden Film habe ich schon zweimal gesehen.",
+"In diesem kleinen Café trinken wir oft Kaffee.",
+"Mit dieser Lehrerin lernen wir sehr viel."
+],
+"instruction": "Wählen Sie das richtige Demonstrativpronomen im Akkusativ oder Dativ:",
+"questions": [
+{ "id": "q1", "text": "Ich möchte gerne ___ roten Pullover (der Pullover, Akkusativ) anprobieren.", "correct": "diesen", "options": ["dieser", "diesen", "diesem"] },
+{ "id": "q2", "text": "In ___ Straße (die Straße, Dativ) gibt es viele Bäckereien.", "correct": "dieser", "options": ["diese", "diesen", "dieser"] },
+{ "id": "q3", "text": "Mit ___ Bus (der Bus, Dativ) fahren wir direkt ins Stadtzentrum.", "correct": "diesem", "options": ["diesem", "diesen", "dieser"] },
+{ "id": "q4", "text": "Kennst du ___ Mann (der Mann, Akkusativ) dort an der Tür?", "correct": "diesen", "options": ["dieser", "diesem", "diesen"] },
+{ "id": "q5", "text": "Wir wohnen seit fünf Jahren in ___ Haus (das Haus, Dativ).", "correct": "diesem", "options": ["dieses", "diesem", "diesen"] },
+{ "id": "q6", "text": "Ich nehme ___ Tasche (die Tasche, Akkusativ) hier, sie gefällt mir am besten.", "correct": "diese", "options": ["diese", "dieser", "diesen"] },
+{ "id": "q7", "text": "Mit ___ netten Kollegen (Plural, Dativ) arbeite ich sehr gern zusammen.", "correct": "diesen", "options": ["diese", "diesem", "diesen"] },
+{ "id": "q8", "text": "Wann hast du ___ Brief (der Brief, Akkusativ) bekommen?", "correct": "diesen", "options": ["dieser", "diesen", "diesem"] },
+{ "id": "q9", "text": "Aus ___ Glas (das Glas, Dativ) trinkt nur mein Großvater.", "correct": "diesem", "options": ["diesem", "dieses", "dieser"] },
+{ "id": "q10", "text": "Ich finde ___ Buch (das Buch, Akkusativ) wirklich sehr hilfreich.", "correct": "dieses", "options": ["dieser", "diesem", "dieses"] }
+]
 }
 ]
