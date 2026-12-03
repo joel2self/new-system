@@ -1,188 +1,522 @@
 [
-{
-  "titre": "English Exercise 1",
-  "id": "exercise-1",
-  "slug": "exercise-1",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-1"
-},
-{
-  "titre": "English Exercise 2",
-  "id": "exercise-2",
-  "slug": "exercise-2",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/Vocab-2"
-},
-{
-  "titre": "English Exercise 3",
-  "id": "exercise-3",
-  "slug": "exercise-3",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-3"
-},
-{
-  "titre": "English Exercise 4",
-  "id": "exercise-4",
-  "slug": "exercise-4",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/Vocab-4"
-},
-{
-  "titre": "English Exercise 5",
-  "id": "exercise-5",
-  "slug": "exercise-5",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-5"
-},
-{
-  "titre": "English Exercise 6",
-  "id": "exercise-6",
-  "slug": "exercise-6",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-6"
-},
-{
-  "titre": "English Exercise 7",
-  "id": "exercise-7",
-  "slug": "exercise-7",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-7"
-},
-{
-  "titre": "English Exercise 8",
-  "id": "exercise-8",
-  "slug": "exercise-8",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-8"
-},
-{
-  "titre": "English Exercise 9",
-  "id": "exercise-9",
-  "slug": "exercise-9",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-9"
-},
-{
-  "titre": "English Exercise 10",
-  "id": "exercise-10",
-  "slug": "exercise-10",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-10"
-},
-{
-  "titre": "English Exercise 11",
-  "id": "exercise-11",
-  "slug": "exercise-11",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-11"
-},
-{
-  "titre": "English Exercise 12",
-  "id": "exercise-12",
-  "slug": "exercise-12",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-12"
-},
-{
-  "titre": "English Exercise 13",
-  "id": "exercise-13",
-  "slug": "exercise-13",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-13"
-},
-{
-  "titre": "English Exercise 14",
-  "id": "exercise-14",
-  "slug": "exercise-14",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-14"
-},
-{
-  "titre": "English Exercise 15",
-  "id": "exercise-15",
-  "slug": "exercise-15",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-15"
-},
-{
-  "titre": "English Exercise 16",
-  "id": "exercise-16",
-  "slug": "exercise-16",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-16"
-},
-{
-  "titre": "English Exercise 17",
-  "id": "exercise-17",
-  "slug": "exercise-17",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-17"
-},
-{
-  "titre": "English Exercise 18",
-  "id": "exercise-18",
-  "slug": "exercise-18",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-18"
-},
-{
-  "titre": "English Exercise 19",
-  "id": "exercise-19",
-  "slug": "exercise-19",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-19"
-},
-{
-  "titre": "English Exercise 20",
-  "id": "exercise-20",
-  "slug": "exercise-20",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-20"
-},
-{
-  "titre": "English Exercise 21",
-  "id": "exercise-21",
-  "slug": "exercise-21",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-21"
-},
- {
-    "titre": "English Exercise 22",
-    "id": "exercise-22",
-    "slug": "exercise-22",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-22"
+  {
+    "id": "0001",
+    "titre": "Das deutsche Alphabet, Buchstaben und Aussprache",
+    "definition": "Das deutsche Alphabet besteht aus den 26 Grundbuchstaben (5 Vokale: A, E, I, O, U sowie 21 Konsonanten) und 4 Sonderzeichen: den drei Umlauten (Ä, Ö, Ü) und dem Eszett (ß). Besondere Buchstabenkombinationen wie „sch“, „ch“, „ei“, „ie“ und „eu“ haben feste Ausspracheregeln.",
+    "examples": [
+      "Vokale: A, E, I, O, U / Umlaute: Ä, Ö, Ü / Eszett: ß (z. B. Straße) / Buchstabieren: A wie Anton, B wie Berta"
+    ],
+    "exampleSentences": [
+      "Können Sie Ihren Nachnamen bitte buchstabieren?",
+      "Das Wort 'Straße' schreibt man mit dem Buchstaben ß.",
+      "Im Deutschen wird der Buchstabe 'W' wie das französische 'V' ausgesprochen."
+    ],
+    "instruction": "Wählen Sie die richtige Antwort zum deutschen Alphabet, zu den Buchstaben und zur Aussprache:",
+    "questions": [
+      { "id": "q1", "text": "Aus wie vielen Grundbuchstaben (ohne Ä, Ö, Ü, ß) besteht das deutsche Alphabet?", "correct": "26 Buchstaben", "options": ["24 Buchstaben", "26 Buchstaben", "28 Buchstaben"] },
+      { "id": "q2", "text": "Welche drei Umlaute gibt es in der deutschen Sprache?", "correct": "Ä, Ö und Ü", "options": ["Á, É und Ú", "À, È und Ù", "Ä, Ö und Ü"] },
+      { "id": "q3", "text": "Wie heißt das besondere deutsche Zeichen 'ß' in Wörtern wie 'heißen' oder 'Straße'?", "correct": "Eszett (scharfes S)", "options": ["Eszett (scharfes S)", "Zedille", "Tilde"] },
+      { "id": "q4", "text": "Wie wird die Buchstabenkombination 'ei' (z. B. in 'mein' oder 'eins') ausgesprochen?", "correct": "wie 'ai' (a-i)", "options": ["wie ein langes 'i'", "wie 'ai' (a-i)", "wie 'oi'"] },
+      { "id": "q5", "text": "Wie wird der Buchstabe 'V' am Anfang typisch deutscher Wörter (z. B. 'Vater', 'Vogel') meist ausgesprochen?", "correct": "wie ein 'F'", "options": ["wie ein 'B'", "wie ein englisches 'W'", "wie ein 'F'"] },
+      { "id": "q6", "text": "Welcher Buchstabe steht im Alphabet direkt nach dem 'K'?", "correct": "L", "options": ["L", "J", "M"] },
+      { "id": "q7", "text": "Wie wird die Buchstabenkombination 'ie' (z. B. in 'sieben' oder 'spielen') ausgesprochen?", "correct": "wie ein langes 'i'", "options": ["wie 'ai'", "wie ein langes 'i'", "wie 'eu'"] },
+      { "id": "q8", "text": "Welcher Buchstabe ist am Ende des Wortes 'gehen' stumm (Dehnungs-h)?", "correct": "das 'h' (macht das 'e' lang)", "options": ["das 'g'", "das 'n'", "das 'h' (macht das 'e' lang)"] },
+      { "id": "q9", "text": "Welcher Buchstabe ist der letzte Buchstabe des deutschen Alphabets?", "correct": "Z", "options": ["Z", "Y", "X"] },
+      { "id": "q10", "text": "Wie wird die Kombination 'sch' (z. B. in 'Schule' oder 'Tisch') ausgesprochen?", "correct": "wie das französische 'ch' (in 'chat')", "options": ["wie 'sk'", "wie das französische 'ch' (in 'chat')", "wie 'ts'"] }
+    ]
   },
   {
-    "titre": "English Exercise 23",
-    "id": "exercise-23",
-    "slug": "exercise-23",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-23"
+    "id": "0002",
+    "titre": "Begrüßungen und höfliche Ausdrücke",
+    "definition": "Begrüßungen und höfliche Ausdrücke ermöglichen einen freundlichen und respektvollen Umgang im Alltag – je nach Tageszeit und Situation (formell mit „Sie“ oder informell mit „du“).",
+    "examples": [
+      "Guten Morgen, Guten Tag, Guten Abend, Gute Nacht, Hallo, Tschüss, Auf Wiedersehen, Bitte, Danke, Entschuldigung"
+    ],
+    "exampleSentences": [
+      "Guten Morgen, Frau Müller! Wie geht es Ihnen?",
+      "Vielen Dank für Ihre Hilfe! — Gern geschehen!",
+      "Entschuldigung, können Sie mir bitte helfen?"
+    ],
+    "instruction": "Wählen Sie die passende Begrüßung oder den passenden höflichen Ausdruck:",
+    "questions": [
+      { "id": "q1", "text": "Wie begrüßt man jemanden höflich am Morgen (bis etwa 11:00 Uhr)?", "correct": "Guten Morgen!", "options": ["Gute Nacht!", "Guten Morgen!", "Guten Abend!"] },
+      { "id": "q2", "text": "Was antwortet man höflich, wenn jemand 'Vielen Dank!' sagt?", "correct": "Bitte sehr / Gern geschehen!", "options": ["Entschuldigung!", "Auf Wiedersehen!", "Bitte sehr / Gern geschehen!"] },
+      { "id": "q3", "text": "Was wünscht man jemandem abends kurz vor dem Schlafengehen?", "correct": "Gute Nacht!", "options": ["Gute Nacht!", "Guten Tag!", "Mahlzeit!"] },
+      { "id": "q4", "text": "Sie rempeln im Bus aus Versehen jemanden an. Was sagen Sie höflich?", "correct": "Entschuldigung! / Verzeihung!", "options": ["Gesundheit!", "Entschuldigung! / Verzeihung!", "Herzlichen Glückwunsch!"] },
+      { "id": "q5", "text": "Wie verabschiedet man sich formell von einer unbekannten Person oder einer Lehrkraft?", "correct": "Auf Wiedersehen!", "options": ["Tschüss!", "Bis gleich!", "Auf Wiedersehen!"] },
+      { "id": "q6", "text": "Was sagt man in Deutschland, wenn jemand in der Nähe niest?", "correct": "Gesundheit!", "options": ["Gesundheit!", "Guten Appetit!", "Viel Glück!"] },
+      { "id": "q7", "text": "Was sagt man vor dem Essen zu Freunden oder der Familie am Tisch?", "correct": "Guten Appetit!", "options": ["Schlaf gut!", "Guten Appetit!", "Gute Reise!"] },
+      { "id": "q8", "text": "Wie begrüßt man Freunde oder Familienmitglieder locker im Alltag?", "correct": "Hallo! / Hi!", "options": ["Sehr geehrte Damen und Herren!", "Gute Nacht!", "Hallo! / Hi!"] },
+      { "id": "q9", "text": "Was sagt man, wenn man jemanden zum ersten Mal kennenlernt?", "correct": "Freut mich, Sie (dich) kennenzulernen!", "options": ["Freut mich, Sie (dich) kennenzulernen!", "Gute Besserung!", "Alles Gute zum Geburtstag!"] },
+      { "id": "q10", "text": "Ihr Freund schreibt morgen eine wichtige Prüfung. Was wünschen Sie ihm?", "correct": "Viel Erfolg! / Viel Glück!", "options": ["Guten Appetit!", "Viel Erfolg! / Viel Glück!", "Prost!"] }
+    ]
   },
   {
-    "titre": "English Exercise 24",
-    "id": "exercise-24",
-    "slug": "exercise-24",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-24"
+    "id": "0003",
+    "titre": "Zahlen, Ziffern und einfache Berechnungen",
+    "definition": "Kardinalzahlen geben Mengen und Beträge an (null, eins, zehn, zwanzig, hundert, tausend). Bei zweistelligen Zahlen ab 21 nennt man im Deutschen zuerst die Einer und dann die Zehner verbunden mit „und“ (z. B. 24 = vierundzwanzig). Einfache Rechenarten sind plus (+), minus (-), mal (×) und geteilt durch (÷).",
+    "examples": [
+      "13 = dreizehn, 30 = dreißig, 45 = fünfundvierzig, 100 = hundert / Fünf plus sieben ist gleich zwölf."
+    ],
+    "exampleSentences": [
+      "Ein Tag hat vierundzwanzig Stunden.",
+      "Fünfzehn minus sechs ist neun.",
+      "Das Buch kostet zwanzig Euro."
+    ],
+    "instruction": "Wählen Sie die richtige Zahl oder das richtige Rechenergebnis:",
+    "questions": [
+      { "id": "q1", "text": "Wie schreibt man die Zahl '34' auf Deutsch in Worten?", "correct": "vierunddreißig", "options": ["dreißigvier", "vierunddreißig", "vierdreißig"] },
+      { "id": "q2", "text": "Was ergibt siebzehn plus acht?", "correct": "fünfundzwanzig", "options": ["dreiundzwanzig", "vierundzwanzig", "fünfundzwanzig"] },
+      { "id": "q3", "text": "Wie schreibt man die Zahl '12' auf Deutsch?", "correct": "zwölf", "options": ["zwölf", "zwanzig", "zwei"] },
+      { "id": "q4", "text": "Was ergibt fünfzig minus achtzehn?", "correct": "zweiunddreißig", "options": ["zweiundvierzig", "zweiunddreißig", "achtundzwanzig"] },
+      { "id": "q5", "text": "Was ergibt sechs mal sieben?", "correct": "zweiundvierzig", "options": ["dreizehn", "sechsunddreißig", "zweiundvierzig"] },
+      { "id": "q6", "text": "Welche Zahl kommt direkt nach 'neunundneunzig'?", "correct": "hundert (einhundert)", "options": ["hundert (einhundert)", "tausend", "achtundneunzig"] },
+      { "id": "q7", "text": "Was ergibt sechsunddreißig geteilt durch vier?", "correct": "neun", "options": ["acht", "neun", "sieben"] },
+      { "id": "q8", "text": "Wie schreibt man die Zahl '70' auf Deutsch?", "correct": "siebzig", "options": ["siebenzig", "siebzehn", "siebzig"] },
+      { "id": "q9", "text": "Wie viele Nullen hat die Zahl 'tausend' (1.000)?", "correct": "drei Nullen", "options": ["drei Nullen", "zwei Nullen", "vier Nullen"] },
+      { "id": "q10", "text": "Was ergibt fünfundvierzig plus fünfundfünfzig?", "correct": "hundert", "options": ["neunzig", "hundert", "tausend"] }
+    ]
   },
   {
-    "titre": "English Exercise 25",
-    "id": "exercise-25",
-    "slug": "exercise-25",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-25"
+    "id": "0004",
+    "titre": "Wochentage, Monate und Jahreszeiten",
+    "definition": "Eine Woche hat 7 Tage (Montag bis Sonntag), ein Jahr hat 12 Monate (Januar bis Dezember) und 4 Jahreszeiten (Frühling, Sommer, Herbst, Winter). Alle Wochentage, Monate und Jahreszeiten sind im Deutschen maskulin (der).",
+    "examples": [
+      "Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag / Frühling, Sommer, Herbst, Winter"
+    ],
+    "exampleSentences": [
+      "Am Samstag und Sonntag haben wir Wochenende.",
+      "Im September beginnt das neue Schuljahr.",
+      "Im Sommer scheint die Sonne oft und es ist warm."
+    ],
+    "instruction": "Wählen Sie den richtigen Wochentag, Monat oder die passende Jahreszeit:",
+    "questions": [
+      { "id": "q1", "text": "Welcher Wochentag kommt direkt nach dem Mittwoch?", "correct": "der Donnerstag", "options": ["der Dienstag", "der Donnerstag", "der Freitag"] },
+      { "id": "q2", "text": "Wie heißt der erste Monat des Kalenderjahres?", "correct": "der Januar", "options": ["der Dezember", "der Februar", "der Januar"] },
+      { "id": "q3", "text": "In welcher Jahreszeit werden die Blätter bunt und fallen von den Bäumen?", "correct": "im Herbst", "options": ["im Herbst", "im Frühling", "im Sommer"] },
+      { "id": "q4", "text": "Welcher Monat hat normalerweise 28 Tage (und 29 im Schaltjahr)?", "correct": "der Februar", "options": ["der März", "der Februar", "der April"] },
+      { "id": "q5", "text": "Wenn heute Freitag ist, welcher Tag ist dann morgen?", "correct": "Samstag", "options": ["Donnerstag", "Sonntag", "Samstag"] },
+      { "id": "q6", "text": "Welche Jahreszeit kommt direkt nach dem Winter, wenn die ersten Blumen blühen?", "correct": "der Frühling", "options": ["der Frühling", "der Sommer", "der Herbst"] },
+{ "id": "q7", "text": "Wie heißt der zwölfte und letzte Monat des Jahres?", "correct": "der Dezember", "options": ["der Oktober", "der Dezember", "der November"] },
+{ "id": "q8", "text": "Welche zwei Tage bilden zusammen das Wochenende?", "correct": "Samstag und Sonntag", "options": ["Freitag und Samstag", "Sonntag und Montag", "Samstag und Sonntag"] },
+{ "id": "q9", "text": "Welcher Monat liegt genau zwischen Juni und August?", "correct": "der Juli", "options": ["der Juli", "der Mai", "der September"] },
+{ "id": "q10", "text": "In welcher Jahreszeit schneit es in Deutschland oft und es ist sehr kalt?", "correct": "im Winter", "options": ["im Frühling", "im Winter", "im Sommer"] }
+]
+},
+{
+"id": "0005",
+"titre": "Farben und geometrische Formen",
+"definition": "Farben beschreiben das Aussehen von Gegenständen (rot, blau, gelb, grün, schwarz, weiß, braun, grau, orange, rosa, lila), während geometrische Formen ihre Gestalt angeben (der Kreis, das Quadrat, das Dreieck, das Rechteck, der Stern).",
+"examples": [
+"Farben: rot, blau, gelb, grün, schwarz, weiß, grau / Formen: der Kreis (rund), das Quadrat, das Dreieck, das Rechteck"
+],
+"exampleSentences": [
+"Die Flagge Kameruns ist grün, rot und gelb mit einem gelben Stern.",
+"Ein Fußball ist rund wie ein Kreis bzw. eine Kugel.",
+"Unser Esstisch hat die Form eines Rechtecks."
+],
+"instruction": "Wählen Sie die richtige Farbe oder geometrische Form:",
+"questions": [
+{ "id": "q1", "text": "Welche Farbe entsteht, wenn man Blau und Gelb mischt?", "correct": "grün", "options": ["lila", "grün", "orange"] },
+{ "id": "q2", "text": "Welche geometrische Form hat genau drei Ecken und drei Seiten?", "correct": "das Dreieck", "options": ["das Quadrat", "der Kreis", "das Dreieck"] },
+{ "id": "q3", "text": "Welche Farbe hat frischer Schnee oder ein Glas Milch?", "correct": "weiß", "options": ["weiß", "grau", "braun"] },
+{ "id": "q4", "text": "Welche Form hat vier gleich lange Seiten und vier rechte Winkel?", "correct": "das Quadrat", "options": ["das Rechteck", "das Quadrat", "das Oval"] },
+{ "id": "q5", "text": "Welche Farbe entsteht, wenn man Rot und Weiß mischt?", "correct": "rosa", "options": ["braun", "lila", "rosa"] },
+{ "id": "q6", "text": "Welche Form hat ein Fahrradreifen oder eine Münze?", "correct": "rund (ein Kreis)", "options": ["rund (ein Kreis)", "dreieckig", "quadratisch"] },
+{ "id": "q7", "text": "Welche Farbe hat eine reife Zitrone oder die Sonne?", "correct": "gelb", "options": ["blau", "gelb", "schwarz"] },
+{ "id": "q8", "text": "Welche Farbe entsteht, wenn man Rot und Blau mischt?", "correct": "lila (violett)", "options": ["grün", "orange", "lila (violett)"] },
+{ "id": "q9", "text": "Welche Form hat ein normales Blatt Papier (DIN A4) oder eine Tür?", "correct": "das Rechteck", "options": ["das Rechteck", "der Kreis", "das Dreieck"] },
+{ "id": "q10", "text": "Welche Farbe entsteht, wenn man Schwarz und Weiß mischt?", "correct": "grau", "options": ["braun", "grau", "gelb"] }
+]
+},
+{
+    "id": "0006",
+    "titre": "Familienmitglieder und Familienbeziehungen",
+    "definition": "Der Familienwortschatz bezeichnet die engsten Verwandten (Eltern, Vater, Mutter, Bruder, Schwester, Sohn, Tochter) sowie die erweiterte Familie (Großeltern, Großvater, Großmutter, Onkel, Tante, Cousin, Cousine, Neffe, Nichte, Ehemann, Ehefrau).",
+    "examples": [
+      "der Vater, die Mutter, der Bruder, die Schwester, der Großvater, die Großmutter, der Onkel, die Tante, der Cousin, die Cousine"
+    ],
+    "exampleSentences": [
+      "Meine Eltern haben drei Kinder: zwei Söhne und eine Tochter.",
+      "Die Schwester meiner Mutter ist meine Tante.",
+      "Jeden Sonntag besuchen wir unsere Großeltern."
+    ],
+    "instruction": "Wählen Sie das Familienmitglied, das zur jeweiligen Definition passt:",
+    "questions": [
+      { "id": "q1", "text": "Wie nennt man den Bruder deines Vaters oder deiner Mutter?", "correct": "der Onkel", "options": ["der Cousin", "der Onkel", "der Neffe"] },
+      { "id": "q2", "text": "Wie nennt man die Tochter deines Onkels und deiner Tante?", "correct": "die Cousine", "options": ["die Nichte", "die Schwester", "die Cousine"] },
+      { "id": "q3", "text": "Wie nennt man die Mutter deines Vaters oder deiner Mutter?", "correct": "die Großmutter (Oma)", "options": ["die Großmutter (Oma)", "die Schwiegermutter", "die Patentante"] },
+      { "id": "q4", "text": "Wie nennt man den Sohn deines Bruders oder deiner Schwester?", "correct": "der Neffe", "options": ["der Cousin", "der Neffe", "der Enkel"] },
+      { "id": "q5", "text": "Wie nennt man die Schwester deines Vaters?", "correct": "die Tante", "options": ["die Nichte", "die Großmutter", "die Tante"] },
+      { "id": "q6", "text": "Wie nennt man die Tochter deines Bruders oder deiner Schwester?", "correct": "die Nichte", "options": ["die Nichte", "die Cousine", "die Schwägerin"] },
+      { "id": "q7", "text": "Wie nennt man den Mann, mit dem eine Frau verheiratet ist?", "correct": "ihr Ehemann", "options": ["ihr Bruder", "ihr Ehemann", "ihr Schwiegersohn"] },
+      { "id": "q8", "text": "Wie nennt man ein Kind, das keine Brüder und keine Schwestern hat?", "correct": "ein Einzelkind", "options": ["ein Zwilling", "ein Enkelkind", "ein Einzelkind"] },
+      { "id": "q9", "text": "Welches Wort bezeichnet Vater und Mutter zusammen?", "correct": "die Eltern", "options": ["die Eltern", "die Großeltern", "die Geschwister"] },
+      { "id": "q10", "text": "Wie nennt man die Mutter deines Ehemannes oder deiner Ehefrau?", "correct": "die Schwiegermutter", "options": ["die Tante", "die Schwiegermutter", "die Stiefmutter"] }
+    ]
   },
   {
-    "titre": "English Exercise 26",
-    "id": "exercise-26",
-    "slug": "exercise-26",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-26"
+    "id": "0007",
+    "titre": "Länder, Nationalitäten und Sprachen",
+    "definition": "Im Deutschen werden Länder und Nationalitäten als Nomen großgeschrieben, während Adjektive für Nationalitäten und Sprachen (vor einem Nomen) kleingeschrieben werden (Kamerun -> Kameruner / kamerunisch; Deutschland -> Deutscher / Deutsch; Frankreich -> Franzose / Französisch).",
+    "examples": [
+      "Kamerun -> Kameruner (in) / Deutschland -> Deutscher (Deutsche) -> Deutsch / Frankreich -> Franzose (Französin) -> Französisch"
+    ],
+    "exampleSentences": [
+      "Sie kommt aus Yaoundé, sie ist Kamerunerin.",
+      "In Kamerun spricht man Französisch und Englisch.",
+      "Mein Nachbar kommt aus Berlin und spricht Deutsch."
+    ],
+    "instruction": "Wählen Sie das richtige Land, die richtige Nationalität oder die passende Sprache:",
+    "questions": [
+      { "id": "q1", "text": "Wie lautet die Nationalität einer Person aus Kamerun?", "correct": "Kameruner / Kamerunerin", "options": ["Kamerunese", "Kameruner / Kamerunerin", "Kamerunier"] },
+      { "id": "q2", "text": "Welche Amtssprache spricht man in Brasilien?", "correct": "Portugiesisch", "options": ["Spanisch", "Brasilianisch", "Portugiesisch"] },
+      { "id": "q3", "text": "Welches europäische Land hat Rom als Hauptstadt?", "correct": "Italien", "options": ["Italien", "Spanien", "Griechenland"] },
+      { "id": "q4", "text": "Welche Sprache spricht man in Deutschland, Österreich und der Schweiz?", "correct": "Deutsch", "options": ["Niederländisch", "Deutsch", "Dänisch"] },
+      { "id": "q5", "text": "Wie heißt die Hauptstadt von Deutschland?", "correct": "Berlin", "options": ["München", "Frankfurt", "Berlin"] },
+      { "id": "q6", "text": "Welches Land hat Tokio als Hauptstadt?", "correct": "Japan", "options": ["Japan", "China", "Südkorea"] },
+      { "id": "q7", "text": "Welche Sprache spricht man in Ägypten und Marokko?", "correct": "Arabisch", "options": ["Türkisch", "Arabisch", "Persisch"] },
+      { "id": "q8", "text": "Wie nennt man eine Frau aus Frankreich auf Deutsch?", "correct": "eine Französin", "options": ["eine Frankreichin", "eine Franzoserin", "eine Französin"] },
+      { "id": "q9", "text": "Welches Land hat Madrid als Hauptstadt?", "correct": "Spanien", "options": ["Spanien", "Portugal", "Belgien"] },
+      { "id": "q10", "text": "Wie nennt man eine Person aus der Schweiz?", "correct": "Schweizer / Schweizerin", "options": ["Schwede / Schwedin", "Schweizer / Schweizerin", "Schwyzerisch"] }
+    ]
   },
   {
-    "titre": "English Exercise 27",
-    "id": "exercise-27",
-    "slug": "exercise-27",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-27"
+    "id": "0008",
+    "titre": "Berufe und alltägliche Tätigkeiten",
+    "definition": "Berufsbezeichnungen beschreiben die Arbeit, die Menschen ausüben. Im Deutschen gibt es fast immer eine männliche Form und eine weibliche Form mit der Endung „-in“ (der Lehrer / die Lehrerin, der Arzt / die Ärztin). Nach „sein“ steht der Beruf meist ohne Artikel (Ich bin Student).",
+    "examples": [
+      "der Arzt / die Ärztin, der Lehrer / die Lehrerin, der Bäcker / die Bäckerin, der Koch / die Köchin, der Ingenieur / die Ingenieurin"
+    ],
+    "exampleSentences": [
+      "Der Bäcker backt jeden Morgen frisches Brot und Brötchen.",
+      "Meine Schwester arbeitet als Krankenschwester im Krankenhaus.",
+      "Der Mechaniker repariert unser Auto in der Werkstatt."
+    ],
+    "instruction": "Wählen Sie den Beruf, der zur jeweiligen Tätigkeit passt:",
+    "questions": [
+      { "id": "q1", "text": "Wer untersucht und behandelt kranke oder verletzte Menschen im Krankenhaus oder in einer Praxis?", "correct": "der Arzt / die Ärztin", "options": ["der Richter", "der Arzt / die Ärztin", "der Briefträger"] },
+      { "id": "q2", "text": "Wer löscht Brände und rettet Menschen in Notfällen?", "correct": "der Feuerwehrmann / die Feuerwehrfrau", "options": ["der Klempner", "der Bäcker", "der Feuerwehrmann / die Feuerwehrfrau"] },
+      { "id": "q3", "text": "Wer backt und verkauft Brot, Brötchen und Kuchen?", "correct": "der Bäcker / die Bäckerin", "options": ["der Bäcker / die Bäckerin", "der Metzger", "der Apotheker"] },
+      { "id": "q4", "text": "Wer unterrichtet Schülerinnen und Schüler in einer Schule?", "correct": "der Lehrer / die Lehrerin", "options": ["der Architekt", "der Lehrer / die Lehrerin", "der Friseur"] },
+      { "id": "q5", "text": "Wer bringt Briefe und Pakete zu den Häusern der Menschen?", "correct": "der Briefträger (Postbote)", "options": ["der Kellner", "der Busfahrer", "der Briefträger (Postbote)"] },
+      { "id": "q6", "text": "Wer untersucht und behandelt die Zähne der Patienten?", "correct": "der Zahnarzt / die Zahnärztin", "options": ["der Zahnarzt / die Zahnärztin", "der Tierarzt", "der Optiker"] },
+      { "id": "q7", "text": "Wer behandelt kranke oder verletzte Tiere?", "correct": "der Tierarzt / die Tierärztin", "options": ["der Gärtner", "der Tierarzt / die Tierärztin", "der Apotheker"] },
+      { "id": "q8", "text": "Wer schneidet und stylt den Kunden im Salon die Haare?", "correct": "der Friseur / die Friseurin", "options": ["der Schneider", "der Maler", "der Friseur / die Friseurin"] },
+      { "id": "q9", "text": "Wer vertritt und verteidigt Mandanten vor Gericht?", "correct": "der Rechtsanwalt / die Rechtsanwältin", "options": ["der Rechtsanwalt / die Rechtsanwältin", "der Journalist", "der Buchhalter"] },
+      { "id": "q10", "text": "Wer bereitet in der Küche eines Restaurants die Speisen zu?", "correct": "der Koch / die Köchin", "options": ["der Kellner", "der Koch / die Köchin", "der Verkäufer"] }
+    ]
   },
   {
-    "titre": "English Exercise 28",
-    "id": "exercise-28",
-    "slug": "exercise-28",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-28"
+    "id": "0009",
+    "titre": "Haushaltsgegenstände und Alltagsgegenstände",
+    "definition": "Zu den Haushalts- und Alltagsgegenständen gehören Geschirr und Besteck (der Teller, das Glas, die Tasse, die Gabel, das Messer, der Löffel), Haushaltsgeräte (der Kühlschrank, der Staubsauger, das Bügeleisen, die Waschmaschine) sowie wichtige Gegenstände des täglichen Lebens (die Lampe, der Spiegel, der Schlüssel, das Kissen, das Handtuch).",
+    "examples": [
+      "der Teller, das Glas, der Löffel, das Messer, die Gabel, die Lampe, der Spiegel, der Schlüssel, das Kissen, das Handtuch"
+    ],
+    "exampleSentences": [
+      "Stell die Milch und das Gemüse bitte in den Kühlschrank.",
+      "Zum Essen brauche ich ein Messer und eine Gabel.",
+      "Mach bitte die Lampe an, es wird schon dunkel im Wohnzimmer."
+    ],
+    "instruction": "Wählen Sie den Haushaltsgegenstand, der zur jeweiligen Verwendung passt:",
+    "questions": [
+      { "id": "q1", "text": "Welches Besteckteil benutzt man, um Suppe oder Müsli zu essen?", "correct": "der Löffel", "options": ["die Gabel", "der Löffel", "das Messer"] },
+      { "id": "q2", "text": "Welches Küchengerät hält Lebensmittel und Getränke kalt?", "correct": "der Kühlschrank", "options": ["der Backofen", "die Waschmaschine", "der Kühlschrank"] },
+      { "id": "q3", "text": "Worauf legt man beim Schlafen im Bett seinen Kopf?", "correct": "auf das Kissen (Kopfkissen)", "options": ["auf das Kissen (Kopfkissen)", "auf den Teppich", "auf den Vorhang"] },
+      { "id": "q4", "text": "Welchen kleinen Metallgegenstand braucht man, um eine Tür aufzuschließen?", "correct": "der Schlüssel", "options": ["der Stecker", "der Schlüssel", "die Bürste"] },
+{ "id": "q5", "text": "Worin kann man an der Wand sein eigenes Gesicht sehen?", "correct": "im Spiegel", "options": ["im Gemälde", "in der Uhr", "im Spiegel"] },
+{ "id": "q6", "text": "Welches elektrische Gerät entfernt Staub und Schmutz von Teppichen und Böden?", "correct": "der Staubsauger", "options": ["der Staubsauger", "der Toaster", "der Haartrockner"] },
+{ "id": "q7", "text": "Woraus trinkt man Wasser oder kalten Saft?", "correct": "aus einem Glas", "options": ["aus einem Teller", "aus einem Glas", "aus einer Pfanne"] },
+{ "id": "q8", "text": "Welches Gerät glättet zerknitterte Kleidung mit Hitze?", "correct": "das Bügeleisen", "options": ["der Mixer", "der Ventilator", "das Bügeleisen"] },
+{ "id": "q9", "text": "Womit trocknet man sich nach dem Duschen oder Händewaschen ab?", "correct": "mit einem Handtuch", "options": ["mit einem Handtuch", "mit einer Tischdecke", "mit einer Wolldecke"] },
+{ "id": "q10", "text": "Was hängt vor den Fenstern, um Sonnenlicht abzuhalten oder das Zimmer gemütlich zu machen?", "correct": "die Vorhänge (Gardinen)", "options": ["die Kissen", "die Vorhänge (Gardinen)", "die Regale"] }
+]
+},
+{
+"id": "0010",
+"titre": "Zimmer, Möbel und Einrichtungsgegenstände",
+"definition": "Eine Wohnung oder ein Haus besteht aus verschiedenen Räumen (das Wohnzimmer, die Küche, das Schlafzimmer, das Badezimmer, das Esszimmer, der Flur, die Garage), die mit passenden Möbeln eingerichtet sind (das Bett, der Kleiderschrank, das Sofa, der Tisch, der Stuhl, der Schreibtisch).",
+"examples": [
+"Räume: das Wohnzimmer, die Küche, das Schlafzimmer, das Badezimmer / Möbel: das Bett, das Sofa, der Tisch, der Kleiderschrank, der Schreibtisch"
+],
+"exampleSentences": [
+"Abends sitzen wir auf dem gemütlichen Sofa im Wohnzimmer und sehen fern.",
+"Meine Hemden und Jacken hängen im Kleiderschrank im Schlafzimmer.",
+"Mein Vater kocht gerade das Abendessen in der Küche."
+],
+"instruction": "Wählen Sie das Zimmer oder Möbelstück, das zur jeweiligen Beschreibung passt:",
+"questions": [
+{ "id": "q1", "text": "In welchem Raum des Hauses bereitet man das Essen zu und kocht?", "correct": "in der Küche", "options": ["im Schlafzimmer", "in der Küche", "in der Garage"] },
+{ "id": "q2", "text": "Welches lange, bequeme Möbelstück im Wohnzimmer bietet Platz für mehrere Personen?", "correct": "das Sofa (die Couch)", "options": ["das Bett", "der Kleiderschrank", "das Sofa (die Couch)"] },
+{ "id": "q3", "text": "In welchem Zimmer findet man eine Dusche, eine Badewanne und ein Waschbecken?", "correct": "im Badezimmer (Bad)", "options": ["im Badezimmer (Bad)", "im Esszimmer", "auf dem Dachboden"] },
+{ "id": "q4", "text": "In welchem Schlafzimmermöbel hängt man Kleidung auf Kleiderbügel?", "correct": "im Kleiderschrank", "options": ["im Sessel", "im Kleiderschrank", "im Couchtisch"] },
+{ "id": "q5", "text": "In welchem Zimmer schläft man nachts?", "correct": "im Schlafzimmer", "options": ["im Flur", "im Keller", "im Schlafzimmer"] },
+{ "id": "q6", "text": "An welchem Möbelstück sitzt man, um zu lernen oder am Computer zu arbeiten?", "correct": "am Schreibtisch", "options": ["am Schreibtisch", "auf dem Sofa", "an der Kommode"] },
+{ "id": "q7", "text": "Wo parkt man bei einem Haus normalerweise das Auto?", "correct": "in der Garage", "options": ["im Wohnzimmer", "in der Garage", "auf dem Balkon"] },
+{ "id": "q8", "text": "Welches kleine Tischchen steht direkt neben dem Bett für den Wecker oder eine Leselampe?", "correct": "der Nachttisch", "options": ["das Bücherregal", "der Esstisch", "der Nachttisch"] },
+{ "id": "q9", "text": "Worin stellt man seine Bücher ordentlich nebeneinander?", "correct": "ins Bücherregal", "options": ["ins Bücherregal", "ins Waschbecken", "auf den Hocker"] },
+{ "id": "q10", "text": "Welcher offene Bereich an der Außenseite einer Wohnung lädt zum Sitzen an der frischen Luft ein?", "correct": "der Balkon", "options": ["der Keller", "der Balkon", "der Korridor"] }
+]
+},
+{
+    "id": "0011",
+    "titre": "Lebensmittel und Nahrungsmittel",
+    "definition": "Zu den Grundnahrungsmitteln gehören Backwaren und Getreide (das Brot, der Reis, die Nudeln, das Mehl), Eiweißprodukte (das Fleisch, das Hähnchen, der Fisch, das Ei), Milchprodukte (die Milch, der Käse, die Butter, der Joghurt) sowie Gewürze und Backzutaten (das Salz, der Zucker, das Öl).",
+    "examples": [
+      "das Brot, der Reis, die Nudeln, das Fleisch, der Fisch, das Ei, der Käse, die Butter, der Zucker, das Salz"
+    ],
+    "exampleSentences": [
+      "Morgens esse ich gern frisches Brot mit Butter und Marmelade.",
+      "Zum Mittagessen gibt es heute Reis mit gegrilltem Fisch.",
+      "Bitte gib noch eine Prise Salz in die Suppe."
+    ],
+    "instruction": "Wählen Sie das Lebensmittel, das zur jeweiligen Beschreibung passt:",
+    "questions": [
+      { "id": "q1", "text": "Welches weiße, süße Lebensmittel gibt man oft in den Kaffee oder in Kuchen?", "correct": "der Zucker", "options": ["das Salz", "der Zucker", "der Pfeffer"] },
+      { "id": "q2", "text": "Welches Milchprodukt wird aus Milch hergestellt und oft auf Brot oder Pizza gegessen?", "correct": "der Käse", "options": ["das Mehl", "der Honig", "der Käse"] },
+      { "id": "q3", "text": "Welches ovale Nahrungsmittel hat eine harte Schale und wird von einem Huhn gelegt?", "correct": "das Ei", "options": ["das Ei", "der Joghurt", "der Keks"] },
+      { "id": "q4", "text": "Welches weiße Pulver braucht der Bäcker, um Brot und Brötchen zu backen?", "correct": "das Mehl", "options": ["der Reis", "das Mehl", "die Butter"] },
+      { "id": "q5", "text": "Welches süße, goldgelbe Naturprodukt wird von Bienen hergestellt?", "correct": "der Honig", "options": ["die Marmelade", "die Schokolade", "der Honig"] },
+      { "id": "q6", "text": "Welches Tier lebt im Wasser und wird gegrillt, gebraten oder gekocht gegessen?", "correct": "der Fisch", "options": ["der Fisch", "das Hähnchen", "das Rindfleisch"] },
+      { "id": "q7", "text": "Welches gelbe Milchfett streicht man auf das Frühstücksbrot oder benutzt man zum Backen?", "correct": "die Butter", "options": ["der Essig", "die Butter", "der Senf"] },
+      { "id": "q8", "text": "Welches weiße Mineral verwendet man zum Würzen, damit Speisen nicht fade schmecken?", "correct": "das Salz", "options": ["der Zucker", "die Vanille", "das Salz"] },
+      { "id": "q9", "text": "Welches kleine weiße oder braune Getreidekorn ist ein wichtiges Grundnahrungsmittel weltweit?", "correct": "der Reis", "options": ["der Reis", "die Nudeln", "der Käse"] },
+      { "id": "q10", "text": "Welches flüssige Fett erhitzt man in der Pfanne zum Braten?", "correct": "das Speiseöl (Öl)", "options": ["die Milch", "das Speiseöl (Öl)", "der Saft"] }
+    ]
   },
   {
-    "titre": "English Exercise 29",
-    "id": "exercise-29",
-    "slug": "exercise-29",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-29"
+    "id": "0012",
+    "titre": "Obst und Gemüse",
+    "definition": "Obst schmeckt meist süß und wird oft roh oder als Dessert gegessen (die Banane, der Apfel, die Orange, die Mango, die Ananas, die Erdbeere, die Wassermelone). Gemüse wird meist herzhaft in Gerichten oder Salaten zubereitet (die Tomate, die Karotte, die Zwiebel, die Kartoffel, der Kohl, die Gurke).",
+    "examples": [
+      "Obst: die Banane, der Apfel, die Orange, die Mango, die Ananas / Gemüse: die Tomate, die Karotte, die Zwiebel, die Kartoffel"
+    ],
+    "exampleSentences": [
+      "Auf dem Markt habe ich reife Mangos und Bananen gekauft.",
+      "Für den Salat brauchen wir frische Tomaten, Gurken und Zwiebeln.",
+      "Die Ananas ist eine süße und saftige tropische Frucht."
+    ],
+    "instruction": "Wählen Sie das Obst oder Gemüse, das zur jeweiligen Beschreibung passt:",
+    "questions": [
+      { "id": "q1", "text": "Welche lange, gebogene Frucht hat eine gelbe Schale, die man vor dem Essen abzieht?", "correct": "die Banane", "options": ["der Apfel", "die Banane", "die Erdbeere"] },
+      { "id": "q2", "text": "Welches lange, orangefarbene Wurzelgemüse wächst unter der Erde und wird gern von Kaninchen gefressen?", "correct": "die Karotte (Möhre)", "options": ["die Zucchini", "die Paprika", "die Karotte (Möhre)"] },
+      { "id": "q3", "text": "Welches runde Gemüse bringt beim Schneiden oft die Augen zum Tränen?", "correct": "die Zwiebel", "options": ["die Zwiebel", "die Gurke", "die Bohne"] },
+      { "id": "q4", "text": "Welche runde, orangefarbene Zitrusfrucht enthält viel Vitamin C und wird oft zu Saft gepresst?", "correct": "die Orange (Apfelsine)", "options": ["die Birne", "die Orange (Apfelsine)", "die Traube"] },
+      { "id": "q5", "text": "Welche weiche, rote Frucht (in der Küche als Gemüse verwendet) ist die Hauptzutat für Ketchup und Tomatensoße?", "correct": "die Tomate", "options": ["die Aubergine", "der Weißkohl", "die Tomate"] },
+      { "id": "q6", "text": "Welche große Sommerfrucht hat eine grüne Schale, süßes rotes Fruchtfleisch und schwarze Kerne?", "correct": "die Wassermelone", "options": ["die Wassermelone", "die Mango", "die Zitrone"] },
+      { "id": "q7", "text": "Aus welcher stärkehaltigen Knolle, die unter der Erde wächst, macht man Pommes frites und Kartoffelpüree?", "correct": "aus der Kartoffel", "options": ["aus dem Radieschen", "aus der Kartoffel", "aus dem Spinat"] },
+      { "id": "q8", "text": "Welche leuchtend gelbe Zitrusfrucht schmeckt besonders sauer?", "correct": "die Zitrone", "options": ["die Papaya", "der Pfirsich", "die Zitrone"] },
+      { "id": "q9", "text": "Welche tropische Frucht hat eine raue, stachelige Schale und oben eine Krone aus grünen Blättern?", "correct": "die Ananas", "options": ["die Ananas", "die Kirsche", "die Kiwi"] },
+      { "id": "q10", "text": "Wie heißen die kleinen runden grünen oder blauen Früchte, die in Trauben an Reben wachsen?", "correct": "die Weintrauben (Trauben)", "options": ["die Nüsse", "die Weintrauben (Trauben)", "die Pflaumen"] }
+    ]
   },
   {
-    "titre": "English Exercise 30",
-    "id": "exercise-30",
-    "slug": "exercise-30",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-30"
+    "id": "0013",
+    "titre": "Getränke und Mahlzeiten",
+    "definition": "Ein Tag umfasst drei Hauptmahlzeiten: das Frühstück (am Morgen), das Mittagessen (gegen Mittag) und das Abendessen (am Abend), ergänzt durch eine kleine Zwischenmahlzeit (der Imbiss / Snack). Dazu trinkt man verschiedene Getränke wie Wasser, Saft, Milch, Kaffee, Tee oder Kakao.",
+    "examples": [
+      "Mahlzeiten: das Frühstück, das Mittagessen, das Abendessen, der Imbiss / Getränke: das Wasser, der Saft, der Kaffee, der Tee, die Milch"
+    ],
+    "exampleSentences": [
+      "Jeden Morgen esse ich Frühstück und trinke eine Tasse heißen Tee.",
+      "Um zwölf Uhr essen wir zusammen in der Mensa zu Mittag.",
+      "Bei heißem Wetter sollte man viel Wasser trinken."
+    ],
+    "instruction": "Wählen Sie das Getränk oder die Mahlzeit, die zur jeweiligen Beschreibung passt:",
+    "questions": [
+      { "id": "q1", "text": "Wie nennt man die erste Mahlzeit des Tages, die man morgens nach dem Aufstehen isst?", "correct": "das Frühstück", "options": ["das Abendessen", "das Frühstück", "der Nachtisch"] },
+      { "id": "q2", "text": "Welche klare, natürliche Flüssigkeit ist für alle Lebewesen lebensnotwendig?", "correct": "das Wasser", "options": ["der Sirup", "der Kaffee", "das Wasser"] },
+      { "id": "q3", "text": "Wie nennt man die letzte Hauptmahlzeit des Tages am Abend?", "correct": "das Abendessen", "options": ["das Abendessen", "das Mittagessen", "das Frühstück"] },
+      { "id": "q4", "text": "Welches heiße Getränk bereitet man zu, indem man getrocknete Blätter mit kochendem Wasser übergießt?", "correct": "der Tee", "options": ["der Saft", "der Tee", "die Milch"] },
+      { "id": "q5", "text": "Wie nennt man die Mahlzeit in der Mitte des Tages (zwischen 12:00 und 13:30 Uhr)?", "correct": "das Mittagessen", "options": ["der Imbiss", "das Abendbrot", "das Mittagessen"] },
+      { "id": "q6", "text": "Welches weiße, nahrhafte Getränk stammt von der Kuh?", "correct": "die Milch", "options": ["die Milch", "die Limonade", "die Cola"] },
+      { "id": "q7", "text": "Wie nennt man eine kleine Mahlzeit zwischendurch, wenn man am Nachmittag etwas Hunger bekommt?", "correct": "ein Snack (eine Zwischenmahlzeit)", "options": ["ein Festmahl", "ein Snack (eine Zwischenmahlzeit)", "ein Bankett"] },
+      { "id": "q8", "text": "Welches Getränk gewinnt man durch das Auspressen von frischen Orangen oder Äpfeln?", "correct": "der Obstsaft (Fruchtsaft)", "options": ["der Kakao", "der Kräutertee", "der Obstsaft (Fruchtsaft)"] },
+      { "id": "q9", "text": "Welches dunkle, heiße Getränk aus gerösteten Bohnen macht viele Erwachsene morgens wach?", "correct": "der Kaffee", "options": ["der Kaffee", "das Mineralwasser", "die Schorle"] },
+      { "id": "q10", "text": "Welches süße, warme Schokoladengetränk trinken besonders Kinder gern zum Frühstück?", "correct": "der Kakao (die heiße Schokolade)", "options": ["der grüne Tee", "der Kakao (die heiße Schokolade)", "der schwarze Kaffee"] }
+    ]
   },
   {
-    "titre": "English Exercise 31",
-    "id": "exercise-31",
-    "slug": "exercise-31",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab31"
-  }
+    "id": "0014",
+    "titre": "Kleidung, Schuhe und Accessoires",
+    "definition": "Kleidung schützt den Körper je nach Wetter und Anlass (die Hose, das Hemd, das T-Shirt, das Kleid, der Rock, der Pullover, der Mantel, die Schuhe, die Socken), während Accessoires das Outfit ergänzen (der Gürtel, der Hut, die Brille, die Tasche, die Uhr, der Schal, die Handschuhe).",
+    "examples": [
+      "Kleidung: die Hose, das Hemd, das T-Shirt, das Kleid, der Mantel, die Schuhe, die Socken / Accessoires: der Gürtel, der Hut, der Schal, die Handschuhe"
+    ],
+    "exampleSentences": [
+      "Draußen ist es eiskalt – zieh deinen warmen Mantel und deinen Schal an!",
+      "Sie trägt ein hübsches blaues Kleid und weiße Turnschuhe.",
+      "Ich brauche einen Ledergürtel für meine neue Hose."
+    ],
+    "instruction": "Wählen Sie das Kleidungsstück, Schuhwerk oder Accessoire, das zur jeweiligen Beschreibung passt:",
+    "questions": [
+      { "id": "q1", "text": "Was zieht man an die Füße an, bevor man in die Schuhe schlüpft?", "correct": "die Socken", "options": ["die Handschuhe", "die Socken", "der Schal"] },
+{ "id": "q2", "text": "Welches Accessoire trägt man um die Taille, damit die Hose nicht rutscht?", "correct": "der Gürtel", "options": ["die Krawatte", "die Halskette", "der Gürtel"] },
+{ "id": "q3", "text": "Welches dicke, warme Kleidungsstück zieht man im Winter über die normale Kleidung an?", "correct": "der Mantel (die Winterjacke)", "options": ["der Mantel (die Winterjacke)", "das T-Shirt", "die kurze Hose"] },
+{ "id": "q4", "text": "Was setzt man auf den Kopf, um sich vor starker Sonne zu schützen?", "correct": "den Hut (oder die Mütze / Kappe)", "options": ["den Ring", "den Hut (oder die Mütze / Kappe)", "die Armbanduhr"] },
+{ "id": "q5", "text": "Welches lange Stück warmen Stoff wickelt man sich im Winter um den Hals?", "correct": "der Schal", "options": ["der Gürtel", "der Rock", "der Schal"] },
+{ "id": "q6", "text": "Welches einteilige Kleidungsstück bedeckt Oberkörper und Beine und wird meist von Frauen und Mädchen getragen?", "correct": "das Kleid", "options": ["das Kleid", "das Hemd", "die Hose"] },
+{ "id": "q7", "text": "Was zieht man an die Hände an, damit die Finger bei Frost nicht frieren?", "correct": "die Handschuhe", "options": ["die Brille", "die Handschuhe", "die Sandalen"] },
+{ "id": "q8", "text": "Welche bequeme Kleidung trägt man nachts im Bett zum Schlafen?", "correct": "der Schlafanzug (Pyjama)", "options": ["der Anzug", "der Regenmantel", "der Schlafanzug (Pyjama)"] },
+{ "id": "q9", "text": "Welches Accessoire trägt man am Handgelenk, um die Uhrzeit abzulesen?", "correct": "die Armbanduhr", "options": ["die Armbanduhr", "das Armband", "die Brosche"] },
+{ "id": "q10", "text": "Welches leichte Baumwolloberteil mit kurzen Ärmeln trägt man besonders oft bei warmem Wetter?", "correct": "das T-Shirt", "options": ["der Wollpullover", "das T-Shirt", "der Wintermantel"] }
+]
+},
+{
+"id": "0015",
+"titre": "Der menschliche Körper und seine Teile",
+"definition": "Der menschliche Körper gliedert sich in den Kopf (das Haar, die Stirn, die Augen, die Nase, der Mund, die Ohren, das Kinn), den Rumpf (der Hals, die Schultern, die Brust, der Rücken, der Bauch), die oberen Gliedmaßen (der Arm, der Ellbogen, das Handgelenk, die Hand, die Finger) und die unteren Gliedmaßen (das Bein, das Knie, der Knöchel, der Fuß, die Zehen).",
+"examples": [
+"der Kopf, der Hals, die Schulter, der Arm, die Hand, der Finger, der Rücken, der Bauch, das Bein, das Knie, der Fuß, der Zeh"
+],
+"exampleSentences": [
+"Er hat sich beim Basketballspielen am rechten Arm verletzt.",
+"Mein Rücken tut weh, weil ich gestern schwere Kisten getragen habe.",
+"Der Mensch hat an jeder Hand fünf Finger."
+],
+"instruction": "Wählen Sie den Körperteil, der zur jeweiligen Beschreibung passt:",
+"questions": [
+{ "id": "q1", "text": "Welches Gelenk befindet sich in der Mitte des Beines zwischen Oberschenkel und Unterschenkel?", "correct": "das Knie", "options": ["der Ellbogen", "das Knie", "das Handgelenk"] },
+{ "id": "q2", "text": "Wie viele Finger (inklusive Daumen) hat eine menschliche Hand?", "correct": "fünf Finger", "options": ["vier Finger", "sechs Finger", "fünf Finger"] },
+{ "id": "q3", "text": "Welcher Körperteil verbindet den Kopf mit den Schultern und dem Rumpf?", "correct": "der Hals", "options": ["der Hals", "die Schulter", "das Kinn"] },
+{ "id": "q4", "text": "Welches Gelenk beugt sich in der Mitte des Armes?", "correct": "der Ellbogen", "options": ["der Knöchel", "der Ellbogen", "das Knie"] },
+{ "id": "q5", "text": "Wie nennt man die hintere Seite des Oberkörpers von den Schultern bis zur Hüfte?", "correct": "der Rücken", "options": ["der Bauch", "die Brust", "der Rücken"] },
+{ "id": "q6", "text": "Auf welchen Körperteilen am unteren Ende der Beine steht und geht der Mensch?", "correct": "auf den Füßen", "options": ["auf den Füßen", "auf den Händen", "auf den Armen"] },
+{ "id": "q7", "text": "Welches Gelenk verbindet den Unterschenkel mit dem Fuß?", "correct": "der Knöchel (Fußknöchel)", "options": ["das Handgelenk", "der Knöchel (Fußknöchel)", "der Ellbogen"] },
+{ "id": "q8", "text": "Wohin gelangt die Nahrung direkt nach dem Schlucken?", "correct": "in den Magen", "options": ["in die Lunge", "ins Gehirn", "in den Magen"] },
+{ "id": "q9", "text": "Welches lebenswichtige Organ in der Brust pumpt das Blut durch den gesamten Körper?", "correct": "das Herz", "options": ["das Herz", "die Leber", "die Niere"] },
+{ "id": "q10", "text": "Wie heißen die fünf Glieder an der Spitze jedes Fußes?", "correct": "die Zehen", "options": ["die Nägel", "die Zehen", "die Fersen"] }
+]
+},
+{
+    "id": "0016",
+    "titre": "Haustiere und wilde Tiere",
+    "definition": "Tiere unterteilen sich in Haustiere, die mit dem Menschen zusammenleben (der Hund, die Katze, das Kaninchen, der Hamster, der Wellensittich, der Goldfisch), und wilde Tiere, die frei in der Natur leben (der Löwe, der Elefant, die Giraffe, der Affe, der Tiger, der Bär, der Wolf, die Schlange).",
+    "examples": [
+      "Haustiere: der Hund, die Katze, das Kaninchen, der Hamster / Wilde Tiere: der Löwe, der Elefant, die Giraffe, der Affe, der Bär"
+    ],
+    "exampleSentences": [
+      "Mein kleiner Bruder hat ein weißes Kaninchen als Haustier.",
+      "Der Elefant ist das größte Landsäugetier der Erde.",
+      "Im Nationalpark kann man Löwen, Giraffen und Affen beobachten."
+    ],
+    "instruction": "Wählen Sie das Haustier oder wilde Tier, das zur jeweiligen Beschreibung passt:",
+    "questions": [
+      { "id": "q1", "text": "Welches afrikanische Wildtier hat einen extrem langen Hals, um Blätter hoch oben in den Bäumen zu fressen?", "correct": "die Giraffe", "options": ["das Zebra", "die Giraffe", "das Nilpferd"] },
+      { "id": "q2", "text": "Welches treue Haustier bellt, bewacht das Haus und geht gern spazieren?", "correct": "der Hund", "options": ["die Katze", "der Goldfisch", "der Hund"] },
+      { "id": "q3", "text": "Welches riesige graue Wildtier hat einen langen Rüssel und große Stoßzähne?", "correct": "der Elefant", "options": ["der Elefant", "das Nashorn", "der Büffel"] },
+      { "id": "q4", "text": "Welches kleine Haustier hat sehr lange Ohren, ein weiches Fell und frisst gern Karotten?", "correct": "das Kaninchen (der Hase)", "options": ["der Hamster", "das Kaninchen (der Hase)", "die Schildkröte"] },
+      { "id": "q5", "text": "Welche große Raubkatze lebt in der afrikanischen Savanne und wird oft 'König der Tiere' genannt?", "correct": "der Löwe", "options": ["der Wolf", "der Fuchs", "der Löwe"] },
+      { "id": "q6", "text": "Welches Haustier miaut, schnurrt, wenn es glücklich ist, und fängt gern Mäuse?", "correct": "die Katze", "options": ["die Katze", "der Papagei", "das Meerschweinchen"] },
+      { "id": "q7", "text": "Welches wilde Tier hat ein schwarz-weiß gestreiftes Fell und sieht aus wie ein Pferd?", "correct": "das Zebra", "options": ["der Leopard", "das Zebra", "der Gepard"] },
+      { "id": "q8", "text": "Welches wilde Tier hat keine Beine, schlängelt sich über den Boden und zischt?", "correct": "die Schlange", "options": ["die Eidechse", "der Frosch", "die Schlange"] },
+      { "id": "q9", "text": "Welches geschickte Wildtier klettert blitzschnell auf Bäume und isst gern Bananen und Früchte?", "correct": "der Affe", "options": ["der Affe", "der Bär", "das Krokodil"] },
+      { "id": "q10", "text": "Welches Haustier lebt in einem Aquarium im Wasser und schwimmt mit seinen Flossen?", "correct": "der Fisch (Goldfisch)", "options": ["der Wellensittich", "der Fisch (Goldfisch)", "der Hamster"] }
+    ]
+  },
+  {
+    "id": "0017",
+    "titre": "Tagesabläufe und tägliche Aktivitäten",
+    "definition": "Ein normaler Tagesablauf umfasst wiederkehrende Alltagshandlungen von morgens bis abends: aufwachen, aufstehen, sich waschen, sich die Zähne putzen, frühstücken, zur Arbeit/Schule gehen, zu Mittag essen, sich ausruhen, zu Abend essen und schlafen gehen.",
+    "examples": [
+      "aufwachen, aufstehen, duschen, sich die Zähne putzen, sich anziehen, frühstücken, arbeiten, schlafen gehen"
+    ],
+    "exampleSentences": [
+      "Ich wache jeden Morgen um sechs Uhr auf und stehe sofort auf.",
+      "Nach dem Frühstück putze ich mir gründlich die Zähne.",
+      "Um zweiundzwanzig Uhr gehe ich ins Bett und schlafe ein."
+    ],
+    "instruction": "Wählen Sie die tägliche Aktivität, die zur jeweiligen Beschreibung passt:",
+    "questions": [
+      { "id": "q1", "text": "Was macht man morgens als Erstes, wenn der Wecker klingelt und man die Augen öffnet?", "correct": "aufwachen", "options": ["einschlafen", "aufwachen", "zu Abend essen"] },
+      { "id": "q2", "text": "Womit reinigt man morgens und abends seine Zähne mit Zahnpasta?", "correct": "sich die Zähne putzen", "options": ["sich kämmen", "sich rasieren", "sich die Zähne putzen"] },
+      { "id": "q3", "text": "Was macht man nach dem Duschen, bevor man das Haus verlässt?", "correct": "sich anziehen", "options": ["sich anziehen", "sich ausziehen", "träumen"] },
+      { "id": "q4", "text": "Welche Aktivität macht man am Ende des Tages, wenn man müde ist und ins Bett geht?", "correct": "schlafen gehen (ins Bett gehen)", "options": ["aufstehen", "schlafen gehen (ins Bett gehen)", "frühstücken"] },
+      { "id": "q5", "text": "Was machen Schülerinnen und Schüler am Nachmittag nach dem Unterricht für die Schule?", "correct": "Hausaufgaben machen", "options": ["einkaufen gehen", "kochen", "Hausaufgaben machen"] },
+      { "id": "q6", "text": "Was macht man nach einem langen Arbeitstag auf dem Sofa, um neue Energie zu tanken?", "correct": "sich ausruhen (entspannen)", "options": ["sich ausruhen (entspannen)", "aufstehen", "losfahren"] },
+      { "id": "q7", "text": "Womit ordnet man morgens vor dem Spiegel seine Haare?", "correct": "sich die Haare kämmen (bürsten)", "options": ["sich die Hände waschen", "sich die Haare kämmen (bürsten)", "sich abtrocknen"] },
+      { "id": "q8", "text": "Was macht man unter der Dusche mit Wasser und Duschgel?", "correct": "duschen (sich duschen)", "options": ["bügeln", "staubsaugen", "duschen (sich duschen)"] },
+      { "id": "q9", "text": "Was macht man abends vor dem Schlafengehen mit dem Wecker, damit man morgens nicht verschläft?", "correct": "den Wecker stellen", "options": ["den Wecker stellen", "das Fenster putzen", "den Tisch decken"] },
+      { "id": "q10", "text": "Was macht man am Morgen, wenn man aus dem Bett steigt?", "correct": "aufstehen", "options": ["einschlafen", "aufstehen", "sich hinlegen"] }
+    ]
+  },
+  {
+    "id": "0018",
+    "titre": "Hobbys und Freizeitaktivitäten",
+    "definition": "In der Freizeit gehen Menschen ihren Hobbys und Interessen nach: Musik hören, ein Instrument spielen, lesen, malen, fotografieren, schwimmen, wandern, kochen, ins Kino gehen, Freunde treffen und reisen.",
+    "examples": [
+      "lesen, Musik hören, Gitarre spielen, malen, fotografieren, schwimmen, wandern, kochen, Freunde treffen, reisen"
+    ],
+    "exampleSentences": [
+      "In meiner Freizeit lese ich gern spannende Romane und höre Musik.",
+      "Am Wochenende treffen wir unsere Freunde im Park.",
+      "Mein Hobby ist Fotografieren – ich mache gern Bilder von der Natur."
+    ],
+    "instruction": "Wählen Sie das Hobby oder die Freizeitaktivität, die zur jeweiligen Beschreibung passt:",
+    "questions": [
+      { "id": "q1", "text": "Welches Hobby übt man mit einer Kamera aus, um schöne Momente und Landschaften festzuhalten?", "correct": "fotografieren", "options": ["stricken", "fotografieren", "angeln"] },
+      { "id": "q2", "text": "Was macht man in der Bibliothek oder abends im Sessel mit einem interessanten Roman?", "correct": "lesen", "options": ["tanzen", "schrauben", "lesen"] },
+      { "id": "q3", "text": "Welches künstlerische Hobby übt man mit Pinseln, Farben und einer Leinwand aus?", "correct": "malen", "options": ["malen", "schwimmen", "radfahren"] },
+      { "id": "q4", "text": "Wohin geht man in der Freizeit, um auf einer großen Leinwand einen neuen Film anzusehen?", "correct": "ins Kino gehen", "options": ["in die Apotheke gehen", "ins Kino gehen", "auf die Bank gehen"] },
+      { "id": "q5", "text": "Welches Hobby macht man mit Kopfhörern oder über Lautsprecher, um Lieder und Melodien zu genießen?", "correct": "Musik hören", "options": ["Briefmarken sammeln", "Schach spielen", "Musik hören"] },
+      { "id": "q6", "text": "Welches ruhige Freizeitvergnügen betreibt man an einem Fluss oder See mit einer Angelrute?", "correct": "angeln (fischen)", "options": ["angeln (fischen)", "klettern", "nähen"] },
+      { "id": "q7", "text": "Was macht man in der Freizeit, wenn man neue Länder, Städte und Kulturen besucht?", "correct": "reisen", "options": ["putzen", "reisen", "bügeln"] },
+      { "id": "q8", "text": "Welches musikalische Hobby übt man auf Tasten oder Saiten aus (z. B. Klavier oder Gitarre)?", "correct": "ein Musikinstrument spielen", "options": ["ein Brettspiel spielen", "ein Musikinstrument spielen", "Videospiele spielen"] },
+      { "id": "q9", "text": "Welche Bewegung im Freien macht man auf Wald- und Bergwegen in der Natur?", "correct": "wandern (spazieren gehen)", "options": ["wandern (spazieren gehen)", "fernsehen", "schlafen"] },
+      { "id": "q10", "text": "Welches kreative Hobby in der Küche bereitet anderen mit leckeren Gerichten und Kuchen Freude?", "correct": "kochen und backen", "options": ["gärtnern", "kochen und backen", "basteln"] }
+    ]
+  },
+  {
+    "id": "0019",
+    "titre": "Schulmaterialien und Gegenstände im Klassenzimmer",
+    "definition": "Im Klassenzimmer und im Schulranzen findet man wichtige Unterrichtsgegenstände: die Tafel, die Kreide, das Pult, die Schulbank, der Schulranzen (Rucksack), das Heft, das Lehrbuch, der Bleistift, der Kugelschreiber, der Radiergummi, das Lineal und die Schere.",
+    "examples": [
+      "der Schulranzen, das Heft, das Buch, der Bleistift, der Kugelschreiber, der Radiergummi, das Lineal, die Tafel"
+    ],
+    "exampleSentences": [
+      "Die Lehrerin schreibt die neuen Vokabeln an die Tafel.",
+      "Ich brauche einen Radiergummi, um den Bleistiftfehler wegzumachen.",
+      "Pack bitte dein Heft und dein Lehrbuch in den Rucksack!"
+    ],
+    "instruction": "Wählen Sie das Schulmaterial oder den Gegenstand im Klassenzimmer:",
+    "questions": [
+      { "id": "q1", "text": "Womit entfernt man auf dem Papier eine Linie, die man mit einem Bleistift gezeichnet hat?", "correct": "mit dem Radiergummi", "options": ["mit dem Spitzer", "mit dem Radiergummi", "mit dem Klebestift"] },
+{ "id": "q2", "text": "Worauf schreibt die Lehrkraft im Klassenzimmer für alle Schülerinnen und Schüler sichtbar?", "correct": "an die Tafel (das Whiteboard)", "options": ["auf den Boden", "an die Tür", "an die Tafel (das Whiteboard)"] },
+{ "id": "q3", "text": "Welches Messwerkzeug aus Plastik oder Holz benutzt man, um gerade Linien zu ziehen oder Zentimeter zu messen?", "correct": "das Lineal", "options": ["das Lineal", "der Zirkel", "der Pinsel"] },
+{ "id": "q4", "text": "Worin bewahrt man im Schulranzen Stifte, Radiergummi und Spitzer ordentlich auf?", "correct": "im Federmäppchen (Etui)", "options": ["im Kleiderschrank", "im Federmäppchen (Etui)", "im Briefkasten"] },
+{ "id": "q5", "text": "Womit spitzt man einen stumpfen Bleistift wieder an?", "correct": "mit dem Anspitzer (Spitzer)", "options": ["mit der Schere", "mit dem Hefter", "mit dem Anspitzer (Spitzer)"] },
+{ "id": "q6", "text": "Womit schneidet man Papier oder Pappe im Unterricht zurecht?", "correct": "mit der Schere", "options": ["mit der Schere", "mit dem Marker", "mit dem Ordner"] },
+{ "id": "q7", "text": "Worin schreiben Schülerinnen und Schüler ihre Übungen und Notizen im Unterricht?", "correct": "ins Schulheft (Heft)", "options": ["an die Wand", "ins Schulheft (Heft)", "auf den Tisch"] },
+{ "id": "q8", "text": "Wie nennt man die Tasche, die Kinder auf dem Rücken zur Schule tragen?", "correct": "der Schulranzen (Schulrucksack)", "options": ["der Reisekoffer", "die Handtasche", "der Schulranzen (Schulrucksack)"] },
+{ "id": "q9", "text": "Welcher Stift schreibt mit blauer oder schwarzer Tinte und lässt sich nicht wegradieren?", "correct": "der Kugelschreiber (Kuli)", "options": ["der Kugelschreiber (Kuli)", "der Buntstift", "die Kreide"] },
+{ "id": "q10", "text": "Womit klebt man zwei Blätter Papier im Heft zusammen?", "correct": "mit dem Klebestift (Kleber)", "options": ["mit dem Radiergummi", "mit dem Klebestift (Kleber)", "mit dem Lineal"] }
+]
+},
+{
+"id": "0020",
+"titre": "Schulfächer und Unterricht",
+"definition": "In der Schule lernen Schülerinnen und Schüler verschiedene Fächer: Mathematik, Deutsch, Englisch, Französisch, Geschichte, Geografie (Erdkunde), Biologie, Physik, Chemie, Musik, Kunst und Sport. Zum Schulalltag gehören der Stundenplan, der Unterricht, die Pause, die Prüfung und das Zeugnis.",
+"examples": [
+"Mathematik, Geschichte, Geografie, Biologie, Chemie, Physik, Kunst, Musik, Sport, der Stundenplan, die Prüfung"
+],
+"exampleSentences": [
+"Mein Lieblingsfach in der Schule ist Biologie, weil ich mich für Tiere und Pflanzen interessiere.",
+"Im Stundenplan steht, dass wir am Montag zuerst Mathematik haben.",
+"Nach zwei Schulstunden haben wir zwanzig Minuten Pause auf dem Schulhof."
+],
+"instruction": "Wählen Sie das Schulfach oder den Unterrichtsbegriff, der zur jeweiligen Beschreibung passt:",
+"questions": [
+{ "id": "q1", "text": "In welchem Schulfach lernt man rechnen, Zahlen, Gleichungen und Geometrie?", "correct": "in Mathematik (Mathe)", "options": ["in Geschichte", "in Mathematik (Mathe)", "in Kunst"] },
+{ "id": "q2", "text": "In welchem Fach beschäftigt man sich mit Ländern, Kontinenten, Flüssen, Bergen und dem Klima?", "correct": "in Geografie (Erdkunde)", "options": ["in Physik", "in Musik", "in Geografie (Erdkunde)"] },
+{ "id": "q3", "text": "In welchem Schulfach untersucht man Lebewesen, Pflanzen, Tiere und den menschlichen Körper?", "correct": "in Biologie", "options": ["in Biologie", "in Chemie", "in Informatik"] },
+{ "id": "q4", "text": "Wie nennt man die Übersicht, die zeigt, an welchem Wochentag und zu welcher Uhrzeit welches Fach stattfindet?", "correct": "der Stundenplan", "options": ["die Speisekarte", "der Stundenplan", "der Stadtplan"] },
+{ "id": "q5", "text": "In welchem Schulfach lernt man wichtige Ereignisse der Vergangenheit kennen?", "correct": "in Geschichte", "options": ["in Sport", "in Literatur", "in Geschichte"] },
+{ "id": "q6", "text": "Wie nennt man die freie Zeit zwischen den Unterrichtsstunden, in der sich die Schüler erholen und etwas essen?", "correct": "die Pause", "options": ["die Pause", "die Klausur", "die Nachhilfe"] },
+{ "id": "q7", "text": "In welchem Fach treiben die Schüler Gymnastik, laufen, springen oder spielen Mannschaftssport?", "correct": "im Sportunterricht (Sport)", "options": ["im Kunstunterricht", "im Sportunterricht (Sport)", "im Musikunterricht"] },
+{ "id": "q8", "text": "Wie nennt man das offizielle Dokument am Ende des Schuljahres, auf dem alle Noten stehen?", "correct": "das Zeugnis", "options": ["der Reisepass", "der Fahrschein", "das Zeugnis"] },
+{ "id": "q9", "text": "In welchem Fach lernt man Singen, Notenlesen und berühmte Komponisten kennen?", "correct": "in Musik", "options": ["in Musik", "in Chemie", "in Mathematik"] },
+{ "id": "q10", "text": "In welchem Fach führt man Experimente mit Stoffen, Säuren und chemischen Reaktionen durch?", "correct": "in Chemie", "options": ["in Geografie", "in Chemie", "in Geschichte"] }
+]
+}
 ]
