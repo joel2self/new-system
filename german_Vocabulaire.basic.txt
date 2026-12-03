@@ -518,5 +518,135 @@
 { "id": "q9", "text": "In welchem Fach lernt man Singen, Notenlesen und berühmte Komponisten kennen?", "correct": "in Musik", "options": ["in Musik", "in Chemie", "in Mathematik"] },
 { "id": "q10", "text": "In welchem Fach führt man Experimente mit Stoffen, Säuren und chemischen Reaktionen durch?", "correct": "in Chemie", "options": ["in Geografie", "in Chemie", "in Geschichte"] }
 ]
+},
+{
+    "id": "0021",
+    "titre": "Persönliche Gegenstände und Alltagsaccessoires",
+    "definition": "Persönliche Gegenstände und Alltagsaccessoires sind kleine Dinge, die man täglich bei sich trägt oder benutzt: der Geldbeutel (das Portemonnaie), das Handy (Smartphone), der Schlüsselbund, der Regenschirm, die Sonnenbrille, der Ausweis, der Kamm, die Tasche und die Kopfhörer.",
+    "examples": [
+      "der Geldbeutel (das Portemonnaie), das Handy, der Schlüssel, der Regenschirm, die Sonnenbrille, der Ausweis, die Kopfhörer"
+    ],
+    "exampleSentences": [
+      "Ich habe meinen Geldbeutel und meinen Personalausweis in meiner Tasche.",
+      "Nimm einen Regenschirm mit, es sieht nach Regen aus!",
+      "Mit Kopfhörern kann ich im Bus ruhig Musik hören."
+    ],
+    "instruction": "Wählen Sie den persönlichen Gegenstand oder das Accessoire, das zur jeweiligen Beschreibung passt:",
+    "questions": [
+      { "id": "q1", "text": "Worin bewahrt man Bargeld, Münzen und Bankkarten unterwegs auf?", "correct": "im Geldbeutel (Portemonnaie)", "options": ["im Briefumschlag", "im Geldbeutel (Portemonnaie)", "im Federmäppchen"] },
+      { "id": "q2", "text": "Was spannt man über dem Kopf auf, um bei Regen nicht nass zu werden?", "correct": "den Regenschirm", "options": ["den Sonnenhut", "den Schal", "den Regenschirm"] },
+      { "id": "q3", "text": "Welches Gerät setzt man auf die Ohren oder steckt man ins Ohr, um privat Musik zu hören?", "correct": "die Kopfhörer", "options": ["die Kopfhörer", "die Brille", "das Ladegerät"] },
+      { "id": "q4", "text": "Was setzt man bei hellem Sonnenschein auf, um die Augen vor grellem Licht zu schützen?", "correct": "die Sonnenbrille", "options": ["die Lesebrille", "die Sonnenbrille", "die Taucherbrille"] },
+      { "id": "q5", "text": "Welches offizielle Dokument zeigt Ihren Namen, Ihr Foto und Ihre Staatsangehörigkeit?", "correct": "der Personalausweis (Ausweis)", "options": ["die Fahrkarte", "der Kassenbon", "der Personalausweis (Ausweis)"] },
+      { "id": "q6", "text": "Womit ordnet man unterwegs schnell seine Haare?", "correct": "mit dem Kamm (oder der Haarbürste)", "options": ["mit dem Kamm (oder der Haarbürste)", "mit der Zahnbürste", "mit dem Spiegel"] },
+      { "id": "q7", "text": "Woran hängen mehrere Schlüssel zusammen, damit man sie nicht verliert?", "correct": "am Schlüsselbund (Schlüsselanhänger)", "options": ["am Gürtel", "am Schlüsselbund (Schlüsselanhänger)", "am Armband"] },
+      { "id": "q8", "text": "Welches kleine elektronische Gerät trägt fast jeder heute in der Tasche, um zu telefonieren und Nachrichten zu schreiben?", "correct": "das Handy (Smartphone)", "options": ["der Fernseher", "der Drucker", "das Handy (Smartphone)"] },
+      { "id": "q9", "text": "Was benutzt man, um sich die Nase zu putzen, wenn man erkältet ist?", "correct": "ein Taschentuch", "options": ["ein Taschentuch", "ein Handtuch", "eine Serviette"] },
+      { "id": "q10", "text": "Was braucht man, wenn der Akku des Handys leer ist?", "correct": "das Ladegerät (Ladekabel)", "options": ["die Fernbedienung", "das Ladegerät (Ladekabel)", "die Maus"] }
+    ]
+  },
+  {
+    "id": "0022",
+    "titre": "Gesichtsteile und körperliches Aussehen",
+    "definition": "Zur Beschreibung des Gesichts und des körperlichen Aussehens verwendet man die Gesichtsteile (das Gesicht, die Stirn, die Augen, die Augenbrauen, die Wimpern, die Nase, die Wangen, der Mund, die Lippen, die Zähne, das Kinn, die Ohren) sowie Adjektive für Statur und Haare (groß, klein, schlank, lockig, glatt, blond, dunkelhaarig).",
+    "examples": [
+      "das Gesicht, die Stirn, das Auge, die Nase, der Mund, die Lippen, die Zähne, die Wange, das Kinn, das Ohr, lockig, glatt"
+    ],
+    "exampleSentences": [
+      "Sie hat große braune Augen und lange, lockige Haare.",
+      "Mein Bruder ist sehr groß und schlank.",
+      "Er trägt einen kurzen Bart und eine Brille."
+    ],
+    "instruction": "Wählen Sie den Gesichtsteil oder das Merkmal des körperlichen Aussehens:",
+    "questions": [
+      { "id": "q1", "text": "Wie nennt man den oberen Teil des Gesichts zwischen den Augenbrauen und dem Haaransatz?", "correct": "die Stirn", "options": ["das Kinn", "die Stirn", "die Wange"] },
+      { "id": "q2", "text": "Mit welchem Organ im Gesicht riecht man Blumen und atmet man Luft ein?", "correct": "mit der Nase", "options": ["mit den Ohren", "mit dem Mund", "mit der Nase"] },
+      { "id": "q3", "text": "Wie nennt man die weißen, harten Teile im Mund, mit denen man die Nahrung kaut?", "correct": "die Zähne", "options": ["die Zähne", "die Lippen", "die Zunge"] },
+      { "id": "q4", "text": "Wie nennt man den untersten Teil des Gesichts direkt unter dem Mund?", "correct": "das Kinn", "options": ["die Stirn", "das Kinn", "die Schläfe"] },
+      { "id": "q5", "text": "Welches Adjektiv beschreibt Haare, die viele kleine Ringe oder Wellen bilden (das Gegenteil von 'glatt')?", "correct": "lockig", "options": ["glatt", "kurz", "lockig"] },
+      { "id": "q6", "text": "Wie nennt man die beiden seitlichen Teile des Gesichts unter den Augen?", "correct": "die Wangen (Backen)", "options": ["die Wangen (Backen)", "die Augenbrauen", "die Schultern"] },
+      { "id": "q7", "text": "Wie nennt man die feinen Härchen am Rand der Augenlider, die das Auge schützen?", "correct": "die Wimpern", "options": ["die Locken", "die Wimpern", "der Schnurrbart"] },
+      { "id": "q8", "text": "Wie nennt man die Haare, die bei vielen Männern am Kinn und an den Wangen wachsen?", "correct": "der Bart", "options": ["der Zopf", "der Pony", "der Bart"] },
+      { "id": "q9", "text": "Mit welchen Organen an den Seiten des Kopfes hört man Geräusche und Musik?", "correct": "mit den Ohren", "options": ["mit den Ohren", "mit den Augen", "mit den Lippen"] },
+      { "id": "q10", "text": "Welches Adjektiv beschreibt eine Person, die weder dick noch kräftig, sondern dünn und sportlich gebaut ist?", "correct": "schlank", "options": ["kräftig", "schlank", "klein"] }
+    ]
+  },
+  {
+    "id": "0023",
+    "titre": "Grundlegende Adjektive zur Beschreibung von Personen und Gegenständen",
+    "definition": "Grundlegende Adjektive beschreiben Eigenschaften von Menschen und Dingen, oft in Gegensatzpaaren: groß – klein, alt – jung / neu, lang – kurz, dick – dünn, schwer – leicht, teuer – billig, schnell – langsam, sauber – schmutzig, voll – leer.",
+    "examples": [
+      "alt – jung / neu, schwer – leicht, teuer – billig, schnell – langsam, sauber – schmutzig, voll – leer, hart – weich"
+    ],
+    "exampleSentences": [
+      "Unser neues Auto ist sehr schnell und leise.",
+      "Das Glas ist nicht mehr voll, es ist ganz leer.",
+      "Meine Großmutter ist alt, aber noch sehr aktiv."
+    ],
+    "instruction": "Wählen Sie das passende Adjektiv oder Gegenteil:",
+    "questions": [
+      { "id": "q1", "text": "Was ist das Gegenteil von 'voll' (z. B. ein Glas ohne Wasser)?", "correct": "leer", "options": ["schwer", "leer", "eng"] },
+      { "id": "q2", "text": "Was ist das Gegenteil von 'hart' (z. B. ein gemütliches Kopfkissen)?", "correct": "weich", "options": ["laut", "kalt", "weich"] },
+      { "id": "q3", "text": "Welches Adjektiv beschreibt ein Messer, mit dem man sehr gut schneiden kann?", "correct": "scharf", "options": ["scharf", "stumpf", "rund"] },
+      { "id": "q4", "text": "Was ist das Gegenteil von 'laut' (z. B. in einer Bibliothek)?", "correct": "leise (ruhig)", "options": ["schnell", "leise (ruhig)", "hell"] },
+      { "id": "q5", "text": "Welches Adjektiv beschreibt eine Straße, auf der nur ein Auto Platz hat?", "correct": "eng (schmal)", "options": ["breit", "tief", "eng (schmal)"] },
+      { "id": "q6", "text": "Was ist das Gegenteil von 'neu' bei einem alten Haus oder Buch?", "correct": "alt", "options": ["alt", "jung", "frisch"] },
+      { "id": "q7", "text": "Welches Adjektiv beschreibt eine Feder oder einen leeren Briefumschlag?", "correct": "leicht", "options": ["schwer", "leicht", "dick"] },
+      { "id": "q8", "text": "Was ist das Gegenteil von 'hell' in einem Raum ohne Licht?", "correct": "dunkel", "options": ["warm", "sauber", "dunkel"] },
+      { "id": "q9", "text": "Welches Adjektiv beschreibt einen Menschen, der gern anderen hilft und sehr nett ist?", "correct": "freundlich (hilfsbereit)", "options": ["freundlich (hilfsbereit)", "unhöflich", "faul"] },
+      { "id": "q10", "text": "Was ist das Gegenteil von 'trocken' nach einem starken Regenschauer?", "correct": "nass (feucht)", "options": ["heiß", "nass (feucht)", "glatt"] }
+    ]
+  },
+  {
+    "id": "0024",
+    "titre": "Häufig verwendete Tätigkeitsverben",
+    "definition": "Tätigkeitsverben drücken alltägliche Handlungen und Bewegungen aus: gehen, laufen, kommen, fahren, essen, trinken, schlafen, arbeiten, lernen, lesen, schreiben, sprechen, hören, sehen, kaufen, geben, nehmen, öffnen und schließen.",
+    "examples": [
+      "gehen, laufen, essen, trinken, lesen, schreiben, sprechen, kaufen, öffnen, schließen, geben, nehmen"
+    ],
+    "exampleSentences": [
+      "Ich schreibe meiner Freundin eine lange Nachricht.",
+      "Bitte öffne das Fenster und schließ die Tür!",
+      "Am Samstag kaufen wir frisches Gemüse auf dem Markt."
+    ],
+    "instruction": "Wählen Sie das passende Tätigkeitsverb für jeden Satz:",
+    "questions": [
+      { "id": "q1", "text": "Welches Verb bedeutet 'eine Tür oder ein Fenster zumachen'?", "correct": "schließen", "options": ["öffnen", "schließen", "legen"] },
+      { "id": "q2", "text": "Was macht man in einem Geschäft, wenn man etwas mit Geld bezahlt und mitnimmt?", "correct": "kaufen", "options": ["verkaufen", "schenken", "kaufen"] },
+      { "id": "q3", "text": "Welches Verb beschreibt das schnelle Bewegen zu Fuß beim Sport?", "correct": "laufen (rennen)", "options": ["laufen (rennen)", "sitzen", "liegen"] },
+{ "id": "q4", "text": "Was macht man mit den Augen, wenn man einen Film oder ein Bild betrachtet?", "correct": "sehen (schauen)", "options": ["hören", "sehen (schauen)", "riechen"] },
+{ "id": "q5", "text": "Welches Verb ist das Gegenteil von 'geben'?", "correct": "nehmen", "options": ["bringen", "zeigen", "nehmen"] },
+{ "id": "q6", "text": "Was macht man mit einem Stift auf einem Blatt Papier?", "correct": "schreiben (oder zeichnen)", "options": ["schreiben (oder zeichnen)", "kochen", "singen"] },
+{ "id": "q7", "text": "Welches Verb beschreibt das Suchen nach einer Antwort oder einer Information?", "correct": "fragen", "options": ["schlafen", "lachen", "fragen"] },
+{ "id": "q8", "text": "Was macht man, wenn man jemanden auf dem Handy anruft und sich unterhält?", "correct": "telefonieren (sprechen)", "options": ["telefonieren (sprechen)", "schwimmen", "putzen"] },
+{ "id": "q9", "text": "Welches Verb beschreibt das Bewegen eines Autos oder Fahrrads?", "correct": "fahren", "options": ["fliegen", "fahren", "tauchen"] },
+{ "id": "q10", "text": "Was macht man mit den Ohren, wenn jemand spricht oder Musik spielt?", "correct": "hören (zuhören)", "options": ["essen", "hören (zuhören)", "schreiben"] }
+]
+},
+{
+"id": "0025",
+"titre": "Grundlegende Gefühle und Emotionen",
+"definition": "Mit Gefühlsadjektiven und Ausdrücken beschreibt man, wie es einem Menschen geht: glücklich (froh), traurig, wütend (sauer), müde, erschöpft, überrascht, nervös, ruhig, zufrieden, stolz und Angst haben.",
+"examples": [
+"glücklich (froh), traurig, wütend, müde, überrascht, nervös, stolz, zufrieden, Angst haben"
+],
+"exampleSentences": [
+"Ich bin sehr glücklich, weil ich die Deutschprüfung bestanden habe.",
+"Nach dem langen Arbeitstag bin ich total müde.",
+"Warum bist du so traurig? Kann ich dir helfen?"
+],
+"instruction": "Wählen Sie das Gefühl oder die Emotion, die zur jeweiligen Situation passt:",
+"questions": [
+{ "id": "q1", "text": "Wie fühlt man sich, wenn man eine wunderbare Nachricht erhält oder Geburtstag feiert?", "correct": "glücklich (froh)", "options": ["wütend", "glücklich (froh)", "traurig"] },
+{ "id": "q2", "text": "Wie fühlt man sich, wenn man die ganze Nacht kaum geschlafen hat?", "correct": "müde (erschöpft)", "options": ["stolz", "neugierig", "müde (erschöpft)"] },
+{ "id": "q3", "text": "Wie fühlt sich jemand, der vor einer großen Prüfung oder einem Auftritt aufgeregt ist?", "correct": "nervös (aufgeregt)", "options": ["nervös (aufgeregt)", "gelangweilt", "satt"] },
+{ "id": "q4", "text": "Wie fühlt man sich, wenn ein guter Freund weit wegzieht und man weinen möchte?", "correct": "traurig", "options": ["lustig", "traurig", "überrascht"] },
+{ "id": "q5", "text": "Wie reagiert man, wenn Freunde plötzlich eine unerwartete Party für einen organisieren?", "correct": "überrascht", "options": ["gelangweilt", "ängstlich", "überrascht"] },
+{ "id": "q6", "text": "Wie fühlen sich Eltern, wenn ihr Kind einen großen Preis gewinnt?", "correct": "stolz", "options": ["stolz", "sauer", "müde"] },
+{ "id": "q7", "text": "Wie fühlt sich jemand, der sehr verärgert ist, weil jemand sein Fahrrad kaputt gemacht hat?", "correct": "wütend (sauer)", "options": ["ruhig", "wütend (sauer)", "zufrieden"] },
+{ "id": "q8", "text": "Welches Gefühl hat ein Kind im Dunkeln, wenn es unheimliche Geräusche hört?", "correct": "Angst (ängstlich)", "options": ["Freude", "Langeweile", "Angst (ängstlich)"] },
+{ "id": "q9", "text": "Wie fühlt man sich, wenn man zwei Stunden lang nichts zu tun hat und wartet?", "correct": "gelangweilt", "options": ["gelangweilt", "begeistert", "hungrig"] },
+{ "id": "q10", "text": "Wie fühlt man sich, wenn alles gut läuft und man genau das hat, was man sich gewünscht hat?", "correct": "zufrieden", "options": ["verzweifelt", "zufrieden", "eifersüchtig"] }
+]
 }
 ]
