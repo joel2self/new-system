@@ -1428,5 +1428,1305 @@
 { "id": "q9", "text": "Compri tu il pane per noi? — Certo, ___ compro io tornando a casa! (a voi + lo)", "correct": "ve lo", "options": ["ve lo", "vi lo", "te lo"] },
 { "id": "q10", "text": "I bambini vogliono una favola (femminile singolare) e il nonno ___ racconta prima di dormire (a loro + la).", "correct": "gliela", "options": ["gli la", "glielo", "gliela"] }
 ]
+},
+{
+    "id": "0051",
+    "titre": "I pronomi riflessivi",
+    "definition": "I pronomi riflessivi (mi, ti, si, ci, vi, si) accompagnano i verbi riflessivi e reciproci per indicare che l'azione ricade sul soggetto stesso o viene scambiata tra più persone (es. abbracciarsi, salutarsi, scriversi). Nei tempi composti richiedono sempre l'ausiliare 'essere' e l'accordo del participio passato.",
+    "examples": [
+      "Marco e Giulia si salutano ogni mattina. / Ci siamo divertiti molto alla festa. / Ti sei lavato le mani?"
+    ],
+    "exampleSentences": [
+      "Io e i miei amici ci sentiamo al telefono quasi tutti i giorni.",
+      "Sofia si è preparata in dieci minuti per uscire.",
+      "Ragazzi, vi siete ricordati di portare i libri?"
+    ],
+    "instruction": "Scegli il pronome riflessivo corretto (anche nei verbi reciproci e al passato prossimo):",
+    "questions": [
+      { "id": "q1", "text": "Io e Luca siamo grandi amici e ___ (noi, verbo reciproco 'scriversi') spesso.", "correct": "ci scriviamo", "options": ["si scriviamo", "ci scriviamo", "vi scriviamo"] },
+      { "id": "q2", "text": "Ieri sera Giulia (femminile singolare) ___ ___ (addormentarsi) sul divano.", "correct": "si è addormentata", "options": ["si ha addormentato", "si è addormentato", "si è addormentata"] },
+      { "id": "q3", "text": "Ragazzi, a che ora ___ ___ (svegliarsi, voi — maschile plurale) stamattina?", "correct": "vi siete svegliati", "options": ["vi siete svegliati", "ci siamo svegliati", "vi avete svegliati"] },
+      { "id": "q4", "text": "Marco e Anna ___ (loro, verbo reciproco 'incontrarsi') davanti alla biblioteca alle nove.", "correct": "si incontrano", "options": ["ci incontrano", "vi incontrano", "si incontrano"] },
+      { "id": "q5", "text": "Scusa, non ___ ___ (accorgersi, io — maschile singolare) che eri già arrivato!", "correct": "mi sono accorto", "options": ["mi sono accorto", "mi ho accorto", "ti sei accorto"] },
+      { "id": "q6", "text": "Signora Conti, ___ ___ (trovarsi, Lei — femminile singolare) bene nel nuovo appartamento?", "correct": "si è trovata", "options": ["ti sei trovata", "si ha trovato", "si è trovata"] },
+      { "id": "q7", "text": "Noi (gruppo di ragazze, femminile plurale) ___ ___ (vestirsi) eleganti per la cerimonia.", "correct": "ci siamo vestite", "options": ["ci siamo vestiti", "ci siamo vestite", "vi siete vestite"] },
+      { "id": "q8", "text": "Perché non ___ (tu, 'sedersi') su questa poltrona comoda?", "correct": "ti siedi", "options": ["ti siedi", "mi siedi", "si siedi"] },
+      { "id": "q9", "text": "I bambini ___ ___ (divertirsi, maschile plurale) tantissimo al parco giochi.", "correct": "si sono divertiti", "options": ["si hanno divertiti", "si sono divertite", "si sono divertiti"] },
+      { "id": "q10", "text": "Quale ausiliare si usa obbligatoriamente nei tempi composti di tutti i verbi riflessivi?", "correct": "essere (con accordo del participio)", "options": ["avere", "essere (con accordo del participio)", "stare"] }
+    ]
+  },
+  {
+    "id": "0052",
+    "titre": "I pronomi relativi: che e cui",
+    "definition": "I pronomi relativi uniscono due frasi sostituendo un nome comune a entrambe. 'Che' è invariabile e si usa solo come soggetto o complemento oggetto diretto (senza preposizione). 'Cui' è invariabile e si usa sempre preceduto da una preposizione semplice o articolata (a cui, di cui, con cui, in cui, per cui, su cui) per tutti i complementi indiretti.",
+    "examples": [
+      "Il ragazzo che (soggetto) parla è Marco. / Il libro che (oggetto) leggo è bello. / L'amica con cui (preposizione + cui) esco è Giulia."
+    ],
+    "exampleSentences": [
+      "La città in cui vivo è molto accogliente.",
+      "Il professore di cui ti ho parlato insegna letteratura italiana.",
+      "La pizza che abbiamo mangiato ieri sera era squisita."
+    ],
+    "instruction": "Scegli il pronome relativo corretto ('che' oppure 'preposizione + cui'):",
+    "questions": [
+      { "id": "q1", "text": "Il film ___ (complemento oggetto, senza preposizione) abbiamo visto ieri era bellissimo.", "correct": "che", "options": ["cui", "che", "di cui"] },
+      { "id": "q2", "text": "La ragazza ___ (compagnia: 'con' + pronome relativo) esco stasera si chiama Sofia.", "correct": "con cui", "options": ["con che", "che", "con cui"] },
+      { "id": "q3", "text": "La casa ___ (stato in luogo: 'in' + pronome relativo) abito si trova vicino all'università.", "correct": "in cui", "options": ["in cui", "in che", "che"] },
+      { "id": "q4", "text": "Lo studente ___ (soggetto, senza preposizione) ha vinto la borsa di studio è camerunese.", "correct": "che", "options": ["cui", "a cui", "che"] },
+      { "id": "q5", "text": "L'argomento ___ (argomento: 'di' + pronome relativo) discutiamo oggi è molto attuale.", "correct": "di cui", "options": ["di che", "di cui", "che"] },
+      { "id": "q6", "text": "Gli amici ___ (termine: 'a' + pronome relativo) ho mandato l'invito hanno già risposto.", "correct": "a cui", "options": ["a cui", "a che", "che"] },
+      { "id": "q7", "text": "La penna ___ (mezzo/strumento: 'con' + pronome relativo) scrivo è blu.", "correct": "con cui", "options": ["con che", "che", "con cui"] },
+      { "id": "q8", "text": "Qual è la regola fondamentale che distingue 'che' da 'cui' in italiano?", "correct": "'che' si usa senza preposizione (soggetto/oggetto), mentre 'cui' si usa sempre dopo una preposizione", "options": ["'che' è solo plurale e 'cui' è solo singolare", "'che' si usa senza preposizione (soggetto/oggetto), mentre 'cui' si usa sempre dopo una preposizione", "'cui' si usa solo per gli oggetti e 'che' solo per le persone"] },
+      { "id": "q9", "text": "Il motivo ___ (causa/fine: 'per' + pronome relativo) ti chiamo è molto importante.", "correct": "per cui", "options": ["per cui", "per che", "che"] },
+      { "id": "q10", "text": "Le scarpe ___ (complemento oggetto, senza preposizione) hai comprato sono molto eleganti.", "correct": "che", "options": ["cui", "con cui", "che"] }
+    ]
+  },
+  {
+    "id": "0053",
+    "titre": "Gli aggettivi comparativi",
+    "definition": "Il comparativo mette a confronto due elementi secondo tre gradi: maggioranza ('più... di / che'), minoranza ('meno... di / che') e uguaglianza ('(così)... come' / '(tanto)... quanto'). Si usa 'di' (spesso preposizione articolata) davanti a nomi, pronomi e numeri; si usa 'che' davanti ad aggettivi, verbi, avverbi e nomi preceduti da preposizione.",
+    "examples": [
+      "Marco è più alto di Luca. / Questo libro è meno caro di quello. / Il caffè è tanto buono quanto il tè. / È più facile dire che fare."
+    ],
+    "exampleSentences": [
+      "L'aereo è molto più veloce del treno.",
+      "Giulia è tanto intelligente quanto simpatica.",
+      "A Douala fa generalmente più caldo che a Yaoundé."
+    ],
+    "instruction": "Scegli la struttura comparativa corretta ('di', 'che', 'come' o 'quanto'):",
+    "questions": [
+      { "id": "q1", "text": "Mio fratello è più alto ___ me (davanti a un pronome personale -> 'di').", "correct": "di", "options": ["che", "di", "quanto"] },
+      { "id": "q2", "text": "In estate fa più caldo a Douala ___ a Yaoundé (confronto tra due luoghi preceduti da preposizione -> 'che').", "correct": "che", "options": ["di", "come", "che"] },
+      { "id": "q3", "text": "Questa borsa è meno cara ___ quella in vetrina (davanti a un pronome dimostrativo -> 'di').", "correct": "di", "options": ["di", "che", "quanto"] },
+      { "id": "q4", "text": "La lingua italiana è tanto musicale ___ espressiva (comparativo di uguaglianza).", "correct": "quanto (o come)", "options": ["di", "che", "quanto (o come)"] },
+      { "id": "q5", "text": "Leggere un libro è più rilassante ___ guardare la televisione (confronto tra due verbi -> 'che').", "correct": "che", "options": ["che", "di", "come"] },
+      { "id": "q6", "text": "Il Monte Camerun è più alto ___ Monte Bianco? — No, il Monte Bianco è un po' più alto!", "correct": "del (di + il)", "options": ["che il", "del (di + il)", "come il"] },
+      { "id": "q7", "text": "Questa stanza è più larga ___ lunga (confronto tra due aggettivi riferiti allo stesso nome -> 'che').", "correct": "che", "options": ["di", "quanto", "che"] },
+      { "id": "q8", "text": "Qual è la forma comparativa irregolare di maggioranza dell'aggettivo 'buono'?", "correct": "migliore (o più buono)", "options": ["migliore (o più buono)", "peggiore", "maggiore"] },
+      { "id": "q9", "text": "Qual è la forma comparativa irregolare di maggioranza dell'aggettivo 'cattivo'?", "correct": "peggiore (o più cattivo)", "options": ["minore", "peggiore (o più cattivo)", "migliore"] },
+      { "id": "q10", "text": "Oggi ci sono meno studenti ___ ieri in aula (davanti a un avverbio di tempo -> 'che').", "correct": "che", "options": ["di", "quanto", "che"] }
+    ]
+  },
+  {
+    "id": "0054",
+    "titre": "Il superlativo relativo",
+    "definition": "Il superlativo relativo esprime il grado massimo o minimo di una qualità rispetto a un gruppo. Si forma con l'articolo determinativo + 'più' o 'meno' + aggettivo + 'di' (o 'tra / fra' davanti a nomi plurali): 'Marco è il più alto della classe', 'È il libro più interessante tra tutti'.",
+    "examples": [
+      "il più grande della città / la meno cara del negozio / i più bravi tra gli studenti / il migliore di tutti"
+    ],
+    "exampleSentences": [
+      "Il Nilo è uno dei fiumi più lunghi del mondo.",
+      "Questa è la spiaggia più bella della costa.",
+      "Sofia è la studentessa più studiosa della nostra università."
+    ],
+    "instruction": "Scegli la forma corretta del superlativo relativo:",
+    "questions": [
+      { "id": "q1", "text": "Yaoundé e Douala sono ___ città (femminile plurale) ___ grandi del Camerun.", "correct": "le / più", "options": ["i / più", "le / più", "la / più"] },
+{ "id": "q2", "text": "Quale preposizione introduce il gruppo di riferimento dopo un superlativo relativo ('È il ristorante più famoso ___ città')?", "correct": "della (di + la)", "options": ["che la", "alla", "della (di + la)"] },
+{ "id": "q3", "text": "Questo esercizio è ___ facile ___ tutti (maschile singolare + gruppo plurale).", "correct": "il più / tra (o di)", "options": ["il più / tra (o di)", "più / che", "il molto / di"] },
+{ "id": "q4", "text": "Qual è il superlativo relativo irregolare di 'buono' ('Questo è ___ caffè ___ bar')?", "correct": "il migliore / del", "options": ["il peggiore / del", "il migliore / del", "il più meglio / del"] },
+{ "id": "q5", "text": "Febbraio è il mese ___ lungo dell'anno (grado minimo: 28 giorni).", "correct": "meno", "options": ["più", "molto", "meno"] },
+{ "id": "q6", "text": "Qual è il superlativo relativo irregolare di 'grande' ('È ___ opportunità ___ mia vita')?", "correct": "la maggiore (o la più grande) / della", "options": ["la maggiore (o la più grande) / della", "la minore / della", "la ottima / della"] },
+{ "id": "q7", "text": "Luca è ___ ragazzo ___ simpatico che io conosca!", "correct": "il / più", "options": ["un / più", "il / più", "lo / più"] },
+{ "id": "q8", "text": "Queste sono ___ scarpe ___ comode del negozio (femminile plurale, grado minimo).", "correct": "le / meno", "options": ["i / meno", "le / più", "le / meno"] },
+{ "id": "q9", "text": "Qual è il superlativo relativo irregolare di 'piccolo' ('È mio fratello ___')?", "correct": "minore (o il più piccolo)", "options": ["minore (o il più piccolo)", "maggiore", "minimo"] },
+{ "id": "q10", "text": "Il Monte Camerun è ___ vetta ___ alta dell'Africa occidentale (femminile singolare).", "correct": "la / più", "options": ["il / più", "la / più", "le / più"] }
+]
+},
+{
+"id": "0055",
+"titre": "Il superlativo assoluto",
+"definition": "Il superlativo assoluto esprime una qualità al massimo grado senza fare alcun confronto. Si forma aggiungendo il suffisso '-issimo/-a/-i/-e' alla radice dell'aggettivo (bellissimo, facilissima, altissimi) oppure premettendo avverbi come 'molto', 'assai', 'davvero', 'estremamente'. Esistono anche forme organiche irregolari (ottimo, pessimo, massimo, minimo).",
+"examples": [
+"bello -> bellissimo / facile -> facilissimo / simpatici -> simpaticissimi / buono -> buonissimo o ottimo / cattivo -> cattivissimo o pessimo"
+],
+"exampleSentences": [
+"Oggi fa caldissimo: ci sono trentacinque gradi!",
+"Questa torta al cioccolato è davvero ottima!",
+"Gli esercizi erano facilissimi e li abbiamo finiti subito."
+],
+"instruction": "Scegli la forma corretta del superlativo assoluto:",
+"questions": [
+{ "id": "q1", "text": "Qual è il superlativo assoluto dell'aggettivo 'buono' (forma organica)?", "correct": "ottimo (o buonissimo)", "options": ["pessimo", "ottimo (o buonissimo)", "minimo"] },
+{ "id": "q2", "text": "Qual è il superlativo assoluto dell'aggettivo 'cattivo' (forma organica)?", "correct": "pessimo (o cattivissimo)", "options": ["ottimo", "massimo", "pessimo (o cattivissimo)"] },
+{ "id": "q3", "text": "Gli aggettivi in '-co' e '-go' conservano il suono duro prima di '-issimo': 'Le mie amiche sono ___ (simpatico, femm. plur.).'", "correct": "simpaticissime", "options": ["simpaticissime", "simpatichissime", "simpaticissimi"] },
+{ "id": "q4", "text": "Il traffico stamattina in centro era ___ (lento, maschile singolare).", "correct": "lentissimo", "options": ["lentissima", "lentissimo", "molto lentissimo"] },
+{ "id": "q5", "text": "Qual è il superlativo assoluto organico di 'grande'?", "correct": "massimo (o grandissimo)", "options": ["minimo", "ottimo", "massimo (o grandissimo)"] },
+{ "id": "q6", "text": "Quale costruzione è ERRATA in italiano perché crea un doppio superlativo?", "correct": "molto bellissimo", "options": ["molto bello", "molto bellissimo", "davvero bello"] },
+{ "id": "q7", "text": "Le lezioni di questo professore sono sempre ___ (interessante, femminile plurale).", "correct": "interessantissime", "options": ["interessantissime", "interessantissimi", "interessantissima"] },
+{ "id": "q8", "text": "Qual è il superlativo assoluto organico di 'piccolo'?", "correct": "minimo (o piccolissimo)", "options": ["massimo", "pessimo", "minimo (o piccolissimo)"] },
+{ "id": "q9", "text": "Abbiamo fatto un viaggio ___ (meraviglioso, maschile singolare) lungo la costa.", "correct": "meravigliosissimo", "options": ["meravigliosissima", "meravigliosissimo", "meravigliosissimi"] },
+{ "id": "q10", "text": "Quale prefisso rafforzativo si usa talvolta nel linguaggio parlato per formare un superlativo assoluto ('Un film ___ bello!')?", "correct": "super- / stra- / arci- (es. superbello, strabello)", "options": ["semi-", "anti-", "super- / stra- / arci- (es. superbello, strabello)"] }
+]
+},
+{
+    "id": "0056",
+    "titre": "Gli indefiniti: qualcuno, nessuno, qualcosa e niente",
+    "definition": "Questi quattro pronomi indefiniti sono invariabili e si usano al singolare per indicare persone o cose non specificate: 'qualcuno' (una persona indeterminata) e il suo opposto 'nessuno' (zero persone); 'qualcosa' (una cosa indeterminata) e il suo opposto 'niente / nulla' (zero cose). Quando 'nessuno' o 'niente' seguono il verbo, è obbligatoria la doppia negazione con 'non'.",
+    "examples": [
+      "C'è qualcuno in classe? — No, non c'è nessuno. / Vuoi bere qualcosa? — No, grazie, non voglio niente."
+    ],
+    "exampleSentences": [
+      "Qualcuno ha bussato alla porta poco fa.",
+      "Non ho visto nessuno nel corridoio dell'università.",
+      "Hai qualcosa di interessante da raccontarmi? — No, niente di speciale."
+    ],
+    "instruction": "Scegli il pronome indefinito corretto ('qualcuno', 'nessuno', 'qualcosa' o 'niente/nulla'):",
+    "questions": [
+      { "id": "q1", "text": "Hai sete? Vuoi bere ___ di fresco?", "correct": "qualcosa", "options": ["qualcuno", "qualcosa", "nessuno"] },
+      { "id": "q2", "text": "L'aula è completamente vuota: non c'è ___ dentro.", "correct": "nessuno", "options": ["qualcuno", "niente", "nessuno"] },
+      { "id": "q3", "text": "Senti? ___ sta suonando il campanello d'ingresso!", "correct": "Qualcuno", "options": ["Qualcuno", "Qualcosa", "Niente"] },
+      { "id": "q4", "text": "Il frigorifero è vuoto, non c'è ___ da mangiare!", "correct": "niente (nulla)", "options": ["nessuno", "niente (nulla)", "qualcosa"] },
+      { "id": "q5", "text": "Quale regola si applica quando 'nessuno' o 'niente' precedono il verbo ('___ sa la risposta')?", "correct": "non si usa la negazione 'non' prima del verbo ('Nessuno sa la risposta')", "options": ["si aggiunge comunque 'non' ('Nessuno non sa')", "non si usa la negazione 'non' prima del verbo ('Nessuno sa la risposta')", "si usa il verbo al plurale"] },
+      { "id": "q6", "text": "Hai comprato ___ al mercato stamattina?", "correct": "qualcosa", "options": ["qualcosa", "qualcuno", "nessuno"] },
+      { "id": "q7", "text": "___ conosce il numero di telefono del nuovo professore?", "correct": "Qualcuno", "options": ["Qualcosa", "Niente", "Qualcuno"] },
+      { "id": "q8", "text": "Nel buio della cantina non riuscivo a vedere ___.", "correct": "niente (nulla)", "options": ["nessuno", "niente (nulla)", "qualcuno"] },
+      { "id": "q9", "text": "Cuando un aggettivo segue 'qualcosa' o 'niente', quale preposizione si interpone ('qualcosa ___ buono')?", "correct": "di (es. 'qualcosa di buono', 'niente di nuovo')", "options": ["di (es. 'qualcosa di buono', 'niente di nuovo')", "a", "da"] },
+      { "id": "q10", "text": "Ieri sera non è venuto ___ alla riunione perché pioveva troppo.", "correct": "nessuno", "options": ["qualcuno", "niente", "nessuno"] }
+    ]
+  },
+  {
+    "id": "0057",
+    "titre": "Gli aggettivi e i pronomi indefiniti",
+    "definition": "Gli indefiniti esprimono una quantità o un'identità indeterminata e molti possono fungere sia da aggettivi (davanti a un nome) sia da pronomi (al posto del nome): 'ogni' (solo aggettivo invariabile + singolare), 'tutto / tutta / tutti / tutte' (seguito dall'articolo: tutto il giorno, tutti i libri), 'alcuni / alcune' (solo plurale), 'qualche' (solo aggettivo invariabile + singolare con senso plurale) e 'nessuno / nessuna' (aggettivo + singolare).",
+    "examples": [
+      "ogni giorno / qualche amico (= alcuni amici) / tutta la famiglia / tutti gli studenti / nessun problema"
+    ],
+    "exampleSentences": [
+      "Vado in palestra ogni martedì e giovedì.",
+      "Ho letto quasi tutti i libri di questo autore.",
+      "Passeremo qualche giorno di vacanza a Kribi."
+    ],
+    "instruction": "Scegli l'aggettivo o il pronome indefinito corretto:",
+    "questions": [
+      { "id": "q1", "text": "___ (aggettivo invariabile + singolare con significato plurale) studenti hanno già consegnato il test.", "correct": "Alcuni (plurale) / Qualche studente (singolare)", "options": ["Ogni", "Alcuni (plurale) / Qualche studente (singolare)", "Tutto"] },
+      { "id": "q2", "text": "Completa con l'aggettivo 'qualche' (richiede sempre il nome al singolare!): 'Abbiamo comprato ___ (mela).'", "correct": "qualche mela", "options": ["qualche mele", "qualchi mele", "qualche mela"] },
+      { "id": "q3", "text": "Ha piovuto senza fermarsi per ___ il pomeriggio (maschile singolare + articolo).", "correct": "tutto", "options": ["tutto", "ogni", "alcuni"] },
+      { "id": "q4", "text": "___ mattina bevo un bicchiere di succo d'arancia fresco (invariabile + singolare).", "correct": "Ogni", "options": ["Tutte", "Alcune", "Ogni"] },
+      { "id": "q5", "text": "Non c'è ___ (nessuno come aggettivo davanti a maschile con consonante semplice) problema, ti aiuto io!", "correct": "nessun", "options": ["nessuno", "nessun", "nessuna"] },
+      { "id": "q6", "text": "___ le ragazze della squadra hanno giocato benissimo (femminile plurale + articolo).", "correct": "Tutte", "options": ["Ogni", "Qualche", "Tutte"] },
+      { "id": "q7", "text": "Conosco ___ (femminile plurale) persone che parlano quattro lingue.", "correct": "alcune", "options": ["alcune", "qualche", "ogni"] },
+      { "id": "q8", "text": "Qual è la posizione dell'articolo determinativo con 'tutto' ('all the students')?", "correct": "dopo 'tutto' ('tutti gli studenti', 'tutta la città')", "options": ["prima di 'tutto' ('gli tutti studenti')", "dopo 'tutto' ('tutti gli studenti', 'tutta la città')", "l'articolo non si usa mai"] },
+      { "id": "q9", "text": "Non ho ricevuto ___ (nessuno come aggettivo davanti a femminile con vocale) risposta alla mia domanda.", "correct": "nessun'", "options": ["nessun'", "nessun", "nessuno"] },
+      { "id": "q10", "text": "Hai finito gli esercizi? — Sì, li ho fatti ___ (pronome maschile plurale)!", "correct": "tutti", "options": ["ogni", "qualche", "tutti"] }
+    ]
+  },
+  {
+    "id": "0058",
+    "titre": "Le espressioni di quantità: molto, poco, troppo e abbastanza",
+    "definition": "Le parole di quantità 'molto' (grande quantità), 'poco' (piccola quantità), 'troppo' (quantità eccessiva) e 'abbastanza' (quantità sufficiente) funzionano sia come aggettivi (concordati con il nome: molti libri, poca acqua, troppe persone; 'abbastanza' è invariabile) sia come avverbi invariabili (modificano un verbo o un aggettivo: lavora molto, è troppo caro).",
+    "examples": [
+      "Aggettivi: molti amici, poca pazienza, troppe macchine, abbastanza tempo / Avverbi (invariabili): studio molto, dormo poco, è troppo tardi"
+    ],
+    "exampleSentences": [
+      "Oggi c'è molto traffico in centro e ci sono troppe macchine.",
+      "Hai abbastanza soldi per comprare entrambi i libri?",
+      "Giulia studia molto ed è abbastanza preparata per l'esame."
+    ],
+    "instruction": "Scegli la forma corretta di 'molto', 'poco', 'troppo' o 'abbastanza':",
+    "questions": [
+      { "id": "q1", "text": "Ci sono ___ (troppo, femminile plurale) persone in questa stanza piccola!", "correct": "troppe", "options": ["troppo", "troppe", "troppi"] },
+      { "id": "q2", "text": "Non possiamo preparare la torta perché abbiamo ___ (poco, maschile singolare) zucchero.", "correct": "poco", "options": ["pochi", "poca", "poco"] },
+      { "id": "q3", "text": "I miei genitori viaggiano ___ (molto come avverbio invariabile che modifica il verbo).", "correct": "molto", "options": ["molto", "molti", "molte"] },
+      { "id": "q4", "text": "Quale parola di quantità resta SEMPRE invariabile anche quando accompagna un nome plurale?", "correct": "abbastanza (es. 'abbastanza sedie', 'abbastanza tempo')", "options": ["molto", "troppo", "abbastanza (es. 'abbastanza sedie', 'abbastanza tempo')"] },
+      { "id": "q5", "text": "Questa valigia è ___ (troppo come avverbio invariabile davanti all'aggettivo 'pesante') pesante per portarla a mano!", "correct": "troppo", "options": ["troppa", "troppo", "troppi"] },
+      { "id": "q6", "text": "In questa biblioteca ci sono ___ (molto, maschile plurale) libri interessanti.", "correct": "molti", "options": ["molti", "molto", "molte"] },
+      { "id": "q7", "text": "Sbrigati, abbiamo ___ (poco, femminile singolare) pazienza quando qualcuno fa sempre tardi!", "correct": "poca", "options": ["poco", "pochi", "poca"] },
+      { "id": "q8", "text": "Abbiamo ___ sedie per tutti gli invitati alla festa? (quantità sufficiente)", "correct": "abbastanza", "options": ["abbastanza", "abbastanze", "poche"] },
+      { "id": "q9", "text": "Qual è il plurale maschile ortograficamente corretto dell'aggettivo 'poco' (mantiene il suono duro con 'h')?", "correct": "pochi (es. 'pochi giorni')", "options": ["poci", "pochi (es. 'pochi giorni')", "poche"] },
+      { "id": "q10", "text": "Bevi ___ (troppo, maschile singolare) caffè: dovresti bere più acqua!", "correct": "troppo", "options": ["troppi", "troppa", "troppo"] }
+    ]
+  },
+  {
+    "id": "0059",
+    "titre": "Le preposizioni di tempo",
+    "definition": "Per esprimere il tempo in italiano si usano preposizioni specifiche: 'a' con le ore e le festività (alle otto, a mezzogiorno, a Natale); 'in' con i mesi, le stagioni e gli anni (in maggio, in estate, nel 2026); 'di' con le parti del giorno o i giorni abituali (di mattina, di sera, di domenica); 'da... a...' per un intervallo (dalle 9 alle 17); 'tra/fra' per un momento futuro (tra due giorni).",
+    "examples": [
+      "alle sette / a Pasqua / in inverno / nel 2020 / di pomeriggio / dal lunedì al venerdì / tra una settimana"
+    ],
+    "exampleSentences": [
+      "La scuola comincia alle otto e finisce a mezzogiorno.",
+      "In estate andiamo spesso in vacanza al mare.",
+      "La biblioteca è aperta dal lunedì al sabato."
+    ],
+    "instruction": "Scegli la preposizione di tempo corretta:",
+    "questions": [
+{ "id": "q1", "text": "L'aereo per Roma decolla ___ dieci e mezza del mattino (ora).", "correct": "alle (a + le)", "options": ["nelle", "alle (a + le)", "dalle"] },
+{ "id": "q2", "text": "Mio fratello è nato ___ 2002 (anno preciso -> 'in + il').", "correct": "nel", "options": ["al", "dal", "nel"] },
+{ "id": "q3", "text": "___ autunno le foglie degli alberi cambiano colore e cadono (stagione).", "correct": "In", "options": ["In", "A", "Da"] },
+{ "id": "q4", "text": "Preferisco studiare ___ mattina perché la mente è più fresca (parte del giorno).", "correct": "di (o la)", "options": ["in", "di (o la)", "per"] },
+{ "id": "q5", "text": "Il negozio è aperto ___ nove ___ diciotto senza interruzione (intervallo di tempo).", "correct": "dalle / alle", "options": ["alle / dalle", "nelle / alle", "dalle / alle"] },
+{ "id": "q6", "text": "___ Natale tutta la famiglia si riunisce per il pranzo festivo (festività).", "correct": "A", "options": ["A", "In", "Su"] },
+{ "id": "q7", "text": "Partiamo per le vacanze ___ tre giorni! Non vedo l'ora! (momento futuro)", "correct": "tra (fra)", "options": ["da", "fa", "tra (fra)"] },
+{ "id": "q8", "text": "Quale preposizione si usa con i giorni della settimana per indicare un'azione abituale ('___ domenica riposiamo')?", "correct": "di (di domenica / la domenica)", "options": ["in", "di (di domenica / la domenica)", "per"] },
+{ "id": "q9", "text": "Vivo a Yaoundé ___ cinque anni (azione iniziata nel passato che continua ancora oggi).", "correct": "da", "options": ["da", "fra", "in"] },
+{ "id": "q10", "text": "Ho studiato all'estero ___ due anni, dal 2021 al 2023 (durata conclusa nel passato).", "correct": "per", "options": ["tra", "a", "per"] }
+]
+},
+{
+"id": "0060",
+"titre": "Le preposizioni di luogo e di movimento",
+"definition": "Le preposizioni di luogo e di movimento dipendono dal tipo di luogo: 'a' con città, piccole isole e alcuni luoghi fissi (a Roma, a casa, a scuola, a teatro); 'in' con continenti, nazioni, regioni, grandi isole, vie e luoghi chiusi in '-ia' (in Africa, in Italia, in libreria, in ufficio, in banca); 'da' per provenienza o moto verso persone (vengo da Douala, vado dal dentista).",
+"examples": [
+"a Douala, a casa, a scuola / in Camerun, in centro, in biblioteca, in montagna / dal medico, da Giulia"
+],
+"exampleSentences": [
+"Stasera restiamo a casa a guardare un film.",
+"Domani mattina devo andare dal dentista alle nove.",
+"Mio zio lavora in banca e mia zia lavora in farmacia."
+],
+"instruction": "Scegli la preposizione di luogo o di movimento corretta:",
+"questions": [
+{ "id": "q1", "text": "Oggi pomeriggio vado ___ biblioteca per prendere in prestito due romanzi.", "correct": "in", "options": ["a", "in", "da"] },
+{ "id": "q2", "text": "I bambini sono già ___ scuola dalle otto del mattino.", "correct": "a", "options": ["in", "da", "a"] },
+{ "id": "q3", "text": "Ho mal di denti: devo prendere un appuntamento ___ dentista (moto verso una persona/professionista).", "correct": "dal (da + il)", "options": ["dal (da + il)", "al", "nel"] },
+{ "id": "q4", "text": "Quest'estate vorremmo fare una bella vacanza ___ montagna (o ___ mare).", "correct": "in (montagna) / al (mare)", "options": ["al (montagna) / in (mare)", "in (montagna) / al (mare)", "da (montagna) / a (mare)"] },
+{ "id": "q5", "text": "Stasera andiamo a cena ___ Marco e Giulia (a casa di persone).", "correct": "da", "options": ["a", "in", "da"] },
+{ "id": "q6", "text": "Mio padre lavora ___ ufficio al quarto piano di quel palazzo.", "correct": "in", "options": ["in", "a", "su"] },
+{ "id": "q7", "text": "L'autobus passa proprio davanti ___ stazione centrale.", "correct": "alla (a + la)", "options": ["nella", "della", "alla (a + la)"] },
+{ "id": "q8", "text": "Abitiamo ___ via Garibaldi, al numero quindici (indirizzo con 'via' o 'piazza').", "correct": "in", "options": ["a", "in", "da"] },
+{ "id": "q9", "text": "Il treno proveniente ___ Yaoundé arriverà sul binario due.", "correct": "da", "options": ["da", "a", "in"] },
+{ "id": "q10", "text": "Passiamo il fine settimana ___ campagna dai nostri nonni.", "correct": "in", "options": ["a", "da", "in"] }
+]
+},
+{
+    "id": "0061",
+    "titre": "Le congiunzioni temporali: quando, mentre e appena",
+    "definition": "Le congiunzioni temporali collegano due proposizioni indicando il rapporto cronologico tra le azioni: 'quando' esprime un momento preciso o abituale nel passato, presente o futuro; 'mentre' esprime contemporaneità tra due azioni in corso (spesso con l'imperfetto o il presente); 'appena' (o 'non appena') indica un'azione che avviene immediatamente prima o dopo un'altra.",
+    "examples": [
+      "Quando piove, prendo l'ombrello. / Mentre cucinavo, Marco leggeva. / Appena arrivi a casa, mandami un messaggio!"
+    ],
+    "exampleSentences": [
+      "Quando ero piccolo, giocavo sempre in giardino dopo la scuola.",
+      "Mentre noi studiavamo in biblioteca, fuori ha cominciato a piovere.",
+      "Appena avrò finito l'esame, ti chiamerò subito."
+    ],
+    "instruction": "Scegli la congiunzione temporale corretta ('quando', 'mentre' o 'appena'):",
+    "questions": [
+      { "id": "q1", "text": "___ (subito dopo che) torni a casa, ricordati di chiudere bene il cancello!", "correct": "Appena (Non appena)", "options": ["Mentre", "Appena (Non appena)", "Durante"] },
+      { "id": "q2", "text": "___ (contemporaneità) io preparavo la cena, mia sorella apparecchiava la tavola.", "correct": "Mentre", "options": ["Appena", "Dopo che", "Mentre"] },
+      { "id": "q3", "text": "___ (ogni volta che) vado a Douala, passo sempre a salutare i miei cugini.", "correct": "Quando", "options": ["Quando", "Mentre", "Finché"] },
+      { "id": "q4", "text": "___ (nello stesso momento in cui) camminavo verso l'università, ho incontrato il mio professore.", "correct": "Mentre", "options": ["Appena", "Mentre", "Prima che"] },
+      { "id": "q5", "text": "Quale congiunzione temporale significa 'nello stesso istante in cui finisce un'azione, comincia subito l'altra'?", "correct": "appena (non appena)", "options": ["mentre", "finché", "appena (non appena)"] },
+      { "id": "q6", "text": "___ (subito dopo che) il treno si è fermato, tutti i passeggeri sono scesi.", "correct": "Appena", "options": ["Appena", "Mentre", "Siccome"] },
+      { "id": "q7", "text": "___ (momento futuro) avrai tempo libero, potremo prendere un caffè insieme.", "correct": "Quando", "options": ["Mentre", "Quando", "Durante"] },
+      { "id": "q8", "text": "Non parlare al telefono ___ (contemporaneità) guidi la macchina!", "correct": "mentre", "options": ["appena", "dopo che", "mentre"] },
+      { "id": "q9", "text": "___ (subito dopo che) ho aperto la finestra, è entrata una brezza fresca.", "correct": "Appena", "options": ["Appena", "Mentre", "Prima di"] },
+      { "id": "q10", "text": "___ (tempo passato) abitavamo a Soa, prendevamo l'autobus ogni mattina.", "correct": "Quando", "options": ["Appena", "Quando", "Subito"] }
+    ]
+  },
+  {
+    "id": "0062",
+    "titre": "Le congiunzioni causali: perché, siccome e poiché",
+    "definition": "Le congiunzioni causali introducono il motivo o la causa di un'azione e reggono il modo indicativo: 'perché' si mette generalmente dopo la frase principale (Non esco perché piove); 'siccome' (più usato nel parlato) e 'poiché' (più formale e scritto) si mettono di preferenza all'inizio della frase prima della principale (Siccome piove, non esco).",
+    "examples": [
+      "Resto a casa perché sono stanco. / Siccome fa molto caldo, apriamo le finestre. / Poiché il treno era in ritardo, abbiamo preso il bus."
+    ],
+    "exampleSentences": [
+      "Studio l'italiano perché mi affascina la cultura italiana.",
+      "Siccome domani è domenica, possiamo dormire un po' di più.",
+      "Poiché non avevo ricevuto risposta, ho telefonato direttamente in segreteria."
+    ],
+    "instruction": "Scegli la congiunzione causale corretta ('perché', 'siccome' o 'poiché'):",
+    "questions": [
+      { "id": "q1", "text": "___ (all'inizio della frase, registro colloquiale) non avevo l'ombrello, ho aspettato che smettesse di piovere.", "correct": "Siccome", "options": ["Perché", "Siccome", "Ma"] },
+      { "id": "q2", "text": "Giulia non è venuta alla festa ___ (dopo la frase principale) aveva la febbre.", "correct": "perché", "options": ["siccome", "poiché", "perché"] },
+      { "id": "q3", "text": "Quale congiunzione causale NON si mette quasi mai all'inizio di una frase affermativa per introdurre la causa?", "correct": "perché (si usa dopo la principale; all'inizio si usano 'siccome' o 'poiché')", "options": ["perché (si usa dopo la principale; all'inizio si usano 'siccome' o 'poiché')", "siccome", "poiché"] },
+      { "id": "q4", "text": "___ (all'inizio della frase, registro formale) il museo era chiuso per restauro, abbiamo visitato il parco.", "correct": "Poiché (o Siccome)", "options": ["Perché", "Poiché (o Siccome)", "Affinché"] },
+      { "id": "q5", "text": "Prendiamo un taxi ___ (dopo la principale) siamo già in ritardo per il volo!", "correct": "perché", "options": ["siccome", "perché", "mentre"] },
+      { "id": "q6", "text": "___ (all'inizio della frase) tutti i posti erano occupati, siamo rimasti in piedi.", "correct": "Siccome (o Poiché)", "options": ["Perché", "Appena", "Siccome (o Poiché)"] },
+      { "id": "q7", "text": "Quale modo verbale reggono normalmente 'perché', 'siccome' e 'poiché' per esprimere una causa reale?", "correct": "l'indicativo", "options": ["l'indicativo", "l'imperativo", "il gerundio"] },
+      { "id": "q8", "text": "Non ho comprato quella giacca ___ costava davvero troppo.", "correct": "perché", "options": ["siccome", "perché", "poiché"] },
+      { "id": "q9", "text": "___ hai studiato con grande impegno, supererai sicuramente l'esame!", "correct": "Siccome (o Poiché)", "options": ["Siccome (o Poiché)", "Perché", "O"] },
+      { "id": "q10", "text": "Qual è la differenza principale tra 'siccome' e 'poiché'?", "correct": "'siccome' è più frequente nella lingua parlata, mentre 'poiché' è più elegante e usato nello scritto", "options": ["'siccome' si usa solo al futuro", "'siccome' è più frequente nella lingua parlata, mentre 'poiché' è più elegante e usato nello scritto", "'poiché' introduce sempre una domanda"] }
+    ]
+  },
+  {
+    "id": "0063",
+    "titre": "Le congiunzioni finali: per e affinché",
+    "definition": "Le proposizioni finali esprimono lo scopo o l'obiettivo di un'azione (rispondono alla domanda 'Con quale scopo?'). Quando il soggetto della frase principale e quello della finale sono identici, si usa 'per + infinito' (Studio per imparare). Quando invece i due soggetti sono diversi, si usa 'affinché' (o 'perché') seguito dal modo congiuntivo (Ti presto il libro affinché tu lo legga).",
+    "examples": [
+      "Stesso soggetto: Vado in Italia per studiare l'arte. / Soggetti diversi: Parlo lentamente affinché tutti capiscano."
+    ],
+    "exampleSentences": [
+      "Risparmiamo soldi per fare un bel viaggio quest'estate.",
+      "L'insegnante ripete la regola affinché gli studenti non facciano errori.",
+      "Faccio sport regolarmente per mantenermi in buona salute."
+    ],
+    "instruction": "Scegli la costruzione finale corretta ('per + infinito' oppure 'affinché + congiuntivo'):",
+    "questions": [
+      { "id": "q1", "text": "Stesso soggetto (io): 'Studio ogni giorno ___ (superare) l'esame di italiano.'", "correct": "per superare", "options": ["affinché supero", "per superare", "per superando"] },
+      { "id": "q2", "text": "Soggetti diversi (io / voi): 'Vi mando questo riepilogo ___ (potere, voi — congiuntivo) ripassare meglio.'", "correct": "affinché possiate", "options": ["per potere", "affinché potete", "affinché possiate"] },
+      { "id": "q3", "text": "Quando si usa 'per + infinito' per esprimere uno scopo?", "correct": "quando il soggetto della frase principale e quello della frase finale sono la stessa persona", "options": ["quando i due soggetti sono sempre diversi", "quando il soggetto della frase principale e quello della frase finale sono la stessa persona", "solo quando il verbo è al passato"] },
+      { "id": "q4", "text": "Stesso soggetto (noi): 'Siamo partiti presto ___ non (arrivare) in ritardo alla cerimonia.'", "correct": "per / arrivare", "options": ["per / arrivare", "affinché / arriviamo", "per / arrivando"] },
+      { "id": "q5", "text": "Soggetti diversi (la madre / il bambino): 'La mamma abbassa la voce ___ il bambino (dormire — congiuntivo) tranquillo.'", "correct": "affinché / dorma", "options": ["per / dormire", "affinché / dorme", "affinché / dorma"] },
+      { "id": "q6", "text": "Quale modo verbale è obbligatorio dopo la congiunzione finale 'affinché'?", "correct": "il congiuntivo", "options": ["l'indicativo", "il congiuntivo", "l'infinito"] },
+      { "id": "q7", "text": "Stesso soggetto (Giulia): 'Giulia lavora part-time ___ (pagarsi) gli studi universitari.'", "correct": "per pagarsi", "options": ["per pagarsi", "affinché si paga", "per si pagare"] },
+      { "id": "q8", "text": "Soggetti diversi (il professore / gli studenti): 'Il professore scrive alla lavagna ___ tutti (vedere — congiuntivo) bene.'", "correct": "affinché / vedano", "options": ["per / vedere", "affinché / vedono", "affinché / vedano"] },
+      { "id": "q9", "text": "Quale locuzione preposizionale equivale a 'per + infinito' in un registro più formale ('___ evitare malintesi')?", "correct": "al fine di / allo scopo di (es. 'al fine di evitare')", "options": ["a causa di", "al fine di / allo scopo di (es. 'al fine di evitare')", "invece di"] },
+      { "id": "q10", "text": "Completa con 'per + infinito': 'Uso il dizionario ___ (cercare) il significato delle parole nuove.'", "correct": "per cercare", "options": ["affinché cerco", "per cercando", "per cercare"] }
+    ]
+  },
+  {
+    "id": "0064",
+    "titre": "Le espressioni di obbligo e necessità",
+"definition": "Per esprimere obbligo, dovere o necessità in italiano si usano espressioni personali (coniugate con il soggetto: 'dovere + infinito', 'avere bisogno di + infinito/nome') ed espressioni impersonali (invariabili: 'bisogna + infinito', 'occorre + infinito', 'è necessario + infinito' oppure 'bisogna che / è necessario che + congiuntivo').",
+"examples": [
+"Personale: Devo studiare. / Ho bisogno di riposare. | Impersonale: Bisogna avere pazienza. / È necessario prenotare prima."
+],
+"exampleSentences": [
+"Per guidare un'automobile bisogna avere la patente.",
+"Abbiamo bisogno di un po' di silenzio per concentrarci.",
+"È necessario che tutti gli studenti consegnino il modulo entro venerdì."
+],
+"instruction": "Scegli l'espressione di obbligo o necessità corretta:",
+"questions": [
+{ "id": "q1", "text": "Espressione impersonale + infinito: 'Per imparare una lingua straniera ___ fare molta pratica.'", "correct": "bisogna (o occorre)", "options": ["bisogno", "bisogna (o occorre)", "bisognano"] },
+{ "id": "q2", "text": "Espressione personale con 'avere bisogno ': 'Dopo questo lungo viaggio, io ho bisogno ___ dormire!'", "correct": "di", "options": ["a", "per", "di"] },
+{ "id": "q3", "text": "Come si coniuga il verbo impersonale 'bisognare'?", "correct": "si usa solo alla 3ª persona singolare ('bisogna', 'bisognava', 'bisognerà')", "options": ["si coniuga per tutte le persone (io bisogno, tu bisogni...)", "si usa solo alla 3ª persona singolare ('bisogna', 'bisognava', 'bisognerà')", "è sempre seguito dalla preposizione 'di'"] },
+{ "id": "q4", "text": "Espressione personale con 'dovere': 'Ragazzi, domani ___ consegnare la relazione al professore.'", "correct": "dovete", "options": ["bisognate", "dovete", "occorrete"] },
+{ "id": "q5", "text": "Espressione impersonale con soggetto esplicito ('che + congiuntivo'): 'È necessario ___ tu (venire) in ufficio domani.'", "correct": "che / venga", "options": ["di / venire", "che / vieni", "che / venga"] },
+{ "id": "q6", "text": "Quale espressione impersonale significa 'serve / è indispensabile' (' molta pazienza per questo lavoro')?", "correct": "Occorre (o Ci vuole)", "options": ["Occorre (o Ci vuole)", "Bisogna di", "Deve"] },
+{ "id": "q7", "text": "Con i nomi plurali, l'espressione 'ci vuole' diventa al plurale:", "correct": "ci vogliono (es. 'Ci vogliono due ore di treno')", "options": ["ci vuole", "ci vogliono (es. 'Ci vogliono due ore di treno')", "bisognano"] },
+{ "id": "q8", "text": "___ almeno tre uova per preparare questa torta (3 uova = plurale).", "correct": "Ci vogliono (o Occorrono)", "options": ["Ci vuole", "Bisogna", "Ci vogliono (o Occorrono)"] },
+{ "id": "q9", "text": "Non c'è fretta: non ___ (essere necessario) correre, abbiamo ancora venti minuti!", "correct": "è necessario (non serve)", "options": ["è necessario (non serve)", "abbiamo bisogno", "dobbiamo di"] },
+{ "id": "q10", "text": "Per entrare in biblioteca ___ mostrare la tessera universitaria.", "correct": "bisogna (è necessario)", "options": ["bisogni", "bisogna (è necessario)", "ha bisogno"] }
+]
+},
+{
+"id": "0065",
+"titre": "Le espressioni di possibilità e probabilità",
+"definition": "Per esprimere possibilità, dubbio o probabilità si usano avverbi con l'indicativo o il futuro epistemico ('forse', 'probabilmente', 'magari', 'senza dubbio') e locuzioni che reggono il congiuntivo ('può darsi che', 'è possibile che', 'è probabile che') oltre al verbo 'potere' al presente o al condizionale ('potrebbe').",
+"examples": [
+"Forse piove domani. / Probabilmente Marco è già partito. / È possibile che Giulia arrivi più tardi (congiuntivo)."
+],
+"exampleSentences": [
+"Forse questo fine settimana andremo al mare con gli amici.",
+"Può darsi che il treno abbia qualche minuto di ritardo.",
+"Secondo le previsioni del tempo, domani potrebbe piovere."
+],
+"instruction": "Scegli l'espressione di possibilità o probabilità corretta:",
+"questions": [
+{ "id": "q1", "text": "Quale modo verbale richiede la locuzione 'è possibile che' ('È possibile che Marco ___ in ritardo')?", "correct": "il congiuntivo ('sia')", "options": ["l'indicativo ('è')", "il congiuntivo ('sia')", "l'infinito ('essere')"] },
+{ "id": "q2", "text": "Completa con l'avverbio di dubbio che regge l'indicativo: '___ domani andremo a trovare i nostri nonni, ma non ne siamo ancora sicuri.'", "correct": "Forse", "options": ["Può darsi che", "Forse", "È probabile che"] },
+{ "id": "q3", "text": "Completa con 'può darsi che + congiuntivo': 'Non vedo la macchina di Luca: può darsi che lui ___ già ___ (partire).'", "correct": "sia / partito", "options": ["è / partito", "ha / partito", "sia / partito"] },
+{ "id": "q4", "text": "Quale forma del verbo 'potere' esprime un'ipotesi cauta o una possibilità ('Attento, il pavimento è bagnato: ___ scivolare!')?", "correct": "potresti (condizionale presente)", "options": ["potresti (condizionale presente)", "potevi", "potesti"] },
+{ "id": "q5", "text": "Quale grado di certezza esprime l'avverbio 'probabilmente' rispetto a 'forse'?", "correct": "indica una probabilità più alta (molto verosimile) rispetto a 'forse'", "options": ["indica una certezza assoluta al 100%", "indica una probabilità più alta (molto verosimile) rispetto a 'forse'", "indica qualcosa di impossibile"] },
+{ "id": "q6", "text": "È molto probabile che l'anno prossimo noi ___ (trasferirsi — congiuntivo) a Douala.", "correct": "ci trasferiamo", "options": ["ci trasferiremo", "ci trasferissimo", "ci trasferiamo"] },
+{ "id": "q7", "text": "Chi bussa alla porta a quest'ora? — ___ (futuro semplice usato per esprimere una supposizione) il postino!", "correct": "Sarà", "options": ["Sarà", "Era", "Fu"] },
+{ "id": "q8", "text": "Non è sicuro, ma ___ (avverbio di possibilità) il concerto verrà rinviato a sabato prossimo.", "correct": "probabilmente (forse)", "options": ["certamente", "probabilmente (forse)", "sicuramente"] },
+{ "id": "q9", "text": "Quale espressione significa 'forse sì, è una possibilità' in una risposta breve?", "correct": "Può darsi! (Forse!)", "options": ["Neanche per sogno!", "Può darsi! (Forse!)", "Senz'altro no!"] },
+{ "id": "q10", "text": "___ (locuzione impersonale + congiuntivo) che ci sia molto traffico a quest'ora del mattino.", "correct": "È probabile (È possibile)", "options": ["Forse", "Probabilmente", "È probabile (È possibile)"] }
+]
+},
+{
+    "id": "0066",
+    "titre": "La forma impersonale con si",
+    "definition": "La costruzione impersonale 'si + verbo' esprime un'azione compiuta dalla gente in generale (corrisponde al francese 'on'). Si usa la 3ª persona singolare con i verbi intransitivi o senza complemento oggetto (In Italia si mangia bene) e con nomi singolari (Si vende una casa), mentre si usa la 3ª persona plurale quando segue un nome plurale (In questo negozio si vendono libri). Nei tempi composti si usa sempre l'ausiliare 'essere' (Si è parlato molto).",
+    "examples": [
+      "In Italia si beve molto caffè (singolare). / Qui si parlano tre lingue (plurale). / Ieri si è lavorato fino a tardi."
+    ],
+    "exampleSentences": [
+      "In Camerun si mangiano ottimi piatti tradizionali.",
+      "Come si dice 'merci' in italiano? — Si dice 'grazie'!",
+      "In biblioteca si deve parlare a bassa voce."
+    ],
+    "instruction": "Scegli la forma corretta della costruzione impersonale con 'si':",
+    "questions": [
+      { "id": "q1", "text": "In questo ristorante ___ (mangiare, singolare) sempre pesce freschissimo!", "correct": "si mangia", "options": ["si mangiano", "si mangia", "ci mangia"] },
+      { "id": "q2", "text": "In Svizzera ___ (parlare, 3ª pers. plur. perché segue 'quattro lingue') quattro lingue nazionali.", "correct": "si parlano", "options": ["si parla", "si parlano", "si parlono"] },
+      { "id": "q3", "text": "Scusi, come ___ (scrivere) il Suo cognome?", "correct": "si scrive", "options": ["si scrive", "si scrivono", "ti scrive"] },
+      { "id": "q4", "text": "In quella panetteria ___ (vendere, 3ª pers. plur. perché segue 'dolci squisiti') dolci squisiti.", "correct": "si vendono", "options": ["si vende", "si vendano", "si vendono"] },
+      { "id": "q5", "text": "Quale ausiliare si usa sempre nella forma impersonale al passato prossimo ('Ieri ___ molto durante la riunione')?", "correct": "essere ('si è discusso')", "options": ["avere ('si ha discusso')", "essere ('si è discusso')", "stare ('si sta discusso')"] },
+      { "id": "q6", "text": "Come si uniscono il pronome riflessivo 'si' e il 'si' impersonale con un verbo riflessivo (es. 'alzarsi' -> 'On se lève tôt')?", "correct": "ci si (es. 'La mattina ci si alza presto')", "options": ["si si", "ci si (es. 'La mattina ci si alza presto')", "vi si"] },
+      { "id": "q7", "text": "Durante le vacanze estive ___ (stare, 3ª pers. sing. con aggettivo maschile plurale 'rilassati') molto rilassati!", "correct": "si sta", "options": ["si sta", "si stanno", "si è"] },
+      { "id": "q8", "text": "In questa biblioteca non ___ (potere, singolare) usare il telefono cellulare.", "correct": "si può", "options": ["si possono", "si può", "si potere"] },
+      { "id": "q9", "text": "A Natale in Italia ___ (regalare, 3ª pers. plur. perché segue 'molti panettoni') molti panettoni.", "correct": "si regalano", "options": ["si regala", "si regalano", "si regalono"] },
+      { "id": "q10", "text": "Quando ___ (essere, 3ª pers. sing. con aggettivo maschile plurale 'stanchi'), è meglio riposarsi.", "correct": "si è stanchi", "options": ["si sono stanchi", "si è stanco", "si è stanchi"] }
+    ]
+  },
+  {
+    "id": "0067",
+    "titre": "Il verbo piacere e i verbi simili",
+    "definition": "Il verbo 'piacere' (e verbi simili come 'sembrare', 'mancare', 'servire', 'bastare', 'interessare', 'dispiacere') ha una costruzione inversa rispetto all'italiano standard: ciò che piace è il soggetto grammaticale, mentre la persona che prova il sentimento è espressa dal pronome indiretto (mi, ti, gli, le, Le, ci, vi, gli) o da 'a + nome'. Si usa 'piace' davanti a un nome singolare o un infinito, e 'piacciono' davanti a un nome plurale.",
+    "examples": [
+      "Mi piace la musica (singolare). / Mi piace viaggiare (infinito). / Mi piacciono i libri (plurale). / A Marco piace il calcio."
+    ],
+    "exampleSentences": [
+      "A Giulia piacciono moltissimo le fragole e le ciliegie.",
+      "Ci piace molto studiare le lingue straniere.",
+      "Ti serve una mano per portare queste valigie?"
+    ],
+    "instruction": "Scegli la forma corretta di 'piacere' o di un verbo simile:",
+    "questions": [
+      { "id": "q1", "text": "A me ___ (piacere + nome plurale 'i film storici') moltissimo i film storici.", "correct": "piacciono", "options": ["piace", "piacciono", "piacio"] },
+      { "id": "q2", "text": "A Marco e Luca ___ (piacere + verbo all'infinito) giocare a pallacanestro.", "correct": "piace", "options": ["piacciono", "piaceno", "piace"] },
+      { "id": "q3", "text": "Completa con il pronome indiretto giusto: '___ (a Giulia = femm. sing.) manca molto la sua famiglia.'", "correct": "Le", "options": ["Le", "Gli", "La"] },
+      { "id": "q4", "text": "Ragazzi, ___ (a voi) piacciono questi esercizi di grammatica?", "correct": "vi", "options": ["ci", "vi", "gli"] },
+      { "id": "q5", "text": "Quale ausiliare usa il verbo 'piacere' al passato prossimo ('La mostra ___ moltissimo a tutti!')?", "correct": "essere ('è piaciuta' — concordato con 'la mostra')", "options": ["avere ('ha piaciuto')", "essere ('è piaciuta' — concordato con 'la mostra')", "stare ('sta piaciuta')"] },
+      { "id": "q6", "text": "Quanti soldi ___ (servire + nome plurale 'venti euro') per comprare il biglietto del treno?", "correct": "servono", "options": ["serve", "servono", "serviamo"] },
+      { "id": "q7", "text": "A noi ___ (interessare + nome plurale 'le culture africane') molto le culture africane.", "correct": "interessano", "options": ["interessa", "interessano", "interessiamo"] },
+      { "id": "q8", "text": "___ (dispiacere, a me) tantissimo non poter venire alla tua festa domani!", "correct": "Mi dispiace", "options": ["Mi dispiaccio", "Mi dispiacciono", "Mi dispiace"] },
+      { "id": "q9", "text": "Quale forma si usa quando 'piacere' è seguito da due verbi all'infinito ('Mi ___ leggere e ascoltare musica')?", "correct": "piace (resta sempre al singolare con gli infiniti)", "options": ["piace (resta sempre al singolare con gli infiniti)", "piacciono", "piaciamo"] },
+      { "id": "q10", "text": "Signora Rossi, ___ (a Lei, cortesia) è piaciuto il concerto di ieri sera?", "correct": "Le", "options": ["La", "Le", "Vi"] }
+    ]
+  },
+  {
+    "id": "0068",
+    "titre": "Il gerundio presente",
+    "definition": "Il gerundio presente è un modo verbale invariabile che termina in '-ando' per i verbi in -ARE (parlando, studiando) e in '-endo' per i verbi in -ERE e -IRE (scrivendo, dormendo). Oltre che nella perifrasi 'stare + gerundio', si usa da solo per esprimere il modo/mezzo (Leggendo si impara), la causa (Essendo stanco, vado a dormire) o la condizione (Studiando di più, passerai l'esame).",
+    "examples": [
+      "Modo: Si impara sbagliando. / Causa: Avendo fame, ho preparato un panino. / Condizione: Partendo presto, arriveremo in tempo."
+    ],
+    "exampleSentences": [
+      "Ascoltando canzoni italiane si migliora molto la pronuncia.",
+      "Essendo malata, Giulia oggi è rimasta a casa.",
+      "Abbiamo incontrato Paolo camminando lungo il viale."
+    ],
+    "instruction": "Scegli la forma o l'uso corretto del gerundio presente:",
+    "questions": [
+      { "id": "q1", "text": "___ (leggere — mezzo/modo) molti libri in italiano, arricchirai velocemente il tuo vocabolario.", "correct": "Leggendo", "options": ["Leggando", "Leggendo", "Letto"] },
+      { "id": "q2", "text": "___ (essere — causa: 'poiché non era') ancora pronto, Marco ci ha chiesto di aspettarlo cinque minuti.", "correct": "Non essendo", "options": ["Non sendo", "Non essendo", "Non stato"] },
+      { "id": "q3", "text": "Qual è il gerundio presente irregolare del verbo 'fare'?", "correct": "facendo", "options": ["fando", "facendo", "faciando"] },
+      { "id": "q4", "text": "___ (prendere — condizione: 'se prendiamo') l'autobus delle sette, eviteremo il traffico del mattino.", "correct": "Prendendo", "options": ["Prendando", "Preso", "Prendendo"] },
+      { "id": "q5", "text": "Qual è il gerundio presente irregolare del verbo 'bere'?", "correct": "bevendo", "options": ["bevendo", "berendo", "bevando"] },
+      { "id": "q6", "text": "Dove si attaccano i pronomi atoni (mi, ti, lo, la, si...) quando il verbo è al gerundio ('guardare + lo')?", "correct": "alla fine del gerundio formando una sola parola ('guardandolo')", "options": ["prima del gerundio ('lo guardando')", "alla fine del gerundio formando una sola parola ('guardandolo')", "non si possono usare pronomi con il gerundio"] },
+      { "id": "q7", "text": "I bambini sono tornati a casa ___ (ridere e scherzare — modo).", "correct": "ridendo e scherzando", "options": ["ridando e scherzando", "ridendo e scherzendo", "risero e scherzarono"] },
+      { "id": "q8", "text": "Qual è il gerundio presente irregolare del verbo 'dire'?", "correct": "dicendo", "options": ["direndo", "dicendo", "diciando"] },
+      { "id": "q9", "text": "___ (avere — causa) molto sonno, ieri sera sono andato a letto alle nove.", "correct": "Avendo", "options": ["Avendo", "Avando", "Avuto"] },
+      { "id": "q10", "text": "Quale regola fondamentale bisogna rispettare per usare correttamente il gerundio in italiano?", "correct": "il soggetto del gerundio deve essere lo stesso della frase principale", "options": ["il soggetto deve essere sempre diverso", "il soggetto del gerundio deve essere lo stesso della frase principale", "si usa solo con soggetti al plurale"] }
+    ]
+  },
+  {
+    "id": "0069",
+    "titre": "L'uso di da, per e fa nelle espressioni di tempo",
+"definition": "Le tre parole 'da', 'per' e 'fa' esprimono rapporti temporali diversi: 'da' indica un'azione iniziata nel passato che continua ancora nel presente (Studio italiano da due anni — con verbo al presente); 'per' indica la durata completa di un'azione delimitata o prevista (Ho studiato per tre ore / Resto a Roma per una settimana); 'fa' si mette DOPO un'espressione di tempo e indica un momento preciso nel passato concluso (Sono arrivato due giorni fa — con verbo al passato).",
+"examples": [
+"Studio qui da sei mesi (ancora adesso). / Ho studiato per due ore (durata). / Sono arrivato dieci minuti fa (passato)."
+],
+"exampleSentences": [
+"Abitiamo a Soa da tre anni e ci troviamo benissimo.",
+"Ieri abbiamo camminato nel parco per tutto il pomeriggio.",
+"Il treno per Douala è partito mezz'ora fa."
+],
+"instruction": "Scegli tra 'da', 'per' e 'fa' per completare correttamente la frase:",
+"questions": [
+{ "id": "q1", "text": "Conosco Giulia ___ cinque anni (azione iniziata nel passato e ancora valida oggi, verbo al presente).", "correct": "da", "options": ["fa", "da", "per"] },
+{ "id": "q2", "text": "I miei genitori sono partiti per l'Italia due settimane ___ (si mette dopo il tempo + passato prossimo).", "correct": "fa", "options": ["da", "per", "fa"] },
+{ "id": "q3", "text": "Quest'estate andremo in vacanza al mare ___ dieci giorni (durata prevista).", "correct": "per", "options": ["per", "fa", "da"] },
+{ "id": "q4", "text": "Piove senza fermarsi ___ stamattina alle sette! (punto d'inizio nel passato fino ad ora)", "correct": "da", "options": ["fa", "da", "per"] },
+{ "id": "q5", "text": "Ieri sera ho studiato grammatica italiana ___ due ore di fila (durata conclusa nel passato).", "correct": "per", "options": ["fa", "da", "per"] },
+{ "id": "q6", "text": "Dove si colloca la parola 'fa' rispetto alla quantità di tempo ('three days ago')?", "correct": "sempre DOPO l'espressione di tempo ('tre giorni fa')", "options": ["sempre PRIMA ('fa tre giorni')", "sempre DOPO l'espressione di tempo ('tre giorni fa')", "a fine frase dopo il verbo"] },
+{ "id": "q7", "text": "Marco lavora in questa azienda ___ 2021 (dal + anno -> 'dal 2021').", "correct": "dal (da + il)", "options": ["dal (da + il)", "per il", "il ... fa"] },
+{ "id": "q8", "text": "Ho finito di pranzare dieci minuti ___, quindi non ho ancora fame.", "correct": "fa", "options": ["da", "per", "fa"] },
+{ "id": "q9", "text": "La riunione di lavoro è durata ___ quasi tre ore.", "correct": "per", "options": ["da", "per", "fa"] },
+{ "id": "q10", "text": "Quanto tempo è che aspetti l'autobus? — Lo aspetto ___ venti minuti!", "correct": "da", "options": ["fa", "per", "da"] }
+]
+},
+{
+"id": "0070",
+"titre": "La concordanza dei tempi al passato",
+"definition": "Quando la frase principale è al passato (passato prossimo, imperfetto, trapassato), i verbi delle frasi subordinate si adattano per esprimere tre rapporti temporali rispetto alla principale: 1) contemporaneità -> imperfetto indicativo o congiuntivo (Ha detto che era stanco); 2) anteriorità -> trapassato prossimo indicativo o congiuntivo (Ha detto che aveva già mangiato); 3) posteriorità (futuro nel passato) -> condizionale passato (Ha detto che sarebbe venuto).",
+"examples": [
+"Contemporaneità: Pensavo che tu fossi a casa. / Anteriorità: Sapevo che eri già partito. / Posteriorità: Ha promesso che ci avrebbe chiamato."
+],
+"exampleSentences": [
+"Marco ha detto che in quel momento non aveva tempo.",
+"Giulia ci ha raccontato che l'anno prima aveva visitato Roma.",
+"I miei amici avevano assicurato che sarebbero arrivati in orario."
+],
+"instruction": "Scegli il tempo verbale corretto nella frase subordinata al passato:",
+"questions": [
+{ "id": "q1", "text": "Posteriorità (futuro nel passato): 'Luca ha promesso che ___ ___ (venire, masch. sing.) alla festa sabato.'", "correct": "sarebbe venuto", "options": ["verrà", "sarebbe venuto", "veniva"] },
+{ "id": "q2", "text": "Contemporaneità al passato: 'Ieri Sofia mi ha detto che ___ (essere) molto contenta del nuovo lavoro.'", "correct": "era", "options": ["sarà", "fosse stata", "era"] },
+{ "id": "q3", "text": "Anteriorità al passato (trapassato prossimo): 'Quando siamo arrivati alla stazione, il treno ___ già ___ (partire).'", "correct": "era / partito", "options": ["era / partito", "è / partito", "sarebbe / partito"] },
+{ "id": "q4", "text": "Contemporaneità al passato dopo verbo di opinione ('pensare che' + congiuntivo imperfetto): 'Pensavo che voi ___ (abitare) ancora a Douala.'", "correct": "abitaste", "options": ["abitate", "abitaste", "abitereste"] },
+{ "id": "q5", "text": "Posteriorità (futuro nel passato): 'L'insegnante ha annunciato che l'esame ___ ___ (essere) la settimana seguente.'", "correct": "sarebbe stato", "options": ["era stato", "sarà", "sarebbe stato"] },
+{ "id": "q6", "text": "Anteriorità al passato (trapassato prossimo): 'Non ho voluto vedere quel film perché lo ___ già ___ (vedere) due volte.'", "correct": "avevo / visto", "options": ["avevo / visto", "ho / visto", "avrei / visto"] },
+{ "id": "q7", "text": "Quale tempo verbale si usa in italiano per esprimere un'azione futura rispetto a un verbo principale al passato ('Ha detto che...')?", "correct": "il condizionale passato ('Ha detto che sarebbe partito')", "options": ["il futuro semplice ('Ha detto che partirà')", "il condizionale passato ('Ha detto che sarebbe partito')", "il presente indicativo"] },
+{ "id": "q8", "text": "Anteriorità al passato dopo 'credere che' + congiuntivo trapassato: 'Credevo che Giulia ___ già ___ (finire) i compiti.'", "correct": "avesse / finito", "options": ["ha / finito", "avesse / finito", "finisse"] },
+{ "id": "q9", "text": "Contemporaneità al passato: 'Mentre studiavo, non sapevo che fuori ___ (piovere) così forte.'", "correct": "piovesse (o pioveva)", "options": ["pioverà", "fosse piovuto", "piovesse (o pioveva)"] },
+{ "id": "q10", "text": "Posteriorità (futuro nel passato): 'I ragazzi hanno detto che ci ___ ___ (mandare) un messaggio appena arrivati.'", "correct": "avrebbero mandato", "options": ["manderanno", "avrebbero mandato", "avevano mandato"] }
+]
+},
+{
+    "id": "0071",
+    "titre": "Il congiuntivo presente",
+    "definition": "Il congiuntivo presente esprime soggettività, desiderio, dubbio, opinione o necessità nel presente e nel futuro. Nei verbi regolari in -ARE le desinenze al singolare sono '-i, -i, -i' (parli, parli, parli), mentre nei verbi in -ERE e -IRE sono '-a, -a, -a' (prenda, parta, finisca). Al plurale le forme sono '-iamo, -iate, -ino' (-ARE) e '-iamo, -iate, -ano' (-ERE/-IRE). Molti verbi sono irregolari (sia, abbia, faccia, vada, stia, dia, possa, voglia, debba, sappia, venga).",
+    "examples": [
+      "parlare -> che io parli, tu parli, lui parli, noi parliamo, voi parliate, loro parlino / essere -> che io sia, noi siamo, voi siate, loro siano"
+    ],
+    "exampleSentences": [
+      "Spero che tu stia bene e che il viaggio vada benissimo!",
+      "Voglio che voi finiate questo progetto entro venerdì.",
+      "È importante che tutti sappiano parlare almeno una lingua straniera."
+    ],
+    "instruction": "Scegli la forma corretta del congiuntivo presente:",
+    "questions": [
+      { "id": "q1", "text": "Spero che Giulia ___ (arrivare, verbo regolare in -ARE) in tempo per il treno.", "correct": "arrivi", "options": ["arriva", "arrivi", "arrive"] },
+      { "id": "q2", "text": "Voglio che voi ___ (leggere, verbo regolare in -ERE) questo capitolo con attenzione.", "correct": "leggiate", "options": ["leggete", "leggiate", "leggano"] },
+      { "id": "q3", "text": "È necessario che tutti gli studenti ___ (essere — irregolare 'siano') presenti all'appello.", "correct": "siano", "options": ["siano", "sono", "siino"] },
+      { "id": "q4", "text": "I miei genitori desiderano che io ___ (andare — irregolare 'vada') a studiare all'estero.", "correct": "vada", "options": ["vado", "vadi", "vada"] },
+      { "id": "q5", "text": "Bisogna che noi ___ (avere — irregolare 'abbiamo') un po' di pazienza.", "correct": "abbiamo", "options": ["abbiamo", "aviamo", "abbiate"] },
+      { "id": "q6", "text": "Spero che tu ___ (potere — irregolare 'possa') venire alla nostra festa sabato sera!", "correct": "possa", "options": ["puoi", "possa", "possi"] },
+      { "id": "q7", "text": "L'insegnante vuole che i ragazzi ___ (finire, verbo con -isc-) gli esercizi prima di uscire.", "correct": "finiscano", "options": ["finiscono", "finiscino", "finiscano"] },
+      { "id": "q8", "text": "Mi auguro che Lei ___ (stare — irregolare 'stia', forma di cortesia) molto meglio oggi.", "correct": "stia", "options": ["stia", "sta", "stii"] },
+      { "id": "q9", "text": "Vogliamo che tu ___ (fare — irregolare 'faccia') sempre del tuo meglio.", "correct": "faccia", "options": ["fai", "facci", "faccia"] },
+      { "id": "q10", "text": "Quale caratteristica distingue le tre persone singolari ('io', 'tu', 'lui/lei') al congiuntivo presente?", "correct": "hanno tutte e tre esattamente la stessa desinenza ('-i' per -ARE, '-a' per -ERE/-IRE)", "options": ["hanno tutte e tre esattamente la stessa desinenza ('-i' per -ARE, '-a' per -ERE/-IRE)", "sono identiche all'indicativo presente", "finiscono sempre in '-o'"] }
+    ]
+  },
+  {
+    "id": "0072",
+    "titre": "Il congiuntivo passato",
+    "definition": "Il congiuntivo passato esprime un'azione compiuta nel passato (anteriorità) in una frase subordinata che richiede il congiuntivo. Si forma con il congiuntivo presente dell'ausiliare 'essere' (sia, sia, sia, siamo, siate, siano) o 'avere' (abbia, abbia, abbia, abbiamo, abbiate, abbiano) + il participio passato.",
+    "examples": [
+      "Spero che Marco abbia ricevuto il messaggio. / Credo che Giulia sia già partita. / Mi dispiace che non siate venuti."
+    ],
+    "exampleSentences": [
+      "Penso che i ragazzi abbiano già finito l'esame.",
+      "Spero che il volo sia atterrato in orario a Douala.",
+      "Mi fa piacere che tu abbia trovato un ottimo lavoro!"
+    ],
+    "instruction": "Scegli la forma corretta del congiuntivo passato:",
+    "questions": [
+      { "id": "q1", "text": "Spero che voi ___ ___ (capire) bene tutte le spiegazioni di oggi.", "correct": "abbiate capito", "options": ["avete capito", "abbiate capito", "siate capito"] },
+      { "id": "q2", "text": "Credo che Sofia (femminile singolare) ___ già ___ (tornare) a casa.", "correct": "sia / tornata", "options": ["abbia / tornata", "sia / tornato", "sia / tornata"] },
+      { "id": "q3", "text": "Mi dispiace molto che tu non ___ ___ (potere) partecipare alla riunione di ieri.", "correct": "abbia potuto", "options": ["abbia potuto", "hai potuto", "sia potuto"] },
+      { "id": "q4", "text": "Penso che i nostri ospiti (maschile plurale) ___ ___ (arrivare) stamattina presto.", "correct": "siano arrivati", "options": ["abbiano arrivati", "siano arrivati", "siano arrivate"] },
+      { "id": "q5", "text": "Non sono sicuro che Luca ___ ___ (leggere — participio irregolare 'letto') la mia e-mail.", "correct": "abbia letto", "options": ["ha letto", "sia letto", "abbia letto"] },
+      { "id": "q6", "text": "Sono contenta che tu e Maria (femminile plurale) ___ ___ (divertirsi — verbo riflessivo con 'essere') al concerto!", "correct": "vi siate divertite", "options": ["vi siate divertite", "vi avete divertite", "vi siate divertiti"] },
+      { "id": "q7", "text": "Sembra che ieri notte ___ ___ (piovere) tantissimo.", "correct": "abbia piovuto (o sia piovuto)", "options": ["ha piovuto", "abbia piovuto (o sia piovuto)", "piovesse"] },
+      { "id": "q8", "text": "Dubito che loro ___ ___ (dire — participio irregolare 'detto') tutta la verità.", "correct": "abbiano detto", "options": ["abbiano detto", "hanno detto", "siano detto"] },
+      { "id": "q9", "text": "Come si forma il congiuntivo passato in italiano?", "correct": "congiuntivo presente di 'essere' o 'avere' + participio passato", "options": ["imperfetto di 'essere' o 'avere' + participio passato", "congiuntivo presente di 'essere' o 'avere' + participio passato", "futuro di 'essere' o 'avere' + participio passato"] },
+      { "id": "q10", "text": "Mi sembra strano che Elena (femminile singolare) non ___ ancora ___ (uscire) dall'ufficio.", "correct": "sia / uscita", "options": ["abbia / uscita", "sia / uscito", "sia / uscita"] }
+    ]
+  },
+  {
+    "id": "0073",
+    "titre": "L'uso del congiuntivo dopo i verbi di opinione",
+    "definition": "In italiano i verbi che esprimono opinione, pensiero o convinzione soggettiva ('pensare', 'credere', 'ritenere', 'immaginare', 'supporre', 'sembrare', 'parere') seguiti da 'che' richiedono il modo congiuntivo quando i soggetti delle due proposizioni sono diversi (Penso che Marco sia bravo). Se invece i due soggetti sono identici, si usa preferibilmente 'di + infinito' (Penso di avere ragione).",
+    "examples": [
+      "Soggetti diversi: Credo che Giulia abbia ragione. / Penso che sia una buona idea. | Stesso soggetto: Penso di partire domani."
+    ],
+    "exampleSentences": [
+      "Ritengo che questo progetto sia molto utile per gli studenti.",
+      "Mi sembra che tu abbia fatto grandi progressi in italiano!",
+      "Credo di aver lasciato le chiavi in macchina (stesso soggetto -> di + infinito)."
+    ],
+    "instruction": "Scegli la forma corretta dopo un verbo di opinione:",
+    "questions": [
+      { "id": "q1", "text": "Soggetti diversi: 'Io penso che questo film ___ (essere) davvero un capolavoro.'", "correct": "sia", "options": ["è", "sia", "sarà"] },
+      { "id": "q2", "text": "Stesso soggetto (io / io): 'Credo ___ (avere) abbastanza tempo per finire il lavoro.'", "correct": "di avere", "options": ["che ho", "di avere", "che abbia"] },
+      { "id": "q3", "text": "Soggetti diversi: 'Noi crediamo che i nostri amici ___ (venire) alla cerimonia.'", "correct": "vengano", "options": ["vengono", "venghino", "vengano"] },
+      { "id": "q4", "text": "Mi sembra che voi ___ (avere) bisogno di una piccola pausa.", "correct": "abbiate", "options": ["abbiate", "avete", "abbiano"] },
+      { "id": "q5", "text": "Stesso soggetto (Giulia / Giulia): 'Giulia pensa ___ (potere) superare l'esame senza difficoltà.'", "correct": "di potere", "options": ["che possa", "di potere", "che può"] },
+      { "id": "q6", "text": "Ritengo che la cultura ___ (essere) il fondamento di ogni società.", "correct": "sia", "options": ["è", "sia", "fosse"] },
+      { "id": "q7", "text": "Quale costruzione si preferisce in italiano quando il verbo di opinione ('pensare', 'credere') ha lo STESSO soggetto della subordinata?", "correct": "verbo di opinione + 'di' + infinito (es. 'Penso di restare a casa')", "options": ["verbo di opinione + 'che' + congiuntivo", "verbo di opinione + 'di' + infinito (es. 'Penso di restare a casa')", "verbo di opinione + gerundio"] },
+      { "id": "q8", "text": "Immagino che tu ___ (conoscere) già la nuova collega di ufficio.", "correct": "conosca", "options": ["conosci", "conosce", "conosca"] },
+      { "id": "q9", "text": "Secondo me, credo che noi ___ (dovere) partire almeno mezz'ora prima.", "correct": "dobbiamo", "options": ["dobbiamo", "doveremo", "doviamo"] },
+      { "id": "q10", "text": "Ti pare che questa soluzione ___ (funzionare) bene per tutti?", "correct": "funzioni", "options": ["funziona", "funzioni", "funzionerà"] }
+    ]
+  },
+  {
+    "id": "0074",
+    "titre": "Il congiuntivo dopo le espressioni di dubbio e incertezza",
+    "definition": "Tutte le espressioni che indicano dubbio, incertezza, ignoranza o timore ('dubitare che', 'non essere sicuro che', 'non essere certo che', 'non sapere se', 'aver paura che', 'temere che') reggono il modo congiuntivo. Anche i verbi di certezza usati alla forma negativa o interrogativa ('Non dico che...', 'Non credo che...') richiedono il congiuntivo.",
+    "examples": [
+      "Dubito che piova oggi. / Non sono sicuro che Marco sappia la strada. / Temo che il treno sia già partito."
+    ],
+    "exampleSentences": [
+      "Non sono certa che il museo sia aperto il lunedì pomeriggio.",
+      "Dubitiamo che i lavori possano finire entro questo mese.",
+"Ho paura che tu abbia dimenticato l'appuntamento!"
+],
+"instruction": "Scegli la forma corretta del congiuntivo dopo un'espressione di dubbio o incertezza:",
+"questions": [
+{ "id": "q1", "text": "Non sono sicuro che Luca ___ (avere) il mio nuovo numero di telefono.", "correct": "abbia", "options": ["ha", "abbia", "avrà"] },
+{ "id": "q2", "text": "Dubito che loro ___ (riuscire) ad arrivare prima delle otto con questo traffico.", "correct": "riescano", "options": ["riescono", "riuscino", "riescano"] },
+{ "id": "q3", "text": "Temo che Giulia ___ ___ (perdere) l'ultimo autobus della sera.", "correct": "abbia perso", "options": ["abbia perso", "ha perso", "sia perso"] },
+{ "id": "q4", "text": "Non siamo certi che questa sia la strada giusta per arrivare al porto.", "correct": "sia", "options": ["è", "sia", "sarà"] },
+{ "id": "q5", "text": "Quale modo verbale si usa dopo 'non sapere se' per esprimere incertezza ('Non so se Marco ___ già arrivato')?", "correct": "il congiuntivo ('sia già arrivato')", "options": ["l'imperativo", "il congiuntivo ('sia già arrivato')", "il gerundio"] },
+{ "id": "q6", "text": "Non dico che tu ___ (sbagliare), ma dovresti controllare meglio i calcoli.", "correct": "sbagli", "options": ["sbagli", "sbaglia", "sbaglierai"] },
+{ "id": "q7", "text": "Ho paura che domani ___ (fare) troppo freddo per fare il bagno al mare.", "correct": "faccia", "options": ["fa", "farà", "faccia"] },
+{ "id": "q8", "text": "Non è affatto chiaro perché il direttore ___ ___ (prendere) questa decisione.", "correct": "abbia preso", "options": ["abbia preso", "ha preso", "prenda"] },
+{ "id": "q9", "text": "Dubito fortemente che voi ___ (potere) finire tutto in soli dieci minuti!", "correct": "possiate", "options": ["potete", "possiate", "possano"] },
+{ "id": "q10", "text": "Non sappiamo ancora se i nostri cugini ___ (venire) a trovarci a Natale.", "correct": "vengano", "options": ["vengono", "venghino", "vengano"] }
+]
+},
+{
+"id": "0075",
+"titre": "Il congiuntivo nelle frasi impersonali",
+"definition": "Le costruzioni impersonali formate da 'è + aggettivo/avverbio + che' (è importante che, è necessario che, è giusto che, è meglio che, è strano che, è un peccato che) e i verbi impersonali ('bisogna che', 'occorre che', 'basta che', 'conviene che', 'pare che') richiedono il congiuntivo quando introducono una frase subordinata con soggetto esplicito. Senza soggetto esplicito (in senso generale) reggono invece l'infinito (È importante studiare).",
+"examples": [
+"Con soggetto: È importante che tu studi. / Bisogna che tutti partecipino. | Senso generale: È importante studiare molto."
+],
+"exampleSentences": [
+"È fondamentale che gli studenti rispettino le scadenze.",
+"È un vero peccato che voi non possiate restare un altro giorno!",
+"Basta che tu mi faccia uno squillo quando sei sotto casa."
+],
+"instruction": "Scegli la forma corretta nelle costruzioni impersonali:",
+"questions": [
+{ "id": "q1", "text": "Con soggetto esplicito ('tu'): 'È meglio che tu ___ (prendere) l'ombrello stamattina.'", "correct": "prenda", "options": ["prendi", "prenda", "prendere"] },
+{ "id": "q2", "text": "In senso generale (senza soggetto specifico): 'È molto importante ___ (dormire) almeno sette ore a notte.'", "correct": "dormire", "options": ["che dorma", "dormendo", "dormire"] },
+{ "id": "q3", "text": "Bisogna che noi ___ (essere) puntuali all'appuntamento con il preside.", "correct": "siamo", "options": ["siamo", "siate", "sono"] },
+{ "id": "q4", "text": "È un peccato che Maria non ___ (stare) bene proprio il giorno della gita!", "correct": "stia", "options": ["sta", "stia", "stii"] },
+{ "id": "q5", "text": "Basta che voi ___ (compilare) questo modulo e lo consegniate in segreteria.", "correct": "compiliate", "options": ["compilate", "compilino", "compiliate"] },
+{ "id": "q6", "text": "È strano che Marco non ___ ancora ___ (rispondere) al nostro messaggio!", "correct": "abbia / risposto", "options": ["abbia / risposto", "ha / risposto", "risponda / -"] },
+{ "id": "q7", "text": "Conviene che gli automobilisti ___ (guidare) con prudenza quando c'è nebbia.", "correct": "guidino", "options": ["guidano", "guidino", "guidare"] },
+{ "id": "q8", "text": "Quale costruzione si usa quando dopo 'è necessario' o 'è utile' NON c'è un soggetto preciso?", "correct": "l'infinito senza 'che' (es. 'È utile leggere il giornale')", "options": ["il congiuntivo con 'che'", "l'infinito senza 'che' (es. 'È utile leggere il giornale')", "l'indicativo futuro"] },
+{ "id": "q9", "text": "È giusto che ogni cittadino ___ (conoscere) i propri diritti e doveri.", "correct": "conosca", "options": ["conosce", "conosca", "conoscere"] },
+{ "id": "q10", "text": "Occorre che Lei ___ (firmare, forma di cortesia) entrambi i documenti in fondo alla pagina.", "correct": "firmi", "options": ["firma", "firmate", "firmi"] }
+]
+},
+{
+    "id": "0076",
+    "titre": "Il congiuntivo dopo le congiunzioni",
+    "definition": "Molte congiunzioni subordinanti richiedono obbligatoriamente il modo congiuntivo: concessive ('benché', 'sebbene', 'nonostante', 'malgrado'), finali ('affinché', 'perché'), condizionali ('a condizione che', 'purché', 'a patto che'), temporali di anteriorità ('prima che'), modali ('senza che') ed eccettuative ('a meno che non').",
+    "examples": [
+      "Benché piova, usciamo lo stesso. / Ti aiuto purché tu sia puntuale. / Chiamami prima che parta il treno. / È uscito senza che nessuno lo vedesse."
+    ],
+    "exampleSentences": [
+      "Sebbene sia molto stanco, Marco continua a studiare per l'esame.",
+      "Ti presto la mia macchina a patto che tu guidi con prudenza.",
+      "Dobbiamo arrivare all'aeroporto prima che chiuda il check-in."
+    ],
+    "instruction": "Scegli la forma verbale al congiuntivo o la congiunzione corretta:",
+    "questions": [
+      { "id": "q1", "text": "Benché ___ (esserci, congiuntivo presente) molto traffico, siamo arrivati in orario.", "correct": "ci sia", "options": ["c'è", "ci sia", "ci sarà"] },
+      { "id": "q2", "text": "Ti accompagno alla stazione ___ tu ___ (essere) pronto entro le sette (congiunzione condizionale + congiuntivo).", "correct": "purché / sia", "options": ["siccome / sei", "poiché / è", "purché / sia"] },
+      { "id": "q3", "text": "Quale modo verbale regge la congiunzione temporale 'prima che' ('Chiamami prima che tu ___')?", "correct": "il congiuntivo ('parta')", "options": ["il congiuntivo ('parta')", "l'indicativo futuro ('partirai')", "l'infinito ('partire')"] },
+      { "id": "q4", "text": "Sebbene Giulia ___ (studiare) italiano solo da sei mesi, lo parla già molto bene!", "correct": "studi", "options": ["studia", "studi", "studie"] },
+      { "id": "q5", "text": "Andremo a fare una gita al Monte Camerun domenica, ___ non ___ (piovere — congiunzione eccettuativa).", "correct": "a meno che / piova", "options": ["perché / piove", "mentre / pioveva", "a meno che / piova"] },
+      { "id": "q6", "text": "Marco è uscito dalla stanza senza che noi ___ ___ (accorgersi — congiuntivo passato).", "correct": "ce ne siamo accorti", "options": ["ce ne siamo accorti", "ce ne accorgiamo", "ci siamo accorto"] },
+      { "id": "q7", "text": "Nonostante i prezzi ___ (essere) un po' alti, quel ristorante è sempre pieno.", "correct": "siano", "options": ["sono", "siano", "siino"] },
+      { "id": "q8", "text": "Vi presto i miei appunti a condizione che me li ___ (restituire, voi — congiuntivo presente) domani.", "correct": "restituiate", "options": ["restituite", "restituiscono", "restituiate"] },
+      { "id": "q9", "text": "Quale tra queste congiunzioni NON richiede il congiuntivo, bensì l'indicativo?", "correct": "siccome (causale: 'Siccome piove, resto a casa')", "options": ["siccome (causale: 'Siccome piove, resto a casa')", "benché", "affinché"] },
+      { "id": "q10", "text": "Sbrighiamoci a entrare prima che ___ (cominciare) lo spettacolo!", "correct": "cominci", "options": ["comincia", "cominci", "comincerà"] }
+    ]
+  },
+  {
+    "id": "0077",
+    "titre": "La differenza tra indicativo e congiuntivo",
+    "definition": "In italiano l'indicativo è il modo della realtà, della certezza e dell'oggettività ('So che...', 'È vero che...', 'È sicuro che...', 'Mi accorgo che...'). Il congiuntivo è invece il modo della soggettività, dell'opinione, del dubbio, del desiderio e della possibilità ('Penso che...', 'Spero che...', 'Dubito che...', 'È possibile che...').",
+    "examples": [
+      "Certezza (indicativo): So che Marco arriva oggi. / Opinione o dubbio (congiuntivo): Penso che Marco arrivi oggi."
+    ],
+    "exampleSentences": [
+      "È evidente che gli studenti hanno studiato molto per questa prova.",
+      "Non è detto che tutti siano d'accordo con questa proposta.",
+      "Sono sicuro che domani farà bel tempo, ma spero che non faccia troppo caldo."
+    ],
+    "instruction": "Scegli tra indicativo e congiuntivo in base al grado di certezza o soggettività della frase:",
+    "questions": [
+      { "id": "q1", "text": "Sono assolutamente sicuro che Giulia ___ (venire — certezza -> indicativo) alla cerimonia domani.", "correct": "verrà (o viene)", "options": ["venga", "verrà (o viene)", "venisse"] },
+      { "id": "q2", "text": "Non sono affatto sicuro che Giulia ___ (venire — incertezza -> congiuntivo) alla cerimonia domani.", "correct": "venga", "options": ["viene", "verrà", "venga"] },
+      { "id": "q3", "text": "È vero che l'italiano e lo spagnolo ___ (essere — dato oggettivo -> indicativo) due lingue neolatine.", "correct": "sono", "options": ["sono", "siano", "fossero"] },
+      { "id": "q4", "text": "Spero tanto che voi ___ (trovarsi — augurio/desiderio -> congiuntivo) bene nella vostra nuova casa!", "correct": "vi troviate", "options": ["vi trovate", "vi troverete", "vi troviate"] },
+      { "id": "q5", "text": "Quale modo verbale si usa dopo 'So che...' o 'Mi sono accorto che...'?", "correct": "l'indicativo (perché esprimono certezza o constatazione reale)", "options": ["l'imperativo", "l'indicativo (perché esprimono certezza o constatazione reale)", "il congiuntivo"] },
+      { "id": "q6", "text": "È chiaro che Marco non ___ ___ (capire — constatazione evidente -> indicativo) la domanda.", "correct": "ha capito", "options": ["abbia capito", "capisca", "ha capito"] },
+      { "id": "q7", "text": "Preferisco che noi ___ (prendere — volontà/preferenza -> congiuntivo) il treno delle otto invece dell'auto.", "correct": "prendiamo", "options": ["prendiamo (congiuntivo)", "prenderemo", "prendevamo"] },
+      { "id": "q8", "text": "Mi dispiace che tu ___ (dovere — sentimento/reazione emotiva -> congiuntivo) lavorare anche domenica.", "correct": "debba", "options": ["devi", "dovrai", "debba"] },
+      { "id": "q9", "text": "Il medico ha confermato che il paziente ___ (stare — fatto accertato -> indicativo) molto meglio.", "correct": "sta", "options": ["stia", "sta", "stesse"] },
+      { "id": "q10", "text": "Quale coppia di espressioni regge rispettivamente prima l'indicativo e poi il congiuntivo?", "correct": "'È certo che...' (indicativo) / 'È probabile che...' (congiuntivo)", "options": ["'È certo che...' (indicativo) / 'È probabile che...' (congiuntivo)", "'Dubito che...' (indicativo) / 'So che...' (congiuntivo)", "'Spero che...' (indicativo) / 'È vero che...' (congiuntivo)"] }
+    ]
+  },
+  {
+    "id": "0078",
+    "titre": "Il trapassato prossimo",
+    "definition": "Il trapassato prossimo esprime un'azione passata avvenuta prima di un altro momento o azione già nel passato (anteriorità nel passato). Si forma con l'imperfetto indicativo dell'ausiliare 'essere' (ero, eri, era, eravamo, eravate, erano) o 'avere' (avevo, avevi, aveva, avevamo, avevate, avevano) + il participio passato.",
+    "examples": [
+      "Quando sono arrivato alla stazione, il treno era già partito. / Non avevo fame perché avevo già pranzato."
+    ],
+    "exampleSentences": [
+      "Prima di trasferirsi in Italia, Maria aveva studiato la lingua per due anni.",
+      "Quando siamo entrati in aula, la lezione era già cominciata.",
+      "Marco era molto felice perché aveva superato l'esame a pieni voti."
+    ],
+    "instruction": "Scegli la forma corretta del trapassato prossimo:",
+    "questions": [
+      { "id": "q1", "text": "Quando siamo arrivati al cinema, il film ___ già ___ (cominciare — intransitivo con 'essere').", "correct": "era / cominciato", "options": ["aveva / cominciato", "era / cominciato", "è / cominciato"] },
+      { "id": "q2", "text": "Non ho potuto aprire la porta perché ___ ___ (dimenticare, io) le chiavi in ufficio.", "correct": "avevo dimenticato", "options": ["ero dimenticato", "avevo dimenticato", "ho dimenticato"] },
+      { "id": "q3", "text": "Giulia (femminile singolare) era stanca perché ___ ___ (lavorare) tutto il giorno senza pausa.", "correct": "aveva lavorato", "options": ["aveva lavorato", "era lavorata", "ha lavorato"] },
+      { "id": "q4", "text": "I nostri amici (maschile plurale) ___ già ___ (partire) quando siamo passati a salutarli.", "correct": "erano / partiti", "options": ["avevano / partiti", "erano / partite", "erano / partiti"] },
+      { "id": "q5", "text": "Prima di visitare Yaoundé l'anno scorso, io non ci ___ mai ___ (essere, masch. sing.).", "correct": "ero / stato", "options": ["avevo / stato", "ero / stato", "sono / stato"] },
+      { "id": "q6", "text": "Come si forma il trapassato prossimo in italiano?", "correct": "imperfetto indicativo di 'essere' o 'avere' + participio passato", "options": ["presente di 'essere' o 'avere' + participio passato", "imperfetto indicativo di 'essere' o 'avere' + participio passato", "futuro di 'essere' o 'avere' + participio passato"] },
+      { "id": "q7", "text": "Elena (femminile singolare) ci ha mostrato le foto che ___ ___ (scattare) durante il viaggio.", "correct": "aveva scattato", "options": ["aveva scattato", "era scattata", "ha scattato"] },
+      { "id": "q8", "text": "Quando mi sono svegliato stamattina, mia madre ___ già ___ (uscire, femm. sing.) per andare al lavoro.", "correct": "era / uscita", "options": ["aveva / uscita", "era / uscito", "era / uscita"] },
+      { "id": "q9", "text": "Non conoscevo quel ristorante perché non ci ___ mai ___ (mangiare, io) prima.", "correct": "avevo / mangiato", "options": ["avevo / mangiato", "ero / mangiato", "ho / mangiato"] },
+      { "id": "q10", "text": "I ragazzi (maschile plurale) erano bagnati fradici perché ___ ___ (prendere) un acquazzone.", "correct": "avevano preso", "options": ["erano presi", "avevano preso", "hanno preso"] }
+    ]
+  },
+  {
+    "id": "0079",
+    "titre": "Il trapassato prossimo e il passato prossimo",
+"definition": "Nella narrazione al passato, il passato prossimo indica l'evento principale più vicino nel tempo (ciò che è successo dopo), mentre il trapassato prossimo indica l'azione anteriore avvenuta prima di quell'evento (ciò che era già successo in precedenza).",
+"examples": [
+"Ho ringraziato (passato prossimo, dopo) Paolo per il libro che mi aveva prestato (trapassato prossimo, prima)."
+],
+"exampleSentences": [
+"Ieri ho incontrato Luca, che non vedevo da quando avevamo finito il liceo.",
+"Siamo tornati a casa tardi perché avevamo perso l'ultimo treno.",
+"Ho comprato il telefono che avevo visto in vetrina la settimana scorsa."
+],
+"instruction": "Scegli la combinazione corretta tra passato prossimo e trapassato prossimo:",
+"questions": [
+{ "id": "q1", "text": "Ieri Marco ___ (superare — evento dopo) l'esame perché ___ ___ (studiare — azione prima) moltissimo.", "correct": "ha superato / aveva studiato", "options": ["aveva superato / ha studiato", "ha superato / aveva studiato", "ha superato / era studiato"] },
+{ "id": "q2", "text": "Quando Giulia ___ (arrivare — dopo) alla festa, quasi tutti gli invitati ___ già ___ (andare via — prima).", "correct": "è arrivata / erano / andati via", "options": ["era arrivata / sono / andati via", "è arrivata / avevano / andati via", "è arrivata / erano / andati via"] },
+{ "id": "q3", "text": "Non ___ (volere, io — dopo) mangiare la torta perché ___ già ___ (cenare — prima) abbondantemente.", "correct": "ho voluto / avevo / cenato", "options": ["ho voluto / avevo / cenato", "avevo voluto / ho / cenato", "ho voluto / ero / cenato"] },
+{ "id": "q4", "text": "Noi ___ (trovare — dopo) subito l'albergo che ___ ___ (prenotare — prima) su Internet.", "correct": "abbiamo trovato / avevamo / prenotato", "options": ["avevamo trovato / abbiamo / prenotato", "abbiamo trovato / avevamo / prenotato", "abbiamo trovato / eravamo / prenotati"] },
+{ "id": "q5", "text": "Quale dei due tempi esprime l'azione cronologicamente PIÙ LONTANA nel passato (avvenuta per prima)?", "correct": "il trapassato prossimo", "options": ["il passato prossimo", "il trapassato prossimo", "il presente indicativo"] },
+{ "id": "q6", "text": "Sofia ___ (restituire — dopo) il dizionario che le ___ ___ (prestare, io — prima).", "correct": "ha restituito / avevo / prestato", "options": ["aveva restituito / ho / prestato", "ha restituito / avevo / prestato", "è restituita / avevo / prestato"] },
+{ "id": "q7", "text": "Ieri sera ___ (piovere — evento dopo) molto, ma fortunatamente noi ___ già ___ (rientrare — prima, m. pl.) a casa.", "correct": "ha piovuto / eravamo / rientrati", "options": ["ha piovuto / eravamo / rientrati", "aveva piovuto / siamo / rientrati", "ha piovuto / avevamo / rientrati"] },
+{ "id": "q8", "text": "Luca ___ (chiedere — dopo) scusa perché ___ ___ (arrivare — prima) con mezz'ora di ritardo.", "correct": "ha chiesto / era / arrivato", "options": ["aveva chiesto / è / arrivato", "ha chiesto / aveva / arrivato", "ha chiesto / era / arrivato"] },
+{ "id": "q9", "text": "Abbiamo visitato il museo che ci ___ ___ (consigliare — prima) la nostra guida.", "correct": "aveva consigliato", "options": ["aveva consigliato", "ha consigliato", "era consigliato"] },
+{ "id": "q10", "text": "Quando ___ (aprire, io — dopo) la finestra stamattina, mi sono accorto che durante la notte ___ ___ (nevicare — prima).", "correct": "ho aperto / aveva (o era) / nevicato", "options": ["avevo aperto / ha / nevicato", "ho aperto / aveva (o era) / nevicato", "ho aperto / nevicava"] }
+]
+},
+{
+"id": "0080",
+"titre": "Il passato remoto: introduzione e uso",
+"definition": "Il passato remoto è un tempo semplice del passato che esprime un'azione compiuta e conclusa in un passato lontano o senza alcun legame psicologico con il presente. Si usa soprattutto nella narrazione storica, nella letteratura, nelle fiabe e nei racconti (es. Dante nacque nel 1265; Roma fu fondata nel 753 a.C.).",
+"examples": [
+"parlare -> parlai, parlasti, parlò, parlammo, parlaste, parlarono / essere -> fui, fosti, fu, fummo, foste, furono / avere -> ebbi, avesti, ebbe, avemmo, aveste, ebbero"
+],
+"exampleSentences": [
+"Cristoforo Colombo arrivò in America nel 1492.",
+"Leonardo da Vinci dipinse la Gioconda all'inizio del Cinquecento.",
+"C'era una volta un re che visse in un castello lontano."
+],
+"instruction": "Scegli la forma corretta o la risposta esatta sull'uso del passato remoto:",
+"questions": [
+{ "id": "q1", "text": "In quali contesti si usa principalmente il passato remoto nell'italiano contemporaneo?", "correct": "nei libri di storia, nella letteratura, nelle biografie e nelle fiabe", "options": ["per parlare di ciò che abbiamo mangiato stamattina", "nei libri di storia, nella letteratura, nelle biografie e nelle fiabe", "per fare progetti per l'estate prossima"] },
+{ "id": "q2", "text": "Dante Alighieri ___ (nascere — 3ª pers. sing. passato remoto 'nacque') a Firenze nel 1265.", "correct": "nacque", "options": ["nasceva", "nacque", "nascerà"] },
+{ "id": "q3", "text": "Qual è la 3ª persona singolare del passato remoto del verbo 'essere' ('Roma ___ la capitale di un grande impero')?", "correct": "fu", "options": ["fu", "era", "fui"] },
+{ "id": "q4", "text": "Il Camerun ___ (ottenere — 3ª pers. sing. passato remoto 'ottenne') l'indipendenza nel 1960.", "correct": "ottenne", "options": ["otteneva", "ottenne", "otterrà"] },
+{ "id": "q5", "text": "Qual è la 3ª persona singolare del passato remoto del verbo regolare 'arrivare' ('Colombo ___ nel 1492')?", "correct": "arrivò", "options": ["arrivò", "arriva", "arrivava"] },
+{ "id": "q6", "text": "Qual è la 3ª persona singolare del passato remoto del verbo 'avere' ('Egli ___ un grande successo')?", "correct": "ebbe", "options": ["aveva", "ebbero", "ebbe"] },
+{ "id": "q7", "text": "Galileo Galilei ___ (scoprire — 3ª pers. sing. passato remoto 'scoprì') i principali satelliti di Giove nel 1610.", "correct": "scoprì", "options": ["scoprì", "scopri", "scopriva"] },
+{ "id": "q8", "text": "Qual è la 3ª persona plurale del passato remoto del verbo 'essere' ('I primi Giochi Olimpici moderni ___ disputati nel 1896')?", "correct": "furono", "options": ["erano", "furono", "fummo"] },
+{ "id": "q9", "text": "Giuseppe Verdi ___ (comporre — passato remoto 'compose') molte celebri opere liriche nell'Ottocento.", "correct": "compose", "options": ["componeva", "comporrà", "compose"] },
+{ "id": "q10", "text": "Qual è la 3ª persona singolare del passato remoto del verbo 'fare' ('Michelangelo ___ sculture straordinarie')?", "correct": "fece", "options": ["faceva", "fece", "feci"] }
+]
+},
+{
+    "id": "0081",
+    "titre": "Il condizionale presente per esprimere desideri e richieste",
+    "definition": "Il condizionale presente è il modo della cortesia, del desiderio attenuato e del consiglio gentile. Si usa per ordinare al bar o al ristorante ('Vorrei...'), per chiedere un favore ('Potresti...?', 'Sarebbe così gentile da...?'), per esprimere un sogno ('Mi piacerebbe...') e per dare consigli ('Dovresti...').",
+    "examples": [
+      "Vorrei un biglietto per Douala, per favore. / Potrebbe parlare più lentamente? / Mi piacerebbe imparare il pianoforte."
+    ],
+    "exampleSentences": [
+      "Scusi, potrebbe dirmi a che ora parte il prossimo treno?",
+      "Avrei voglia di bere un succo di mango ben freddo.",
+      "Secondo me, dovreste prenotare l'albergo con largo anticipo."
+    ],
+    "instruction": "Scegli la forma più cortese o corretta al condizionale presente:",
+    "questions": [
+      { "id": "q1", "text": "In biglietteria: 'Buongiorno, ___ (volere, io) prenotare due posti per sabato mattina, per favore.'", "correct": "vorrei", "options": ["voglio", "vorrei", "vorrò"] },
+      { "id": "q2", "text": "Richiesta cortese a un'amica: 'Giulia, ___ (potere, tu) controllare se ho lasciato gli occhiali da te?'", "correct": "potresti", "options": ["potrei", "potrebbe", "potresti"] },
+      { "id": "q3", "text": "Desiderio: 'Ci ___ (piacere) tantissimo visitare Venezia almeno una volta nella vita!'", "correct": "piacerebbe", "options": ["piacerebbe", "piacerebbero", "piacerà"] },
+      { "id": "q4", "text": "Richiesta formale (Lei): 'Signor Direttore, ___ (essere) possibile spostare la riunione alle tre?'", "correct": "sarebbe", "options": ["sarei", "sareste", "sarebbe"] },
+      { "id": "q5", "text": "Consiglio gentile: 'Hai una brutta tosse: secondo me ___ (dovere, tu) andare dal medico.'", "correct": "dovresti", "options": ["dovresti", "dovrei", "dovrebbe"] },
+      { "id": "q6", "text": "Al ristorante: 'Noi ___ (prendere) due antipasti della casa e una bottiglia d'acqua naturale.'", "correct": "prenderemmo", "options": ["prenderemo", "prenderemmo", "prendereste"] },
+      { "id": "q7", "text": "Domanda cortese a uno sconosciuto: 'Mi scusi, ___ (sapere, Lei) indicarmi dov'è la posta centrale?'", "correct": "saprebbe", "options": ["sa", "sapresti", "saprebbe"] },
+      { "id": "q8", "text": "Desiderio: 'Dopo questa lunga giornata di studio, ___ (avere, io) proprio bisogno di una bella doccia!'", "correct": "avrei", "options": ["avrei", "avrei avuto", "avrò"] },
+      { "id": "q9", "text": "Offerta gentile: 'Ragazzi, ___ (gradire, voi) una fetta di torta appena sfornata?'", "correct": "gradireste", "options": ["gradiremo", "gradireste", "gradirebbero"] },
+      { "id": "q10", "text": "Perché si preferisce 'Vorrei un caffè' rispetto a 'Voglio un caffè' in italiano?", "correct": "perché il condizionale attenua la richiesta rendendola educata e cortese", "options": ["perché 'voglio' è grammaticalmente sbagliato", "perché il condizionale attenua la richiesta rendendola educata e cortese", "perché si riferisce solo al passato"] }
+    ]
+  },
+  {
+    "id": "0082",
+    "titre": "Il periodo ipotetico della realtà",
+    "definition": "Il periodo ipotetico del 1° tipo (della realtà) esprime una condizione ritenuta reale, certa o molto probabile, con una conseguenza sicura. Si forma con 'se + indicativo' (presente o futuro) nella protasi (condizione) e 'indicativo (presente o futuro) oppure imperativo' nell'apodosi (conseguenza).",
+    "examples": [
+      "Se piove (presente), resto a casa (presente). / Se studierai (futuro), passerai l'esame (futuro). / Se hai tempo, chiamami (imperativo)!"
+    ],
+    "exampleSentences": [
+      "Se partiamo alle sette in punto, arriveremo a Kribi prima di mezzogiorno.",
+      "Se scaldi l'acqua a cento gradi, bolle.",
+      "Se incontri Marco, digli di telefonarmi stasera!"
+    ],
+    "instruction": "Scegli la combinazione verbale corretta per il periodo ipotetico della realtà:",
+    "questions": [
+      { "id": "q1", "text": "Se domani ___ (fare — presente o futuro) bel tempo, noi ___ (andare) al mare.", "correct": "fa (o farà) / andremo", "options": ["facesse / andremmo", "fa (o farà) / andremo", "facesse / andremo"] },
+      { "id": "q2", "text": "Se non ___ (sbrigarsi, tu — presente), perderai sicuramente l'autobus!", "correct": "ti sbrighi", "options": ["ti sbrigassi", "ti sbrigheresti", "ti sbrighi"] },
+      { "id": "q3", "text": "Condizione + imperativo: 'Se ___ (avere, voi) bisogno di aiuto, ___ (chiedere) pure senza problemi!'", "correct": "avete / chiedete", "options": ["avete / chiedete", "aveste / chiedete", "avete / chiedereste"] },
+      { "id": "q4", "text": "Quale modo verbale NON si usa mai subito dopo il 'se' nel periodo ipotetico italiano?", "correct": "il condizionale (non si dice mai 'Se avrei...')", "options": ["l'indicativo presente", "il condizionale (non si dice mai 'Se avrei...')", "l'indicativo futuro"] },
+      { "id": "q5", "text": "Se tu ___ (mangiare) troppo velocemente, poi avrai mal di stomaco.", "correct": "mangi (o mangerai)", "options": ["mangiassi", "mangi (o mangerai)", "mangeresti"] },
+      { "id": "q6", "text": "Se il treno ___ (arrivare) in orario, saremo a casa per cena.", "correct": "arriva (o arriverà)", "options": ["arriva (o arriverà)", "arrivasse", "arriverebbe"] },
+      { "id": "q7", "text": "Se non ___ (capire, tu) una parola nuova, cercala subito nel dizionario!", "correct": "capisci", "options": ["capissi", "capiresti", "capisci"] },
+      { "id": "q8", "text": "Se risparmiamo un po' di soldi ogni mese, l'anno prossimo ___ (potere) fare un bel viaggio.", "correct": "potremo", "options": ["potremmo", "potessimo", "potremo"] },
+      { "id": "q9", "text": "Se lascia il ghiaccio fuori dal frigorifero, si ___ (sciogliere — legge fisica sempre vera).", "correct": "scioglie", "options": ["scioglie", "sciogliesse", "scioglierebbe"] },
+      { "id": "q10", "text": "Se stasera finisci presto di lavorare, ___ (passare, tu — imperativo) a trovarmi!", "correct": "passa", "options": ["passassi", "passa", "passeresti"] }
+    ]
+  },
+  {
+    "id": "0083",
+    "titre": "Il periodo ipotetico della possibilità",
+    "definition": "Il periodo ipotetico del 2° tipo (della possibilità) esprime un'ipotesi poco probabile, immaginaria o un consiglio nel presente o nel futuro. Si forma obbligatoriamente con 'se + congiuntivo imperfetto' nella condizione (protasi) e 'condizionale presente' nella conseguenza (apodosi).",
+    "examples": [
+      "Se avessi più tempo (congiuntivo imperfetto), leggerei di più (condizionale presente). / Se fossi in te, accetterei."
+    ],
+    "exampleSentences": [
+      "Se vincessi alla lotteria, comprerei una casa con giardino.",
+      "Se abitassimo più vicini all'università, andremmo a piedi ogni mattina.",
+      "Che cosa faresti se potessi viaggiare nel tempo?"
+    ],
+    "instruction": "Scegli la combinazione verbale corretta per il periodo ipotetico della possibilità:",
+    "questions": [
+      { "id": "q1", "text": "Se io ___ (avere — congiuntivo imperfetto) più soldi, ___ (comprare — condizionale presente) un computer nuovo.", "correct": "avessi / comprerei", "options": ["avrei / comprerei", "avessi / comprerei", "avevo / compravo"] },
+      { "id": "q2", "text": "Se tu ___ (essere — congiuntivo imperfetto) al mio posto, che cosa ___ (fare — condizionale presente)?", "correct": "fossi / faresti", "options": ["saresti / faresti", "eri / facevi", "fossi / faresti"] },
+      { "id": "q3", "text": "Se oggi non ___ (piovere — congiuntivo imperfetto), ___ (potere, noi) fare una passeggiata nel parco.", "correct": "piovesse / potremmo", "options": ["piovesse / potremmo", "pioverebbe / potremmo", "piovesse / potremo"] },
+      { "id": "q4", "text": "Se Giulia ___ (studiare — congiuntivo imperfetto) un po' di più, ___ (prendere) voti eccellenti.", "correct": "studiasse / prenderebbe", "options": ["studierebbe / prenderebbe", "studiasse / prenderebbe", "studiava / prendeva"] },
+      { "id": "q5", "text": "Qual è lo schema grammaticale fisso del periodo ipotetico della possibilità (2° tipo)?", "correct": "Se + congiuntivo imperfetto -> condizionale presente", "options": ["Se + condizionale presente -> congiuntivo imperfetto", "Se + indicativo imperfetto -> futuro semplice", "Se + congiuntivo imperfetto -> condizionale presente"] },
+      { "id": "q6", "text": "Se noi ___ (conoscere — congiuntivo imperfetto) il suo indirizzo, le ___ (mandare) una cartolina.", "correct": "conoscessimo / manderemmo", "options": ["conoscessimo / manderemmo", "conosceremmo / manderemmo", "conoscevamo / mandavamo"] },
+      { "id": "q7", "text": "Se voi ___ (venire — congiuntivo imperfetto 'veniste') con noi, ___ (divertirsi) tantissimo!", "correct": "veniste / vi divertireste", "options": ["verreste / vi divertireste", "veniste / vi divertireste", "venivate / vi divertivate"] },
+      { "id": "q8", "text": "Se i miei genitori ___ (sapere — congiuntivo imperfetto 'sapessero') parlare italiano, ___ (viaggiare) volentieri a Roma.", "correct": "sapessero / viaggerebbero", "options": ["saprebbero / viaggerebbero", "sapevano / viaggiavano", "sapessero / viaggerebbero"] },
+      { "id": "q9", "text": "Io ___ (uscire) volentieri stasera se non ___ (dovere — congiuntivo imperfetto 'dovessi') finire questa relazione.", "correct": "uscirei / dovessi", "options": ["uscirei / dovessi", "uscissi / dovrei", "uscivo / dovevo"] },
+      { "id": "q10", "text": "Se tu ___ (potere — congiuntivo imperfetto 'potessi') scegliere qualsiasi lavoro, quale ___ (scegliere)?", "correct": "potessi / sceglieresti", "options": ["potresti / sceglieresti", "potessi / sceglieresti", "potevi / sceglievi"] }
+    ]
+  },
+  {
+    "id": "0084",
+    "titre": "Il periodo ipotetico dell'irrealtà",
+"definition": "Il periodo ipotetico del 3° tipo (dell'irrealtà nel passato) esprime un'ipotesi ormai impossibile perché riferita al passato non realizzato. Si forma con 'se + congiuntivo trapassato' (avessi/fossi + participio passato) nella condizione e 'condizionale passato' (avrei/sarei + participio passato) nella conseguenza (oppure condizionale presente se la conseguenza vale ancora oggi).",
+"examples": [
+"Se avessi studiato (congiuntivo trapassato), avrei superato l'esame (condizionale passato). / Se fossi partito prima, non avrei perso il treno."
+],
+"exampleSentences": [
+"Se avessimo saputo che eri in città, ti avremmo invitato a cena!",
+"Se Giulia non avesse dimenticato l'ombrello, non si sarebbe bagnata.",
+"Se fossi nato in Italia, oggi parlerei italiano come lingua madre (conseguenza nel presente)."
+],
+"instruction": "Scegli la combinazione verbale corretta per il periodo ipotetico dell'irrealtà:",
+"questions": [
+{ "id": "q1", "text": "Se ieri io ___ ___ (partire, masch. sing.) cinque minuti prima, non ___ ___ (perdere) l'autobus.", "correct": "fossi partito / avrei perso", "options": ["sarei partito / avrei perso", "fossi partito / avrei perso", "avevo partito / avevo perso"] },
+{ "id": "q2", "text": "Se tu mi ___ ___ (avvisare) in tempo, ti ___ ___ (aiutare) volentieri!", "correct": "avessi avvisato / avrei aiutato", "options": ["avresti avvisato / avrei aiutato", "avevi avvisato / aiutavo", "avessi avvisato / avrei aiutato"] },
+{ "id": "q3", "text": "Se noi ___ ___ (prenotare) i biglietti un mese fa, ___ ___ (pagare) molto meno.", "correct": "avessimo prenotato / avremmo pagato", "options": ["avessimo prenotato / avremmo pagato", "avremmo prenotato / avremmo pagato", "prenotavamo / pagavamo"] },
+{ "id": "q4", "text": "Qual è lo schema grammaticale del periodo ipotetico dell'irrealtà nel passato (3° tipo)?", "correct": "Se + congiuntivo trapassato -> condizionale passato", "options": ["Se + condizionale passato -> congiuntivo trapassato", "Se + congiuntivo trapassato -> condizionale passato", "Se + passato prossimo -> futuro anteriore"] },
+{ "id": "q5", "text": "Se Elena (femminile singolare) non ___ ___ (ammalarsi), ___ ___ (venire) alla cerimonia con noi.", "correct": "si fosse ammalata / sarebbe venuta", "options": ["si sarebbe ammalata / sarebbe venuta", "si era ammalata / veniva", "si fosse ammalata / sarebbe venuta"] },
+{ "id": "q6", "text": "Se voi ___ ___ (ascoltare) il mio consiglio, non ___ ___ (fare) questo errore!", "correct": "aveste ascoltato / avreste fatto", "options": ["aveste ascoltato / avreste fatto", "avreste ascoltato / avreste fatto", "ascoltavate / facevate"] },
+{ "id": "q7", "text": "I ragazzi (maschile plurale) ___ ___ (arrivare) puntuali se non ___ ___ (trovare) un incidente sull'autostrada.", "correct": "sarebbero arrivati / avessero trovato", "options": ["avrebbero arrivati / avessero trovato", "sarebbero arrivati / avessero trovato", "sarebbero arrivati / avrebbero trovato"] },
+{ "id": "q8", "text": "Se avessi preso l'ombrello stamattina, adesso non ___ (essere — conseguenza nel presente) tutto bagnato!", "correct": "sarei", "options": ["fossi", "sarò", "sarei"] },
+{ "id": "q9", "text": "Non ___ ___ (comprare, io) quella giacca se ___ ___ (vedere) prima quel difetto sulla manica.", "correct": "avrei comprato / avessi visto", "options": ["avrei comprato / avessi visto", "avessi comprato / avrei visto", "compravo / vedevo"] },
+{ "id": "q10", "text": "Se i miei genitori ___ ___ (vivere) in Francia, oggi io ___ (parlare) francese fin dall'infanzia.", "correct": "avessero vissuto / parlerei", "options": ["avrebbero vissuto / parlerei", "avessero vissuto / parlerei", "vivevano / parlavo"] }
+]
+},
+{
+"id": "0085",
+"titre": "La forma passiva al presente",
+"definition": "Nella forma passiva il soggetto grammaticale subisce l'azione invece di compierla. Si può trasformare in passiva solo una frase attiva con un verbo transitivo (con complemento oggetto). Al presente si forma con 'essere' al presente (sono, sei, è, siamo, siete, sono) + il participio passato concordato con il nuovo soggetto, mentre chi compie l'azione (agente) è introdotto da 'da'.",
+"examples": [
+"Attivo: Il meccanico ripara la macchina. -> Passivo: La macchina è riparata dal meccanico."
+],
+"exampleSentences": [
+"Il pane fresco è preparato dal fornaio ogni mattina.",
+"I musei nazionali sono visitati da migliaia di turisti ogni anno.",
+"La lezione è spiegata con grande chiarezza dal professore."
+],
+"instruction": "Scegli la forma corretta del passivo al presente o la preposizione d'agente:",
+"questions": [
+{ "id": "q1", "text": "Trasforma al passivo: 'Gli studenti leggono molti libri.' -> 'Molti libri ___ ___ dagli studenti.'", "correct": "sono letti", "options": ["sono letto", "sono letti", "hanno letti"] },
+{ "id": "q2", "text": "Quale preposizione introduce il complemento d'agente (chi compie l'azione) nella frase passiva ('Il quadro è dipinto ___ un artista famoso')?", "correct": "da (semplice o articolata: dal, dalla, dai, dagli, dalle)", "options": ["di", "per", "da (semplice o articolata: dal, dalla, dai, dagli, dalle)"] },
+{ "id": "q3", "text": "La cena (femminile singolare) ___ ___ (preparare) da mia madre ogni sera.", "correct": "è preparata", "options": ["è preparata", "è preparato", "ha preparata"] },
+{ "id": "q4", "text": "Le lettere (femminile plurale) ___ ___ (consegnare) dal postino ogni mattina.", "correct": "sono consegnate", "options": ["sono consegnati", "sono consegnate", "è consegnata"] },
+{ "id": "q5", "text": "Trasforma al passivo: 'Il direttore firma i documenti.' -> 'I documenti sono firmati ___ direttore (da + il).'", "correct": "dal", "options": ["del", "al", "dal"] },
+{ "id": "q6", "text": "Quali verbi possono essere trasformati dalla forma attiva a quella passiva?", "correct": "solo i verbi transitivi (che reggono un complemento oggetto diretto)", "options": ["solo i verbi transitivi (che reggono un complemento oggetto diretto)", "tutti i verbi, inclusi 'andare' e 'dormire'", "solo i verbi riflessivi"] },
+{ "id": "q7", "text": "Questo giornale (maschile singolare) ___ ___ (leggere) da moltissime persone.", "correct": "è letto", "options": ["è letto", "è letta", "sono letti"] },
+{ "id": "q8", "text": "Le finestre dell'aula (femminile plurale) ___ ___ (aprire) ogni mattina dal custode.", "correct": "sono aperte", "options": ["sono aperti", "sono aperte", "è aperta"] },
+{ "id": "q9", "text": "Trasforma al passivo: 'La professoressa corregge gli esercizi.' -> 'Gli esercizi sono corretti ___ professoressa (da + la).'", "correct": "dalla", "options": ["della", "alla", "dalla"] },
+{ "id": "q10", "text": "In una frase passiva, con quale elemento concorda sempre il participio passato?", "correct": "con il soggetto grammaticale (che subisce l'azione)", "options": ["con il complemento d'agente", "con il soggetto grammaticale (che subisce l'azione)", "resta sempre invariabile in '-o'"] }
+]
+},
+{
+    "id": "0086",
+    "titre": "La forma passiva al passato",
+    "definition": "La forma passiva al passato si costruisce coniugando l'ausiliare 'essere' al tempo passato desiderato + il participio passato del verbo principale concordato con il soggetto: passato prossimo ('è stato / è stata / sono stati / sono state + participio'), imperfetto ('era / erano + participio') e passato remoto ('fu / furono + participio').",
+    "examples": [
+      "Passato prossimo: La lettera è stata scritta ieri. / Imperfetto: Il ponte era controllato ogni anno. / Passato remoto: Roma fu fondata nel 753 a.C."
+    ],
+    "exampleSentences": [
+      "I biglietti per il concerto sono stati venduti in meno di un'ora.",
+      "La Divina Commedia fu scritta da Dante Alighieri.",
+      "La finestra era stata aperta prima del nostro arrivo."
+    ],
+    "instruction": "Scegli la forma corretta del passivo al passato:",
+    "questions": [
+      { "id": "q1", "text": "Passato prossimo passivo: 'La casa (femminile singolare) ___ ___ ___ (costruire) nel 2018.'", "correct": "è stata costruita", "options": ["è stato costruito", "è stata costruita", "ha stata costruita"] },
+      { "id": "q2", "text": "Passato remoto passivo: 'L'America (femminile singolare) ___ ___ (scoprire) da Cristoforo Colombo nel 1492.'", "correct": "fu scoperta", "options": ["fu scoperto", "era scoperta", "fu scoperta"] },
+      { "id": "q3", "text": "Passato prossimo passivo: 'I pacchi (maschile plurale) ___ ___ ___ (consegnare) stamattina presto.'", "correct": "sono stati consegnati", "options": ["sono stati consegnati", "sono state consegnate", "hanno stati consegnati"] },
+      { "id": "q4", "text": "Imperfetto passivo: 'In passato le lettere (femminile plurale) ___ ___ (trasportare) a cavallo.'", "correct": "erano trasportate", "options": ["erano trasportati", "erano trasportate", "sono trasportate"] },
+      { "id": "q5", "text": "Passato prossimo passivo: 'Le domande dell'esame (femminile plurale) ___ ___ ___ (preparare) dal professore.'", "correct": "sono state preparate", "options": ["sono stati preparate", "hanno state preparate", "sono state preparate"] },
+      { "id": "q6", "text": "Passato remoto passivo: 'I Giochi Olimpici del 1960 ___ ___ (organizzare, maschile plurale) a Roma.'", "correct": "furono organizzati", "options": ["furono organizzati", "fu organizzato", "erano organizzati"] },
+      { "id": "q7", "text": "Come si coniuga l'ausiliare 'essere' nel passivo al passato prossimo con un soggetto femminile singolare ('La torta')?", "correct": "è stata + participio in '-a' ('La torta è stata mangiata')", "options": ["è stato + participio in '-o'", "è stata + participio in '-a' ('La torta è stata mangiata')", "ha stata + participio in '-a'"] },
+      { "id": "q8", "text": "Passato prossimo passivo: 'Il ladro (maschile singolare) ___ ___ ___ (arrestare) dalla polizia ieri sera.'", "correct": "è stato arrestato", "options": ["è stata arrestata", "ha stato arrestato", "è stato arrestato"] },
+      { "id": "q9", "text": "Imperfetto passivo: 'Durante i lavori, la strada principale (femminile singolare) ___ ___ (chiudere) al traffico.'", "correct": "era chiusa", "options": ["era chiusa", "era chiuso", "fu chiusa"] },
+      { "id": "q10", "text": "Passato prossimo passivo: 'Tutti gli invitati (maschile plurale) ___ ___ ___ (accogliere) con grande calore.'", "correct": "sono stati accolti", "options": ["sono state accolte", "sono stati accolti", "hanno stati accolti"] }
+    ]
+  },
+  {
+    "id": "0087",
+    "titre": "La forma passiva con venire e essere",
+    "definition": "Nei tempi semplici (presente, imperfetto, futuro, condizionale presente, congiuntivo presente e imperfetto), l'ausiliare 'essere' può essere sostituito dal verbo 'venire' (viene, veniva, verrà, verrebbe, venga, venisse + participio passato). 'Venire' sottolinea l'azione dinamica mentre si svolge, evitando l'ambiguità con lo stato risultante espresso da 'essere' (La porta è chiusa = stato vs La porta viene chiusa = azione). Nei tempi composti 'venire' NON si usa mai: si usa solo 'essere'.",
+    "examples": [
+      "Tempi semplici (azione dinamica): Il museo viene aperto alle 9. / I compiti verranno corretti domani. | Tempi composti (solo essere): Il museo è stato aperto."
+    ],
+    "exampleSentences": [
+      "Ogni giorno migliaia di messaggi vengono inviati in tutto il mondo.",
+      "Domani il nuovo ospedale verrà inaugurato dal ministro.",
+      "La sala viene pulita ogni sera dopo la chiusura."
+    ],
+    "instruction": "Scegli la forma corretta del passivo con 'venire' o 'essere':",
+    "questions": [
+      { "id": "q1", "text": "Azione dinamica al presente: 'In questa fabbrica le automobili ___ ___ (assemblare, femm. plur.) da robot moderni.'", "correct": "vengono assemblate", "options": ["vengono assemblati", "vengono assemblate", "sono state assemblate"] },
+      { "id": "q2", "text": "Futuro passivo con 'venire': 'I risultati del concorso ___ ___ (pubblicare, masch. plur.) lunedì prossimo.'", "correct": "verranno pubblicati", "options": ["verranno pubblicate", "saranno stati pubblicati", "verranno pubblicati"] },
+      { "id": "q3", "text": "In quale tipo di tempi verbali è VIETATO usare 'venire' al posto di 'essere' per formare il passivo?", "correct": "nei tempi composti (es. passato prossimo, trapassato prossimo: si usa solo 'essere')", "options": ["al presente indicativo", "nei tempi composti (es. passato prossimo, trapassato prossimo: si usa solo 'essere')", "al futuro semplice"] },
+      { "id": "q4", "text": "Qual è la differenza di sfumatura tra 'Il negozio è chiuso alle 19' e 'Il negozio viene chiuso alle 19'?", "correct": "'è chiuso' può indicare lo stato risultante, mentre 'viene chiuso' sottolinea chiaramente l'azione dinamica di chiudere", "options": ["'viene chiuso' si riferisce al passato", "'è chiuso' può indicare lo stato risultante, mentre 'viene chiuso' sottolinea chiaramente l'azione dinamica di chiudere", "non esiste alcuna differenza grammaticale"] },
+      { "id": "q5", "text": "Imperfetto passivo con 'venire': 'Ogni mattina il giornale ___ ___ (portare, masch. sing.) direttamente a casa.'", "correct": "veniva portato", "options": ["veniva portato", "veniva portata", "è venuto portato"] },
+      { "id": "q6", "text": "Passato prossimo passivo (tempo composto -> solo 'essere'!): 'Il contratto ___ ___ ___ (firmare, masch. sing.) ieri.'", "correct": "è stato firmato", "options": ["è venuto firmato", "ha stato firmato", "è stato firmato"] },
+      { "id": "q7", "text": "Presente passivo con 'venire': 'Questi prodotti artigianali ___ ___ (esportare, masch. plur.) in tutta Europa.'", "correct": "vengono esportati", "options": ["vengono esportati", "viene esportato", "vengono esportate"] },
+      { "id": "q8", "text": "Condizionale presente passivo con 'venire': 'Senza il vostro aiuto, il progetto non ___ ___ (realizzare, masch. sing.).'", "correct": "verrebbe realizzato", "options": ["verrà realizzato", "verrebbe realizzato", "veniva realizzato"] },
+      { "id": "q9", "text": "Quale ausiliare si usa anche per esprimere dovere/necessità nella forma passiva ('Questo modulo ___ compilato in stampatello')?", "correct": "andare ('va compilato' = deve essere compilato)", "options": ["stare ('sta compilato')", "andare ('va compilato' = deve essere compilato)", "fare ('fa compilato')"] },
+      { "id": "q10", "text": "Presente passivo con 'venire': 'La biblioteca ___ ___ (frequentare, femm. sing.) da molti studenti universitari.'", "correct": "viene frequentata", "options": ["viene frequentato", "vengono frequentate", "viene frequentata"] }
+    ]
+  },
+  {
+    "id": "0088",
+    "titre": "Il si passivante",
+    "definition": "Il 'si passivante' è un modo molto frequente in italiano per esprimere un valore passivo con soggetto non animato (cose, oggetti, idee) senza nominare chi compie l'azione. Si costruisce con 'si + verbo alla 3ª persona singolare' se il soggetto è singolare (Qui si vende pane fresco), e con 'si + verbo alla 3ª persona plurale' se il soggetto è plurale (Qui si vendono giornali).",
+    "examples": [
+      "Singolare: In Italia si mangia molta pasta. / Plurale: In Italia si mangiano molti spaghetti. / Passato prossimo: Si sono vendute tutte le case."
+    ],
+    "exampleSentences": [
+      "In questa libreria si trovano ottimi dizionari bilingui.",
+      "Dal balcone si vedono le montagne all'orizzonte.",
+      "Ieri si sono discussi molti argomenti importanti durante la riunione."
+    ],
+    "instruction": "Scegli la forma corretta del 'si passivante' concordata con il soggetto:",
+    "questions": [
+      { "id": "q1", "text": "In questo negozio ___ ___ (vendere + 'scarpe italiane', femm. plur.) scarpe italiane di alta qualità.", "correct": "si vendono", "options": ["si vende", "si vendono", "si vendano"] },
+      { "id": "q2", "text": "Da questa finestra ___ ___ (vedere + 'il mare', masch. sing.) il mare azzurro.", "correct": "si vede", "options": ["si vedono", "si vede", "ci vede"] },
+      { "id": "q3", "text": "In Camerun ___ ___ (coltivare + 'cacao e caffè', plurale) cacao e caffè di ottima qualità.", "correct": "si coltivano", "options": ["si coltiva", "si coltivono", "si coltivano"] },
+      { "id": "q4", "text": "Passato prossimo con 'si passivante' (ausiliare 'essere' + accordo con 'molti biglietti', masch. plur.): 'Ieri ___ ___ ___ molti biglietti.'", "correct": "si sono venduti", "options": ["si sono venduti", "si è venduto", "si hanno venduti"] },
+      { "id": "q5", "text": "In questa pasticceria ___ ___ (preparare + 'una torta al cioccolato', femm. sing.) una torta al cioccolato squisita.", "correct": "si prepara", "options": ["si preparano", "si prepara", "si prepari"] },
+      { "id": "q6", "text": "Per preparare questo piatto tradizionale ___ ___ (usare + 'spezie naturali', femm. plur.) spezie naturali.", "correct": "si usano", "options": ["si usa", "si usino", "si usano"] },
+{ "id": "q7", "text": "Come concorda il verbo nel 'si passivante' quando il soggetto che segue è al plurale ('___ le finestre')?", "correct": "alla 3ª persona plurale ('Si aprono le finestre')", "options": ["sempre alla 3ª persona singolare ('Si apre le finestre')", "alla 3ª persona plurale ('Si aprono le finestre')", "alla 1ª persona plurale ('Ci apriamo le finestre')"] },
+{ "id": "q8", "text": "In questo ufficio ___ ___ (parlare + 'tre lingue straniere', femm. plur.) tre lingue straniere.", "correct": "si parlano", "options": ["si parlano", "si parla", "si parlono"] },
+{ "id": "q9", "text": "Passato prossimo con 'si passivante' (soggetto femm. plur. 'tutte le stanze'): 'Stamattina ___ ___ ___ tutte le stanze.'", "correct": "si sono pulite", "options": ["si è pulita", "si sono puliti", "si sono pulite"] },
+{ "id": "q10", "text": "Al mercato centrale ___ ___ (trovare + 'frutta fresca', femm. sing.) frutta fresca tutto l'anno.", "correct": "si trova", "options": ["si trovano", "si trova", "si trovi"] }
+]
+},
+{
+"id": "0089",
+"titre": "Il si impersonale e il si passivante",
+"definition": "Il 'si impersonale' si usa con verbi intransitivi o verbi transitivi senza oggetto espresso e vuole sempre la 3ª persona singolare (In vacanza si dorme bene; Qui si studia). Il 'si passivante' si usa invece con verbi transitivi seguiti da un soggetto paziente esplicito e concorda con esso al singolare o al plurale (Qui si legge un libro / Qui si leggono molti libri).",
+"examples": [
+"Si impersonale: Si parte alle otto. / Si mangia bene qui. | Si passivante: Si mangiano ottimi piatti qui."
+],
+"exampleSentences": [
+"Quando si viaggia, si imparano molte cose nuove (impersonale + passivante plurale).",
+"In biblioteca si lavora in silenzio (impersonale).",
+"In questa scuola si studiano due lingue straniere (passivante plurale)."
+],
+"instruction": "Scegli la forma corretta distinguendo tra 'si impersonale' e 'si passivante':",
+"questions": [
+{ "id": "q1", "text": "Si impersonale (verbo intransitivo 'partire'): 'Domani mattina ___ ___ alle sette in punto.'", "correct": "si parte", "options": ["si partono", "si parte", "ci parte"] },
+{ "id": "q2", "text": "Si passivante (verbo transitivo + soggetto plurale 'molti monumenti'): 'A Roma ___ ___ molti monumenti antichi.'", "correct": "si visitano", "options": ["si visita", "si visitino", "si visitano"] },
+{ "id": "q3", "text": "Passato prossimo del 'si impersonale' (verbo intransitivo 'lavorare' -> participio invariabile in '-o'): 'Ieri ___ ___ ___ fino a tardi.'", "correct": "si è lavorato", "options": ["si è lavorato", "si sono lavorati", "si ha lavorato"] },
+{ "id": "q4", "text": "Passato prossimo del 'si passivante' (soggetto plurale 'molti errori' -> participio concordato in '-i'): 'Nel testo ___ ___ ___ molti errori.'", "correct": "si sono fatti", "options": ["si è fatto", "si sono fatti", "si sono fatte"] },
+{ "id": "q5", "text": "Si impersonale + infinito ('potere'): 'Da qui non ___ ___ uscire senza permesso.'", "correct": "si può", "options": ["si possono", "si può", "si potere"] },
+{ "id": "q6", "text": "Si passivante + modale ('potere' concordato con 'questi esercizi', masch. plur.): 'Questi esercizi ___ ___ fare facilmente.'", "correct": "si possono", "options": ["si può", "si possono", "ci possono"] },
+{ "id": "q7", "text": "Quale frase contiene un 'si impersonale' (senza oggetto diretto)?", "correct": "'In campagna si vive in modo molto tranquillo.'", "options": ["'In campagna si vive in modo molto tranquillo.'", "'In campagna si coltivano ortaggi biologici.'", "'In campagna si vendono molte villette.'"] },
+{ "id": "q8", "text": "Si impersonale con aggettivo predicativo (l'aggettivo va sempre al maschile plurale!): 'Quando si viaggia molto, si diventa ___ (esperto).'", "correct": "esperti", "options": ["esperto", "esperta", "esperti"] },
+{ "id": "q9", "text": "Si passivante con soggetto singolare ('la risposta'): 'Non ___ ___ ancora la risposta definitiva.'", "correct": "si sa", "options": ["si sanno", "si sa", "si sappia"] },
+{ "id": "q10", "text": "Si impersonale con verbo riflessivo ('divertirsi' -> 'ci si'): 'Alla festa di sabato scorso ___ ___ ___ ___ (divertirsi, passato prossimo) moltissimo!'", "correct": "ci si è divertiti", "options": ["si si è divertiti", "ci si è divertiti", "ci si ha divertito"] }
+]
+},
+{
+"id": "0090",
+"titre": "I pronomi relativi: il quale, la quale, i quali e le quali",
+"definition": "I pronomi relativi 'il quale' (masch. sing.), 'la quale' (femm. sing.), 'i quali' (masch. plur.) e 'le quali' (femm. plur.) concordano in genere e numero con il nome a cui si riferiscono. Si usano soprattutto dopo una preposizione al posto di 'cui' (con cui = con il quale / con la quale; di cui = del quale / della quale) per evitare ambiguità quando nella frase ci sono più nomi di genere o numero diverso.",
+"examples": [
+"L'amico con il quale (con cui) studio è Marco. / La professoressa della quale (di cui) ti parlavo è molto brava."
+],
+"exampleSentences": [
+"Ho incontrato la sorella di Paolo, la quale (chiarisce che si tratta della sorella!) lavora a Douala.",
+"I colleghi con i quali collaboro sono molto competenti.",
+"La città nella quale sono nato si trova sull'altopiano."
+],
+"instruction": "Scegli la forma corretta di 'il quale, la quale, i quali, le quali' (anche con preposizione):",
+"questions": [
+{ "id": "q1", "text": "Il ragazzo con ___ (il ragazzo = maschile singolare) ho parlato poco fa è il rappresentante degli studenti.", "correct": "il quale", "options": ["la quale", "il quale", "i quali"] },
+{ "id": "q2", "text": "Le ragazze con ___ (le ragazze = femminile plurale) dividiamo l'appartamento sono molto ordinate.", "correct": "le quali", "options": ["i quali", "la quale", "le quali"] },
+{ "id": "q3", "text": "Combina 'di + il quale' ('Il progetto ___ (di + il quale) ti ho parlato è stato approvato'):", "correct": "del quale", "options": ["del quale", "della quale", "dei quali"] },
+{ "id": "q4", "text": "Combina 'in + la quale' ('L'università ___ (in + la quale) studiamo ha una grande biblioteca'):", "correct": "nella quale", "options": ["nel quale", "nella quale", "nelle quali"] },
+{ "id": "q5", "text": "Perché si preferisce talvolta 'il quale / la quale' rispetto all'invariabile 'che' o 'cui'?", "correct": "perché indica chiaramente genere e numero, evitando ambiguità tra due possibili antecedenti", "options": ["perché si usa solo nelle domande", "perché indica chiaramente genere e numero, evitando ambiguità tra due possibili antecedenti", "perché 'che' non può mai essere usato come soggetto"] },
+{ "id": "q6", "text": "Combina 'a + i quali' ('Gli amici ___ (a + i quali) ho mandato l'invito hanno già confermato'):", "correct": "ai quali", "options": ["alle quali", "al quale", "ai quali"] },
+{ "id": "q7", "text": "Ho parlato con il padre di Giulia, ___ (riferito al padre = maschile singolare) mi ha dato ottimi consigli.", "correct": "il quale", "options": ["il quale", "la quale", "i quali"] },
+{ "id": "q8", "text": "Combina 'su + le quali' ('Le sedie ___ (su + le quali) siete seduti sono antiche'):", "correct": "sulle quali", "options": ["sui quali", "sulla quale", "sulle quali"] },
+{ "id": "q9", "text": "L'azienda per ___ (l'azienda = femminile singolare) lavora mio fratello è internazionale.", "correct": "la quale", "options": ["il quale", "la quale", "le quali"] },
+{ "id": "q10", "text": "Combina 'da + gli / i quali' ('I paesi ___ (da + i quali) provengono gli studenti sono venti'):", "correct": "dai quali", "options": ["dalle quali", "dal quale", "dai quali"] }
+]
+},
+{
+    "id": "0091",
+    "titre": "Le frasi relative restrittive ed esplicative",
+    "definition": "Le proposizioni relative si dividono in due tipi secondo la loro funzione logica e la punteggiatura: 1) le relative restrittive (o limitative) non hanno virgole e restringono il significato dell'antecedente, risultando indispensabili per identificarlo (Gli studenti che studiano passano l'esame); 2) le relative esplicative (o appositive) sono racchiuse tra virgole e aggiungono un'informazione accessoria su un elemento già ben identificato (Mia madre, che è medico, lavora in ospedale).",
+    "examples": [
+      "Restrittiva (senza virgole): I libri che sono sul tavolo sono miei. / Esplicativa (tra virgole): Yaoundé, che è la capitale del Camerun, ha sette colli."
+    ],
+    "exampleSentences": [
+      "Gli amici che abitano lontano ci scrivono spesso (restrittiva: solo quelli che abitano lontano).",
+      "Mio fratello Luca, che vive a Douala, viene a trovarci domenica (esplicativa: ho un solo fratello Luca).",
+      "La città in cui sono nato è molto tranquilla (restrittiva)."
+    ],
+    "instruction": "Scegli la risposta corretta sulle frasi relative restrittive ed esplicative:",
+    "questions": [
+      { "id": "q1", "text": "Quale frase contiene una proposizione relativa ESPLICATIVA (informazione aggiuntiva tra virgole)?", "correct": "Dante Alighieri, che nacque a Firenze nel 1265, scrisse la Divina Commedia.", "options": ["I ragazzi che giocano in cortile sono miei cugini.", "Dante Alighieri, che nacque a Firenze nel 1265, scrisse la Divina Commedia.", "La borsa che ho comprato ieri è di pelle."] },
+      { "id": "q2", "text": "Qual è la differenza di significato tra 'Gli studenti che hanno studiato sono usciti' e 'Gli studenti, che hanno studiato, sono usciti'?", "correct": "senza virgole significa solo quelli che hanno studiato; con le virgole significa che tutti gli studenti hanno studiato e sono usciti", "options": ["non c'è alcuna differenza di significato", "senza virgole significa solo quelli che hanno studiato; con le virgole significa che tutti gli studenti hanno studiato e sono usciti", "con le virgole la frase diventa negativa"] },
+      { "id": "q3", "text": "Come si distingue graficamente una relativa esplicativa da una restrittiva?", "correct": "la relativa esplicativa è isolata da virgole, mentre la restrittiva non ha virgole", "options": ["la relativa esplicativa usa sempre il punto esclamativo", "la relativa esplicativa è isolata da virgole, mentre la restrittiva non ha virgole", "la restrittiva si mette sempre tra parentesi"] },
+      { "id": "q4", "text": "Quale frase contiene una proposizione relativa RESTRITTIVA (indispensabile per identificare il nome)?", "correct": "Il treno che parte alle otto è un treno veloce.", "options": ["Roma, che è la capitale d'Italia, ha monumenti millenari.", "Mia nonna, che ha ottantacinque anni, cucina benissimo.", "Il treno che parte alle otto è un treno veloce."] },
+      { "id": "q5", "text": "In quale tipo di relativa si può usare talvolta il congiuntivo per esprimere un requisito ideale o ipotetico ('Cerco qualcuno che ___ parlare tre lingue')?", "correct": "nella relativa restrittiva con antecedente indeterminato ('sappia')", "options": ["nella relativa restrittiva con antecedente indeterminato ('sappia')", "mai in nessuna frase relativa", "solo nelle relative esplicative"] },
+      { "id": "q6", "text": "Identifica il tipo di relativa: 'Il Monte Camerun, che è il vulcano più alto dell'Africa occidentale, attira molti escursionisti.'", "correct": "relativa esplicativa (il Monte Camerun è già univocamente identificato)", "options": ["relativa restrittiva", "relativa esplicativa (il Monte Camerun è già univocamente identificato)", "proposizione finale"] },
+      { "id": "q7", "text": "Quale pronome relativo NON può essere usato come soggetto in una relativa restrittiva?", "correct": "cui (si usa 'che' oppure 'il quale')", "options": ["che", "cui (si usa 'che' oppure 'il quale')", "il quale"] },
+      { "id": "q8", "text": "Identifica il tipo di relativa: 'Le persone che rispettano l'ambiente riciclano i rifiuti.'", "correct": "relativa restrittiva (limita il discorso a quel gruppo di persone)", "options": ["relativa restrittiva (limita il discorso a quel gruppo di persone)", "relativa esplicativa", "proposizione concessiva"] },
+      { "id": "q9", "text": "Perché una relativa esplicativa può essere eliminata senza rendere incompleta la frase principale?", "correct": "perché fornisce solo un dettaglio accessorio su un nome già ben definito", "options": ["perché non contiene mai un verbo", "perché fornisce solo un dettaglio accessorio su un nome già ben definito", "perché è sempre falsa"] },
+      { "id": "q10", "text": "Scegli la punteggiatura corretta per una frase con nome proprio: 'Giulia ___ che studia medicina ___ farà un tirocinio in ospedale.'", "correct": ", / , (virgola prima e dopo la relativa esplicativa)", "options": ["nessuna virgola", "; / :", ", / , (virgola prima e dopo la relativa esplicativa)"] }
+    ]
+  },
+  {
+    "id": "0092",
+    "titre": "La forma causativa: fare e lasciare + infinito",
+    "definition": "Le costruzioni causative 'fare + infinito' (far fare qualcosa a qualcuno) e 'lasciare + infinito' (permettere a qualcuno di fare qualcosa) indicano che il soggetto provoca o permette un'azione compiuta da un'altra persona. Se l'infinito è intransitivo (senza oggetto), chi compie l'azione va come oggetto diretto (Faccio ridere Marco -> Lo faccio ridere); se l'infinito ha un proprio complemento oggetto, chi compie l'azione è introdotto da 'a' o 'da' (Faccio riparare l'auto al meccanico -> Gliela faccio riparare).",
+    "examples": [
+      "Faccio entrare gli ospiti. / Faccio tagliare i capelli al parrucchiere. / Lascio giocare i bambini in giardino."
+    ],
+    "exampleSentences": [
+      "Domani porto la macchina in officina e la faccio controllare dal meccanico.",
+      "La mamma lascia guardare i cartoni animati ai bambini dopo i compiti.",
+      "Questo comico fa ridere tutto il pubblico!"
+    ],
+    "instruction": "Scegli la costruzione causativa corretta con 'fare' o 'lasciare' + infinito:",
+    "questions": [
+      { "id": "q1", "text": "Infinito con complemento oggetto ('i compiti'): 'L'insegnante fa fare i compiti ___ studenti (a + gli).'", "correct": "agli", "options": ["gli", "agli", "dagli"] },
+      { "id": "q2", "text": "Infinito intransitivo ('entrare' senza oggetto): 'La segretaria ___ ___ (fare + entrare) il prossimo candidato.'", "correct": "fa entrare", "options": ["fa entrare", "lascia entrato", "fa entrato"] },
+      { "id": "q3", "text": "Sostituisci con il pronome diretto ('i bambini' = masch. plur., verbo intransitivo 'giocare'): '___ lascio giocare in cortile.'", "correct": "Li", "options": ["Gli", "Li", "Le"] },
+      { "id": "q4", "text": "Sostituisci con il pronome indiretto ('a Marco' = masch. sing., verbo con oggetto 'leggere la lettera'): '___ faccio leggere la lettera appena arriva.'", "correct": "Gli", "options": ["Lo", "La", "Gli"] },
+      { "id": "q5", "text": "Qual è il significato della costruzione 'lasciare + infinito' ('Lascio uscire il cane in giardino')?", "correct": "permettere o consentire che qualcuno compia un'azione senza impedirla", "options": ["obbligare qualcuno con la forza", "permettere o consentire che qualcuno compia un'azione senza impedirla", "vietare un'azione"] },
+      { "id": "q6", "text": "Passato prossimo di 'fare + infinito' (ausiliare 'avere'): 'Ieri io ___ ___ ___ (far + lavare) la macchina all'autolavaggio.'", "correct": "ho fatto lavare", "options": ["sono fatto lavare", "ho fatto lavata", "ho fatto lavare"] },
+      { "id": "q7", "text": "Dove si collocano i pronomi atoni (lo, la, gli, le...) nelle costruzioni con 'fare' e 'lasciare' + infinito?", "correct": "sempre PRIMA del verbo 'fare' o 'lasciare' (es. 'Lo faccio venire', 'Glielo lascio prendere')", "options": ["sempre PRIMA del verbo 'fare' o 'lasciare' (es. 'Lo faccio venire', 'Glielo lascio prendere')", "sempre attaccati alla fine dell'infinito ('Faccio venirlo')", "tra 'fare' e l'infinito ('Faccio lo venire')"] },
+      { "id": "q8", "text": "Mio padre ___ ___ ___ (far + costruire) questa casa da un bravo architetto dieci anni fa.", "correct": "ha fatto costruire", "options": ["ha fatto costruire", "è fatto costruire", "ha fatta costruire"] },
+      { "id": "q9", "text": "Non ___ ___ (lasciare, tu — imperativo negativo 'non lasciare') raffreddare la minestra: mangiala subito!", "correct": "lasciare", "options": ["lasci", "lasciare", "lascia"] },
+      { "id": "q10", "text": "Con i verbi riflessivi dopo 'fare' o 'lasciare' (es. 'sbrigarsi'), il pronome riflessivo:", "correct": "sparisce davanti all'infinito ('Faccio sbrigare i ragazzi', non 'Faccio sbrigarsi')", "options": ["resta sempre attaccato all'infinito", "sparisce davanti all'infinito ('Faccio sbrigare i ragazzi', non 'Faccio sbrigarsi')", "si raddoppia"] }
+    ]
+  },
+  {
+    "id": "0093",
+    "titre": "Il discorso diretto e indiretto",
+    "definition": "Il discorso diretto riporta testualmente le parole pronunciate da qualcuno tra virgolette o dopo i due punti (Marco dice: «Domani parto per Roma»). Il discorso indiretto riferisce il contenuto delle parole integrandole in una frase subordinata introdotta da 'che' (per affermazioni), 'se' o un interrogativo (per domande) e 'di + infinito' (per ordini o consigli).",
+    "examples": [
+      "Affermazione: Giulia dice: «Sono stanca» -> Giulia dice che è stanca. / Domanda: Mi chiede: «Vieni?» -> Mi chiede se vengo. / Ordine: Dice: «Chiudi la porta!» -> Dice di chiudere la porta."
+    ],
+    "exampleSentences": [
+      "Il professore ha detto che l'esame si terrà lunedì prossimo.",
+      "Marco mi ha chiesto se avevo già letto quel libro.",
+      "La mamma ha detto ai bambini di lavarsi le mani prima di cena."
+    ],
+    "instruction": "Scegli la struttura corretta del discorso indiretto:",
+"questions": [
+{ "id": "q1", "text": "Come si introduce nel discorso indiretto una frase imperativa (un ordine o un consiglio, es. 'Il medico dice: Riposati!')?", "correct": "con 'di' + infinito ('Il medico dice di riposarsi')", "options": ["con 'se' + indicativo", "con 'di' + infinito ('Il medico dice di riposarsi')", "con 'che' + imperativo"] },
+{ "id": "q2", "text": "Trasforma la domanda chiusa: 'Anna chiede a Luca: «Hai fame?»' -> 'Anna chiede a Luca ___ ha fame.'", "correct": "se", "options": ["che", "se", "di"] },
+{ "id": "q3", "text": "Trasforma l'affermazione al presente: 'Paolo dice: «Io abito a Soa».' -> 'Paolo dice ___ abita a Soa.'", "correct": "che", "options": ["se", "di", "che"] },
+{ "id": "q4", "text": "Trasforma la domanda aperta: 'Il vigile ci chiede: «Dove andate?»' -> 'Il vigile ci chiede ___ andiamo.'", "correct": "dove", "options": ["se dove", "che dove", "dove"] },
+{ "id": "q5", "text": "Trasforma l'ordine negativo: 'La professoressa dice agli studenti: «Non parlate!»' -> 'La professoressa dice agli studenti ___ ___ parlare.'", "correct": "di non", "options": ["di non", "che non", "non di"] },
+{ "id": "q6", "text": "Quando il verbo introduttore è al presente ('Marco dice che...'), i tempi verbali della frase riportata:", "correct": "rimangono invariati rispetto al discorso diretto (cambiano solo i pronomi e i possessivi)", "options": ["devono sempre passare al trapassato", "rimangono invariati rispetto al discorso diretto (cambiano solo i pronomi e i possessivi)", "vanno sempre al gerundio"] },
+{ "id": "q7", "text": "Trasforma: 'Giulia dice a Marco: «Prestami la tua penna!»' -> 'Giulia chiede a Marco ___ prestarle la sua penna.'", "correct": "di", "options": ["che", "se", "di"] },
+{ "id": "q8", "text": "Trasforma: 'I ragazzi chiedono: «A che ora inizia il concerto?»' -> 'I ragazzi chiedono ___ inizia il concerto.'", "correct": "a che ora", "options": ["se a che ora", "a che ora", "che a che ora"] },
+{ "id": "q9", "text": "Trasforma: 'Elena dice: «Io e mio fratello partiamo domani».' -> 'Elena dice che ___ e ___ fratello partono domani.'", "correct": "lei / suo", "options": ["io / mio", "lei / suo", "lui / loro"] },
+{ "id": "q10", "text": "Quale verbo introduttore NON si usa per riferire una domanda nel discorso indiretto?", "correct": "ordinare (si usano 'chiedere', 'domandare', 'voler sapere')", "options": ["chiedere", "domandare", "ordinare (si usano 'chiedere', 'domandare', 'voler sapere')"] }
+]
+},
+{
+"id": "0094",
+"titre": "La trasformazione delle frasi dal discorso diretto a quello indiretto",
+"definition": "Quando il verbo introduttore del discorso indiretto è al passato ('ha detto', 'disse', 'chiedeva'), oltre ai pronomi e agli aggettivi possessivi cambiano anche i tempi verbali e gli indicatori di tempo e luogo: presente -> imperfetto; passato prossimo -> trapassato prossimo; futuro semplice -> condizionale passato; 'oggi' -> 'quel giorno'; 'ieri' -> 'il giorno prima'; 'domani' -> 'il giorno dopo'; 'qui' -> 'lì'.",
+"examples": [
+"Diretto: «Oggi sono stanco» -> Indiretto: Ha detto che quel giorno era stanco. / Diretto: «Domani partirò» -> Indiretto: Ha detto che il giorno dopo sarebbe partito."
+],
+"exampleSentences": [
+"Marco ha detto che il giorno prima aveva visto un bellissimo film.",
+"Giulia ha promesso che il giorno seguente ci avrebbe telefonato.",
+"L'insegnante ha spiegato che in quel momento non aveva i risultati."
+],
+"instruction": "Scegli la trasformazione corretta al passato dal discorso diretto al discorso indiretto:",
+"questions": [
+{ "id": "q1", "text": "Diretto: 'Marco ha detto: «Domani andrò a Douala».' -> Indiretto: 'Marco ha detto che il giorno dopo ___ ___ a Douala.'", "correct": "sarebbe andato", "options": ["andrà", "sarebbe andato", "andava"] },
+{ "id": "q2", "text": "Diretto: 'Sofia ha detto: «Ieri ho comprato un libro nuovo».' -> Indiretto: 'Sofia ha detto che il giorno prima ___ ___ un libro nuovo.'", "correct": "aveva comprato", "options": ["ha comprato", "comprerebbe", "aveva comprato"] },
+{ "id": "q3", "text": "Diretto: 'Luca disse: «Adesso non ho tempo».' -> Indiretto: 'Luca disse che in quel momento non ___ tempo.'", "correct": "aveva", "options": ["aveva", "ha", "avrà"] },
+{ "id": "q4", "text": "Come si trasforma l'espressione di tempo 'domani' nel discorso indiretto al passato?", "correct": "il giorno dopo / il giorno seguente (o l'indomani)", "options": ["il giorno prima", "quel giorno", "il giorno dopo / il giorno seguente (o l'indomani)"] },
+{ "id": "q5", "text": "Come si trasforma l'espressione di tempo 'ieri' nel discorso indiretto al passato?", "correct": "il giorno prima / il giorno precedente", "options": ["il giorno prima / il giorno precedente", "il giorno dopo", "adesso"] },
+{ "id": "q6", "text": "Diretto: 'Elena mi chiese: «Puoi venire qui oggi?»' -> Indiretto: 'Elena mi chiese se ___ andare ___ ___.'", "correct": "potevo / lì / quel giorno", "options": ["posso / qui / oggi", "potevo / lì / quel giorno", "potrò / lì / il giorno dopo"] },
+{ "id": "q7", "text": "Diretto: 'I ragazzi dissero: «Siamo già arrivati!»' -> Indiretto: 'I ragazzi dissero che ___ già ___.'", "correct": "erano / arrivati", "options": ["sono / arrivati", "avevano / arrivati", "erano / arrivati"] },
+{ "id": "q8", "text": "Diretto: 'La nonna disse: «Questo dolce è molto buono».' -> Indiretto: 'La nonna disse che ___ dolce ___ molto buono.'", "correct": "quel / era", "options": ["quel / era", "questo / è", "quel / sarebbe"] },
+{ "id": "q9", "text": "Come si trasforma il futuro semplice del discorso diretto ('«Ti chiamerò»') quando il verbo introduttore è al passato ('Ha detto che...')?", "correct": "al condizionale passato ('Ha detto che mi avrebbe chiamato')", "options": ["all'imperfetto ('mi chiamava')", "al condizionale passato ('Ha detto che mi avrebbe chiamato')", "al trapassato prossimo ('mi aveva chiamato')"] },
+{ "id": "q10", "text": "Diretto: 'Il direttore annunciò: «La prossima settimana inizieranno i lavori».' -> Indiretto: 'Il direttore annunciò che la settimana seguente ___ ___ i lavori.'", "correct": "sarebbero iniziati", "options": ["inizieranno", "erano iniziati", "sarebbero iniziati"] }
+]
+},
+{
+"id": "0095",
+"titre": "Le proposizioni consecutive",
+"definition": "Le proposizioni consecutive esprimono la conseguenza o il risultato di quanto affermato nella proposizione principale. Nella forma esplicita sono introdotte da 'così... che', 'tanto... che', 'talmente... che', 'a tal punto... che' o 'sicché / cosicché' con l'indicativo (per conseguenze reali) o il congiuntivo (per conseguenze ipotetiche o desiderate). Nella forma implicita (con lo stesso soggetto) si usano 'da + infinito' o 'così da + infinito'.",
+"examples": [
+"Esplicita (indicativo): Faceva così caldo che siamo andati al mare. / Implicita (stesso soggetto): Era così stanco da addormentarsi subito."
+],
+"exampleSentences": [
+"Il film era talmente avvincente che nessuno guardava l'orologio.",
+"Ha piovuto tutta la notte, sicché stamattina le strade erano allagate.",
+"Giulia ha parlato così chiaramente da convincere tutta la commissione."
+],
+"instruction": "Scegli la struttura consecutiva corretta (esplicita o implicita):",
+"questions": [
+{ "id": "q1", "text": "Conseguenza reale (esplicita con indicativo): 'La valigia era ___ pesante ___ non riuscivo a sollevarla.'", "correct": "così (o talmente) / che", "options": ["più / che", "così (o talmente) / che", "così / da"] },
+{ "id": "q2", "text": "Conseguenza implicita (stesso soggetto 'Marco' + infinito): 'Marco era talmente emozionato ___ non ___ (riuscire) a dire una parola.'", "correct": "da / riuscire", "options": ["che / riuscire", "da / riuscire", "per / riuscito"] },
+{ "id": "q3", "text": "Completa con la congiunzione consecutiva che unisce le due frasi: 'Avevamo perso l'ultimo autobus, ___ abbiamo dovuto prendere un taxi.'", "correct": "sicché (cosicché / perciò)", "options": ["benché", "sicché (cosicché / perciò)", "purché"] },
+{ "id": "q4", "text": "Quando si può usare la forma consecutiva implicita 'così... da + infinito'?", "correct": "quando il soggetto della frase principale e quello della consecutiva sono identici", "options": ["quando i due soggetti sono sempre diversi", "quando il soggetto della frase principale e quello della consecutiva sono identici", "solo con verbi al passato remoto"] },
+{ "id": "q5", "text": "Conseguenza reale: 'C'era ___ gente in piazza ___ non si riusciva quasi a camminare.'", "correct": "tanta / che", "options": ["tanta / che", "molta / da", "così / da"] },
+{ "id": "q6", "text": "Conseguenza implicita (stesso soggetto 'noi'): 'Abbiamo lavorato in modo ___ organizzato ___ finire tutto in anticipo.'", "correct": "così / da", "options": ["così / che", "tanto / che", "così / da"] },
+{ "id": "q7", "text": "Conseguenza desiderata o ipotetica (congiuntivo): 'Spiega il concetto in modo tale che tutti lo ___ (capire — congiuntivo presente).'", "correct": "capiscano", "options": ["capiscono", "capiscano", "capire"] },
+{ "id": "q8", "text": "Il caffè era ___ bollente ___ mi sono scottato la lingua!", "correct": "talmente (così) / che", "options": ["talmente (così) / che", "troppo / che", "abbastanza / da"] },
+{ "id": "q9", "text": "Quale locuzione significa 'in modo tale da produrre questo risultato' ('Ha agito ___ evitare qualsiasi polemica')?", "correct": "così da (in modo da) + infinito", "options": ["a causa di", "così da (in modo da) + infinito", "malgrado"] },
+{ "id": "q10", "text": "Ha nevicato per tre giorni consecutivi, ___ tutte le scuole della regione sono rimaste chiuse.", "correct": "cosicché (sicché)", "options": ["sebbene", "affinché", "cosicché (sicché)"] }
+]
+},
+{
+    "id": "0096",
+    "titre": "Le proposizioni concessive",
+    "definition": "Le proposizioni concessive esprimono una circostanza nonostante la quale si verifica ugualmente l'azione della frase principale. Si introducono con 'benché', 'sebbene', 'nonostante', 'malgrado' e 'per quanto' seguiti dal modo congiuntivo, oppure con 'anche se' seguito dall'indicativo (per fatti reali) o dal congiuntivo (per ipotesi).",
+    "examples": [
+      "Benché piova, usciamo lo stesso. / Sebbene avesse studiato poco, ha superato l'esame. / Anche se fa freddo, vado a correre."
+    ],
+    "exampleSentences": [
+      "Nonostante il traffico fosse intenso, siamo arrivati in orario all'aeroporto.",
+      "Anche se non ho molto tempo, ti aiuto volentieri.",
+      "Malgrado fossero molto stanchi, i viaggiatori hanno continuato il cammino."
+    ],
+    "instruction": "Scegli la congiunzione concessiva o la forma verbale corretta:",
+    "questions": [
+      { "id": "q1", "text": "Benché Giulia ___ (avere — congiuntivo presente) molto sonno, ha finito di leggere tutto il capitolo.", "correct": "abbia", "options": ["ha", "abbia", "avrà"] },
+      { "id": "q2", "text": "Quale modo verbale regge la congiunzione 'anche se' quando esprime un fatto reale e certo ('Anche se oggi ___ (piovere), andiamo lo stesso al mercato')?", "correct": "l'indicativo ('piove')", "options": ["l'indicativo ('piove')", "l'imperativo", "l'infinito"] },
+      { "id": "q3", "text": "Sebbene i miei amici ___ ___ (partire — congiuntivo passato, masch. plur.) in ritardo, hanno preso il volo.", "correct": "siano partiti", "options": ["sono partiti", "siano partiti", "abbiano partiti"] },
+      { "id": "q4", "text": "Nonostante ieri ___ (esserci — congiuntivo imperfetto) un vento forte, il mare era calmo.", "correct": "ci fosse", "options": ["c'era", "ci sia", "ci fosse"] },
+      { "id": "q5", "text": "Quale tra queste congiunzioni concessive richiede SEMPRE il modo congiuntivo?", "correct": "sebbene (come 'benché', 'nonostante' e 'malgrado')", "options": ["sebbene (come 'benché', 'nonostante' e 'malgrado')", "anche se (con fatto reale)", "però"] },
+      { "id": "q6", "text": "Per quanto tu ___ (insistere — congiuntivo presente), non cambierò idea!", "correct": "insista", "options": ["insisti", "insista", "insisterai"] },
+      { "id": "q7", "text": "Malgrado il ristorante ___ (essere — congiuntivo imperfetto) un po' lontano, ne valeva davvero la pena.", "correct": "fosse", "options": ["era", "fosse", "sia stato"] },
+      { "id": "q8", "text": "Forma implicita con lo stesso soggetto ('pur + gerundio'): '___ ___ (sapere) che era difficile, Marco ha accettato la sfida.'", "correct": "Pur sapendo", "options": ["Benchè sapendo", "Pur sapendo", "Sebbene saputo"] },
+      { "id": "q9", "text": "Anche se noi ___ ___ (correre — congiuntivo trapassato: ipotesi irreale nel passato), non avremmo preso quel treno.", "correct": "avessimo corso", "options": ["abbiamo corso", "correvamo", "avessimo corso"] },
+      { "id": "q10", "text": "Benché gli esercizi ___ (sembrare — congiuntivo presente) complessi, con un po' di pratica diventano chiari.", "correct": "sembrino", "options": ["sembrano", "sembrino", "sembrassero"] }
+    ]
+  },
+  {
+    "id": "0097",
+    "titre": "Le proposizioni avversative",
+    "definition": "Le proposizioni avversative esprimono un contrasto o una contrapposizione rispetto alla proposizione principale. Si costruiscono in forma coordinata con 'ma', 'però', 'tuttavia', 'eppure', 'bensì' (dopo una negazione, per correggere), oppure in forma subordinata con 'mentre' e 'laddove' (con l'indicativo) e 'anziché / invece di + infinito'.",
+    "examples": [
+      "Non è pigro, bensì molto riflessivo. / Io amo il mare, mentre mio fratello preferisce la montagna. / Invece di lamentarti, agisci!"
+    ],
+    "exampleSentences": [
+      "Vorrei venire al concerto, tuttavia devo finire una relazione urgente.",
+      "Marco studia ingegneria, mentre sua sorella studia medicina.",
+      "Non abbiamo preso l'autobus, bensì il treno veloce."
+    ],
+    "instruction": "Scegli la congiunzione o locuzione avversativa corretta:",
+    "questions": [
+      { "id": "q1", "text": "Dopo una frase negativa, per introdurre l'affermazione contraria che corregge ('Non è tedesco, ___ austriaco'):", "correct": "bensì (o ma)", "options": ["mentre", "bensì (o ma)", "eppure"] },
+      { "id": "q2", "text": "Contrapposizione simultanea tra due scelte diverse: 'Giulia ama la musica classica, ___ suo cugino ascolta solo jazz.'", "correct": "mentre (invece)", "options": ["bensì", "mentre (invece)", "affinché"] },
+      { "id": "q3", "text": "Forma implicita con infinito ('___ perdere tempo, cominciamo subito a ripassare!'):", "correct": "Invece di (o Anziché)", "options": ["Invece di (o Anziché)", "Benché", "Tuttavia"] },
+      { "id": "q4", "text": "Quale congiunzione avversativa esprime un contrasto sorprendente ('Ha studiato pochissimo, ___ ha preso un ottimo voto!')?", "correct": "eppure", "options": ["bensì", "eppure", "purché"] },
+      { "id": "q5", "text": "Il progetto è ambizioso e richiede molte risorse; ___, siamo convinti che avrà successo (registro formale).", "correct": "tuttavia (ciononostante)", "options": ["bensì", "tuttavia (ciononostante)", "siccome"] },
+      { "id": "q6", "text": "Quale congiunzione avversativa italiana può essere spostata anche all'interno o alla fine della frase ('È caro, ___ è bellissimo' / 'È caro, è bellissimo ___')?", "correct": "però", "options": ["bensì", "però", "mentre"] },
+      { "id": "q7", "text": "Non devi ripetere a memoria senza capire, ___ ragionare sulla struttura della frase!", "correct": "bensì", "options": ["mentre", "bensì", "perché"] },
+      { "id": "q8", "text": "___ restare chiuso in casa tutto il pomeriggio, perché non vieni a fare una passeggiata?", "correct": "Anziché (Invece di)", "options": ["Anziché (Invece di)", "Sebbene", "Sicché"] },
+      { "id": "q9", "text": "A Douala il clima è caldo e umido tutto l'anno, ___ nelle regioni dell'altopiano le notti sono più fresche.", "correct": "mentre (laddove)", "options": ["bensì", "mentre (laddove)", "purché"] },
+      { "id": "q10", "text": "Quale regola si applica all'uso di 'bensì' in italiano?", "correct": "si usa solo dopo una proposizione principale negativa per sostituire un elemento con un altro", "options": ["si usa sempre all'inizio della prima frase", "si usa solo dopo una proposizione principale negativa per sostituire un elemento con un altro", "regge sempre il gerundio"] }
+    ]
+  },
+  {
+    "id": "0098",
+    "titre": "Le proposizioni condizionali",
+    "definition": "Oltre alla congiunzione principale 'se', le proposizioni condizionali possono essere introdotte da locuzioni più precise e formali che richiedono il modo congiuntivo: 'purché', 'a condizione che', 'a patto che' (condizione indispensabile), 'qualora' (eventualità formale), 'nel caso in cui' (precauzione) e 'a meno che non' (condizione negativa/eccezione).",
+    "examples": [
+      "Ti presto il libro a patto che tu me lo restituisca lunedì. / Qualora ci fossero problemi, contattatemi. / Usciamo, a meno che non piova."
+    ],
+    "exampleSentences": [
+      "Nel caso in cui il treno dovesse avere ritardo, ti avviserò subito.",
+      "Puoi usare il computer, purché tu finisca prima i compiti.",
+      "Partiremo domani mattina alle sei, a meno che non ci sia uno sciopero."
+    ],
+    "instruction": "Scegli la congiunzione condizionale o la forma verbale al congiuntivo corretta:",
+    "questions": [
+      { "id": "q1", "text": "Quale modo verbale richiedono tutte le congiunzioni condizionali complesse ('purché', 'a patto che', 'qualora', 'nel caso in cui')?", "correct": "il congiuntivo", "options": ["l'indicativo", "il congiuntivo", "l'imperativo"] },
+      { "id": "q2", "text": "Condizione negativa/eccezione: 'Andremo al concerto domenica, ___ non ___ (esserci — congiuntivo presente) imprevisti.'", "correct": "a meno che / ci siano", "options": ["purché / ci sono", "a meno che / ci siano", "qualora / c'erano"] },
+      { "id": "q3", "text": "Registro formale/burocratico ('In the event that'): '___ (congiunzione formale + congiuntivo) Lei desideri ulteriori informazioni, può scrivere alla segreteria.'", "correct": "Qualora", "options": ["Siccome", "Qualora", "Benché"] },
+      { "id": "q4", "text": "Porto sempre con me un maglione ___ la sera ___ (fare — congiuntivo presente) fresco.", "correct": "nel caso in cui / faccia", "options": ["nel caso in cui / faccia", "a meno che / fa", "purché / farà"] },
+      { "id": "q5", "text": "Accetto volentieri l'incarico ___ tu mi ___ (dare — congiuntivo presente) una mano con l'organizzazione.", "correct": "a patto che (o purché) / dia", "options": ["a patto che (o purché) / dia", "siccome / dai", "sebbene / darai"] },
+      { "id": "q6", "text": "Qual è il significato della locuzione 'a meno che non' ('Vengo con voi, a meno che non debba lavorare')?", "correct": "eccetto nel caso in cui / tranne se (introduce una condizione negativa)", "options": ["a condizione che sì", "eccetto nel caso in cui / tranne se (introduce una condizione negativa)", "anche se"] },
+      { "id": "q7", "text": "Forma implicita con 'a condizione di + infinito' (stesso soggetto): 'Otterrai il diploma a condizione ___ (superare) tutti gli esami.'", "correct": "di superare", "options": ["che superi", "di superare", "superando"] },
+      { "id": "q8", "text": "Qualora gli studenti ___ (avere — congiuntivo imperfetto) domande sul programma, possono rivolgersi al tutor.", "correct": "avessero", "options": ["hanno", "avranno", "avessero"] },
+      { "id": "q9", "text": "Ti accompagno in macchina ___ tu ___ (essere — congiuntivo presente) pronto alle sette precise!", "correct": "purché / sia", "options": ["purché / sia", "perché / sei", "mentre / eri"] },
+{ "id": "q10", "text": "Nel caso in cui non ___ (trovare, voi — congiuntivo presente) parcheggio davanti all'ingresso, c'è un garage dietro l'angolo.", "correct": "troviate", "options": ["trovate", "troviate", "troverete"] }
+]
+},
+{
+"id": "0099",
+"titre": "La concordanza dei tempi al congiuntivo",
+"definition": "La concordanza dei tempi al congiuntivo regola la scelta tra i quattro tempi del congiuntivo in base al tempo della frase principale e al rapporto cronologico: 1) con la principale al presente o futuro si usa il congiuntivo presente (contemporaneità/posteriorità: Penso che studi) o passato (anteriorità: Penso che abbia studiato); 2) con la principale al passato o al condizionale si usa il congiuntivo imperfetto (contemporaneità/posteriorità: Pensavo che studiasse) o trapassato (anteriorità: Pensavo che avesse studiato).",
+"examples": [
+"Principale al presente: Spero che tu stia bene (ora) / sia stato bene (ieri). | Principale al passato: Speravo che tu stessi bene (allora) / fossi stato bene (prima)."
+],
+"exampleSentences": [
+"Credo che Marco ora sia in ufficio, ma ieri credevo che fosse in vacanza.",
+"Vorrei che voi veniste a trovarci quest'estate (condizionale + congiuntivo imperfetto).",
+"Non sapevo che Giulia avesse già finito l'università."
+],
+"instruction": "Scegli il tempo corretto del congiuntivo rispettando la concordanza dei tempi:",
+"questions": [
+{ "id": "q1", "text": "Principale al passato ('Pensavo che') + contemporaneità: 'Ieri pensavo che tu ___ (essere) ancora a Douala.'", "correct": "fossi", "options": ["sia", "fossi", "sei"] },
+{ "id": "q2", "text": "Principale al condizionale ('Vorrei che') + contemporaneità/posteriorità: 'Vorrei tanto che voi ___ (venire) alla nostra festa!'", "correct": "veniste", "options": ["veniate", "veniste", "venite"] },
+{ "id": "q3", "text": "Principale al passato ('Credevo che') + anteriorità (congiuntivo trapassato): 'Credevo che Giulia ___ già ___ (partire, femm. sing.).'", "correct": "fosse / partita", "options": ["sia / partita", "era / partita", "fosse / partita"] },
+{ "id": "q4", "text": "Principale al presente ('Spero che') + anteriorità (congiuntivo passato): 'Spero che ieri sera voi ___ ___ (divertirsi) al concerto!'", "correct": "vi siate divertiti", "options": ["vi siate divertiti", "vi foste divertiti", "vi divertiate"] },
+{ "id": "q5", "text": "Quale tempo del congiuntivo si usa normalmente dopo il condizionale presente ('Mi piacerebbe che lui...')?", "correct": "il congiuntivo imperfetto ('Mi piacerebbe che lui venisse')", "options": ["il congiuntivo presente ('venga')", "il congiuntivo imperfetto ('Mi piacerebbe che lui venisse')", "l'indicativo futuro ('verrà')"] },
+{ "id": "q6", "text": "Principale al presente ('Dubito che') + contemporaneità: 'Dubito che Marco ___ (sapere) già la notizia.'", "correct": "sappia", "options": ["sapesse", "sa", "sappia"] },
+{ "id": "q7", "text": "Principale al passato ('Era importante che') + contemporaneità: 'Era importante che tutti ___ (partecipare — congiuntivo imperfetto) alla riunione.'", "correct": "partecipassero", "options": ["partecipassero", "partecipino", "partecipavano"] },
+{ "id": "q8", "text": "Principale al condizionale passato ('Avrei preferito che') + anteriorità: 'Avrei preferito che tu me lo ___ ___ (dire — congiuntivo trapassato) prima!'", "correct": "avessi detto", "options": ["abbia detto", "avessi detto", "dicessi"] },
+{ "id": "q9", "text": "Principale al passato ('Mi dispiaceva che') + anteriorità: 'Mi dispiaceva che loro non ___ ___ (potere — congiuntivo trapassato) venire.'", "correct": "avessero potuto", "options": ["abbiano potuto", "avessero potuto", "potessero"] },
+{ "id": "q10", "text": "Principale al futuro ('Penseranno che') + contemporaneità: 'Se non rispondi, penseranno che tu non ___ (volere — congiuntivo presente) collaborare.'", "correct": "voglia", "options": ["volessi", "vuoi", "voglia"] }
+]
+},
+{
+"id": "0100",
+"titre": "L'ordine delle parole e la struttura delle frasi complesse",
+"definition": "In italiano l'ordine standard della frase è Soggetto – Verbo – Oggetto (SVO), ma è flessibile per dare enfasi comunicativa: nella dislocazione a sinistra si anticipa il tema riprendendolo con un pronome atono (Il caffè, lo bevo amaro); con verbi come 'piacere', 'mancare', 'arrivare' e 'succedere' il soggetto spesso segue il verbo (È arrivato il treno; Mi mancano gli amici). Nelle frasi complesse le proposizioni principali, coordinate e subordinate si legano con congiunzioni, pronomi relativi e punteggiatura chiara.",
+"examples": [
+"Ordine standard: Marco legge il libro. / Enfasi (dislocazione): Il libro, lo legge Marco! / Verbo + Soggetto: È successo qualcosa?"
+],
+"exampleSentences": [
+"Questo articolo, l'ho letto stamattina sul giornale (dislocazione a sinistra con ripresa pronominale).",
+"Quando è suonata la campanella, gli studenti sono usciti dall'aula.",
+"Nonostante piovesse, siamo andati a trovare i nostri amici che abitano in centro."
+],
+"instruction": "Scegli la struttura sintattica o la frase complessa corretta:",
+"questions": [
+{ "id": "q1", "text": "Quando il complemento oggetto viene anticipato all'inizio della frase per dargli rilievo (dislocazione a sinistra), che cosa è necessario aggiungere prima del verbo ('Quella pizza, ___ ho mangiata tutta!')?", "correct": "il pronome diretto di ripresa ('l'' = la)", "options": ["nessun pronome", "il pronome diretto di ripresa ('l'' = la)", "la preposizione 'di'"] },
+{ "id": "q2", "text": "Qual è l'ordine più naturale in italiano per annunciare un arrivo improvviso ('The train has arrived')?", "correct": "È arrivato il treno! (Verbo + Soggetto)", "options": ["Il treno arrivato è!", "È arrivato il treno! (Verbo + Soggetto)", "Arrivato il treno è!"] },
+{ "id": "q3", "text": "Ordina correttamente i segmenti della frase complessa: 'che / il libro / mi hai prestato / è / bellissimo'", "correct": "Il libro che mi hai prestato è bellissimo.", "options": ["Il libro mi hai prestato che è bellissimo.", "Il libro che mi hai prestato è bellissimo.", "Che il libro mi hai prestato bellissimo è."] },
+{ "id": "q4", "text": "Qual è la posizione naturale degli avverbi di modo (es. 'bene', 'velocemente', 'chiaramente') in italiano?", "correct": "subito dopo il verbo (es. 'Parla chiaramente', 'Ha scritto bene')", "options": ["sempre prima del soggetto", "subito dopo il verbo (es. 'Parla chiaramente', 'Ha scritto bene')", "tra l'articolo e il nome"] },
+{ "id": "q5", "text": "Completa la dislocazione a sinistra con complemento indiretto: 'A Giulia, ___ ho già mandato l'invito ieri!'", "correct": "le", "options": ["la", "le", "gli"] },
+{ "id": "q6", "text": "Quale frase comincia correttamente con una subordinata temporale seguita dalla principale?", "correct": "Appena avremo finito la riunione, andremo tutti a pranzo.", "options": ["Appena avremo finito la riunione, andremo tutti a pranzo.", "Appena finiremo la riunione e andremo a pranzo.", "Andremo a pranzo appena che avremo finito la riunione."] },
+{ "id": "q7", "text": "In una frase con verbo composto ('passato prossimo'), dove si collocano normalmente avverbi brevi come 'già', 'appena', 'sempre' e 'mai'?", "correct": "tra l'ausiliare e il participio passato (es. 'Ho già finito', 'Non è mai venuto')", "options": ["prima dell'ausiliare ('Già ho finito')", "tra l'ausiliare e il participio passato (es. 'Ho già finito', 'Non è mai venuto')", "sempre a inizio frase"] },
+{ "id": "q8", "text": "Quale frase rispetta la struttura corretta di una frase complessa con causale + relativa?", "correct": "Ho comprato il dizionario che mi avevi consigliato perché era molto utile.", "options": ["Ho comprato perché era molto utile il dizionario che mi avevi consigliato.", "Ho comprato il dizionario che mi avevi consigliato perché era molto utile.", "Il dizionario perché era molto utile ho comprato che mi avevi consigliato."] },
+{ "id": "q9", "text": "Come si collega una proposizione principale a una subordinata oggettiva quando il soggetto è diverso ('Spero...')?", "correct": "con la congiunzione 'che' + congiuntivo ('Spero che tutto vada bene')", "options": ["con la preposizione 'di' + infinito", "con la congiunzione 'che' + congiuntivo ('Spero che tutto vada bene')", "con la preposizione 'a' + gerundio"] },
+{ "id": "q10", "text": "Quale frase mostra correttamente la posizione degli aggettivi qualificativi non marcati in italiano?", "correct": "dopo il nome ('una macchina nuova', 'un libro interessante')", "options": ["sempre prima del nome ('una nuova macchina', 'un interessante libro')", "dopo il nome ('una macchina nuova', 'un libro interessante')", "alla fine della frase dopo il verbo"] }
+]
 }
 ]
