@@ -1,188 +1,1432 @@
 [
-{
-  "titre": "English Exercise 1",
-  "id": "exercise-1",
-  "slug": "exercise-1",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-1"
+  {
+    "id": "0001",
+    "titre": "L'alfabeto italiano e la pronuncia",
+    "definition": "L'alfabeto italiano tradizionale è composto da 21 lettere (5 vocali: a, e, i, o, u e 16 consonanti), a cui si aggiungono 5 lettere straniere (j, k, w, x, y). La pronuncia italiana è molto regolare: le lettere 'c' e 'g' hanno un suono dolce davanti a 'e' e 'i' (cena, gelato) e un suono duro davanti a 'a', 'o', 'u' e 'h' (casa, gatto, che, ghiaccio).",
+    "examples": [
+      "Suono dolce: ciao, cena, gelato, giro / Suono duro: casa, cuore, che, chi, gatto, ghiaccio / gl (figlio), gn (bagno), sc (pesce)"
+    ],
+    "exampleSentences": [
+      "La parola 'pizza' ha una doppia z che si pronuncia con forza.",
+      "Davanti alle vocali 'e' e 'i', la lettera 'h' rende duro il suono di 'c' e 'g' (come in 'chiave' e 'spaghetti').",
+      "Il gruppo 'gn' in 'montagna' si pronuncia come nella parola francese 'montagne'."
+    ],
+    "instruction": "Scegli la risposta corretta sull'alfabeto italiano e sulla pronuncia:",
+    "questions": [
+      { "id": "q1", "text": "Da quante lettere è composto l'alfabeto italiano tradizionale (escluse le 5 lettere straniere j, k, w, x, y)?", "correct": "21 lettere", "options": ["26 lettere", "21 lettere", "24 lettere"] },
+      { "id": "q2", "text": "Come si pronuncia la lettera 'c' nelle parole 'cena' e 'cinema'?", "correct": "con suono dolce (come 'ci' in 'ciao')", "options": ["con suono duro (come 'k')", "con suono dolce (come 'ci' in 'ciao')", "è completamente muta"] },
+      { "id": "q3", "text": "A cosa serve la lettera 'h' nelle parole 'chiave', 'amici -> amiche' e 'spaghetti'?", "correct": "rende duro il suono di 'c' e 'g' davanti a 'e' e 'i'", "options": ["rende dolce il suono della consonante", "si pronuncia aspirata come in inglese", "rende duro il suono di 'c' e 'g' davanti a 'e' e 'i'"] },
+      { "id": "q4", "text": "Quale lettera è sempre muta (non si pronuncia mai) in italiano, ad esempio in 'hotel' o 'ho'?", "correct": "la lettera H", "options": ["la lettera H", "la lettera Z", "la lettera R"] },
+      { "id": "q5", "text": "Come si pronuncia il gruppo consonantico 'sc' nella parola 'pesce' o 'uscire'?", "correct": "con suono dolce (come 'sci' in 'scienza')", "options": ["come 'sk' in 'scuola'", "con suono dolce (come 'sci' in 'scienza')", "come 's' semplice"] },
+      { "id": "q6", "text": "In quale di queste parole la lettera 'g' ha un suono duro?", "correct": "gatto", "options": ["gelato", "gatto", "giorno"] },
+      { "id": "q7", "text": "Quale vocale segue sempre la lettera 'q' nelle parole italiane (es. 'quaderno', 'quattro')?", "correct": "la vocale U", "options": ["la vocale O", "la vocale I", "la vocale U"] },
+      { "id": "q8", "text": "Quali sono le 5 lettere considerate straniere nell'alfabeto italiano?", "correct": "j, k, w, x, y", "options": ["j, k, w, x, y", "c, g, h, q, z", "a, e, i, o, u"] },
+      { "id": "q9", "text": "Come si pronunciano le consonanti doppie in italiano (es. 'nonna', 'caffè', 'bello')?", "correct": "si pronunciano più lunghe e intense rispetto alle consonanti singole", "options": ["si pronuncia solo la prima consonante", "si pronunciano più lunghe e intense rispetto alle consonanti singole", "la seconda consonante è muta"] },
+      { "id": "q10", "text": "Quale lettera viene subito dopo la 'M' nell'alfabeto italiano?", "correct": "N", "options": ["L", "O", "N"] }
+    ]
+  },
+  {
+    "id": "0002",
+    "titre": "I pronomi personali soggetto",
+    "definition": "I pronomi personali soggetto indicano chi compie l'azione: io, tu, lui, lei, Lei (forma di cortesia) al singolare; noi, voi, loro al plurale. In italiano il pronome soggetto viene spesso omesso perché la desinenza del verbo indica già la persona.",
+    "examples": [
+      "io, tu, lui, lei, Lei (cortesia), noi, voi, loro"
+    ],
+    "exampleSentences": [
+      "Io studio italiano ogni giorno, e tu?",
+      "Signora Rossi, Lei parla molto bene il francese.",
+      "Noi abitiamo a Yaoundé, mentre loro vivono a Douala."
+    ],
+    "instruction": "Scegli il pronome personale soggetto corretto per completare ogni frase:",
+    "questions": [
+      { "id": "q1", "text": "___ mi chiamo Marco e sono studente universitario.", "correct": "Io", "options": ["Tu", "Io", "Lui"] },
+      { "id": "q2", "text": "Questa è Giulia: ___ è mia sorella maggiore.", "correct": "lei", "options": ["lui", "voi", "lei"] },
+      { "id": "q3", "text": "Paolo e io siamo grandi amici: ___ giochiamo spesso a calcio insieme.", "correct": "noi", "options": ["noi", "voi", "loro"] },
+      { "id": "q4", "text": "Ragazzi, ___ siete pronti per l'esame di domani?", "correct": "voi", "options": ["noi", "voi", "loro"] },
+      { "id": "q5", "text": "Quale pronome si usa per rivolgersi in modo formale e cortese a una persona adulta o sconosciuta?", "correct": "Lei (con la L maiuscola)", "options": ["Tu", "Voi", "Lei (con la L maiuscola)"] },
+      { "id": "q6", "text": "Luca e Matteo non sono qui: ___ sono andati al cinema.", "correct": "loro", "options": ["loro", "noi", "lui"] },
+      { "id": "q7", "text": "Mio padre lavora in ospedale: ___ è medico.", "correct": "lui", "options": ["lei", "lui", "tu"] },
+      { "id": "q8", "text": "Ciao Sofia! Dove abiti ___?", "correct": "tu", "options": ["io", "lei", "tu"] },
+      { "id": "q9", "text": "Professore, ___ ha tempo per una domanda dopo la lezione?", "correct": "Lei", "options": ["Lei", "tu", "voi"] },
+      { "id": "q10", "text": "Maria e Chiara sono sorelle: ___ studiano all'università di Roma.", "correct": "loro", "options": ["noi", "loro", "voi"] }
+    ]
+  },
+  {
+    "id": "0003",
+    "titre": "Il verbo essere al presente indicativo",
+    "definition": "Il verbo irregolare 'essere' esprime identità, origine, stato, qualità o posizione. Al presente indicativo si coniuga così: io sono, tu sei, lui/lei/Lei è, noi siamo, voi siete, loro sono.",
+    "examples": [
+      "io sono, tu sei, lui/lei è, noi siamo, voi siete, loro sono"
+    ],
+    "exampleSentences": [
+      "Io sono camerunese e sono di Yaoundé.",
+      "Noi siamo molto contenti di essere qui oggi.",
+      "Dove siete? La cena è già pronta!"
+    ],
+    "instruction": "Scegli la forma corretta del verbo 'essere' al presente indicativo:",
+    "questions": [
+      { "id": "q1", "text": "Io ___ molto felice di conoscerti!", "correct": "sono", "options": ["sei", "sono", "è"] },
+      { "id": "q2", "text": "Di dove ___ tu, Lorenzo?", "correct": "sei", "options": ["sono", "è", "sei"] },
+      { "id": "q3", "text": "La nostra insegnante ___ molto paziente e gentile.", "correct": "è", "options": ["è", "sei", "siete"] },
+      { "id": "q4", "text": "Noi ___ studenti di lingua italiana.", "correct": "siamo", "options": ["siete", "siamo", "sono"] },
+      { "id": "q5", "text": "Bambini, perché ___ così silenziosi oggi?", "correct": "siete", "options": ["siamo", "sono", "siete"] },
+      { "id": "q6", "text": "I miei genitori ___ in vacanza al mare.", "correct": "sono", "options": ["sono", "è", "siete"] },
+      { "id": "q7", "text": "Signor Bianchi, Lei ___ il nuovo direttore?", "correct": "è", "options": ["sei", "è", "siete"] },
+      { "id": "q8", "text": "Questo libro ___ davvero interessante!", "correct": "è", "options": ["sono", "sei", "è"] },
+      { "id": "q9", "text": "Tu e Marco ___ fratelli?", "correct": "siete", "options": ["siete", "siamo", "sono"] },
+      { "id": "q10", "text": "Le chiavi di casa ___ sul tavolo in cucina.", "correct": "sono", "options": ["è", "sono", "siamo"] }
+    ]
+  },
+  {
+    "id": "0004",
+    "titre": "Il verbo avere al presente indicativo",
+    "definition": "Il verbo irregolare 'avere' esprime possesso, età e sensazioni fisiche (avere fame, avere sete, avere freddo, avere caldo, avere sonno). Al presente indicativo si coniuga così: io ho, tu hai, lui/lei/Lei ha, noi abbiamo, voi avete, loro hanno (la 'h' iniziale è sempre muta).",
+    "examples": [
+      "io ho, tu hai, lui/lei ha, noi abbiamo, voi avete, loro hanno"
+    ],
+    "exampleSentences": [
+      "Io ho ventidue anni e ho due fratelli.",
+      "Hai fame? Possiamo preparare un panino.",
+      "I miei nonni hanno una bella casa in campagna."
+    ],
+    "instruction": "Scegli la forma corretta del verbo 'avere' al presente indicativo:",
+    "questions": [
+      { "id": "q1", "text": "Io ___ un cane bianco e un gatto nero.", "correct": "ho", "options": ["hai", "ho", "ha"] },
+      { "id": "q2", "text": "Quanti anni ___ tua sorella?", "correct": "ha", "options": ["ho", "hai", "ha"] },
+      { "id": "q3", "text": "Noi ___ molti amici in Italia e in Camerun.", "correct": "abbiamo", "options": ["abbiamo", "avete", "hanno"] },
+      { "id": "q4", "text": "Scusa, ___ una penna blu da prestarmi?", "correct": "hai", "options": ["ho", "ha", "hai"] },
+      { "id": "q5", "text": "Ragazzi, ___ sete? C'è del succo fresco in frigo.", "correct": "avete", "options": ["abbiamo", "avete", "hanno"] },
+      { "id": "q6", "text": "I nostri vicini ___ due macchine nuove.", "correct": "hanno", "options": ["hanno", "ha", "avete"] },
+      { "id": "q7", "text": "Dottoressa, Lei ___ un minuto di tempo per me?", "correct": "ha", "options": ["hai", "avete", "ha"] },
+      { "id": "q8", "text": "Oggi fa molto freddo e io ___ bisogno di un maglione pesante.", "correct": "ho", "options": ["ho", "ha", "hai"] },
+      { "id": "q9", "text": "Domani noi ___ un esame importante all'università.", "correct": "abbiamo", "options": ["avete", "abbiamo", "hanno"] },
+      { "id": "q10", "text": "I bambini ___ sonno perché è già tardi.", "correct": "hanno", "options": ["ha", "avete", "hanno"] }
+    ]
+  },
+  {
+    "id": "0005",
+    "titre": "Gli articoli determinativi",
+"definition": "Gli articoli determinativi precedono un nome definito e concordano in genere e numero: al maschile singolare 'il' (davanti a consonante normale), 'lo' (davanti a s+consonante, z, ps, gn, x, y), 'l'' (davanti a vocale); al femminile singolare 'la' (davanti a consonante), 'l'' (davanti a vocale). Al plurale: 'i' (per il), 'gli' (per lo / l' maschile), 'le' (per la / l' femminile).",
+"examples": [
+"il libro -> i libri / lo studente -> gli studenti / l'amico -> gli amici / la casa -> le case / l'amica -> le amiche"
+],
+"exampleSentences": [
+"Il tavolo è grande e la sedia è comoda.",
+"Lo zaino dello studente è pieno di libri.",
+"Gli amici di Paolo arrivano domani mattina."
+],
+"instruction": "Scegli l'articolo determinativo corretto:",
+"questions": [
+{ "id": "q1", "text": "___ ragazzo (maschile singolare, inizia con consonante) legge un giornale.", "correct": "Il", "options": ["Lo", "Il", "La"] },
+{ "id": "q2", "text": "___ studente (maschile singolare, inizia con s + consonante) ascolta la lezione.", "correct": "Lo", "options": ["Il", "L'", "Lo"] },
+{ "id": "q3", "text": "___ amica (femminile singolare, inizia con vocale) di Giulia viene da Douala.", "correct": "L'", "options": ["L'", "La", "Lo"] },
+{ "id": "q4", "text": "___ zaino (maschile singolare, inizia con z) è sulla scrivania.", "correct": "Lo", "options": ["Il", "La", "Lo"] },
+{ "id": "q5", "text": "Qual è il plurale corretto di 'lo specchio'?", "correct": "gli specchi", "options": ["i specchi", "gli specchi", "le specchi"] },
+{ "id": "q6", "text": "___ ragazze (femminile plurale) giocano a pallavolo in palestra.", "correct": "Le", "options": ["Le", "La", "Gli"] },
+{ "id": "q7", "text": "___ albero (maschile singolare, inizia con vocale) nel giardino è molto alto.", "correct": "L'", "options": ["Il", "Lo", "L'"] },
+{ "id": "q8", "text": "Qual è il plurale corretto di 'il cane'?", "correct": "i cani", "options": ["i cani", "gli cani", "le cani"] },
+{ "id": "q9", "text": "___ occhi (maschile plurale, inizia con vocale) di Maria sono verdi.", "correct": "Gli", "options": ["I", "Le", "Gli"] },
+{ "id": "q10", "text": "___ finestra (femminile singolare, inizia con consonante) della camera è aperta.", "correct": "La", "options": ["Il", "La", "Lo"] }
+]
 },
 {
-  "titre": "English Exercise 2",
-  "id": "exercise-2",
-  "slug": "exercise-2",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/Vocab-2"
+    "id": "0006",
+    "titre": "Gli articoli indeterminativi",
+    "definition": "Gli articoli indeterminativi indicano una persona, un animale o una cosa generica al singolare: al maschile si usa 'un' (davanti a consonante normale o vocale: un libro, un amico) e 'uno' (davanti a s+consonante, z, ps, gn, x, y: uno studente, uno zaino); al femminile si usa 'una' (davanti a consonante: una casa) e 'un'' con apostrofo (davanti a vocale: un'amica).",
+    "examples": [
+      "un gatto, un albero, uno zaino, uno studente, una penna, un'isola"
+    ],
+    "exampleSentences": [
+      "Sul tavolo c'è un quaderno e una matita.",
+      "Marco è uno studente molto brillante.",
+      "Abbiamo visitato un'isola meravigliosa durante le vacanze."
+    ],
+    "instruction": "Scegli l'articolo indeterminativo corretto ('un', 'uno', 'una' o 'un''):",
+    "questions": [
+      { "id": "q1", "text": "Vorrei prendere ___ caffè (maschile, inizia con consonante) al bar.", "correct": "un", "options": ["uno", "un", "una"] },
+      { "id": "q2", "text": "Giulia ha comprato ___ zaino (maschile, inizia con z) rosso per la scuola.", "correct": "uno", "options": ["un", "un'", "uno"] },
+      { "id": "q3", "text": "Ho ___ idea (femminile, inizia con vocale) fantastica per il fine settimana!", "correct": "un'", "options": ["un'", "una", "un"] },
+      { "id": "q4", "text": "Mio fratello lavora come architetto in ___ ufficio (maschile, inizia con vocale) moderno.", "correct": "un", "options": ["uno", "un'", "un"] },
+      { "id": "q5", "text": "Nella borsa ho ___ bottiglia (femminile, inizia con consonante) d'acqua.", "correct": "una", "options": ["una", "un", "un'"] },
+      { "id": "q6", "text": "Dalla finestra si vede ___ specchio (maschile, inizia con s + consonante) antico.", "correct": "uno", "options": ["un", "uno", "una"] },
+      { "id": "q7", "text": "Abbiamo conosciuto ___ ragazza (femminile, inizia con consonante) molto simpatica.", "correct": "una", "options": ["un'", "un", "una"] },
+      { "id": "q8", "text": "Paolo è ___ amico (maschile, inizia con vocale) fedele e generoso.", "correct": "un", "options": ["un", "un'", "uno"] },
+      { "id": "q9", "text": "In giardino c'è ___ arancia (femminile, inizia con vocale) matura sull'albero.", "correct": "un'", "options": ["una", "un", "un'"] },
+      { "id": "q10", "text": "Ho visto ___ scoiattolo (maschile, inizia con s + consonante) nel parco.", "correct": "uno", "options": ["uno", "un", "una"] }
+    ]
+  },
+  {
+    "id": "0007",
+    "titre": "Il genere dei nomi: maschile e femminile",
+    "definition": "In italiano tutti i nomi hanno un genere grammaticale (maschile o femminile). In generale, i nomi che finiscono in '-o' sono maschili (il ragazzo, il libro) e quelli che finiscono in '-a' sono femminili (la ragazza, la casa). I nomi in '-e' possono essere maschili o femminili (il padre, la madre, il fiore, la notte). Esistono anche eccezioni comuni (la mano, il problema, il tema).",
+    "examples": [
+      "Maschile: il tavolo, il fratello, il problema, il cinema / Femminile: la sedia, la sorella, la mano, la radio"
+    ],
+    "exampleSentences": [
+      "Il libro è nuovo, mentre la rivista è vecchia.",
+      "Questo problema è facile da risolvere.",
+      "La mano destra scrive, la mano sinistra tiene il quaderno."
+    ],
+    "instruction": "Scegli il genere corretto o l'articolo adatto al nome indicato:",
+    "questions": [
+      { "id": "q1", "text": "Quale articolo determinativo si usa con il nome 'problema' (nome maschile in -ma)?", "correct": "il (il problema)", "options": ["la", "il (il problema)", "le"] },
+      { "id": "q2", "text": "Quale articolo determinativo si usa con il nome 'mano' (eccezione femminile in -o)?", "correct": "la (la mano)", "options": ["il", "lo", "la (la mano)"] },
+      { "id": "q3", "text": "Qual è la forma femminile corrispondente a 'il maestro'?", "correct": "la maestra", "options": ["la maestra", "la maestre", "il maestra"] },
+      { "id": "q4", "text": "Quale genere hanno quasi tutti i nomi che terminano in '-zione' o '-sione' (es. 'stazione', 'televisione')?", "correct": "femminile (la stazione, la televisione)", "options": ["maschile", "femminile (la stazione, la televisione)", "neutro"] },
+      { "id": "q5", "text": "Quale articolo determinativo si usa con il nome 'notte'?", "correct": "la (la notte)", "options": ["il", "lo", "la (la notte)"] },
+      { "id": "q6", "text": "Qual è il femminile corretto di 'lo scrittore'?", "correct": "la scrittrice", "options": ["la scrittrice", "la scrittora", "la scrittore"] },
+      { "id": "q7", "text": "Quale articolo determinativo si usa con il nome 'cinema' (abbreviazione di cinematografo)?", "correct": "il (il cinema)", "options": ["la", "il (il cinema)", "l'"] },
+      { "id": "q8", "text": "Quale articolo determinativo si usa con il nome 'radio' (abbreviazione di radiofonia)?", "correct": "la (la radio)", "options": ["il", "lo", "la (la radio)"] },
+      { "id": "q9", "text": "Qual è la forma femminile corrispondente a 'il dottore'?", "correct": "la dottoressa", "options": ["la dottoressa", "la dottora", "la dottrice"] },
+      { "id": "q10", "text": "Quale genere hanno i nomi dei mesi e dei giorni della settimana (tranne la domenica)?", "correct": "maschile (il lunedì, il maggio)", "options": ["femminile", "maschile (il lunedì, il maggio)", "variabile"] }
+    ]
+  },
+  {
+    "id": "0008",
+    "titre": "Il numero dei nomi: singolare e plurale",
+    "definition": "I nomi italiani cambiano desinenza passando dal singolare (uno) al plurale (due o più): i nomi in '-o' diventano '-i' (libro -> libri), i nomi in '-a' diventano '-e' (casa -> case) e i nomi in '-e' diventano '-i' (studente -> studenti, chiave -> chiavi). Alcuni nomi sono invariabili (la città -> le città, il caffè -> i caffè, il film -> i film).",
+    "examples": [
+      "il tavolo -> i tavoli / la porta -> le porte / il giornale -> i giornali / la città -> le città"
+    ],
+    "exampleSentences": [
+      "Un ragazzo legge un libro; due ragazzi leggono due libri.",
+      "Una ragazza mangia una mela; tre ragazze mangiano tre mele.",
+      "In Camerun ci sono molte città belle e vivaci."
+    ],
+    "instruction": "Scegli la forma corretta al singolare o al plurale:",
+    "questions": [
+      { "id": "q1", "text": "Qual è il plurale corretto di 'il quaderno'?", "correct": "i quaderni", "options": ["le quaderne", "i quaderni", "i quaderno"] },
+      { "id": "q2", "text": "Qual è il plurale corretto di 'la sedia'?", "correct": "le sedie", "options": ["i sedi", "le sedia", "le sedie"] },
+      { "id": "q3", "text": "Qual è il plurale corretto di 'la chiave'?", "correct": "le chiavi", "options": ["le chiavi", "le chiave", "i chiavi"] },
+      { "id": "q4", "text": "Qual è il plurale corretto di 'il caffè' (nome accentato sull'ultima sillaba)?", "correct": "i caffè (invariabile)", "options": ["i caffèi", "i caffè (invariabile)", "le caffè"] },
+      { "id": "q5", "text": "Qual è il singolare corretto di 'i fiori'?", "correct": "il fiore", "options": ["il fioro", "la fiora", "il fiore"] },
+      { "id": "q6", "text": "Qual è il plurale corretto di 'la città' (nome tronco con accento finale)?", "correct": "le città (invariabile)", "options": ["le città (invariabile)", "le citte", "i città"] },
+      { "id": "q7", "text": "Qual è il plurale corretto di 'il film' (prestito straniero che termina in consonante)?", "correct": "i film (invariabile)", "options": ["i filmi", "i film (invariabile)", "le film"] },
+      { "id": "q8", "text": "Qual è il singolare corretto di 'le lezioni'?", "correct": "la lezione", "options": ["il lezione", "la leziona", "la lezione"] },
+      { "id": "q9", "text": "Qual è il plurale corretto di 'il problema' (nome maschile in -ma)?", "correct": "i problemi", "options": ["i problemi", "le probleme", "i problema"] },
+      { "id": "q10", "text": "Qual è il plurale corretto di 'la foto' (abbreviazione di fotografia)?", "correct": "le foto (invariabile)", "options": ["le fote", "le foto (invariabile)", "i foti"] }
+    ]
+  },
+  {
+    "id": "0009",
+    "titre": "La formazione del plurale dei nomi",
+    "definition": "Nella formazione del plurale, i nomi che terminano in '-ca' e '-ga' aggiungono una 'h' per mantenere il suono duro ('-che', '-ghe': amica -> amiche, riga -> righe). Anche molti nomi in '-co' e '-go' prendono '-chi' e '-ghi' (fuoco -> fuochi, albergo -> alberghi), mentre altri prendono '-ci' e '-gi' (amico -> amici, medico -> medici). I nomi in '-cia' e '-gia' con 'i' atona perdono la 'i' dopo consonante (arancia -> arance) ma la conservano dopo vocale (camicia -> camicie).",
+    "examples": [
+      "amica -> amiche / colleghe / albergo -> alberghi / amico -> amici / valigia -> valigie / spiaggia -> spiagge"
+    ],
+    "exampleSentences": [
+      "Le mie amiche vengono a cena stasera.",
+      "A Kribi ci sono molte spiagge meravigliose.",
+      "Ho preparato due valigie per il viaggio."
+    ],
+    "instruction": "Scegli il plurale ortograficamente corretto del nome:",
+    "questions": [
+      { "id": "q1", "text": "Qual è il plurale corretto di 'l'amica' (femminile)?", "correct": "le amiche", "options": ["le amice", "le amiche", "gli amici"] },
+      { "id": "q2", "text": "Qual è il plurale corretto di 'l'amico' (maschile)?", "correct": "gli amici", "options": ["gli amichi", "i amici", "gli amici"] },
+      { "id": "q3", "text": "Qual è il plurale corretto di 'l'albergo'?", "correct": "gli alberghi", "options": ["gli alberghi", "gli albergi", "i alberghi"] },
+      { "id": "q4", "text": "Qual è il plurale corretto di 'la spiaggia' ('g' preceduta da consonante)?", "correct": "le spiagge", "options": ["le spiaggie", "le spiagge", "i spiaggi"] },
+      { "id": "q5", "text": "Qual è il plurale corretto di 'la camicia' ('c' preceduta da vocale)?", "correct": "le camicie", "options": ["le camice", "le camichi", "le camicie"] },
+{ "id": "q6", "text": "Qual è il plurale corretto di 'il medico'?", "correct": "i medici", "options": ["i medici", "i medichi", "gli medici"] },
+{ "id": "q7", "text": "Qual è il plurale corretto di 'l'arancia' ('c' preceduta da consonante)?", "correct": "le arance", "options": ["le arancie", "le arance", "gli aranci"] },
+{ "id": "q8", "text": "Qual è il plurale corretto di 'l'uovo' (plurale irregolare femminile)?", "correct": "le uova", "options": ["gli uovi", "le uove", "le uova"] },
+{ "id": "q9", "text": "Qual è il plurale corretto di 'l'uomo' (plurale irregolare)?", "correct": "gli uomini", "options": ["gli uomini", "gli uomi", "i uomini"] },
+{ "id": "q10", "text": "Qual è il plurale corretto di 'la collega'?", "correct": "le colleghe", "options": ["le college", "le colleghe", "i colleghi"] }
+]
 },
 {
-  "titre": "English Exercise 3",
-  "id": "exercise-3",
-  "slug": "exercise-3",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-3"
+"id": "0010",
+"titre": "Gli aggettivi qualificativi",
+"definition": "Gli aggettivi qualificativi descrivono le qualità e le caratteristiche di persone, animali o cose. In italiano si dividono in due classi principali: gli aggettivi a 4 uscite (in -o/-a/-i/-e, come bello, alto, nuovo, piccolo) e gli aggettivi a 2 uscite (in -e al singolare e -i al plurale per entrambi i generi, come grande, intelligente, facile, felice).",
+"examples": [
+"4 uscite: alto, alta, alti, alte / 2 uscite: intelligente (m./f. sing.) -> intelligenti (m./f. plur.)"
+],
+"exampleSentences": [
+"Questo palazzo è molto alto e moderno.",
+"La lingua italiana è interessante e musicale.",
+"I miei studenti sono sempre molto gentili e attenti."
+],
+"instruction": "Scegli l'aggettivo qualificativo o il contrario più adatto:",
+"questions": [
+{ "id": "q1", "text": "Qual è il contrario dell'aggettivo 'vecchio' riferito a un oggetto?", "correct": "nuovo", "options": ["lento", "nuovo", "pesante"] },
+{ "id": "q2", "text": "Qual è il contrario dell'aggettivo 'difficile'?", "correct": "facile", "options": ["stretto", "vuoto", "facile"] },
+{ "id": "q3", "text": "Quale aggettivo descrive una persona che non ha voglia di lavorare o studiare?", "correct": "pigro", "options": ["pigro", "veloce", "pulito"] },
+{ "id": "q4", "text": "Qual è il contrario dell'aggettivo 'pieno' (es. un bicchiere senza acqua)?", "correct": "vuoto", "options": ["corto", "vuoto", "caro"] },
+{ "id": "q5", "text": "Quale aggettivo appartiene alla classe a 2 uscite (-e al singolare, -i al plurale)?", "correct": "intelligente", "options": ["piccolo", "rosso", "intelligente"] },
+{ "id": "q6", "text": "Qual è il contrario dell'aggettivo 'economico' (che costa poco)?", "correct": "caro (costoso)", "options": ["caro (costoso)", "leggero", "dolce"] },
+{ "id": "q7", "text": "Quale aggettivo descrive una strada dove passa appena un'auto (contrario di 'largo')?", "correct": "stretto", "options": ["profondo", "stretto", "morbido"] },
+{ "id": "q8", "text": "Qual è il contrario dell'aggettivo 'sporco'?", "correct": "pulito", "options": ["freddo", "rumoroso", "pulito"] },
+{ "id": "q9", "text": "Quale aggettivo descrive una persona sempre educata, cortese e disponibile con gli altri?", "correct": "gentile", "options": ["gentile", "arrabbiato", "triste"] },
+{ "id": "q10", "text": "Qual è il contrario dell'aggettivo 'leggero' (es. una valigia di trenta chili)?", "correct": "pesante", "options": ["basso", "pesante", "asciutto"] }
+]
 },
 {
-  "titre": "English Exercise 4",
-  "id": "exercise-4",
-  "slug": "exercise-4",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/Vocab-4"
+    "id": "0011",
+    "titre": "L'accordo degli aggettivi con i nomi",
+    "definition": "In italiano l'aggettivo concorda sempre in genere (maschile/femminile) e numero (singolare/plurale) con il nome a cui si riferisce. Gli aggettivi in -o cambiano in -o (m. sing.), -a (f. sing.), -i (m. plur.), -e (f. plur.); gli aggettivi in -e hanno solo due forme: -e (m./f. sing.) e -i (m./f. plur.).",
+    "examples": [
+      "il ragazzo alto / la ragazza alta / i ragazzi alti / le ragazze alte / il libro interessante / i libri interessanti"
+    ],
+    "exampleSentences": [
+      "Ho comprato una borsa nuova e due scarpe nere.",
+      "I miei amici camerunesi sono molto simpatici.",
+      "Le lezioni di italiano sono sempre interessanti."
+    ],
+    "instruction": "Scegli la forma corretta dell'aggettivo concordato con il nome:",
+    "questions": [
+      { "id": "q1", "text": "La casa dei miei nonni è molto ___ (grande, femminile singolare).", "correct": "grande", "options": ["granda", "grande", "grandi"] },
+      { "id": "q2", "text": "Marco ha comprato due maglioni ___ (rosso, maschile plurale).", "correct": "rossi", "options": ["rosso", "rosse", "rossi"] },
+      { "id": "q3", "text": "Queste sedie sono davvero ___ (comodo, femminile plurale).", "correct": "comode", "options": ["comode", "comodi", "comoda"] },
+      { "id": "q4", "text": "Giulia e Sofia sono due studentesse molto ___ (intelligente, femminile plurale).", "correct": "intelligenti", "options": ["intelligente", "intelligenti", "intelligenta"] },
+      { "id": "q5", "text": "Il caffè italiano è famoso in tutto il mondo perché è ___ (buono, maschile singolare).", "correct": "buono", "options": ["buona", "buoni", "buono"] },
+      { "id": "q6", "text": "Abbiamo visitato una città ___ (antico, femminile singolare).", "correct": "antica", "options": ["antica", "antico", "antiche"] },
+      { "id": "q7", "text": "I problemi di matematica oggi sono ___ (facile, maschile plurale).", "correct": "facili", "options": ["facile", "facili", "facilei"] },
+      { "id": "q8", "text": "Mia madre ha preparato una torta ___ (delizioso, femminile singolare).", "correct": "deliziosa", "options": ["delizioso", "deliziose", "deliziosa"] },
+      { "id": "q9", "text": "Luca e Maria (maschile + femminile = maschile plurale) sono molto ___ (contento).", "correct": "contenti", "options": ["contenti", "contente", "contento"] },
+      { "id": "q10", "text": "Le strade del centro storico sono molto ___ (stretto, femminile plurale).", "correct": "strette", "options": ["stretti", "strette", "stretta"] }
+    ]
+  },
+  {
+    "id": "0012",
+    "titre": "Il presente indicativo dei verbi regolari in -ARE",
+    "definition": "I verbi regolari della prima coniugazione terminano all'infinito in -ARE (es. parlare, lavorare, abitare, studiare). Per coniugarli al presente indicativo si toglie -ARE e si aggiungono alla radice le desinenze: -o, -i, -a, -iamo, -ate, -ano.",
+    "examples": [
+      "parlare -> io parlo, tu parli, lui/lei parla, noi parliamo, voi parlate, loro parlano"
+    ],
+    "exampleSentences": [
+      "Io parlo italiano, francese e inglese.",
+      "Dove abitate voi? Noi abitiamo vicino all'università.",
+      "I bambini giocano felici nel giardino."
+    ],
+    "instruction": "Scegli la forma corretta del verbo regolare in -ARE al presente indicativo:",
+    "questions": [
+      { "id": "q1", "text": "Io ___ (studiare) italiano all'università di Yaoundé.", "correct": "studio", "options": ["studi", "studio", "studia"] },
+      { "id": "q2", "text": "Quali lingue ___ (parlare) tu, Elena?", "correct": "parli", "options": ["parla", "parlo", "parli"] },
+      { "id": "q3", "text": "Mio fratello ___ (lavorare) in una banca a Douala.", "correct": "lavora", "options": ["lavora", "lavori", "lavorano"] },
+      { "id": "q4", "text": "Noi ___ (ascoltare) sempre la musica italiana in macchina.", "correct": "ascoltiamo", "options": ["ascoltate", "ascoltiamo", "ascoltano"] },
+      { "id": "q5", "text": "Ragazzi, a che ora ___ (cenare) voi stasera?", "correct": "cenate", "options": ["ceniamo", "cenano", "cenate"] },
+      { "id": "q6", "text": "I miei genitori ___ (abitare) in una casa molto tranquilla.", "correct": "abitano", "options": ["abitano", "abita", "abitate"] },
+      { "id": "q7", "text": "Tu e Paolo ___ (giocare) spesso a calcio il sabato pomeriggio.", "correct": "giocate", "options": ["giochiamo", "giocate", "giocano"] },
+      { "id": "q8", "text": "Signora Conti, Lei ___ (cucinare) davvero benissimo!", "correct": "cucina", "options": ["cucini", "cucinate", "cucina"] },
+      { "id": "q9", "text": "Ogni mattina io ___ (comprare) il pane fresco al panificio.", "correct": "compro", "options": ["compro", "compri", "compra"] },
+      { "id": "q10", "text": "Noi ___ (guardare) un film italiano ogni venerdì sera.", "correct": "guardiamo", "options": ["guardate", "guardiamo", "guardano"] }
+    ]
+  },
+  {
+    "id": "0013",
+    "titre": "Il presente indicativo dei verbi regolari in -ERE",
+    "definition": "I verbi regolari della seconda coniugazione terminano all'infinito in -ERE (es. scrivere, leggere, prendere, vedere, vivere). Al presente indicativo si toglie -ERE e si aggiungono le desinenze: -o, -i, -e, -iamo, -ete, -ono.",
+    "examples": [
+      "scrivere -> io scrivo, tu scrivi, lui/lei scrive, noi scriviamo, voi scrivete, loro scrivono"
+    ],
+    "exampleSentences": [
+      "Ogni sera leggo un capitolo di un romanzo.",
+      "Prendiamo l'autobus per andare in centro.",
+      "I miei amici vivono in Camerun da molti anni."
+    ],
+    "instruction": "Scegli la forma corretta del verbo regolare in -ERE al presente indicativo:",
+    "questions": [
+      { "id": "q1", "text": "Io ___ (scrivere) una lunga e-mail a mia cugina.", "correct": "scrivo", "options": ["scrivi", "scrivo", "scrive"] },
+      { "id": "q2", "text": "Che cosa ___ (leggere) tu in questo periodo, Luca?", "correct": "leggi", "options": ["legge", "leggo", "leggi"] },
+      { "id": "q3", "text": "La mattina mia madre ___ (prendere) sempre un caffè amaro.", "correct": "prende", "options": ["prende", "prendi", "prendono"] },
+      { "id": "q4", "text": "Noi ___ (vivere) in una città molto accogliente.", "correct": "viviamo", "options": ["vivete", "viviamo", "vivono"] },
+      { "id": "q5", "text": "Ragazzi, ___ (vedere) quel palazzo alto laggiù?", "correct": "vedete", "options": ["vediamo", "vedono", "vedete"] },
+      { "id": "q6", "text": "Gli studenti ___ (rispondere) correttamente alle domande del professore.", "correct": "rispondono", "options": ["rispondono", "risponde", "rispondete"] },
+      { "id": "q7", "text": "Io non ___ (conoscere) ancora bene questa strada.", "correct": "conosco", "options": ["conosci", "conosce", "conosco"] },
+      { "id": "q8", "text": "Il treno per Kribi ___ (partire? no, 'correre' / 'mettere'): Il postino ___ (mettere) le lettere nella cassetta.", "correct": "mette", "options": ["mette", "metti", "mettono"] },
+      { "id": "q9", "text": "Perché non ___ (chiudere) tu la finestra? Fa un po' fresco.", "correct": "chiudi", "options": ["chiude", "chiudo", "chiudi"] },
+      { "id": "q10", "text": "Noi ___ (ricevere) spesso notizie dai nostri parenti all'estero.", "correct": "riceviamo", "options": ["ricevete", "riceviamo", "ricevono"] }
+    ]
+  },
+  {
+    "id": "0014",
+    "titre": "Il presente indicativo dei verbi regolari in -IRE",
+    "definition": "I verbi della terza coniugazione terminano in -IRE e si dividono in due gruppi: il gruppo normale (dormire, partire, sentire, aprire -> -o, -i, -e, -iamo, -ite, -ono) e il gruppo con infisso -ISC- nelle persone singolari e nella 3ª plurale (capire, finire, preferire, pulire -> capisco, capisci, capisce, capiamo, capite, capiscono).",
+    "examples": [
+      "dormire -> dormo, dormi, dorme, dormiamo, dormite, dormono / capire -> capisco, capisci, capisce, capiamo, capite, capiscono"
+    ],
+    "exampleSentences": [
+      "Il treno parte alle otto in punto dalla stazione centrale.",
+      "Capisco molto bene quando parli lentamente.",
+      "A che ora finite le lezioni oggi?"
+    ],
+    "instruction": "Scegli la forma corretta del verbo regolare in -IRE al presente indicativo:",
+    "questions": [
+      { "id": "q1", "text": "Io ___ (capire, gruppo -isc-) perfettamente la spiegazione dell'insegnante.", "correct": "capisco", "options": ["capo", "capisco", "capisce"] },
+      { "id": "q2", "text": "A che ora ___ (partire) il vostro volo per Roma?", "correct": "parte", "options": ["parti", "partono", "parte"] },
+      { "id": "q3", "text": "Che cosa ___ (preferire, gruppo -isc-) bere tu: tè o succo di frutta?", "correct": "preferisci", "options": ["preferisci", "preferi", "preferisce"] },
+      { "id": "q4", "text": "Noi ___ (dormire) almeno otto ore ogni notte.", "correct": "dormiamo", "options": ["dormite", "dormiamo", "dormono"] },
+      { "id": "q5", "text": "Gli studenti ___ (finire, gruppo -isc-) l'esame alle dodici.", "correct": "finiscono", "options": ["finono", "finisce", "finiscono"] },
+      { "id": "q6", "text": "Ragazzi, ___ (aprire) il libro a pagina venti, per favore!", "correct": "aprite", "options": ["aprite", "apriamo", "aprono"] },
+      { "id": "q7", "text": "Mia sorella ___ (pulire, gruppo -isc-) la sua camera ogni sabato mattina.", "correct": "pulisce", "options": ["pule", "pulisce", "puliscono"] },
+      { "id": "q8", "text": "Tu ___ (sentire) questa bella musica che viene dal giardino?", "correct": "senti", "options": ["sento", "sente", "senti"] },
+      { "id": "q9", "text": "Noi ___ (finire, senza -isc- alla 1ª plur.) di lavorare alle cinque del pomeriggio.", "correct": "finiamo", "options": ["finiamo", "finischiamo", "finite"] },
+      { "id": "q10", "text": "I negozi in centro ___ (aprire) alle nove del mattino.", "correct": "aprono", "options": ["apre", "aprite", "aprono"] }
+    ]
+  },
+  {
+    "id": "0015",
+    "titre": "I verbi irregolari più comuni al presente",
+"definition": "Molti verbi di uso quotidiano sono irregolari al presente indicativo e cambiano la radice, come venire (vengo, vieni, viene, veniamo, venite, vengono), uscire (esco, esci, esce, usciamo, uscite, escono), bere (bevo, bevi, beve, beviamo, bevete, bevono), dire (dico, dici, dice, diciamo, dite, dicono) e sapere (so, sai, sa, sappiamo, sapete, sanno).",
+"examples": [
+"venire -> vengo, vieni, viene / uscire -> esco, esci, esce / bere -> bevo / dire -> dico / sapere -> so"
+],
+"exampleSentences": [
+"Stasera esco con i miei amici per mangiare una pizza.",
+"Beviamo sempre molta acqua quando fa caldo.",
+"Sai dov'è la biblioteca universitaria?"
+],
+"instruction": "Scegli la forma corretta del verbo irregolare al presente indicativo:",
+"questions": [
+{ "id": "q1", "text": "Io ___ (venire) volentieri alla tua festa sabato sera!", "correct": "vengo", "options": ["vieno", "vengo", "viene"] },
+{ "id": "q2", "text": "A che ora ___ (uscire) tu di casa la mattina?", "correct": "esci", "options": ["usci", "esce", "esci"] },
+{ "id": "q3", "text": "Mio padre ___ (bere) solo acqua minerale durante i pasti.", "correct": "beve", "options": ["beve", "bee", "bevono"] },
+{ "id": "q4", "text": "Che cosa ___ (dire) il professore? Non ho sentito bene.", "correct": "dice", "options": ["dico", "dite", "dice"] },
+{ "id": "q5", "text": "Tu ___ (sapere) a che ora inizia il film?", "correct": "sai", "options": ["sai", "so", "sa"] },
+{ "id": "q6", "text": "Il venerdì sera noi ___ (uscire) spesso a cena fuori.", "correct": "usciamo", "options": ["esciamo", "usciamo", "escono"] },
+{ "id": "q7", "text": "I miei cugini ___ (venire) da Douala per trovarci questo fine settimana.", "correct": "vengono", "options": ["vienono", "venite", "vengono"] },
+{ "id": "q8", "text": "Io non ___ (sapere) nuotare molto bene.", "correct": "so", "options": ["so", "sai", "sa"] },
+{ "id": "q9", "text": "Ragazzi, cosa ___ (dire) voi di questa proposta?", "correct": "dite", "options": ["diciamo", "dite", "dicono"] },
+{ "id": "q10", "text": "Noi ___ (bere) un succo d'arancia fresco ogni mattina.", "correct": "beviamo", "options": ["beete", "bevono", "beviamo"] }
+]
 },
 {
-  "titre": "English Exercise 5",
-  "id": "exercise-5",
-  "slug": "exercise-5",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-5"
+    "id": "0016",
+    "titre": "I verbi fare, andare, stare e dare",
+    "definition": "I quattro verbi monosillabici 'fare', 'andare', 'stare' e 'dare' sono molto usati al presente indicativo e hanno forme irregolari simili, caratterizzate dal raddoppiamento della consonante alla 3ª persona plurale: fanno, vanno, stanno, danno.",
+    "examples": [
+      "fare -> faccio, fai, fa, facciamo, fate, fanno / andare -> vado, vai, va, andiamo, andate, vanno / stare -> sto, stai, sta, stiamo, state, stanno / dare -> do, dai, dà, diamo, date, danno"
+    ],
+    "exampleSentences": [
+      "Ciao Marco, come stai? — Io sto benissimo, grazie!",
+      "Domani mattina andiamo al mercato centrale a comprare la frutta.",
+      "La professoressa dà sempre buoni consigli agli studenti."
+    ],
+    "instruction": "Scegli la forma corretta di 'fare', 'andare', 'stare' o 'dare' al presente indicativo:",
+    "questions": [
+      { "id": "q1", "text": "Ciao Giulia! Come ___ (stare) oggi?", "correct": "stai", "options": ["sta", "stai", "sto"] },
+      { "id": "q2", "text": "Ogni sabato mattina io ___ (andare) in biblioteca a studiare.", "correct": "vado", "options": ["ando", "vai", "vado"] },
+      { "id": "q3", "text": "Che cosa ___ (fare) voi questo fine settimana?", "correct": "fate", "options": ["fate", "facciamo", "fanno"] },
+      { "id": "q4", "text": "Mia nonna ___ (dare, con accento alla 3ª sing.) sempre una caramella ai nipoti.", "correct": "dà", "options": ["da", "dai", "dà"] },
+      { "id": "q5", "text": "I miei genitori ___ (andare) spesso a camminare nel parco la domenica.", "correct": "vanno", "options": ["andano", "vanno", "vano"] },
+      { "id": "q6", "text": "Io ___ (fare) sempre colazione alle sette del mattino.", "correct": "faccio", "options": ["faccio", "fo", "fai"] },
+      { "id": "q7", "text": "I bambini ___ (stare) giocando tranquillamente in giardino.", "correct": "stanno", "options": ["stano", "state", "stanno"] },
+      { "id": "q8", "text": "Noi ___ (dare) una mano ai nostri amici per il trasloco.", "correct": "diamo", "options": ["date", "diamo", "danno"] },
+      { "id": "q9", "text": "Dove ___ (andare) tua sorella in vacanza quest'estate?", "correct": "va", "options": ["va", "vai", "vanno"] },
+      { "id": "q10", "text": "Gli studenti ___ (fare) molti esercizi per migliorare la pronuncia.", "correct": "fanno", "options": ["fano", "fate", "fanno"] }
+    ]
+  },
+  {
+    "id": "0017",
+    "titre": "La forma negativa",
+    "definition": "In italiano la frase negativa semplice si forma mettendo la particella 'non' direttamente davanti al verbo coniugato (o davanti ai pronomi atoni che lo precedono). Nelle doppie negazioni con 'mai', 'niente', 'nulla', 'nessuno' e 'né... né', si usa comunque 'non' prima del verbo se la parola negativa segue il verbo (Non mangio mai carne).",
+    "examples": [
+      "Non parlo spagnolo. / Non ho tempo. / Non vedo nessuno. / Non bevo né caffè né tè."
+    ],
+    "exampleSentences": [
+      "Oggi non piove, c'è un bel sole.",
+      "Marco non arriva mai in ritardo a lezione.",
+      "Non c'è nessuno in aula in questo momento."
+    ],
+    "instruction": "Scegli la struttura corretta per la forma negativa:",
+    "questions": [
+      { "id": "q1", "text": "Dove si mette la parola 'non' nella frase: 'Io / capisco / questa regola'?", "correct": "Io non capisco questa regola.", "options": ["Io capisco non questa regola.", "Io non capisco questa regola.", "Non io capisco questa regola."] },
+      { "id": "q2", "text": "Completa la doppia negazione: 'Noi ___ mangiamo ___ carne durante la settimana.'", "correct": "non / mai", "options": ["non / sempre", "mai / non", "non / mai"] },
+      { "id": "q3", "text": "Completa la frase negativa: 'In questa stanza buia ___ vedo ___.'", "correct": "non / niente (nulla)", "options": ["non / niente (nulla)", "niente / non", "non / qualcosa"] },
+      { "id": "q4", "text": "Qual è la forma negativa corretta di 'Ho fame'?", "correct": "Non ho fame.", "options": ["Ho non fame.", "Non ho fame.", "No ho fame."] },
+      { "id": "q5", "text": "Completa con la negazione doppia: 'La domenica ___ lavora ___ in ufficio.'", "correct": "non / nessuno", "options": ["non / qualcuno", "nessuno / non", "non / nessuno"] },
+      { "id": "q6", "text": "Come si negano due elementi insieme in italiano ('I don't drink coffee or tea')?", "correct": "Non bevo né caffè né tè.", "options": ["Non bevo né caffè né tè.", "Bevo non caffè e non tè.", "Non bevo o caffè o tè."] },
+      { "id": "q7", "text": "Qual è il contrario negativo di 'Sono già pronto'?", "correct": "Non sono ancora pronto.", "options": ["Non sono più pronto.", "Non sono ancora pronto.", "Non sono mai pronto."] },
+      { "id": "q8", "text": "Qual è il significato di 'Non abito più a Douala'?", "correct": "prima abitavo a Douala, ma adesso non ci abito più", "options": ["non ho mai abitato a Douala", "abiterò presto a Douala", "prima abitavo a Douala, ma adesso non ci abito più"] },
+      { "id": "q9", "text": "Come si risponde in modo negativo breve a una domanda ('Vieni al cinema?')?", "correct": "No, non vengo.", "options": ["No, non vengo.", "Non, no vengo.", "No, vengo non."] },
+      { "id": "q10", "text": "Quale frase è grammaticalmente corretta?", "correct": "Giulia non conosce nessuno in questa città.", "options": ["Giulia conosce non nessuno in questa città.", "Giulia non conosce nessuno in questa città.", "Giulia non conosce qualcuno in questa città."] }
+    ]
+  },
+  {
+    "id": "0018",
+    "titre": "La formazione delle frasi interrogative",
+    "definition": "In italiano le domande chiuse (Sì/No) mantengono lo stesso ordine delle parole della frase affermativa e cambiano solo l'intonazione ascendente (e il punto interrogativo ? nello scritto). Le domande aperte iniziano invece con una parola interrogativa (Chi, Che cosa, Dove, Quando, Perché, Come, Quanto).",
+    "examples": [
+      "Domanda chiusa: Parli italiano? — Sì, parlo italiano. / Domanda aperta: Dove abiti? — Abito a Soa."
+    ],
+    "exampleSentences": [
+      "Scusi, a che ora parte il prossimo autobus?",
+      "Perché studi la lingua italiana? — Perché mi piace molto!",
+      "Chi è quella ragazza accanto al professore?"
+    ],
+    "instruction": "Scegli la parola interrogativa o la domanda corretta:",
+    "questions": [
+      { "id": "q1", "text": "___ abita tua zia? — Abita a Roma, vicino al centro.", "correct": "Dove", "options": ["Quando", "Dove", "Chi"] },
+      { "id": "q2", "text": "___ studi così tanto oggi? — Perché domani ho un esame importante.", "correct": "Perché", "options": ["Come", "Chi", "Perché"] },
+      { "id": "q3", "text": "___ è quel signore con gli occhiali? — È il nostro preside.", "correct": "Chi", "options": ["Chi", "Che cosa", "Dove"] },
+      { "id": "q4", "text": "___ inizia il concerto stasera? — Alle ventuno in punto.", "correct": "Quando (A che ora)", "options": ["Dove", "Quando (A che ora)", "Chi"] },
+      { "id": "q5", "text": "___ costa questo dizionario italiano-francese? — Costa venticinque euro.", "correct": "Quanto", "options": ["Quale", "Chi", "Quanto"] },
+      { "id": "q6", "text": "___ fai nel tempo libero? — Leggo libri e ascolto musica.", "correct": "Che cosa (Cosa)", "options": ["Che cosa (Cosa)", "Dove", "Quando"] },
+      { "id": "q7", "text": "___ vai all'università ogni mattina? — Ci vado in autobus.", "correct": "Come", "options": ["Chi", "Come", "Quanto"] },
+      { "id": "q8", "text": "Come si trasforma l'affermazione 'Tu hai un fratello' in una domanda Sì/No in italiano?", "correct": "Tu hai un fratello? (si aggiunge il punto interrogativo e cambia l'intonazione)", "options": ["Hai tu un fratello do?", "Est-ce que tu hai un fratello?", "Tu hai un fratello? (si aggiunge il punto interrogativo e cambia l'intonazione)"] },
+      { "id": "q9", "text": "___ di questi due maglioni preferisci: quello blu o quello verde?", "correct": "Quale", "options": ["Quale", "Chi", "Dove"] },
+      { "id": "q10", "text": "___ anni hai, Matteo? — Ho diciannove anni.", "correct": "Quanti", "options": ["Quanto", "Quanti", "Quali"] }
+    ]
+  },
+  {
+    "id": "0019",
+    "titre": "Gli avverbi di frequenza",
+    "definition": "Gli avverbi di frequenza indicano quanto spesso si ripete un'azione: sempre (100%), quasi sempre, spesso / di solito (75%), qualche volta / a volte (40%), raramente / di rado (15%), quasi mai, mai (0%). Di norma seguono subito il verbo coniugato.",
+    "examples": [
+      "sempre, spesso, di solito, qualche volta (a volte), raramente, non... mai"
+    ],
+    "exampleSentences": [
+      "Bevo sempre un bicchiere d'acqua appena mi sveglio.",
+      "Il sabato sera andiamo spesso al cinema con gli amici.",
+      "Mio fratello non mangia mai il pesce."
+    ],
+    "instruction": "Scegli l'avverbio di frequenza più adatto al contesto:",
+    "questions": [
+      { "id": "q1", "text": "Il sole sorge ___ a est, ogni singolo giorno dell'anno (100%).", "correct": "sempre", "options": ["raramente", "sempre", "mai"] },
+      { "id": "q2", "text": "Paolo è allergico alle fragole, quindi ___ le mangia ___ (0%).", "correct": "non / mai", "options": ["spesso / -", "sempre / -", "non / mai"] },
+      { "id": "q3", "text": "Nel deserto del Sahara piove pochissimo: lì piove molto ___ (10%).", "correct": "raramente (di rado)", "options": ["raramente (di rado)", "sempre", "di solito"] },
+      { "id": "q4", "text": "Non vado al ristorante tutti i giorni, ma ___ (40%) ci vado il venerdì sera.", "correct": "qualche volta (a volte)", "options": ["mai", "qualche volta (a volte)", "sempre"] },
+      { "id": "q5", "text": "Maria ama molto lo sport e va in palestra quattro volte a settimana: ci va molto ___ (80%).", "correct": "spesso", "options": ["raramente", "mai", "spesso"] },
+      { "id": "q6", "text": "Quale avverbio significa 'abitualmente, nella maggior parte dei casi'?", "correct": "di solito (abitualmente)", "options": ["di solito (abitualmente)", "mai", "quasi mai"] },
+{ "id": "q7", "text": "Dove si colloca normalmente l'avverbio 'sempre' o 'spesso' con un verbo al presente?", "correct": "subito dopo il verbo coniugato (es. 'Studio sempre la sera')", "options": ["sempre prima del soggetto", "subito dopo il verbo coniugato (es. 'Studio sempre la sera')", "tra l'articolo e il nome"] },
+{ "id": "q8", "text": "Luca odia i film dell'orrore: ___ li guarda !", "correct": "non / mai", "options": ["sempre / -", "spesso / -", "non / mai"] },
+{ "id": "q9", "text": " faccio colazione alle sette, ma la domenica dormo fino alle nove.", "correct": "Di solito", "options": ["Di solito", "Mai", "Raramente"] },
+{ "id": "q10", "text": "Qual è il contrario esatto di 'sempre'?", "correct": "mai (non... mai)", "options": ["spesso", "mai (non... mai)", "a volte"] }
+]
 },
 {
-  "titre": "English Exercise 6",
-  "id": "exercise-6",
-  "slug": "exercise-6",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-6"
+"id": "0020",
+"titre": "Gli avverbi di tempo",
+"definition": "Gli avverbi di tempo collocano un'azione nel presente, nel passato o nel futuro oppure ne indicano la successione: oggi, ieri, domani, dopodomani, l'altro ieri, adesso (ora), subito, presto, tardi, già, ancora, prima, dopo, poi.",
+"examples": [
+"oggi, ieri, domani, adesso (ora), subito, presto, tardi, già, ancora, prima, dopo"
+],
+"exampleSentences": [
+"Ieri sono andato a Yaoundé, oggi studio a casa e domani vado all'università.",
+"Sbrigati! È già molto tardi e l'autobus parte subito.",
+"Prima finisco i compiti e dopo guardo un film."
+],
+"instruction": "Scegli l'avverbio di tempo corretto:",
+"questions": [
+{ "id": "q1", "text": "Oggi è mercoledì. Che giorno era ___?", "correct": "ieri (martedì)", "options": ["domani", "ieri (martedì)", "dopodomani"] },
+{ "id": "q2", "text": "Oggi è venerdì. Che giorno sarà ___?", "correct": "domani (sabato)", "options": ["ieri", "l'altro ieri", "domani (sabato)"] },
+{ "id": "q3", "text": "Quale avverbio significa 'in questo preciso momento'?", "correct": "adesso (ora)", "options": ["adesso (ora)", "ieri", "dopodomani"] },
+{ "id": "q4", "text": "Il treno parte tra due minuti! Dobbiamo correre ___!", "correct": "subito", "options": ["ieri", "subito", "tardi"] },
+{ "id": "q5", "text": "La lezione inizia alle otto, ma Elena arriva alle 7:40: arriva molto ___.", "correct": "presto", "options": ["tardi", "dopo", "presto"] },
+{ "id": "q6", "text": "Hai ___ finito di leggere quel libro? Sei stato velocissimo!", "correct": "già", "options": ["già", "domani", "ieri"] },
+{ "id": "q7", "text": "Sono le undici del mattino e Marco dorme ___!", "correct": "ancora", "options": ["già", "ancora", "ieri"] },
+{ "id": "q8", "text": "Qual è il contrario dell'avverbio 'prima'?", "correct": "dopo (poi)", "options": ["adesso", "sempre", "dopo (poi)"] },
+{ "id": "q9", "text": "Come si chiama il giorno che viene subito dopo 'domani'?", "correct": "dopodomani", "options": ["dopodomani", "l'altro ieri", "stanotte"] },
+{ "id": "q10", "text": "Il concerto è finito a mezzanotte: siamo tornati a casa molto ___.", "correct": "tardi", "options": ["presto", "tardi", "subito"] }
+]
 },
 {
-  "titre": "English Exercise 7",
-  "id": "exercise-7",
-  "slug": "exercise-7",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-7"
-},
-{
-  "titre": "English Exercise 8",
-  "id": "exercise-8",
-  "slug": "exercise-8",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-8"
-},
-{
-  "titre": "English Exercise 9",
-  "id": "exercise-9",
-  "slug": "exercise-9",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-9"
-},
-{
-  "titre": "English Exercise 10",
-  "id": "exercise-10",
-  "slug": "exercise-10",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-10"
-},
-{
-  "titre": "English Exercise 11",
-  "id": "exercise-11",
-  "slug": "exercise-11",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-11"
-},
-{
-  "titre": "English Exercise 12",
-  "id": "exercise-12",
-  "slug": "exercise-12",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-12"
-},
-{
-  "titre": "English Exercise 13",
-  "id": "exercise-13",
-  "slug": "exercise-13",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-13"
-},
-{
-  "titre": "English Exercise 14",
-  "id": "exercise-14",
-  "slug": "exercise-14",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-14"
-},
-{
-  "titre": "English Exercise 15",
-  "id": "exercise-15",
-  "slug": "exercise-15",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-15"
-},
-{
-  "titre": "English Exercise 16",
-  "id": "exercise-16",
-  "slug": "exercise-16",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-16"
-},
-{
-  "titre": "English Exercise 17",
-  "id": "exercise-17",
-  "slug": "exercise-17",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-17"
-},
-{
-  "titre": "English Exercise 18",
-  "id": "exercise-18",
-  "slug": "exercise-18",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-18"
-},
-{
-  "titre": "English Exercise 19",
-  "id": "exercise-19",
-  "slug": "exercise-19",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-19"
-},
-{
-  "titre": "English Exercise 20",
-  "id": "exercise-20",
-  "slug": "exercise-20",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-20"
-},
-{
-  "titre": "English Exercise 21",
-  "id": "exercise-21",
-  "slug": "exercise-21",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-21"
+    "id": "0021",
+    "titre": "Gli avverbi di luogo",
+    "definition": "Gli avverbi di luogo indicano la posizione o la direzione nello spazio senza bisogno di un nome dopo: sopra, sotto, dentro, fuori, davanti, dietro, vicino, lontano, dappertutto (ovunque), su, giù, avanti e indietro.",
+    "examples": [
+      "sopra, sotto, dentro, fuori, davanti, dietro, vicino, lontano, dappertutto, su, giù"
+    ],
+    "exampleSentences": [
+      "Fuori piove forte, quindi restiamo dentro al caldo.",
+      "La stazione non è lontana, è proprio qui vicino!",
+      "Ho cercato le chiavi dappertutto, ma non le trovo."
+    ],
+    "instruction": "Scegli l'avverbio di luogo corretto:",
+    "questions": [
+      { "id": "q1", "text": "Qual è il contrario dell'avverbio 'dentro' (es. in casa)?", "correct": "fuori", "options": ["sopra", "fuori", "vicino"] },
+      { "id": "q2", "text": "Qual è il contrario dell'avverbio 'sopra'?", "correct": "sotto", "options": ["dietro", "lontano", "sotto"] },
+      { "id": "q3", "text": "L'aeroporto non è vicino al centro città, è piuttosto ___.", "correct": "lontano", "options": ["lontano", "dentro", "davanti"] },
+      { "id": "q4", "text": "Qual è il contrario dell'avverbio 'davanti'?", "correct": "dietro", "options": ["sopra", "dietro", "fuori"] },
+      { "id": "q5", "text": "Quale avverbio significa 'in ogni luogo, in tutti i posti'?", "correct": "dappertutto (ovunque)", "options": ["da nessuna parte", "laggiù", "dappertutto (ovunque)"] },
+      { "id": "q6", "text": "Saliamo le scale per andare ___ al terzo piano.", "correct": "su", "options": ["su", "giù", "sotto"] },
+      { "id": "q7", "text": "Non parcheggiare la macchina qui ___ al cancello: blocchi l'uscita!", "correct": "davanti", "options": ["dentro", "davanti", "sopra"] },
+      { "id": "q8", "text": "Scendiamo ___ in giardino a prendere un po' d'aria fresca.", "correct": "giù", "options": ["su", "sopra", "giù"] },
+      { "id": "q9", "text": "Il gatto dorme tranquillamente ___ il tavolo.", "correct": "sotto", "options": ["sotto", "fuori", "lontano"] },
+      { "id": "q10", "text": "Hai guardato ___ lo zaino? Forse il portafoglio è in fondo!", "correct": "dentro", "options": ["sopra", "dentro", "indietro"] }
+    ]
+  },
+  {
+    "id": "0022",
+    "titre": "Le preposizioni semplici",
+    "definition": "Le nove preposizioni semplici italiane sono: di, a, da, in, con, su, per, tra, fra. Sono invariabili e introducono complementi di luogo, tempo, compagnia, mezzo o possesso (es. 'a' con città, 'in' con paesi e regioni, 'da' per provenienza o moto verso persona).",
+    "examples": [
+      "di, a, da, in, con, su, per, tra, fra / Vado a Roma. / Vivo in Camerun. / Vengo da Douala. / Studio con Marco."
+    ],
+    "exampleSentences": [
+      "Domani parto per Yaoundé in autobus.",
+      "Questo libro è di Giulia ed è sul tavolo.",
+      "Vado dal medico perché ho mal di gola."
+    ],
+    "instruction": "Scegli la preposizione semplice corretta:",
+    "questions": [
+      { "id": "q1", "text": "Domani io e la mia famiglia andiamo ___ Kribi (città).", "correct": "a", "options": ["in", "a", "da"] },
+      { "id": "q2", "text": "Mio cugino abita ___ Italia (nazione) da tre anni.", "correct": "in", "options": ["a", "da", "in"] },
+      { "id": "q3", "text": "Di dove sei? — Vengo ___ Camerun (provenienza).", "correct": "dal (da + il)", "options": ["dal (da + il)", "a", "per"] },
+      { "id": "q4", "text": "Vado all'università ogni mattina ___ i miei compagni di corso (compagnia).", "correct": "con", "options": ["per", "con", "su"] },
+      { "id": "q5", "text": "Questo quaderno nuovo è ___ Marco (possesso).", "correct": "di", "options": ["a", "in", "di"] },
+      { "id": "q6", "text": "L'aereo parte ___ Parigi alle dieci del mattino (destinazione dopo 'partire').", "correct": "per", "options": ["per", "di", "su"] },
+      { "id": "q7", "text": "La lezione finisce ___ dieci minuti (tempo futuro).", "correct": "tra (fra)", "options": ["da", "tra (fra)", "con"] },
+      { "id": "q8", "text": "Andiamo in vacanza ___ treno o in aereo? (mezzo di trasporto)", "correct": "in", "options": ["a", "da", "in"] },
+      { "id": "q9", "text": "Ho letto un articolo molto interessante ___ questo argomento.", "correct": "su", "options": ["su", "a", "da"] },
+      { "id": "q10", "text": "Studio italiano ___ sei mesi (durata iniziata nel passato che continua nel presente).", "correct": "da", "options": ["per", "da", "in"] }
+    ]
+  },
+  {
+    "id": "0023",
+    "titre": "Le preposizioni articolate",
+    "definition": "Quando le preposizioni semplici 'di, a, da, in, su' incontrano un articolo determinativo (il, lo, l', la, i, gli, le), si fondono formando una sola parola detta preposizione articolata (es. di + il = del, a + la = alla, in + il = nel, su + i = sui, da + l' = dall').",
+    "examples": [
+      "di -> del, dello, dell', della, dei, degli, delle / a -> al, allo, all', alla, ai, agli, alle / in -> nel, nello, nell', nella, nei, negli, nelle"
+    ],
+    "exampleSentences": [
+      "I libri sono nello zaino dello studente.",
+      "Andiamo al cinema e poi alla pizzeria vicino al parco.",
+      "La tazza è sul tavolo della cucina."
+    ],
+    "instruction": "Scegli la preposizione articolata corretta:",
+    "questions": [
+      { "id": "q1", "text": "I quaderni sono ___ (in + lo) zaino di Luca.", "correct": "nello", "options": ["nel", "nello", "allo"] },
+      { "id": "q2", "text": "Stasera andiamo ___ (a + il) ristorante con i nostri amici.", "correct": "al", "options": ["del", "nel", "al"] },
+      { "id": "q3", "text": "Il gatto dorme comodamente ___ (su + il) divano.", "correct": "sul", "options": ["sul", "al", "dal"] },
+      { "id": "q4", "text": "La porta ___ (di + la) classe è chiusa.", "correct": "della", "options": ["alla", "della", "nella"] },
+      { "id": "q5", "text": "Torno ___ (da + il) supermercato con due borse piene di frutta.", "correct": "dal", "options": ["nel", "sul", "dal"] },
+      { "id": "q6", "text": "Gli uccelli cantano ___ (su + gli) alberi del giardino.", "correct": "sugli", "options": ["sugli", "sui", "agli"] },
+      { "id": "q7", "text": "Abitiamo ___ (in + la) città di Soa.", "correct": "nella", "options": ["alla", "nella", "della"] },
+      { "id": "q8", "text": "Il professore parla ___ (a + gli) studenti prima dell'esame.", "correct": "agli", "options": ["ai", "dei", "agli"] },
+      { "id": "q9", "text": "Il colore ___ (di + il) cielo oggi è azzurro intenso.", "correct": "del", "options": ["del", "nel", "al"] },
+      { "id": "q10", "text": "C'è un messaggio importante ___ (in + l') e-mail che hai ricevuto.", "correct": "nell'", "options": ["all'", "nell'", "dell'"] }
+    ]
+  },
+  {
+    "id": "0024",
+    "titre": "Le espressioni di luogo: qui, qua, lì e là",
+    "definition": "Gli avverbi dimostrativi di luogo indicano la vicinanza o la lontananza rispetto a chi parla: 'qui' (punto preciso vicino a chi parla) e 'qua' (area generica vicina a chi parla); 'lì' (punto preciso lontano da chi parla) e 'là' (area generica lontana da chi parla).",
+    "examples": [
+      "Vieni qui vicino a me! / Qui fa molto caldo. / Guarda lì su quel tavolo! / Laggiù (là giù) c'è la stazione."
+    ],
+    "exampleSentences": [
+      "Siediti qui accanto a me, c'è un posto libero!",
+      "Vedi quell'edificio bianco lì in fondo alla strada? È la biblioteca.",
+      "Abita qui in questa città da quando era bambino."
+    ],
+    "instruction": "Scegli l'espressione di luogo corretta ('qui', 'qua', 'lì' o 'là'):",
+    "questions": [
+      { "id": "q1", "text": "Marco, vieni ___ vicino a me, ti devo mostrare una foto sul telefono!", "correct": "qui (qua)", "options": ["lì", "qui (qua)", "là"] },
+      { "id": "q2", "text": "Guarda ___ in fondo alla piazza, lontano da noi: quello è il municipio!", "correct": "lì (là)", "options": ["qui", "qua", "lì (là)"] },
+      { "id": "q3", "text": "Quale coppia indica vicinanza a chi parla?", "correct": "qui e qua", "options": ["qui e qua", "lì e là", "su e giù"] },
+      { "id": "q4", "text": "Quale coppia indica lontananza da chi parla?", "correct": "lì e là", "options": ["qui e qua", "lì e là", "dentro e fuori"] },
+      { "id": "q5", "text": "Metti pure la tua borsa ___ su questa sedia accanto alla mia.", "correct": "qui", "options": ["lì", "là", "qui"] },
+      { "id": "q6", "text": "Non andare troppo lontano: resta ___ nei dintorni!", "correct": "qua (qui)", "options": ["qua (qui)", "là", "lì"] },
+      { "id": "q7", "text": "Vedi quella montagna altissima ___ all'orizzonte? È il Monte Camerun!", "correct": "là (lì)", "options": ["qui", "là (lì)", "qua"] },
+      { "id": "q8", "text": "Quale parola si scrive SEMPRE con l'accento grafico obbligatorio in italiano?", "correct": "lì e là (mentre qui e qua non vogliono mai l'accento)", "options": ["qui e qua", "tutte e quattro", "lì e là (mentre qui e qua non vogliono mai l'accento)"] },
+      { "id": "q9", "text": "Scusi, c'è una farmacia ___ vicino in questa via?", "correct": "qui", "options": ["qui", "là", "lì"] },
+      { "id": "q10", "text": "Ho lasciato le mie chiavi ___ sul bancone dall'altra parte della sala.", "correct": "lì", "options": ["qui", "lì", "qua"] }
+    ]
+  },
+  {
+    "id": "0025",
+    "titre": "Gli aggettivi e i pronomi possessivi",
+    "definition": "I possessivi (mio, tuo, suo, nostro, vostro, loro) concordano sempre in genere e numero con la cosa posseduta, NON con il possessore. Davanti agli aggettivi possessivi si usa quasi sempre l'articolo determinativo (il mio libro, la tua casa), tranne davanti ai nomi di parentela al singolare non modificati (mio padre, tua sorella, ma: i miei fratelli, il loro padre).",
+    "examples": [
+      "il mio libro, la mia casa, i miei libri, le mie case / mio fratello (senza articolo), i miei fratelli (con articolo), il loro zio"
+    ],
+    "exampleSentences": [
+      "La mia macchina è parcheggiata davanti al tuo ufficio.",
+"Mio padre e mia madre vivono a Yaoundé, mentre i miei cugini vivono a Douala.",
+"Questo non è il mio zaino: il mio è blu!"
+],
+"instruction": "Scegli la forma corretta dell'aggettivo o pronome possessivo:",
+"questions": [
+{ "id": "q1", "text": "___ (mio, parentela singolare senza articolo) sorella studia medicina.", "correct": "Mia", "options": ["La mia", "Mia", "Mio"] },
+{ "id": "q2", "text": "Dove sono ___ (tuo, nome comune plurale) chiavi di casa?", "correct": "le tue", "options": ["tue", "i tuoi", "le tue"] },
+{ "id": "q3", "text": "___ (nostro, parentela al plurale -> richiede l'articolo) genitori arrivano domani.", "correct": "I nostri", "options": ["I nostri", "Nostri", "Le nostre"] },
+{ "id": "q4", "text": "Paolo ha dimenticato ___ (suo) quaderno a casa.", "correct": "il suo", "options": ["suo", "il suo", "la sua"] },
+{ "id": "q5", "text": "Quale possessivo è completamente invariabile e vuole sempre l'articolo (anche con parentela singolare)?", "correct": "loro (es. il loro padre, la loro madre, i loro libri)", "options": ["mio", "nostro", "loro (es. il loro padre, la loro madre, i loro libri)"] },
+{ "id": "q6", "text": "___ (loro, parentela singolare) nonno ha ottant'anni.", "correct": "Il loro", "options": ["Il loro", "Loro", "I loro"] },
+{ "id": "q7", "text": "Ragazzi, avete preso ___ (vostro, maschile plurale) zaini?", "correct": "i vostri", "options": ["vostri", "i vostri", "le vostre"] },
+{ "id": "q8", "text": "Questa penna non è mia, è ___ (tuo, pronome possessivo).", "correct": "tua (la tua)", "options": ["tuo", "tuoi", "tua (la tua)"] },
+{ "id": "q9", "text": "Giulia ama molto ___ (suo, parentela singolare) fratello minore.", "correct": "suo", "options": ["suo", "il suo", "sua"] },
+{ "id": "q10", "text": "Il nostro giardino è grande, ma ___ (vostro, maschile singolare) è ancora più grande!", "correct": "il vostro", "options": ["vostro", "il vostro", "la vostra"] }
+]
 },
  {
-    "titre": "English Exercise 22",
-    "id": "exercise-22",
-    "slug": "exercise-22",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-22"
+    "id": "0026",
+    "titre": "Gli aggettivi e i pronomi dimostrativi",
+    "definition": "I dimostrativi indicano la posizione nello spazio o nel tempo rispetto a chi parla e a chi ascolta: 'questo' (vicino a chi parla: questo, questa, questi, queste, quest' davanti a vocale) e 'quello' (lontano da chi parla e da chi ascolta). Davanti a un nome, 'quello' segue le stesse regole dell'articolo determinativo (quel libro, quello zaino, quell'amico, quella casa, quei libri, quegli amici, quelle case).",
+    "examples": [
+      "questo tavolo, quest'amico, questa sedia, questi libri, queste penne / quel ragazzo, quello studente, quell'albero, quei ragazzi, quegli studenti"
+    ],
+    "exampleSentences": [
+      "Questo maglione qui è mio, mentre quello laggiù è di Marco.",
+      "Quel film che abbiamo visto ieri sera era bellissimo.",
+      "Guarda quegli alberi altissimi in fondo al parco!"
+    ],
+    "instruction": "Scegli l'aggettivo o il pronome dimostrativo corretto:",
+    "questions": [
+      { "id": "q1", "text": "___ (questo, maschile singolare) libro qui sul tavolo è molto interessante.", "correct": "Questo", "options": ["Quello", "Questo", "Questa"] },
+      { "id": "q2", "text": "Guarda ___ (quello, davanti a maschile con s + consonante) studente laggiù!", "correct": "quello", "options": ["quel", "quell'", "quello"] },
+      { "id": "q3", "text": "___ (quello, davanti a maschile con consonante semplice) ragazzo vicino alla porta è mio cugino.", "correct": "Quel", "options": ["Quel", "Quello", "Quell'"] },
+      { "id": "q4", "text": "Vorrei provare ___ (questo, femminile plurale) scarpe nere in vetrina.", "correct": "queste", "options": ["questi", "questo", "queste"] },
+      { "id": "q5", "text": "Vedi ___ (quello, davanti a maschile con vocale) albero antico in mezzo alla piazza?", "correct": "quell'", "options": ["quel", "quell'", "quello"] },
+      { "id": "q6", "text": "___ (quello, maschile plurale davanti a vocale) occhi azzurri sono indimenticabili!", "correct": "Quegli", "options": ["Quegli", "Quei", "Quelli"] },
+      { "id": "q7", "text": "Qual è il pronome dimostrativo corretto nella frase: 'Non voglio questa borsa, preferisco ___ (quello, femminile singolare).'?", "correct": "quella", "options": ["quel", "quella", "quelle"] },
+      { "id": "q8", "text": "___ (quello, maschile plurale davanti a consonante semplice) fiori sul balcone profumano tantissimo.", "correct": "Quei", "options": ["Quegli", "Quelli", "Quei"] },
+      { "id": "q9", "text": "___ (questo, davanti a vocale al singolare) estate andiamo in vacanza a Kribi.", "correct": "Quest'", "options": ["Quest'", "Questo", "Queste"] },
+      { "id": "q10", "text": "Non mi piacciono questi pantaloni, preferisco ___ (quello, pronome maschile plurale).", "correct": "quelli", "options": ["quei", "quelli", "quegli"] }
+    ]
   },
   {
-    "titre": "English Exercise 23",
-    "id": "exercise-23",
-    "slug": "exercise-23",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-23"
+    "id": "0027",
+    "titre": "Gli aggettivi e i pronomi interrogativi",
+    "definition": "Gli interrogativi servono per formulare domande sull'identità, la qualità o la quantità: 'che' (invariabile), 'quale / quali' (scelta o identificazione, si elide in 'qual' senza apostrofo davanti a 'è': Qual è?), 'quanto / quanta / quanti / quante' (quantità, concordato in genere e numero) e 'chi' (solo pronome, invariabile, riferito a persone).",
+    "examples": [
+      "Che lavoro fai? / Qual è il tuo numero? / Quali lingue parli? / Quanto tempo hai? / Quanti anni hai? / Chi viene?"
+    ],
+    "exampleSentences": [
+      "Qual è la capitale del Camerun? — È Yaoundé!",
+      "Quante persone vengono alla festa sabato sera?",
+      "Che cosa preferisci mangiare a pranzo?"
+    ],
+    "instruction": "Scegli l'aggettivo o il pronome interrogativo corretto:",
+    "questions": [
+      { "id": "q1", "text": "___ (quale + è, senza apostrofo!) il tuo colore preferito?", "correct": "Qual è", "options": ["Qual'è", "Qual è", "Quale è"] },
+      { "id": "q2", "text": "___ (quanto, maschile plurale) studenti ci sono nella tua classe?", "correct": "Quanti", "options": ["Quanto", "Quante", "Quanti"] },
+      { "id": "q3", "text": "___ (quale, plurale) sono i tuoi hobby preferiti?", "correct": "Quali", "options": ["Quali", "Quale", "Chi"] },
+      { "id": "q4", "text": "___ (quanto, femminile singolare) acqua bevi ogni giorno?", "correct": "Quanta", "options": ["Quanto", "Quante", "Quanta"] },
+      { "id": "q5", "text": "___ (pronome interrogativo per persona) ha telefonato poco fa?", "correct": "Chi", "options": ["Chi", "Che", "Quale"] },
+      { "id": "q6", "text": "___ (aggettivo interrogativo invariabile) musica ascolti di solito?", "correct": "Che", "options": ["Chi", "Che", "Quanti"] },
+      { "id": "q7", "text": "___ (quanto, femminile plurale) ore studi l'italiano alla settimana?", "correct": "Quante", "options": ["Quanti", "Quanto", "Quante"] },
+      { "id": "q8", "text": "___ (quanto, maschile singolare) zucchero metti nel caffè?", "correct": "Quanto", "options": ["Quanto", "Quanta", "Quanti"] },
+      { "id": "q9", "text": "Tra questi due treni, ___ (quale, singolare) parte per primo?", "correct": "quale", "options": ["chi", "quale", "quali"] },
+      { "id": "q10", "text": "Con ___ (pronome per persona) vai al cinema stasera?", "correct": "chi", "options": ["che", "quale", "chi"] }
+    ]
   },
   {
-    "titre": "English Exercise 24",
-    "id": "exercise-24",
-    "slug": "exercise-24",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-24"
+    "id": "0028",
+    "titre": "I numeri cardinali e ordinali",
+    "definition": "I numeri cardinali indicano una quantità precisa (uno, due, dieci, venti, cento, mille). I numeri ordinali indicano l'ordine o la posizione in una serie e concordano in genere e numero con il nome: primo, secondo, terzo, quarto, quinto, sesto, settimo, ottavo, nono, decimo; dall'undicesimo in poi si aggiunge il suffisso '-esimo' (undicesimo, ventesimo).",
+    "examples": [
+      "Cardinali: 11 = undici, 21 = ventuno, 28 = ventotto, 100 = cento / Ordinali: 1° = primo, 2° = secondo, 3° = terzo, 11° = undicesimo"
+    ],
+    "exampleSentences": [
+      "Abito al terzo piano di questo palazzo.",
+      "Oggi è il primo giorno di primavera!",
+      "Il nostro corso dura ventiquattro settimane."
+    ],
+    "instruction": "Scegli il numero cardinale o ordinale corretto:",
+    "questions": [
+      { "id": "q1", "text": "Come si scrive il numero cardinale '28' (caduta della vocale finale davanti a 'otto')?", "correct": "ventotto", "options": ["ventiotto", "ventotto", "venti e otto"] },
+      { "id": "q2", "text": "Qual è il numero ordinale corrispondente a '3' (maschile singolare)?", "correct": "terzo", "options": ["tresimo", "secondo", "terzo"] },
+      { "id": "q3", "text": "Abito al ___ (5°, maschile singolare) piano senza ascensore.", "correct": "quinto", "options": ["quinto", "cinquesimo", "quarto"] },
+      { "id": "q4", "text": "Come si scrive il numero cardinale '21' in italiano?", "correct": "ventuno", "options": ["ventiuno", "ventuno", "unventi"] },
+      { "id": "q5", "text": "Qual è il numero ordinale corrispondente a '1' (femminile singolare, es. 'la ___ volta')?", "correct": "prima", "options": ["una", "unesima", "prima"] },
+      { "id": "q6", "text": "Come si scrive il numero ordinale '11°' (maschile singolare)?", "correct": "undicesimo", "options": ["undicesimo", "undicimo", "decimoprimo"] },
+      { "id": "q7", "text": "Il nostro atleta è arrivato ___ (2°, maschile singolare) nella gara di corsa!", "correct": "secondo", "options": ["duesimo", "secondo", "terzo"] },
+      { "id": "q8", "text": "Come si scrive il numero cardinale '100' in italiano?", "correct": "cento", "options": ["centi", "un cento", "cento"] },
+      { "id": "q9", "text": "Qual è il numero ordinale corrispondente a '8' (maschile singolare)?", "correct": "ottavo", "options": ["ottavo", "ottesimo", "settimo"] },
+      { "id": "q10", "text": "Festeggiamo il ___ (20°, maschile singolare) anniversario della scuola.", "correct": "ventesimo", "options": ["ventesimo", "ventiavo", "duodecimo"] }
+    ]
   },
   {
-    "titre": "English Exercise 25",
-    "id": "exercise-25",
-    "slug": "exercise-25",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-25"
+    "id": "0029",
+    "titre": "L'ora e le espressioni di tempo",
+    "definition": "Per chiedere l'ora si dice 'Che ora è?' o 'Che ore sono?'. Si risponde con 'Sono le...' + numero (Sono le tre, Sono le otto e mezza), tranne per l'una, mezzogiorno e mezzanotte in cui si usa il singolare 'È...' (È l'una, È mezzogiorno, È mezzanotte). I minuti dopo l'ora si aggiungono con 'e' (le quattro e dieci), quelli prima dell'ora successiva con 'meno' (le cinque meno un quarto).",
+    "examples": [
+      "Che ore sono? — Sono le dieci e un quarto (10:15). / Sono le due e mezza (2:30). / È l'una (1:00). / È mezzogiorno (12:00)."
+    ],
+    "exampleSentences": [
+      "La lezione di italiano comincia alle nove e un quarto.",
+      "Pranziamo sempre verso mezzogiorno e mezzo.",
+      "Sono le sei meno dieci: il treno sta per partire!"
+    ],
+    "instruction": "Scegli l'espressione corretta per indicare l'ora o il tempo:",
+    "questions": [
+      { "id": "q1", "text": "Come si esprime l'orario '1:00' (l'una, singolare) in italiano?", "correct": "È l'una.", "options": ["Sono le una.", "È l'una.", "Sono l'una."] },
+      { "id": "q2", "text": "Come si esprime l'orario '8:30'?", "correct": "Sono le otto e mezza (o e mezzo).", "options": ["Sono le nove meno mezza.", "È le otto e mezza.", "Sono le otto e mezza (o e mezzo)."] },
+      { "id": "q3", "text": "Come si esprime l'orario '10:15'?", "correct": "Sono le dieci e un quarto.", "options": ["Sono le dieci e un quarto.", "Sono le dieci meno un quarto.", "Sono le undici e un quarto."] },
+      { "id": "q4", "text": "Come si esprime l'orario '4:45' utilizzando la sottrazione dall'ora successiva?", "correct": "Sono le cinque meno un quarto.", "options": ["Sono le quattro meno un quarto.", "Sono le cinque meno un quarto.", "Sono le cinque e un quarto."] },
+      { "id": "q5", "text": "Quale espressione indica esattamente le 12:00 del giorno?", "correct": "È mezzogiorno.", "options": ["È mezzanotte.", "Sono le dodici di notte.", "È mezzogiorno."] },
+{ "id": "q6", "text": "Quale preposizione articolata si usa per dire 'at 8 o'clock' ('___ otto')?", "correct": "alle (alle otto)", "options": ["alle (alle otto)", "all'", "nelle"] },
+{ "id": "q7", "text": "Quale preposizione articolata si usa per dire 'at 1 o'clock' ('___ una')?", "correct": "all' (all'una)", "options": ["alle", "all' (all'una)", "al"] },
+{ "id": "q8", "text": "Come si esprime l'orario '7:20'?", "correct": "Sono le sette e venti.", "options": ["Sono le sette meno venti.", "È le sette e venti.", "Sono le sette e venti."] },
+{ "id": "q9", "text": "Quale espressione indica esattamente le 00:00 (24:00)?", "correct": "È mezzanotte.", "options": ["È mezzanotte.", "È mezzogiorno.", "Sono le dodici del mattino."] },
+{ "id": "q10", "text": "Come si chiede gentilmente l'ora a un passante?", "correct": "Scusi, che ore sono? (o Che ora è?)", "options": ["Scusi, quanti ore hai?", "Scusi, che ore sono? (o Che ora è?)", "Scusi, dove sono le ore?"] }
+]
+},
+{
+"id": "0030",
+"titre": "I verbi modali: potere, volere e dovere",
+"definition": "I tre verbi modali 'potere' (possibilità/permesso), 'volere' (desiderio/volontà) e 'dovere' (obbligo/necessità) sono irregolari al presente indicativo e sono sempre seguiti direttamente da un altro verbo all'infinito senza preposizione (Voglio mangiare, Posso entrare?, Dobbiamo studiare).",
+"examples": [
+"potere -> posso, puoi, può, possiamo, potete, possono / volere -> voglio, vuoi, vuole, vogliamo, volete, vogliono / dovere -> devo, devi, deve, dobbiamo, dovete, devono"
+],
+"exampleSentences": [
+"Scusi, posso aprire la finestra perché fa molto caldo?",
+"Domani abbiamo un esame, quindi dobbiamo ripassare bene.",
+"Stasera vogliamo andare al cinema a vedere una commedia."
+],
+"instruction": "Scegli la forma corretta del verbo modale ('potere', 'volere' o 'dovere'):",
+"questions": [
+{ "id": "q1", "text": "Scusi professore, ___ (potere, io) fare una domanda?", "correct": "posso", "options": ["puoi", "posso", "può"] },
+{ "id": "q2", "text": "Domani mattina il treno parte alle sei: noi ___ (dovere) svegliarci prestissimo!", "correct": "dobbiamo", "options": ["dovete", "devono", "dobbiamo"] },
+{ "id": "q3", "text": "Che cosa ___ (volere) bere tu, Giulia? Un tè freddo o un caffè?", "correct": "vuoi", "options": ["vuoi", "voglio", "vuole"] },
+{ "id": "q4", "text": "I ragazzi non ___ (potere) uscire stasera perché devono finire i compiti.", "correct": "possono", "options": ["potono", "possono", "potete"] },
+{ "id": "q5", "text": "Io ___ (volere) imparare a parlare italiano perfettamente!", "correct": "voglio", "options": ["vuole", "vuoi", "voglio"] },
+{ "id": "q6", "text": "Tu ___ (dovere) prendere questo sciroppo tre volte al giorno, ha detto il medico.", "correct": "devi", "options": ["devi", "deve", "devo"] },
+{ "id": "q7", "text": "Mio fratello ___ (potere) suonare sia la chitarra sia il pianoforte.", "correct": "può", "options": ["puoi", "può", "possono"] },
+{ "id": "q8", "text": "Ragazzi, ___ (volere) venire con noi al mare domenica?", "correct": "volete", "options": ["vogliamo", "vogliono", "volete"] },
+{ "id": "q9", "text": "Tutti gli automobilisti ___ (dovere) rispettare il codice della strada.", "correct": "devono", "options": ["devono", "dobbiamo", "dovete"] },
+{ "id": "q10", "text": "Quale costruzione è corretta dopo un verbo modale?", "correct": "verbo modale coniugato + infinito diretto (es. 'Possiamo partire')", "options": ["verbo modale + 'a' + infinito", "verbo modale coniugato + infinito diretto (es. 'Possiamo partire')", "verbo modale + 'di' + infinito"] }
+]
+},
+{
+    "id": "0031",
+    "titre": "I verbi riflessivi al presente",
+    "definition": "I verbi riflessivi esprimono un'azione che ricade direttamente sul soggetto stesso (es. svegliarsi, alzarsi, lavarsi, vestirsi, pettinarsi, divertirsi). Si coniugano accompagnati dai pronomi riflessivi davanti al verbo: mi (io), ti (tu), si (lui/lei/Lei), ci (noi), vi (voi), si (loro).",
+    "examples": [
+      "alzarsi -> io mi alzo, tu ti alzi, lui/lei si alza, noi ci alziamo, voi vi alzate, loro si alzano"
+    ],
+    "exampleSentences": [
+      "Ogni mattina mi sveglio alle sei e mezza e mi lavo subito il viso.",
+      "Come ti chiami? — Mi chiamo Lorenzo!",
+      "Alla festa di compleanno ci divertiamo sempre tantissimo."
+    ],
+    "instruction": "Scegli il pronome riflessivo e la forma verbale corretta al presente:",
+    "questions": [
+      { "id": "q1", "text": "Io ___ (svegliarsi) sempre presto durante la settimana.", "correct": "mi sveglio", "options": ["ti sveglio", "mi sveglio", "si sveglio"] },
+      { "id": "q2", "text": "A che ora ___ (alzarsi) tu la domenica mattina, Giulia?", "correct": "ti alzi", "options": ["mi alzi", "si alzi", "ti alzi"] },
+      { "id": "q3", "text": "Mio padre ___ (farsi la barba / radersi) ogni mattina prima di uscire.", "correct": "si rade", "options": ["si rade", "mi rade", "ci rade"] },
+      { "id": "q4", "text": "Noi ___ (vestirsi) velocemente perché siamo già in ritardo!", "correct": "ci vestiamo", "options": ["vi vestiamo", "ci vestiamo", "si vestiamo"] },
+      { "id": "q5", "text": "Ragazzi, ___ (divertirsi) al mare a Kribi?", "correct": "vi divertite", "options": ["ci divertite", "si divertite", "vi divertite"] },
+      { "id": "q6", "text": "I bambini ___ (lavarsi) sempre le mani prima di sedersi a tavola.", "correct": "si lavano", "options": ["si lavano", "ci lavano", "vi lavano"] },
+      { "id": "q7", "text": "Signora Bianchi, come ___ (sentirsi) oggi? Sta meglio?", "correct": "si sente", "options": ["ti sente", "si sente", "mi sente"] },
+      { "id": "q8", "text": "Io e mia sorella ___ (pettinarsi) davanti allo specchio.", "correct": "ci pettiniamo", "options": ["si pettiniamo", "vi pettiniamo", "ci pettiniamo"] },
+      { "id": "q9", "text": "Marco ___ (addormentarsi) subito appena appoggia la testa sul cuscino.", "correct": "si addormenta", "options": ["si addormenta", "ti addormenta", "mi addormenta"] },
+      { "id": "q10", "text": "Quando ___ (incontrarsi) voi due per studiare insieme?", "correct": "vi incontrate", "options": ["ci incontrate", "vi incontrate", "si incontrate"] }
+    ]
   },
   {
-    "titre": "English Exercise 26",
-    "id": "exercise-26",
-    "slug": "exercise-26",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-26"
+    "id": "0032",
+    "titre": "La forma progressiva: stare + gerundio",
+    "definition": "La perifrasi 'stare + gerundio' esprime un'azione in corso di svolgimento esattamente nel momento in cui si parla. Si forma con il presente del verbo 'stare' (sto, stai, sta, stiamo, state, stanno) seguito dal gerundio del verbo principale: '-ando' per i verbi in -ARE (parlando, mangiando) e '-endo' per i verbi in -ERE e -IRE (leggendo, dormendo). Alcuni gerundi sono irregolari (facendo, dicendo, bevendo).",
+    "examples": [
+      "parlare -> sto parlando / scrivere -> stai scrivendo / dormire -> sta dormendo / fare -> stiamo facendo / bere -> stanno bevendo"
+    ],
+    "exampleSentences": [
+      "Non fare rumore, il bambino sta dormendo!",
+      "Che cosa stai facendo in questo momento? — Sto studiando italiano.",
+      "I miei amici stanno mangiando una pizza al ristorante."
+    ],
+    "instruction": "Scegli la forma corretta di 'stare + gerundio':",
+    "questions": [
+      { "id": "q1", "text": "In questo momento io ___ (leggere) un romanzo italiano molto avvincente.", "correct": "sto leggendo", "options": ["sto leggando", "sto leggendo", "stai leggendo"] },
+      { "id": "q2", "text": "Che cosa ___ (fare, tu — gerundio irregolare 'facendo') adesso?", "correct": "stai facendo", "options": ["stai fando", "sta facendo", "stai facendo"] },
+      { "id": "q3", "text": "Guarda fuori dalla finestra: ___ (piovere) molto forte!", "correct": "sta piovendo", "options": ["sta piovendo", "sta piovando", "stanno piovendo"] },
+      { "id": "q4", "text": "Noi ___ (preparare) la cena per tutta la famiglia.", "correct": "stiamo preparando", "options": ["state preparando", "stiamo preparando", "stanno preparando"] },
+      { "id": "q5", "text": "Qual è il gerundio regolare del verbo 'ascoltare' (-ARE)?", "correct": "ascoltando", "options": ["ascoltendo", "ascoltato", "ascoltando"] },
+      { "id": "q6", "text": "I ragazzi ___ (bere — gerundio irregolare 'bevendo') un succo di mango in giardino.", "correct": "stanno bevendo", "options": ["stanno bevendo", "stanno berendo", "stiamo bevendo"] },
+      { "id": "q7", "text": "Ragazzi, ___ (seguire) la spiegazione del professore?", "correct": "state seguendo", "options": ["stiamo seguendo", "state seguendo", "stanno seguendo"] },
+      { "id": "q8", "text": "Qual è il gerundio irregolare del verbo 'dire'?", "correct": "dicendo", "options": ["direndo", "dicendo", "diciando"] },
+      { "id": "q9", "text": "Mia sorella ___ (parlare) al telefono con la sua migliore amica.", "correct": "sta parlando", "options": ["sta parlando", "stai parlando", "sta parlendo"] },
+      { "id": "q10", "text": "Quando si usa la forma 'stare + gerundio' in italiano?", "correct": "per descrivere un'azione che si svolge proprio nell'istante in cui si parla", "options": ["per esprimere un'azione abituale di tutti i giorni", "per descrivere un'azione che si svolge proprio nell'istante in cui si parla", "per parlare di un fatto accaduto l'anno scorso"] }
+    ]
   },
   {
-    "titre": "English Exercise 27",
-    "id": "exercise-27",
-    "slug": "exercise-27",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-27"
+    "id": "0033",
+    "titre": "Il passato prossimo con avere",
+    "definition": "Il passato prossimo esprime un'azione compiuta e conclusa nel passato recente o con effetti sul presente. La maggior parte dei verbi (tutti i verbi transitivi con complemento oggetto e molti intransitivi) forma il passato prossimo con il presente dell'ausiliare 'avere' (ho, hai, ha, abbiamo, avete, hanno) + il participio passato (-ato per -ARE, -uto per -ERE, -ito per -IRE; es. mangiato, venduto, dormito) più alcuni participi irregolari (fatto, letto, scritto, preso, visto).",
+    "examples": [
+      "Ho mangiato una mela. / Hai letto il giornale? / Abbiamo visto un bel film. / Hanno scritto una lettera."
+    ],
+    "exampleSentences": [
+      "Ieri sera abbiamo mangiato insieme a casa dei nonni.",
+      "Hai già finito i compiti di grammatica?",
+      "Marco ha comprato un dizionario nuovo stamattina."
+    ],
+    "instruction": "Scegli la forma corretta del passato prossimo con l'ausiliare 'avere':",
+    "questions": [
+      { "id": "q1", "text": "Ieri sera io ___ (guardare) una bella partita di calcio in televisione.", "correct": "ho guardato", "options": ["sono guardato", "ho guardato", "ho guarduto"] },
+      { "id": "q2", "text": "Che cosa ___ (comprare, tu) al mercato stamattina?", "correct": "hai comprato", "options": ["sei comprato", "ha comprato", "hai comprato"] },
+      { "id": "q3", "text": "Giulia ___ (leggere — participio irregolare 'letto') tutto il libro in due giorni!", "correct": "ha letto", "options": ["ha letto", "ha legguto", "è letto"] },
+      { "id": "q4", "text": "Noi ___ (prendere — participio irregolare 'preso') l'autobus delle otto per andare a Yaoundé.", "correct": "abbiamo preso", "options": ["siamo preso", "abbiamo preso", "abbiamo prenduto"] },
+      { "id": "q5", "text": "Ragazzi, ___ (capire) bene questa lezione?", "correct": "avete capito", "options": ["siete capito", "avete caputo", "avete capito"] },
+      { "id": "q6", "text": "I miei amici ___ (scrivere — participio irregolare 'scritto') una cartolina dall'Italia.", "correct": "hanno scritto", "options": ["hanno scritto", "sono scritto", "hanno scrivuto"] },
+      { "id": "q7", "text": "Qual è il participio passato irregolare del verbo 'fare'?", "correct": "fatto", "options": ["fato", "fatto", "facciuto"] },
+      { "id": "q8", "text": "Stamattina io ___ (bere — participio irregolare 'bevuto') due tazze di tè.", "correct": "ho bevuto", "options": ["sono bevuto", "ho beruto", "ho bevuto"] },
+      { "id": "q9", "text": "Qual è il participio passato irregolare del verbo 'vedere'?", "correct": "visto (o veduto)", "options": ["visto (o veduto)", "vedito", "viso"] },
+      { "id": "q10", "text": "Noi ___ (dormire) benissimo questa notte!", "correct": "abbiamo dormito", "options": ["siamo dormito", "abbiamo dormito", "abbiamo dormuto"] }
+    ]
   },
   {
-    "titre": "English Exercise 28",
-    "id": "exercise-28",
-    "slug": "exercise-28",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-28"
+    "id": "0034",
+    "titre": "Il passato prossimo con essere",
+    "definition": "I verbi di movimento direzionato (andare, venire, partire, arrivare, tornare, entrare, uscire), i verbi di stato o cambiamento (stare, essere, restare, rimanere, nascere, diventare) e tutti i verbi riflessivi formano il passato prossimo con il presente di 'essere' (sono, sei, è, siamo, siete, sono) + il participio passato, che concorda in genere e numero con il soggetto (-o, -a, -i, -e).",
+    "examples": [
+      "Marco è andato (m. sing.) / Giulia è andata (f. sing.) / I ragazzi sono partiti (m. plur.) / Le ragazze sono partite (f. plur.)"
+    ],
+    "exampleSentences": [
+      "Ieri Maria è andata a Douala in treno.",
+      "I miei genitori sono arrivati stamattina dall'aeroporto.",
+      "Siamo rimasti a casa tutto il pomeriggio perché pioveva."
+    ],
+    "instruction": "Scegli la forma corretta del passato prossimo con l'ausiliare 'essere' (concordata con il soggetto):",
+    "questions": [
+      { "id": "q1", "text": "Ieri mattina Sofia (femminile singolare) ___ (partire) per Roma.", "correct": "è partita", "options": ["ha partito", "è partita", "è partito"] },
+      { "id": "q2", "text": "A che ora ___ (arrivare, voi — maschile plurale) alla stazione?", "correct": "siete arrivati", "options": ["avete arrivati", "siete arrivato", "siete arrivati"] },
+{ "id": "q3", "text": "Io (Marco, maschile singolare) ___ (andare) in biblioteca ieri pomeriggio.", "correct": "sono andato", "options": ["sono andato", "ho andato", "sono andata"] },
+{ "id": "q4", "text": "Le mie amiche (femminile plurale) ___ (venire — participio irregolare 'venuto') a trovarmi domenica.", "correct": "sono venute", "options": ["hanno venute", "sono venute", "sono venuti"] },
+{ "id": "q5", "text": "Dove ___ (essere — participio irregolare 'stato') tu (Elena, femminile singolare) ieri sera?", "correct": "sei stata", "options": ["hai stata", "sei stato", "sei stata"] },
+{ "id": "q6", "text": "Noi (Luca e Giulia, maschile + femminile = maschile plurale) ___ (tornare) tardi dal concerto.", "correct": "siamo tornati", "options": ["siamo tornati", "abbiamo tornati", "siamo tornate"] },
+{ "id": "q7", "text": "Il treno ___ (arrivare, maschile singolare) con dieci minuti di ritardo.", "correct": "è arrivato", "options": ["ha arrivato", "è arrivato", "è arrivata"] },
+{ "id": "q8", "text": "Quale regola si applica al participio passato quando l'ausiliare è 'essere'?", "correct": "il participio passato concorda in genere e numero con il soggetto (-o, -a, -i, -e)", "options": ["resta sempre invariabile in -o", "il participio passato concorda in genere e numero con il soggetto (-o, -a, -i, -e)", "prende sempre la desinenza -e"] },
+{ "id": "q9", "text": "Stamattina Chiara (femminile singolare) ___ (uscire) di casa alle sette.", "correct": "è uscita", "options": ["è uscita", "ha uscito", "è uscito"] },
+{ "id": "q10", "text": "I nonni (maschile plurale) ___ (rimanere — participio irregolare 'rimasto') in campagna per tutta l'estate.", "correct": "sono rimasti", "options": ["hanno rimasti", "sono rimasto", "sono rimasti"] }
+]
+},
+{
+"id": "0035",
+"titre": "Le congiunzioni di base: e, ma, o e perché",
+"definition": "Le congiunzioni di base collegano parole o frasi semplici esprimendo relazioni logiche fondamentali: 'e' (aggiunta/unione; diventa 'ed' davanti a parola che inizia con 'e'), 'ma' (opposizione/contrasto), 'o' (alternativa/scelta; diventa 'od' raramente davanti a 'o') e 'perché' (causa/motivo o domanda).",
+"examples": [
+"Io studio italiano e inglese. / Vorrei venire, ma non ho tempo. / Preferisci tè o caffè? / Resto a casa perché sono stanco."
+],
+"exampleSentences": [
+"Compro pane, formaggio e frutta fresca al mercato.",
+"Questo telefono è molto bello, ma è troppo caro.",
+"Studio l'italiano perché voglio viaggiare in Italia."
+],
+"instruction": "Scegli la congiunzione di base corretta ('e', 'ma', 'o' oppure 'perché'):",
+"questions": [
+{ "id": "q1", "text": "Preferisci bere acqua naturale ___ acqua frizzante? (alternativa)", "correct": "o", "options": ["ma", "o", "perché"] },
+{ "id": "q2", "text": "Non vengo alla festa stasera ___ devo studiare per l'esame di domani (causa).", "correct": "perché", "options": ["o", "ma", "perché"] },
+{ "id": "q3", "text": "Il ristorante è piccolo, ___ si mangia davvero benissimo! (contrasto)", "correct": "ma", "options": ["ma", "o", "perché"] },
+{ "id": "q4", "text": "In classe ci sono quindici ragazzi ___ dodici ragazze (aggiunta).", "correct": "e", "options": ["ma", "e", "o"] },
+{ "id": "q5", "text": "Prendo l'ombrello ___ fuori sta piovendo forte (motivo).", "correct": "perché", "options": ["o", "ma", "perché"] },
+{ "id": "q6", "text": "Andiamo al mare sabato ___ restiamo in città? (scelta)", "correct": "o", "options": ["o", "perché", "ma"] },
+{ "id": "q7", "text": "Marco parla molto bene l'inglese, ___ non conosce ancora l'italiano (opposizione).", "correct": "ma", "options": ["e", "ma", "o"] },
+{ "id": "q8", "text": "Al mattino faccio colazione con latte, caffè ___ biscotti.", "correct": "e", "options": ["ma", "o", "e"] },
+{ "id": "q9", "text": "Giulia è molto contenta ___ ha superato l'esame con il massimo dei voti!", "correct": "perché", "options": ["perché", "o", "ma"] },
+{ "id": "q10", "text": "Vorrei comprare quella giacca elegante, ___ purtroppo non ho abbastanza soldi.", "correct": "ma", "options": ["e", "ma", "perché"] }
+]
+},
+{
+    "id": "00036",
+    "titre": "L'imperfetto indicativo dei verbi regolari",
+    "definition": "L'imperfetto indicativo descrive azioni abituali nel passato, descrizioni di persone, luoghi o condizioni atmosferiche e azioni simultanee. Nei verbi regolari si forma togliendo '-re' dall'infinito (-are -> -a-, -ere -> -e-, -ire -> -i-) e aggiungendo le desinenze: -vo, -vi, -va, -vamo, -vate, -vano.",
+    "examples": [
+      "parlare -> parlavo, parlavi, parlava, parlavamo, parlavate, parlavano / prendere -> prendevo / dormire -> dormivo"
+    ],
+    "exampleSentences": [
+      "Da bambino giocavo sempre a calcio nel cortile con i miei amici.",
+      "Ieri mattina il cielo era sereno e brillava il sole.",
+      "Mentre studiavo, mia sorella ascoltava la musica."
+    ],
+    "instruction": "Scegli la forma corretta dell'imperfetto indicativo:",
+    "questions": [
+      { "id": "q1", "text": "Quando ero piccolo, io ___ (mangiare) sempre la frutta dopo pranzo.", "correct": "mangiavo", "options": ["mangiavi", "mangiavo", "mangiava"] },
+      { "id": "q2", "text": "Dove ___ (abitare, voi) prima di trasferirvi a Yaoundé?", "correct": "abitavate", "options": ["abitavamo", "abitavano", "abitavate"] },
+      { "id": "q3", "text": "Mentre Giulia ___ (leggere) un libro, il telefono ha squillato.", "correct": "leggeva", "options": ["leggeva", "leggevo", "leggevano"] },
+      { "id": "q4", "text": "Ogni estate noi ___ (partire) per andare a trovare i nostri nonni al mare.", "correct": "partivamo", "options": ["partivate", "partivamo", "partivano"] },
+      { "id": "q5", "text": "Che cosa ___ (guardare, tu) in televisione ieri sera?", "correct": "guardavi", "options": ["guardavo", "guardava", "guardavi"] },
+      { "id": "q6", "text": "I miei compagni di classe ___ (scrivere) gli appunti molto velocemente.", "correct": "scrivevano", "options": ["scrivevano", "scrivevamo", "scrivevate"] },
+      { "id": "q7", "text": "Da giovane mio nonno ___ (lavorare) in una grande fabbrica.", "correct": "lavorava", "options": ["lavoravi", "lavorava", "lavoravo"] },
+      { "id": "q8", "text": "Voi ___ (dormire) ancora quando è suonata la sveglia?", "correct": "dormivate", "options": ["dormivamo", "dormivano", "dormivate"] },
+      { "id": "q9", "text": "Noi ___ (prendere) sempre l'autobus delle sette per andare a scuola.", "correct": "prendevamo", "options": ["prendevamo", "prendevate", "prendevano"] },
+      { "id": "q10", "text": "Quando pioveva, i bambini ___ (restare) in casa a disegnare.", "correct": "restavano", "options": ["restava", "restavate", "restavano"] }
+    ]
   },
   {
-    "titre": "English Exercise 29",
-    "id": "exercise-29",
-    "slug": "exercise-29",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-29"
+    "id": "00037",
+    "titre": "L'imperfetto dei verbi irregolari: essere, fare, dire e bere",
+    "definition": "Alcuni verbi molto frequenti hanno un imperfetto irregolare: 'essere' (ero, eri, era, eravamo, eravate, erano), 'fare' (facevo, facevi, faceva, facevamo, facevate, facevano), 'dire' (dicevo, dicevi, diceva, dicevamo, dicevate, dicevano) e 'bere' (bevevo, bevevi, beveva, bevevamo, bevevate, bevevano).",
+    "examples": [
+      "essere -> ero, eri, era, eravamo, eravate, erano / fare -> facevo / dire -> dicevo / bere -> bevevo"
+    ],
+    "exampleSentences": [
+      "Ieri il tempo era meraviglioso e non faceva affatto freddo.",
+      "Da bambini bevevamo sempre una tazza di latte caldo prima di dormire.",
+      "Cosa diceva il professore durante la lezione?"
+    ],
+    "instruction": "Scegli la forma corretta dell'imperfetto irregolare ('essere', 'fare', 'dire' o 'bere'):",
+    "questions": [
+      { "id": "q1", "text": "Ieri mattina io ___ (essere) molto stanco perché avevo dormito poco.", "correct": "ero", "options": ["eri", "ero", "era"] },
+      { "id": "q2", "text": "Che tempo ___ (fare) ieri a Douala? — Pioveva a dirotto!", "correct": "faceva", "options": ["fava", "facevi", "faceva"] },
+      { "id": "q3", "text": "Quando ___ (essere, noi) all'università, studiavamo spesso insieme in biblioteca.", "correct": "eravamo", "options": ["eravamo", "eravate", "erano"] },
+      { "id": "q4", "text": "Mia nonna ___ (dire) sempre che chi dorme non piglia pesci.", "correct": "diceva", "options": ["diva", "diceva", "dicevi"] },
+      { "id": "q5", "text": "Da piccoli noi ___ (bere) sempre il succo d'arancia a merenda.", "correct": "bevevamo", "options": ["bevamo", "bevevate", "bevevamo"] },
+      { "id": "q6", "text": "Dove ___ (essere, voi) ieri pomeriggio alle quattro?", "correct": "eravate", "options": ["eravate", "eravamo", "erano"] },
+      { "id": "q7", "text": "Che cosa ___ (fare, tu) di solito la domenica quando abitavi in Italia?", "correct": "facevi", "options": ["favi", "faceva", "facevi"] },
+      { "id": "q8", "text": "I miei genitori ___ (essere) molto contenti del mio voto all'esame.", "correct": "erano", "options": ["erano", "era", "eravamo"] },
+      { "id": "q9", "text": "Perché voi ___ (dire) che l'esercizio era difficile? In realtà era semplicissimo!", "correct": "dicevate", "options": ["dicevamo", "dicevate", "dicevano"] },
+      { "id": "q10", "text": "Mio fratello non ___ (bere) mai il caffè quando era adolescente.", "correct": "beveva", "options": ["beva", "bevevo", "beveva"] }
+    ]
   },
   {
-    "titre": "English Exercise 30",
-    "id": "exercise-30",
-    "slug": "exercise-30",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-30"
+    "id": "00038",
+    "titre": "Il confronto tra passato prossimo e imperfetto",
+    "definition": "Il passato prossimo esprime azioni concluse, puntuali o eventi principali nella narrazione (Che cosa è successo?); l'imperfetto esprime azioni abituali, descrizioni, stati d'animo o azioni di sfondo interrotte da un evento improvviso (Com'era la situazione? Cosa succedeva mentre...?).",
+    "examples": [
+      "Mentre camminavo (imperfetto, sfondo) nel parco, ho incontrato (passato prossimo, evento) Marco. / Ieri sono andato al cinema (azione conclusa)."
+    ],
+    "exampleSentences": [
+      "Mentre guardavamo la partita, è andata via la luce.",
+      "Da ragazza mia madre suonava il pianoforte ogni giorno.",
+      "Ieri sera sono tornato a casa alle dieci e sono andato subito a letto."
+    ],
+    "instruction": "Scegli tra passato prossimo e imperfetto la forma verbale corretta:",
+    "questions": [
+      { "id": "q1", "text": "Mentre ___ (io, dormire — sfondo), il postino ___ (suonare — evento improvviso) il campanello.", "correct": "dormivo / ha suonato", "options": ["ho dormito / suonava", "dormivo / ha suonato", "dormivo / suonava"] },
+      { "id": "q2", "text": "Ieri sera noi ___ (mangiare — azione singola conclusa) una pizza fantastica.", "correct": "abbiamo mangiato", "options": ["mangiavamo", "abbiamo mangiato", "mangiava"] },
+      { "id": "q3", "text": "Quando ___ (io, essere — stato nel passato) bambino, ___ (andare — abitudine) al mare ogni estate.", "correct": "ero / andavo", "options": ["ero / andavo", "sono stato / sono andato", "ero / sono andato"] },
+      { "id": "q4", "text": "Stamattina sono uscito senza ombrello perché non ___ (piovere — descrizione atmosferica).", "correct": "pioveva", "options": ["ha piovuto", "pioveva", "piovevano"] },
+      { "id": "q5", "text": "L'anno scorso Giulia ___ (visitare — evento concluso) Roma per la prima volta.", "correct": "ha visitato", "options": ["visitava", "visitavano", "ha visitato"] },
+      { "id": "q6", "text": "Mentre Luca ___ (guidare) verso Douala, ___ (vedere) un arcobaleno meraviglioso.", "correct": "guidava / ha visto", "options": ["guidava / ha visto", "ha guidato / vedeva", "guidava / vedeva"] },
+      { "id": "q7", "text": "Non sono venuto alla festa ieri perché ___ (avere — causa/stato) mal di testa.", "correct": "avevo", "options": ["ho avuto", "avevo", "avevano"] },
+      { "id": "q8", "text": "Domenica scorsa Marco ___ (svegliarsi) tardi e ___ (fare) colazione alle undici.", "correct": "si è svegliato / ha fatto", "options": ["si svegliava / faceva", "si è svegliato / faceva", "si è svegliato / ha fatto"] },
+      { "id": "q9", "text": "All'epoca della scuola superiore noi ___ (studiare — abitudine ripetuta) insieme tutti i pomeriggi.", "correct": "studiavamo", "options": ["studiavamo", "abbiamo studiato", "studiavate"] },
+      { "id": "q10", "text": "Quale tempo verbale si usa per descrivere l'aspetto fisico o l'età di una persona in un racconto al passato?", "correct": "l'imperfetto (es. 'Aveva vent'anni ed era molto alta')", "options": ["il futuro semplice", "l'imperfetto (es. 'Aveva vent'anni ed era molto alta')", "il presente storico"] }
+    ]
   },
   {
-    "titre": "English Exercise 31",
-    "id": "exercise-31",
-    "slug": "exercise-31",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab31"
-  }
+    "id": "00039",
+    "titre": "Il futuro semplice dei verbi regolari e irregolari",
+    "definition": "Il futuro semplice esprime azioni future, progetti, promesse o ipotesi. Nei verbi regolari in -ARE e -ERE la vocale tematica diventa '-e-' prima delle desinenze (-ò, -ai, -à, -emo, -ete, -anno: parlerò, prenderò), mentre i verbi in -IRE mantengono la '-i-' (partirò). Molti verbi comuni hanno radice irregolare (sarò, avrò, farò, andrò, verrò, potrò, vorrò, dovrò).",
+    "examples": [
+      "parlare -> parlerò, parlerai, parlerà, parleremo, parlerete, parleranno / essere -> sarò / andare -> andrò / venire -> verrò"
+    ],
+    "exampleSentences": [
+      "L'anno prossimo andrò a studiare all'università in Italia.",
+      "Domani farà bel tempo e andremo in spiaggia.",
+      "Ti prometto che ti chiamerò appena arriverò a destinazione."
+    ],
+    "instruction": "Scegli la forma corretta del futuro semplice:",
+    "questions": [
+      { "id": "q1", "text": "L'anno prossimo io ___ (partire) per un lungo viaggio in Europa.", "correct": "partirò", "options": ["parterò", "partirò", "partirà"] },
+      { "id": "q2", "text": "Domani noi ___ (andare — radice irregolare 'andr-') a trovare i nostri cugini.", "correct": "andremo", "options": ["anderemo", "andranno", "andremo"] },
+      { "id": "q3", "text": "Sono sicuro che tu ___ (superare) l'esame senza problemi!", "correct": "supererai", "options": ["supererai", "superarai", "supererà"] },
+      { "id": "q4", "text": "Tra due anni mia sorella ___ (essere — radice irregolare 'sar-') medico!", "correct": "sarà", "options": ["esserà", "sarò", "sarà"] },
+{ "id": "q5", "text": "Che cosa ___ (fare — radice irregolare 'far-') voi durante le vacanze estive?", "correct": "farete", "options": ["farate", "farete", "faranno"] },
+{ "id": "q6", "text": "I miei amici ___ (venire — radice irregolare 'verr-') a cena da noi sabato prossimo.", "correct": "verranno", "options": ["verranno", "veniranno", "verrete"] },
+{ "id": "q7", "text": "Domani pomeriggio io ___ (leggere) il capitolo nuovo di storia.", "correct": "leggerò", "options": ["leggirò", "leggerò", "leggerà"] },
+{ "id": "q8", "text": "Se non partiamo presto, noi ___ (arrivare) in ritardo alla conferenza.", "correct": "arriveremo", "options": ["arriveremo", "arriverete", "arrivaranno"] },
+{ "id": "q9", "text": "Non preoccuparti: domani ___ (avere — radice irregolare 'avr-', tu) tutto il tempo necessario.", "correct": "avrai", "options": ["averai", "avrà", "avrai"] },
+{ "id": "q10", "text": "Dove ___ (vivere — radice irregolare 'vivr-', loro) Luca e Chiara dopo il matrimonio?", "correct": "vivranno", "options": ["vivranno", "viveranno", "vivrete"] }
+]
+},
+{
+"id": "00040",
+"titre": "I pronomi diretti",
+"definition": "I pronomi diretti sostituiscono il complemento oggetto (rispondono alla domanda 'Chi? Che cosa?') e si collocano prima del verbo coniugato (oppure attaccati all'infinito): mi, ti, lo (masch. sing.), la (femm. sing.), La (cortesia), ci, vi, li (masch. plur.), le (femm. plur.). Davanti a 'avere' al passato prossimo, 'lo' e 'la' si elidono in 'l'' e il participio concorda (L'ho visto / L'ho vista / Li ho visti / Le ho viste).",
+"examples": [
+"Compri il pane? — Sì, lo compro. / Mangi la mela? — Sì, la mangio. / Inviti i tuoi amici? — Sì, li invito. / Vedi le ragazze? — Sì, le vedo."
+],
+"exampleSentences": [
+"Questo libro è bellissimo: lo leggo tutto d'un fiato!",
+"Dove sono le chiavi? — Le ho messe sul tavolo.",
+"Ciao Anna! Ti chiamo stasera dopo cena."
+],
+"instruction": "Scegli il pronome diretto corretto per completare la risposta o la frase:",
+"questions": [
+{ "id": "q1", "text": "Bevi il caffè ogni mattina? — Sì, ___ bevo sempre senza zucchero (il caffè = masch. sing.).", "correct": "lo", "options": ["la", "lo", "li"] },
+{ "id": "q2", "text": "Conosci quella ragazza bionda? — Sì, ___ conosco molto bene! (quella ragazza = femm. sing.)", "correct": "la", "options": ["lo", "le", "la"] },
+{ "id": "q3", "text": "Quando inviti i tuoi amici (masch. plur.)? — ___ invito per sabato sera.", "correct": "Li", "options": ["Li", "Le", "Lo"] },
+{ "id": "q4", "text": "Hai comprato le arance (femm. plur.) al mercato? — Sì, ___ ho comprate stamattina!", "correct": "le", "options": ["li", "la", "le"] },
+{ "id": "q5", "text": "Ciao Marco! Non ___ vedo da tanto tempo, come stai?", "correct": "ti", "options": ["ti", "mi", "vi"] },
+{ "id": "q6", "text": "Professore, ___ ringrazio moltissimo per il Suo aiuto! (forma di cortesia)", "correct": "La", "options": ["Lo", "La", "Ti"] },
+{ "id": "q7", "text": "Hai visto il nuovo film di cui parlavano tutti? — Sì, ___ ho visto ieri sera!", "correct": "l' (lo)", "options": ["l' (lo)", "la", "li"] },
+{ "id": "q8", "text": "Ragazzi, ___ aspetto davanti all'ingresso dell'università alle otto!", "correct": "vi", "options": ["ci", "li", "vi"] },
+{ "id": "q9", "text": "I nostri nonni ___ chiamano ogni domenica per sapere come stiamo (noi).", "correct": "ci", "options": ["ci", "vi", "li"] },
+{ "id": "q10", "text": "Dove hai messo i miei occhiali (masch. plur.)? — Non ___ ho toccati io!", "correct": "li", "options": ["le", "lo", "li"] }
+]
+},
+{
+    "id": "0036",
+    "titre": "Il passato prossimo dei verbi regolari e irregolari",
+    "definition": "Il passato prossimo si forma con il presente dell'ausiliare 'avere' o 'essere' seguito dal participio passato. I verbi regolari formano il participio in '-ato' (-ARE), '-uto' (-ERE) e '-ito' (-IRE); molti verbi comuni hanno invece un participio passato irregolare (es. fare -> fatto, dire -> detto, leggere -> letto, scrivere -> scritto, prendere -> preso, vedere -> visto, aprire -> aperto, chiudere -> chiuso, bere -> bevuto, venire -> venuto).",
+    "examples": [
+      "mangiare -> mangiato / ricevere -> ricevuto / dormire -> dormito / scrivere -> scritto / aprire -> aperto / prendere -> preso"
+    ],
+    "exampleSentences": [
+      "Ho letto tutto il romanzo durante il fine settimana.",
+      "Chi ha aperto la finestra della sala?",
+      "Abbiamo preso il treno delle sette per arrivare in tempo."
+    ],
+    "instruction": "Scegli il participio passato corretto (regolare o irregolare):",
+    "questions": [
+      { "id": "q1", "text": "Qual è il participio passato irregolare del verbo 'dire'?", "correct": "detto", "options": ["dito", "detto", "diciuto"] },
+      { "id": "q2", "text": "Ieri sera Giulia ha ___ (scrivere) una lunga lettera ai suoi genitori.", "correct": "scritto", "options": ["scrivuto", "scrivato", "scritto"] },
+      { "id": "q3", "text": "Qual è il participio passato irregolare del verbo 'aprire'?", "correct": "aperto", "options": ["aperto", "aprito", "apriuto"] },
+      { "id": "q4", "text": "Noi abbiamo ___ (chiudere) tutte le porte prima di partire.", "correct": "chiuso", "options": ["chiuduto", "chiudito", "chiuso"] },
+      { "id": "q5", "text": "Qual è il participio passato irregolare del verbo 'scegliere'?", "correct": "scelto", "options": ["scelto", "sceglito", "scegliuto"] },
+      { "id": "q6", "text": "Marco ha ___ (chiedere) un'informazione al vigile urbano.", "correct": "chiesto", "options": ["chieduto", "chiesto", "chiedito"] },
+      { "id": "q7", "text": "Qual è il participio passato irregolare del verbo 'rispondere'?", "correct": "risposto", "options": ["risponduto", "rispondito", "risposto"] },
+      { "id": "q8", "text": "Ieri mattina io ho ___ (mettere) i documenti sulla tua scrivania.", "correct": "messo", "options": ["messo", "mettuto", "mettito"] },
+      { "id": "q9", "text": "Qual è il participio passato irregolare del verbo 'perdere'?", "correct": "perso (o perduto)", "options": ["perdito", "perso (o perduto)", "persuto"] },
+      { "id": "q10", "text": "Gli studenti hanno ___ (finire, regolare) l'esame dieci minuti fa.", "correct": "finito", "options": ["finuto", "finato", "finito"] }
+    ]
+  },
+  {
+    "id": "0037",
+    "titre": "L'accordo del participio passato con essere",
+    "definition": "Quando un tempo composto (come il passato prossimo) è formato con l'ausiliare 'essere', il participio passato si comporta come un aggettivo e concorda sempre in genere e numero con il soggetto: '-o' (maschile singolare), '-a' (femminile singolare), '-i' (maschile plurale o gruppo misto), '-e' (femminile plurale).",
+    "examples": [
+      "Marco è tornato / Maria è tornata / Marco e Luca sono tornati / Maria e Sofia sono tornate / Marco e Maria sono tornati"
+    ],
+    "exampleSentences": [
+      "Elena è uscita di casa molto presto stamattina.",
+      "I miei cugini sono arrivati ieri dall'Italia.",
+      "Le ragazze si sono divertite tantissimo alla festa."
+    ],
+    "instruction": "Scegli la desinenza corretta del participio passato con 'essere':",
+    "questions": [
+      { "id": "q1", "text": "Laura (femminile singolare) è ___ (partire) ieri sera per Douala.", "correct": "partita", "options": ["partito", "partita", "partite"] },
+      { "id": "q2", "text": "I miei fratelli (maschile plurale) sono ___ (andare) allo stadio.", "correct": "andati", "options": ["andato", "andate", "andati"] },
+      { "id": "q3", "text": "Chiara e Giulia (femminile plurale) sono ___ (rimanere) in biblioteca fino alle sei.", "correct": "rimaste", "options": ["rimaste", "rimasti", "rimasta"] },
+      { "id": "q4", "text": "Paolo e Sofia (maschile + femminile = maschile plurale) sono ___ (venire) a trovarci.", "correct": "venuti", "options": ["venute", "venuti", "venuto"] },
+      { "id": "q5", "text": "Dove sei ___ (essere, tu — rivolto a una donna) durante le vacanze?", "correct": "stata", "options": ["stato", "stati", "stata"] },
+      { "id": "q6", "text": "La mia nonna (femminile singolare) è ___ (nascere — participio irregolare 'nato') nel 1945.", "correct": "nata", "options": ["nata", "nato", "nate"] },
+      { "id": "q7", "text": "I prezzi della frutta (maschile plurale) sono ___ (aumentare) quest'estate.", "correct": "aumentati", "options": ["aumentate", "aumentati", "aumentato"] },
+      { "id": "q8", "text": "Le foglie degli alberi (femminile plurale) sono ___ (cadere) in autunno.", "correct": "cadute", "options": ["caduti", "caduta", "cadute"] },
+      { "id": "q9", "text": "Mia sorella (femminile singolare) è ___ (diventare) ingegnere.", "correct": "diventata", "options": ["diventata", "diventato", "diventate"] },
+      { "id": "q10", "text": "Noi (gruppo di sole ragazze, femminile plurale) ci siamo ___ (svegliare) alle sette.", "correct": "svegliate", "options": ["svegliati", "svegliate", "svegliata"] }
+    ]
+  },
+  {
+    "id": "0038",
+    "titre": "L'uso di essere e avere nei tempi composti",
+    "definition": "Nei tempi composti si usa 'avere' con tutti i verbi transitivi (che reggono un complemento oggetto diretto) e con molti verbi intransitivi di attività (lavorare, dormire, camminare, viaggiare, ridere). Si usa 'essere' con i verbi di movimento direzionato (andare, venire, partire, arrivare, tornare, entrare, uscire), i verbi di stato o cambiamento (essere, stare, restare, diventare, crescere, morire) e i verbi riflessivi. Alcuni verbi (iniziare, finire, cambiare, correre, salire, scendere) accettano entrambi secondo il significato (transitivo con 'avere', intransitivo con 'essere').",
+    "examples": [
+      "avere: Ho mangiato la pasta. / Ho camminato molto. / Ho finito il lavoro. | essere: Sono andato a casa. / Il film è finito."
+    ],
+    "exampleSentences": [
+      "Ho iniziato a studiare italiano due anni fa, e oggi il nuovo corso è iniziato.",
+      "Abbiamo viaggiato in treno per tutta la notte.",
+      "La temperatura è scesa di cinque gradi durante la notte."
+    ],
+    "instruction": "Scegli l'ausiliare corretto ('essere' o 'avere') nei tempi composti:",
+    "questions": [
+      { "id": "q1", "text": "Oggi pomeriggio noi ___ camminato per due ore nel centro storico (attività senza meta direzionata -> avere).", "correct": "abbiamo", "options": ["siamo", "abbiamo", "avete"] },
+      { "id": "q2", "text": "Il film ___ iniziato alle ventuno in punto (uso intransitivo -> essere).", "correct": "è", "options": ["ha", "sono", "è"] },
+      { "id": "q3", "text": "Io ___ iniziato a leggere questo libro ieri sera (uso transitivo con oggetto -> avere).", "correct": "ho", "options": ["ho", "sono", "hai"] },
+      { "id": "q4", "text": "L'anno scorso i miei genitori ___ viaggiato in tutto il Camerun.", "correct": "hanno", "options": ["sono", "hanno", "avete"] },
+      { "id": "q5", "text": "Bambini, quanto ___ cresciuti (cambiamento di stato -> essere) dall'estate scorsa!", "correct": "siete", "options": ["avete", "sono", "siete"] },
+      { "id": "q6", "text": "Marco ___ salito le scale di corsa (con complemento oggetto 'le scale' -> avere).", "correct": "ha", "options": ["ha", "è", "sono"] },
+      { "id": "q7", "text": "Giulia ___ salita al quarto piano con l'ascensore (senza complemento oggetto -> essere).", "correct": "è", "options": ["ha", "è", "sono"] },
+      { "id": "q8", "text": "Quale ausiliare richiedono sempre tutti i verbi riflessivi e pronominali (es. alzarsi, divertirsi)?", "correct": "essere", "options": ["avere", "stare", "essere"] },
+      { "id": "q9", "text": "Ieri notte io ___ dormito profondamente fino alle otto del mattino.", "correct": "ho", "options": ["ho", "sono", "hai"] },
+      { "id": "q10", "text": "Il tempo ___ cambiato improvvisamente: ora soffia un vento fresco (uso intransitivo -> essere).", "correct": "è", "options": ["ha", "è", "hanno"] }
+    ]
+  },
+  {
+    "id": "0039",
+    "titre": "L'imperfetto indicativo",
+    "definition": "L'imperfetto indicativo si usa per descrivere abitudini ripetute nel passato (spesso con 'sempre', 'ogni giorno', 'da bambino'), stati fisici o emotivi, luoghi, il tempo atmosferico e azioni durative o simultanee nel passato.",
+    "examples": [
+      "Da ragazzo leggevo molti fumetti. / Il cielo era limpido e gli uccelli cantavano. / Mentre cucinavo, Marco apparecchiava la tavola."
+    ],
+    "exampleSentences": [
+      "Ogni domenica andavamo a pranzo dai nostri nonni.",
+      "La casa aveva un grande giardino pieno di alberi da frutto.",
+      "Ieri alle cinque del pomeriggio studiavo in biblioteca."
+    ],
+    "instruction": "Scegli la forma corretta dell'imperfetto indicativo:",
+    "questions": [
+      { "id": "q1", "text": "Quando ___ (noi, essere) piccoli, ___ (giocare) sempre in strada fino al tramonto.", "correct": "eravamo / giocavamo", "options": ["siamo stati / giocavamo", "eravamo / giocavamo", "eravate / giocavate"] },
+      { "id": "q2", "text": "La villa dei miei zii ___ (avere) dieci stanze e una vista splendida sul mare.", "correct": "aveva", "options": ["avevi", "avevano", "aveva"] },
+      { "id": "q3", "text": "Mentre io ___ (studiare) per l'esame, mio fratello ___ (suonare) la chitarra.", "correct": "studiavo / suonava", "options": ["studiavo / suonava", "ho studiato / suonava", "studiavi / suonavo"] },
+      { "id": "q4", "text": "In passato la gente ___ (scrivere) molte più lettere su carta.", "correct": "scriveva", "options": ["scrivevano", "scriveva", "scrivevi"] },
+{ "id": "q5", "text": "Tu ___ (conoscere) già Sofia prima di venire a questa università?", "correct": "conoscevi", "options": ["conoscevo", "conosceva", "conoscevi"] },
+{ "id": "q6", "text": "Ieri mattina ___ (esserci — terza persona plurale 'c'erano') moltissime persone al mercato.", "correct": "c'erano", "options": ["c'erano", "c'era", "ci sono"] },
+{ "id": "q7", "text": "Noi ___ (volere) andare al concerto, ma i biglietti erano già esauriti.", "correct": "volevamo", "options": ["volevate", "volevamo", "volevano"] },
+{ "id": "q8", "text": "Voi ___ (sapere) che il museo il lunedì resta chiuso?", "correct": "sapevate", "options": ["sapevamo", "sapevano", "sapevate"] },
+{ "id": "q9", "text": "Da studente Paolo ___ (prendere) sempre l'autobus delle sette e mezza.", "correct": "prendeva", "options": ["prendeva", "prendevi", "prendevano"] },
+{ "id": "q10", "text": "Gli invitati ___ (parlare) e ___ (ridere) allegramente in giardino.", "correct": "parlavano / ridevano", "options": ["parlava / rideva", "parlavano / ridevano", "parlavate / ridevate"] }
+]
+},
+{
+"id": "0040",
+"titre": "La differenza tra passato prossimo e imperfetto",
+"definition": "Il passato prossimo indica un'azione puntuale, conclusa o delimitatamente definita nel tempo ('ieri', 'alle 8', 'per due anni', 'tre volte'); l'imperfetto indica invece una situazione aperta, una descrizione, una causa psicologica o fisica, oppure un'azione in corso interrotta da un fatto improvviso al passato prossimo.",
+"examples": [
+"Ho vissuto a Roma per tre anni (durata chiusa -> passato prossimo). / Mentre uscivo (imperfetto), ha iniziato a piovere (passato prossimo)."
+],
+"exampleSentences": [
+"Ieri sono andato tre volte in segreteria per consegnare il modulo.",
+"Non sono venuto alla riunione perché non mi sentivo bene.",
+"Mentre attraversavo la piazza, ho incontrato il mio vecchio professore."
+],
+"instruction": "Scegli tra passato prossimo e imperfetto in base al contesto:",
+"questions": [
+{ "id": "q1", "text": "Ho visto quel film italiano ___ (azione ripetuta un numero definito di volte -> passato prossimo).", "correct": "tre volte", "options": ["ogni giorno da bambino", "tre volte", "mentre dormivo"] },
+{ "id": "q2", "text": "Mentre Giulia ___ (preparare) il caffè, il gatto ___ (saltare) sul tavolo.", "correct": "preparava / è saltato", "options": ["ha preparato / saltava", "preparava / è saltato", "preparava / saltava"] },
+{ "id": "q3", "text": "Mio nonno ___ (lavorare) in quella fabbrica dal 1980 al 2010 (periodo chiuso con inizio e fine -> passato prossimo).", "correct": "ha lavorato", "options": ["lavorava", "lavoravano", "ha lavorato"] },
+{ "id": "q4", "text": "Non ho comprato quella borsa perché ___ (costare — descrizione di qualità) davvero troppo.", "correct": "costava", "options": ["costava", "ha costato", "è costata"] },
+{ "id": "q5", "text": "Ieri mattina ___ (svegliarsi, io) alle sei, ___ (fare) doccia e ___ (uscire).", "correct": "mi sono svegliato / ho fatto / sono uscito", "options": ["mi svegliavo / facevo / uscivo", "mi sono svegliato / ho fatto / sono uscito", "mi sono svegliato / facevo / uscivo"] },
+{ "id": "q6", "text": "Da bambina Elena ___ (avere) i capelli lunghissimi e ricci.", "correct": "aveva", "options": ["ha avuto", "ebbero", "aveva"] },
+{ "id": "q7", "text": "Improvvisamente ___ (suonare — evento improvviso) l'allarme antincendio e tutti ___ (uscire).", "correct": "ha suonato / sono usciti", "options": ["ha suonato / sono usciti", "suonava / uscivano", "suonava / sono usciti"] },
+{ "id": "q8", "text": "Quale tempo si usa con espressioni come 'improvvisamente', 'a un tratto' e 'subito dopo'?", "correct": "il passato prossimo", "options": ["l'imperfetto", "il passato prossimo", "il futuro anteriore"] },
+{ "id": "q9", "text": "Quando ___ (arrivare, noi) alla festa, gli altri ospiti ___ (ballare) già.", "correct": "siamo arrivati / ballavano", "options": ["siamo arrivati / ballavano", "arrivavamo / hanno ballato", "arrivavamo / ballavano"] },
+{ "id": "q10", "text": "L'estate scorsa ___ (andare, noi) in vacanza a Kribi per due settimane.", "correct": "siamo andati", "options": ["andavamo", "andavate", "siamo andati"] }
+]
+},
+{
+    "id": "0041",
+    "titre": "Il futuro semplice",
+    "definition": "Il futuro semplice esprime un'azione futura, un progetto, una promessa o una supposizione nel presente. Nei verbi regolari si forma sostituendo la '-e' finale dell'infinito (cambiando '-are' in '-er-') con le desinenze: -ò, -ai, -à, -emo, -ete, -anno. Molti verbi hanno radici contratte o irregolari (sarò, avrò, farò, andrò, verrò, potrò, vorrò, dovrò, saprò, vedrò).",
+    "examples": [
+      "parlare -> parlerò / prendere -> prenderai / partire -> partirà / essere -> saremo / venire -> verranno / potere -> potrò"
+    ],
+    "exampleSentences": [
+      "Domani pomeriggio andrò in biblioteca per preparare l'esame.",
+      "Non vedo Marco: sarà probabilmente ancora in ufficio (uso epistemico/supposizione).",
+      "L'anno prossimo laureerò e cercherò un lavoro a Douala."
+    ],
+    "instruction": "Scegli la forma corretta del futuro semplice:",
+    "questions": [
+      { "id": "q1", "text": "Domani sera io ___ (potere — radice contratta 'potr-') finalmente riposarmi.", "correct": "potrò", "options": ["poterò", "potrò", "potrà"] },
+      { "id": "q2", "text": "Quando ___ (venire — radice irregolare 'verr-', voi) a trovarci a Yaoundé?", "correct": "verrete", "options": ["venirete", "verranno", "verrete"] },
+      { "id": "q3", "text": "Se studi con costanza, ___ (sapere — radice contratta 'sapr-', tu) parlare italiano benissimo!", "correct": "saprai", "options": ["saprai", "saperai", "saprà"] },
+      { "id": "q4", "text": "Che ore sono? — Non ho l'orologio, ma ___ (essere, supposizione) circa le cinque.", "correct": "saranno", "options": ["sarà", "saranno", "siamo"] },
+      { "id": "q5", "text": "I nostri amici ___ (partire) per l'Italia la settimana prossima.", "correct": "partiranno", "options": ["parteranno", "partirete", "partiranno"] },
+      { "id": "q6", "text": "Domani noi ___ (dovere — radice contratta 'dovr-') alzarci alle cinque per prendere il primo autobus.", "correct": "dovremo", "options": ["dovremo", "doveremo", "dovranno"] },
+      { "id": "q7", "text": "I verbi in '-care' e '-gare' (es. 'cercare', 'pagare') aggiungono una 'h' al futuro: 'Domani io ___ (pagare) il conto.'", "correct": "pagherò", "options": ["pagerò", "pagherò", "pagarò"] },
+      { "id": "q8", "text": "Giulia ha detto che ___ (volere — radice irregolare 'vorr-') visitare il museo nazionale.", "correct": "vorrà", "options": ["volerà", "vorrò", "vorrà"] },
+      { "id": "q9", "text": "Tra qualche giorno noi ___ (vedere — radice contratta 'vedr-') i risultati del concorso.", "correct": "vedremo", "options": ["vedremo", "vederemo", "vedranno"] },
+      { "id": "q10", "text": "I verbi in '-ciare' e '-giare' (es. 'mangiare', 'cominciare') perdono la 'i' al futuro: 'Il corso ___ (cominciare) lunedì.'", "correct": "comincerà", "options": ["comincierà", "cominciarà", "comincerà"] }
+    ]
+  },
+  {
+    "id": "0042",
+    "titre": "Il futuro anteriore",
+    "definition": "Il futuro anteriore esprime un'azione futura che avverrà prima di un'altra azione futura (spesso introdotto da 'quando', 'appena', 'dopo che') oppure una supposizione su un fatto già avvenuto nel passato. Si forma con il futuro semplice di 'essere' o 'avere' (sarò / avrò) + il participio passato.",
+    "examples": [
+      "Appena avrò finito i compiti, uscirò con gli amici. / Quando saremo arrivati a casa, ti chiameremo. / Sarà già partito (supposizione al passato)."
+    ],
+    "exampleSentences": [
+      "Dopo che avrai letto questo libro, me lo presterai?",
+      "Quando sarà tornata dal viaggio, Maria ci racconterà tutto.",
+      "Paolo non risponde: avrà sicuramente dimenticato il telefono a casa."
+    ],
+    "instruction": "Scegli la forma corretta del futuro anteriore:",
+    "questions": [
+      { "id": "q1", "text": "Appena io ___ ___ (finire) di studiare, andrò a fare una passeggiata.", "correct": "avrò finito", "options": ["sarò finito", "avrò finito", "avrai finito"] },
+      { "id": "q2", "text": "Quando Giulia (femminile singolare) ___ ___ (arrivare) all'aeroporto, ci manderà un messaggio.", "correct": "sarà arrivata", "options": ["avrà arrivata", "sarà arrivato", "sarà arrivata"] },
+      { "id": "q3", "text": "Che fine ha fatto Luca? — Non lo so, ___ già ___ (uscire, supposizione al passato) dall'ufficio.", "correct": "sarà / uscito", "options": ["sarà / uscito", "avrà / uscito", "saranno / usciti"] },
+      { "id": "q4", "text": "Potremo guardare la partita solo dopo che voi ___ ___ (fare) tutti gli esercizi!", "correct": "avrete fatto", "options": ["sarete fatto", "avremo fatto", "avrete fatto"] },
+      { "id": "q5", "text": "Quando i nostri ospiti (maschile plurale) ___ ___ (partire), riordineremo il salotto.", "correct": "saranno partiti", "options": ["saranno partiti", "avranno partiti", "saranno partite"] },
+      { "id": "q6", "text": "Come si forma il futuro anteriore in italiano?", "correct": "futuro semplice di essere o avere + participio passato", "options": ["imperfetto di essere o avere + participio passato", "futuro semplice di essere o avere + participio passato", "condizionale di essere o avere + infinito"] },
+      { "id": "q7", "text": "Ti restituirò i soldi non appena ___ ___ (ricevere, io) lo stipendio.", "correct": "avrò ricevuto", "options": ["sarò ricevuto", "avrai ricevuto", "avrò ricevuto"] },
+      { "id": "q8", "text": "La strada è tutta bagnata: ___ ___ (piovere, supposizione al passato) durante la notte.", "correct": "avrà piovuto (o sarà piovuto)", "options": ["avrà piovuto (o sarà piovuto)", "pioverà", "pioveva"] },
+      { "id": "q9", "text": "Quando noi (gruppo femminile) ___ ___ (tornare) a casa, prepareremo subito la cena.", "correct": "saremo tornate", "options": ["avremo tornate", "saremo tornate", "saremo tornati"] },
+      { "id": "q10", "text": "Una volta che tu ___ ___ (prendere) la patente, potrai guidare da solo.", "correct": "avrai preso", "options": ["sarai preso", "avrà preso", "avrai preso"] }
+    ]
+  },
+  {
+    "id": "0043",
+    "titre": "Il condizionale presente",
+    "definition": "Il condizionale presente esprime un desiderio, una richiesta cortese, un consiglio o un'ipotesi realizzabile. Usa le stesse radici del futuro semplice (-er- per -ARE/-ERE, -ir- per -IRE e le stesse radici irregolari: sarei, avrei, farei, andrei, verrei, potrei, vorrei, dovrei) con le desinenze: -ei, -esti, -ebbe, -emmo, -este, -ebbero.",
+    "examples": [
+      "Vorrei un caffè, per favore. / Potresti aiutarmi? / Al posto tuo studierei di più. / Andremmo volentieri al mare."
+    ],
+    "exampleSentences": [
+      "Scusi, potrebbe indicarmi la strada per la stazione?",
+      "Mi piacerebbe molto visitare le cascate della Lobé a Kribi.",
+      "Secondo me, dovresti riposarti un po' prima dell'esame."
+    ],
+    "instruction": "Scegli la forma corretta del condizionale presente:",
+    "questions": [
+      { "id": "q1", "text": "Al bar: 'Buongiorno, ___ (volere, io — richiesta cortese) un cornetto e un cappuccino, per favore.'", "correct": "vorrei", "options": ["volevo", "vorrei", "vorrò"] },
+      { "id": "q2", "text": "Scusa Marco, ___ (potere, tu) prestarmi il tuo dizionario per oggi?", "correct": "potresti", "options": ["potrei", "potrebbe", "potresti"] },
+      { "id": "q3", "text": "Al posto tuo, io ___ (accettare) subito questa ottima offerta di lavoro!", "correct": "accetterei", "options": ["accetterei", "accettarei", "accetteresti"] },
+      { "id": "q4", "text": "Noi ___ (andare — radice contratta 'andr-') volentieri al concerto, ma non abbiamo i biglietti.", "correct": "andremmo", "options": ["anderemmo", "andremmo", "andreste"] },
+      { "id": "q5", "text": "Signora Rossi, ___ (essere) così gentile da ripetere il Suo indirizzo?", "correct": "sarebbe", "options": ["sarei", "saresti", "sarebbe"] },
+      { "id": "q6", "text": "Tu e Giulia ___ (dovere) bere più acqua quando fa così caldo!", "correct": "dovreste", "options": ["dovreste", "dovremmo", "dovrebbero"] },
+      { "id": "q7", "text": "I miei genitori ___ (venire — radice irregolare 'verr-') volentieri a trovarmi quest'estate.", "correct": "verrebbero", "options": ["venirebbero", "verrebbono", "verrebbero"] },
+      { "id": "q8", "text": "Mi ___ (piacere) tantissimo imparare a suonare il pianoforte.", "correct": "piacerebbe", "options": ["piacerebbe", "piacerei", "piaceresti"] },
+      { "id": "q9", "text": "Che cosa ___ (fare — radice contratta 'far-', tu) se vincessi un viaggio intorno al mondo?", "correct": "faresti", "options": ["farai", "faresti", "farebbe"] },
+      { "id": "q10", "text": "Noi ___ (avere) bisogno di qualche minuto in più per completare il test.", "correct": "avremmo", "options": ["averemmo", "avreste", "avremmo"] }
+    ]
+  },
+  {
+    "id": "0044",
+    "titre": "Il condizionale passato",
+    "definition": "Il condizionale passato esprime un'azione irrealizzata nel passato (un rimpianto o una possibilità mancata) oppure il 'futuro nel passato' (un'azione futura rispetto a un momento passato: 'Ha detto che sarebbe venuto'). Si forma con il condizionale presente di 'essere' o 'avere' (sarei / avrei) + il participio passato.",
+    "examples": [
+      "Sarei venuto volentieri alla festa, ma avevo la febbre. / Marco ha promesso che avrebbe chiamato. / Avresti dovuto studiare di più."
+    ],
+    "exampleSentences": [
+      "Ieri avrei voluto uscire, ma pioveva troppo.",
+      "Giulia ha detto che sarebbe partita oggi alle otto.",
+      "Al tuo posto non avrei comprato quella macchina usata."
+    ],
+    "instruction": "Scegli la forma corretta del condizionale passato:",
+    "questions": [
+      { "id": "q1", "text": "Ieri io ___ ___ (andare, maschile singolare) al mare, ma purtroppo ho dovuto lavorare.", "correct": "sarei andato", "options": ["avrei andato", "sarei andato", "sarei andata"] },
+{ "id": "q2", "text": "Tu ___ ___ (dovere) avvisarci prima che saresti arrivato in ritardo!", "correct": "avresti dovuto", "options": ["saresti dovuto", "avrei dovuto", "avresti dovuto"] },
+{ "id": "q3", "text": "Futuro nel passato: 'Paolo ha detto che ci ___ ___ (aiutare) volentieri con il trasloco.'", "correct": "avrebbe aiutato", "options": ["avrebbe aiutato", "sarebbe aiutato", "aiuterebbe"] },
+{ "id": "q4", "text": "Elena (femminile singolare) ___ ___ (venire) volentieri con noi, ma era malata.", "correct": "sarebbe venuta", "options": ["avrebbe venuta", "sarebbe venuto", "sarebbe venuta"] },
+{ "id": "q5", "text": "Noi ___ ___ (volere) visitare anche il museo, ma era già chiuso.", "correct": "avremmo voluto", "options": ["avremmo voluto", "saremmo voluto", "avreste voluto"] },
+{ "id": "q6", "text": "Futuro nel passato: 'I ragazzi hanno assicurato che ___ ___ (tornare, masch. plur.) prima di mezzanotte.'", "correct": "sarebbero tornati", "options": ["avrebbero tornati", "sarebbero tornati", "tornerebbero"] },
+{ "id": "q7", "text": "Al posto vostro, noi non ___ ___ (dire) niente al direttore.", "correct": "avremmo detto", "options": ["saremmo detto", "avreste detto", "avremmo detto"] },
+{ "id": "q8", "text": "Come si esprime il 'futuro nel passato' in italiano (es. 'She said she would call')?", "correct": "con il condizionale passato ('Ha detto che avrebbe chiamato')", "options": ["con il futuro semplice ('Ha detto che chiamerà')", "con il condizionale passato ('Ha detto che avrebbe chiamato')", "con l'imperfetto ('Ha detto che chiamava')"] },
+{ "id": "q9", "text": "Voi ___ ___ (potere) prendere il treno delle sette per evitare il traffico!", "correct": "avreste potuto", "options": ["avreste potuto", "sareste potuto", "avremmo potuto"] },
+{ "id": "q10", "text": "Laura ha detto che ___ ___ (essere, femm. sing.) felice di partecipare al seminario.", "correct": "sarebbe stata", "options": ["avrebbe stata", "sarebbe stato", "sarebbe stata"] }
+]
+},
+{
+"id": "0045",
+"titre": "L'imperativo affermativo",
+"definition": "L'imperativo affermativo serve per dare ordini, istruzioni, consigli o inviti diretti a 'tu', 'noi', 'voi' e 'Lei' (forma di cortesia). Nei verbi in -ARE, 'tu' finisce in '-a' (Parla!), mentre in -ERE e -IRE finisce in '-i' (Prendi! Apri!). Alcuni verbi hanno forme irregolari al 'tu' (sii, abbi, fa'/fai, va'/vai, sta'/stai, da'/dai, di', vieni, esci).",
+"examples": [
+"parlare -> Parla! Parliamo! Parlate! Parli! (Lei) / prendere -> Prendi! Prendiamo! Prendete! Prenda! (Lei) / essere -> Sii! Siate! Sia!"
+],
+"exampleSentences": [
+"Ascolta bene le istruzioni prima di iniziare l'esercizio!",
+"Ragazzi, aprite il libro a pagina trenta!",
+"Signor Rossi, entri pure e si accomodi!"
+],
+"instruction": "Scegli la forma corretta dell'imperativo affermativo:",
+"questions": [
+{ "id": "q1", "text": "Marco, ___ (ascoltare, tu — verbo in -ARE) attentamente quello che dice l'insegnante!", "correct": "ascolta", "options": ["ascolti", "ascolta", "ascoltate"] },
+{ "id": "q2", "text": "Giulia, ___ (chiudere, tu — verbo in -ERE) la porta quando esci, per favore!", "correct": "chiudi", "options": ["chiuda", "chiudete", "chiudi"] },
+{ "id": "q3", "text": "Ragazzi, ___ (fare, voi) silenzio durante la proiezione del film!", "correct": "fate", "options": ["fate", "fanno", "fa'"] },
+{ "id": "q4", "text": "Signora Verdi, ___ (prendere, Lei — forma di cortesia) pure questo posto accanto alla finestra!", "correct": "prenda", "options": ["prendi", "prendete", "prenda"] },
+{ "id": "q5", "text": "Luca, ___ (venire, tu — forma irregolare) subito qui a darmi una mano!", "correct": "vieni", "options": ["vieni", "venga", "venite"] },
+{ "id": "q6", "text": "___ (essere, tu — forma irregolare 'sii') paziente, vedrai che tutto andrà bene!", "correct": "Sii", "options": ["Sei", "Sii", "Sia"] },
+{ "id": "q7", "text": "Amici, ___ (andare, noi) a prendere un gelato dopo lezione!", "correct": "andiamo", "options": ["andiamo", "andate", "vanno"] },
+{ "id": "q8", "text": "Qual è la forma tronca irregolare dell'imperativo 'tu' del verbo 'dire'?", "correct": "di' (con apostrofo: 'Dimmi la verità!')", "options": ["dici", "di' (con apostrofo: 'Dimmi la verità!')", "dica"] },
+{ "id": "q9", "text": "Dottore, ___ (entrare, Lei — forma di cortesia di un verbo in -ARE) pure nel mio studio!", "correct": "entri", "options": ["entra", "entrate", "entri"] },
+{ "id": "q10", "text": "Bambini, ___ (finire, voi) tutta la verdura nel piatto!", "correct": "finite", "options": ["finite", "finisci", "finiscono"] }
+]
+},
+{
+    "id": "0046",
+    "titre": "L'imperativo negativo",
+    "definition": "L'imperativo negativo esprime un divieto o un consiglio a non fare qualcosa. Per la 2ª persona singolare ('tu') si forma con 'non + infinito del verbo' (Non parlare! Non correre! Non aprire!). Per tutte le altre persone ('noi', 'voi', 'Lei') si mette semplicemente 'non' davanti alla forma dell'imperativo affermativo (Non parliamo! Non parlate! Non parli!).",
+    "examples": [
+      "tu: Non parlare! Non avere paura! Non essere triste! / noi: Non partiamo tardi! / voi: Non fate rumore! / Lei: Non si preoccupi!"
+    ],
+    "exampleSentences": [
+      "Marco, non dimenticare di portare il passaporto!",
+      "Ragazzi, non usate il telefono durante l'esame!",
+      "Signora Bianchi, non si preoccupi, è tutto a posto."
+    ],
+    "instruction": "Scegli la forma corretta dell'imperativo negativo:",
+    "questions": [
+      { "id": "q1", "text": "Luca, ___ (mangiare, tu) troppi dolci prima di cena!", "correct": "non mangiare", "options": ["non mangia", "non mangiare", "non mangi"] },
+      { "id": "q2", "text": "Ragazzi, ___ (correre, voi) nei corridoi della scuola!", "correct": "non correte", "options": ["non correre", "non corrono", "non correte"] },
+      { "id": "q3", "text": "Signor Direttore, ___ (preoccuparsi, Lei — forma di cortesia), finiremo il progetto in tempo!", "correct": "non si preoccupi", "options": ["non ti preoccupare", "non si preoccupa", "non si preoccupi"] },
+      { "id": "q4", "text": "Sofia, ___ (essere, tu — non + infinito) così severa con te stessa!", "correct": "non essere", "options": ["non essere", "non sii", "non sia"] },
+      { "id": "q5", "text": "Come si forma l'imperativo negativo alla 2ª persona singolare ('tu') in italiano?", "correct": "con 'non' + il verbo all'infinito (es. 'Non aprire!')", "options": ["con 'non' + indicativo presente", "con 'non' + il verbo all'infinito (es. 'Non aprire!')", "con 'no' + participio passato"] },
+      { "id": "q6", "text": "Amici, ___ (perdere, noi) tempo, l'autobus sta per partire!", "correct": "non perdiamo", "options": ["non perdere", "non perdiamo", "non perdete"] },
+      { "id": "q7", "text": "Bambini, ___ (toccare, voi) quelle pentole sul fuoco: sono bollenti!", "correct": "non toccate", "options": ["non toccate", "non toccare", "non toccano"] },
+      { "id": "q8", "text": "Matteo, ___ (avere, tu) paura di sbagliare quando parli italiano!", "correct": "non avere", "options": ["non abbi", "non hai", "non avere"] },
+      { "id": "q9", "text": "Dottoressa, ___ (dimenticare, Lei) di firmare questo modulo, per favore.", "correct": "non dimentichi", "options": ["non dimentichi", "non dimenticare", "non dimentica"] },
+      { "id": "q10", "text": "Giulia, ___ (uscire, tu) senza ombrello: fuori piove!", "correct": "non uscire", "options": ["non esci", "non uscite", "non uscire"] }
+    ]
+  },
+  {
+    "id": "0047",
+    "titre": "I pronomi diretti",
+    "definition": "I pronomi diretti sostituiscono un complemento oggetto diretto (rispondono alla domanda 'Chi? Che cosa?') e si pongono prima del verbo coniugato (mi, ti, lo, la, La, ci, vi, li, le). All'imperativo affermativo con 'tu', 'noi', 'voi' si attaccano invece alla fine del verbo (Leggilo! Mangiamola! Prendeteli!). Al passato prossimo il participio concorda obbligatoriamente con 'lo, la, li, le'.",
+    "examples": [
+      "Compri il giornale? — Sì, lo compro. / Imperativo: Compra il pane! -> Compralo! / Passato prossimo: Hai visto Maria? — Sì, l'ho vista."
+    ],
+    "exampleSentences": [
+      "Queste fragole sono dolcissime: le mangio tutte!",
+      "Il libro è sul tavolo: prendilo pure!",
+      "Hai incontrato i tuoi compagni? — Sì, li ho incontrati stamattina."
+    ],
+    "instruction": "Scegli il pronome diretto corretto o la forma verbale con pronome:",
+    "questions": [
+      { "id": "q1", "text": "Hai già letto gli articoli di oggi (maschile plurale)? — Sì, ___ ho letti stamattina.", "correct": "li", "options": ["le", "li", "lo"] },
+      { "id": "q2", "text": "Imperativo affermativo ('tu'): 'Questo film è bellissimo: ___ (guardare + lo)!'", "correct": "guardalo", "options": ["lo guarda", "guardale", "guardalo"] },
+      { "id": "q3", "text": "Hai comprato la torta (femminile singolare) per la festa? — Sì, ___ ho comprata in pasticceria!", "correct": "l' (la)", "options": ["l' (la)", "lo", "le"] },
+      { "id": "q4", "text": "I nostri zii vengono a trovarci e noi ___ aspettiamo alla stazione (i nostri zii = maschile plurale).", "correct": "li", "options": ["gli", "li", "le"] },
+      { "id": "q5", "text": "Professore, ___ ringraziamo per la Sua disponibilità! (forma di cortesia singolare)", "correct": "La", "options": ["Lo", "Vi", "La"] },
+      { "id": "q6", "text": "Imperativo affermativo ('voi'): 'Ecco le vostre chiavi (femminile plurale): ___ (prendere + le)!'", "correct": "prendetele", "options": ["prendetele", "le prendete", "prendeteli"] },
+      { "id": "q7", "text": "Dove sono le mie scarpe nuove (femminile plurale)? — Non ___ vedo da nessuna parte.", "correct": "le", "options": ["li", "la", "le"] },
+      { "id": "q8", "text": "Ciao Chiara! ___ accompagno io a casa in macchina dopo la lezione.", "correct": "Ti", "options": ["Ti", "La", "Ci"] },
+      { "id": "q9", "text": "Il caffè è pronto: ___ bevi adesso prima che si raffreddi? (il caffè = maschile singolare)", "correct": "lo", "options": ["la", "li", "lo"] },
+      { "id": "q10", "text": "Ragazzi, l'insegnante ___ chiama in aula per cominciare la prova (voi).", "correct": "vi", "options": ["vi", "ci", "li"] }
+    ]
+  },
+  {
+    "id": "0048",
+    "titre": "I pronomi indiretti",
+    "definition": "I pronomi indiretti sostituiscono un complemento introdotto dalla preposizione 'a' (rispondono alla domanda 'A chi?'): mi (a me), ti (a te), gli (a lui), le (a lei), Le (a Lei, cortesia), ci (a noi), vi (a voi), gli / loro (a loro; 'gli' prima del verbo è oggi la forma più comune). Al passato prossimo il participio passato NON concorda mai con il pronome indiretto.",
+    "examples": [
+      "Scrivo a Marco -> Gli scrivo. / Telefono a Giulia -> Le telefono. / Parlo ai ragazzi -> Gli parlo (o Parlo loro). / Ho telefonato a Maria -> Le ho telefonato."
+    ],
+    "exampleSentences": [
+      "Domani è il compleanno di mia madre e le regalo un mazzo di fiori.",
+      "Ho incontrato Paolo e gli ho chiesto come stava.",
+      "Signor Rossi, Le mando subito il documento via e-mail."
+    ],
+    "instruction": "Scegli il pronome indiretto corretto:",
+    "questions": [
+      { "id": "q1", "text": "Ho incontrato Giulia ieri e ___ ho prestato i miei appunti (a Giulia = femminile singolare).", "correct": "le", "options": ["gli", "le", "la"] },
+      { "id": "q2", "text": "Marco compie vent'anni domani: che cosa ___ regaliamo? (a Marco = maschile singolare)", "correct": "gli", "options": ["lo", "le", "gli"] },
+      { "id": "q3", "text": "Signora Conti, ___ posso offrire una tazza di tè? (forma di cortesia singolare)", "correct": "Le", "options": ["Le", "Ti", "Vi"] },
+      { "id": "q4", "text": "I miei genitori abitano lontano, ma io ___ telefono ogni sera (ai miei genitori = a loro).", "correct": "gli", "options": ["li", "le", "gli"] },
+      { "id": "q5", "text": "Il professore ___ ha spiegato di nuovo la regola perché non avevamo capito bene (a noi).", "correct": "ci", "options": ["vi", "ci", "gli"] },
+      { "id": "q6", "text": "Ciao Luca, ___ dispiace se apro un po' la finestra? (a te)", "correct": "ti", "options": ["ti", "mi", "gli"] },
+      { "id": "q7", "text": "Mia sorella mi ha chiesto un consiglio e io ___ ho risposto sinceramente (a mia sorella = femminile singolare).", "correct": "le", "options": ["la", "gli", "le"] },
+      { "id": "q8", "text": "Ragazzi, ___ ho già detto mille volte di non fare tardi! (a voi)", "correct": "vi", "options": ["vi", "ci", "gli"] },
+      { "id": "q9", "text": "Il mio amico aveva bisogno di aiuto e ___ ho dato una mano volentieri (al mio amico = maschile singolare).", "correct": "gli", "options": ["gli", "lo", "le"] },
+      { "id": "q10", "text": "Quale affermazione è vera riguardo al participio passato con i pronomi indiretti ('Le ho parlato')?", "correct": "il participio passato rimane invariabile in '-o' (non concorda con il pronome indiretto)", "options": ["concorda sempre in '-a' o '-e'", "il participio passato rimane invariabile in '-o' (non concorda con il pronome indiretto)", "richiede l'ausiliare 'essere'"] }
+    ]
+  },
+  {
+    "id": "0049",
+    "titre": "La posizione dei pronomi con i verbi modali",
+    "definition": "Quando un pronome (diretto, indiretto o riflessivo) accompagna un verbo modale ('potere', 'volere', 'dovere') seguito da un infinito, esistono due posizioni entrambe corrette: 1) prima del verbo modale (Lo voglio comprare / Ti devo parlare) oppure 2) attaccato alla fine dell'infinito dopo aver tolto la '-e' finale (Voglio comprarlo / Devo parlarti).",
+    "examples": [
+      "Posso aiutarti? = Ti posso aiutare? / Dobbiamo finirlo = Lo dobbiamo finire / Voglio svegliarmi presto = Mi voglio svegliare presto"
+    ],
+    "exampleSentences": [
+      "Questo film è stupendo: devi vederlo assolutamente! (oppure: Lo devi vedere!)",
+      "Non posso chiamarti stasera perché ho una riunione.",
+      "Vorrei dirle una cosa importante, Signora."
+    ],
+    "instruction": "Scegli la costruzione corretta con il pronome e il verbo modale:",
+    "questions": [
+      { "id": "q1", "text": "Qual è l'equivalente corretto di 'Posso aiutare te?' usando il pronome attaccato all'infinito?", "correct": "Posso aiutarti?", "options": ["Posso aiutareti?", "Posso aiutarti?", "Possoti aiutare?"] },
+      { "id": "q2", "text": "Completa la frase con il pronome prima del verbo modale: 'Questo libro è interessante: ___ voglio leggere subito.'", "correct": "lo", "options": ["la", "gli", "lo"] },
+{ "id": "q3", "text": "Giulia non sa la novità: dobbiamo ___ (dire + a lei) tutto appena arriva!", "correct": "dirle", "options": ["dirle", "dirla", "direle"] },
+{ "id": "q4", "text": "Domani ho un colloquio importante, quindi ___ devo svegliare alle sei (verbo riflessivo 'svegliarsi').", "correct": "mi", "options": ["si", "ti", "mi"] },
+{ "id": "q5", "text": "Dove sono i biglietti del treno? — Non riesco a ___ (trovare + li)!", "correct": "trovarli", "options": ["trovareli", "trovarli", "trovarle"] },
+{ "id": "q6", "text": "Scusi professore, vorrei ___ (fare + a Lei) una domanda sull'esame.", "correct": "farLe (farle)", "options": ["farLa", "fareLe", "farLe (farle)"] },
+{ "id": "q7", "text": "Quali sono le due posizioni corrette del pronome 'ci' in 'Vogliamo incontrare voi stasera'?", "correct": "'Vi vogliamo incontrare stasera' oppure 'Vogliamo incontrarvi stasera'", "options": ["solo 'Vogliamo vi incontrare'", "'Vi vogliamo incontrare stasera' oppure 'Vogliamo incontrarvi stasera'", "solo 'Vogliamo incontrarevi'"] },
+{ "id": "q8", "text": "Questa torta è deliziosa: puoi ___ (assaggiare + la) anche tu!", "correct": "assaggiarla", "options": ["assaggiarla", "assaggiarela", "assaggiarlo"] },
+{ "id": "q9", "text": "I ragazzi sono stanchi e vogliono ___ (riposarsi, 3ª pers. plur.) un po'.", "correct": "riposarsi", "options": ["riposarci", "riposarvi", "riposarsi"] },
+{ "id": "q10", "text": "Non ___ posso rispondere adesso perché sono in classe (a te).", "correct": "ti", "options": ["ti", "lo", "li"] }
+]
+},
+{
+"id": "0050",
+"titre": "I pronomi combinati",
+"definition": "I pronomi combinati uniscono un pronome indiretto (mi, ti, gli/le, ci, vi) e un pronome diretto (lo, la, li, le, ne) nella stessa frase. L'ordine è sempre INDIRETTO + DIRETTO, e i pronomi 'mi, ti, ci, vi' cambiano la '-i' in '-e' (me lo, te la, ce li, ve le), mentre 'gli' e 'le' si fondono in un'unica parola: 'glielo, gliela, glieli, gliele, gliene'.",
+"examples": [
+"mi + lo = me lo / ti + la = te la / gli/le + lo = glielo / ci + li = ce li / vi + le = ve le"
+],
+"exampleSentences": [
+"Mi presti la tua penna? — Sì, te la presto subito!",
+"Marco vuole sapere la verità: gliela dico domani.",
+"Chi porta i dolci alla festa? — Ce li porta Giulia!"
+],
+"instruction": "Scegli la forma corretta del pronome combinato:",
+"questions": [
+{ "id": "q1", "text": "Mi regali quel libro (maschile singolare)? — Sì, ___ regalo volentieri! (a te + lo)", "correct": "te lo", "options": ["ti lo", "te lo", "lo ti"] },
+{ "id": "q2", "text": "Giulia non ha ancora visto le foto (femminile plurale): ___ mostro io stasera! (a lei + le)", "correct": "gliele", "options": ["le le", "glieli", "gliele"] },
+{ "id": "q3", "text": "Quando ci mandi il tuo nuovo indirizzo (maschile singolare)? — ___ mando domani mattina! (a voi + lo)", "correct": "Ve lo", "options": ["Ve lo", "Vi lo", "Ce lo"] },
+{ "id": "q4", "text": "Paolo ha chiesto la mia macchina (femminile singolare) e io ___ ho prestata (a lui + la).", "correct": "gliel' (gliela)", "options": ["gli l'", "gliel' (gliela)", "glielo"] },
+{ "id": "q5", "text": "Chi vi prepara i panini (maschile plurale) per la gita? — ___ prepara nostra madre! (a noi + li)", "correct": "Ce li", "options": ["Ci li", "Ce le", "Ce li"] },
+{ "id": "q6", "text": "Hai bisogno dei miei appunti (maschile plurale)? — Sì, grazie, ___ porti domani? (a me + li)", "correct": "me li", "options": ["me li", "mi li", "me le"] },
+{ "id": "q7", "text": "Signora Rossi, ecco il modulo (maschile singolare): ___ compilo io subito! (a Lei + lo)", "correct": "Glielo", "options": ["Le lo", "Glielo", "Gliela"] },
+{ "id": "q8", "text": "Qual è l'ordine obbligatorio nei pronomi combinati italiani?", "correct": "pronome indiretto (a chi) + pronome diretto (che cosa)", "options": ["pronome diretto + pronome indiretto", "pronome indiretto (a chi) + pronome diretto (che cosa)", "l'ordine è libero"] },
+{ "id": "q9", "text": "Compri tu il pane per noi? — Certo, ___ compro io tornando a casa! (a voi + lo)", "correct": "ve lo", "options": ["ve lo", "vi lo", "te lo"] },
+{ "id": "q10", "text": "I bambini vogliono una favola (femminile singolare) e il nonno ___ racconta prima di dormire (a loro + la).", "correct": "gliela", "options": ["gli la", "glielo", "gliela"] }
+]
+}
 ]
