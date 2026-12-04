@@ -1,4 +1,5 @@
-{
+[
+ {
     "id": "0001",
     "titre": "L'alfabeto italiano e la pronuncia",
     "definition": "L'alfabeto italiano ha 21 lettere (5 vocali: a, e, i, o, u e 16 consonanti) più 5 lettere straniere (j, k, w, x, y). I suoni speciali come 'ci/ce' (dolce), 'chi/che' (duro), 'gli' (figlio), 'gn' (bagno) e 'sci/sce' (pesce) seguono regole fonetiche precise e costanti.",
@@ -126,6 +127,136 @@
 { "id": "q8", "text": "Quale giorno viene subito prima del sabato?", "correct": "venerdì", "options": ["giovedì", "domenica", "venerdì"] },
 { "id": "q9", "text": "Come si indicano i giorni della settimana in italiano rispetto alle lettere maiuscole?", "correct": "si scrivono sempre con l'iniziale minuscola (es. 'lunedì', 'sabato')", "options": ["si scrivono sempre con l'iniziale minuscola (es. 'lunedì', 'sabato')", "si scrivono sempre con l'iniziale maiuscola", "si scrivono tutti al plurale"] },
 { "id": "q10", "text": "Quale giorno viene subito dopo la domenica?", "correct": "lunedì", "options": ["sabato", "lunedì", "martedì"] }
+]
+},
+{
+    "id": "0006",
+    "titre": "I mesi dell'anno e le stagioni",
+    "definition": "Un anno solare ha dodici mesi (gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre) e quattro stagioni (la primavera, l'estate, l'autunno, l'inverno). In italiano i nomi dei mesi e delle stagioni si scrivono sempre con l'iniziale minuscola.",
+    "examples": [
+      "gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre / primavera, estate, autunno, inverno"
+    ],
+    "exampleSentences": [
+      "L'anno scolastico e accademico inizia di solito in settembre o in ottobre.",
+      "In estate fa molto caldo e molte persone vanno al mare.",
+      "In autunno le foglie degli alberi diventano gialle e rosse."
+    ],
+    "instruction": "Scegli il mese dell'anno o la stagione corretta:",
+    "questions": [
+      { "id": "q1", "text": "Qual è il primo mese dell'anno civile?", "correct": "gennaio", "options": ["dicembre", "gennaio", "febbraio"] },
+      { "id": "q2", "text": "In quale stagione dell'anno sbocciano i fiori e le giornate diventano più miti dopo l'inverno?", "correct": "in primavera", "options": ["in autunno", "in inverno", "in primavera"] },
+      { "id": "q3", "text": "Quale mese dell'anno ha normalmente 28 giorni (e 29 negli anni bisestili)?", "correct": "febbraio", "options": ["febbraio", "marzo", "aprile"] },
+      { "id": "q4", "text": "Qual è il dodicesimo e ultimo mese dell'anno?", "correct": "dicembre", "options": ["ottobre", "dicembre", "novembre"] },
+      { "id": "q5", "text": "Quale mese si trova esattamente tra giugno e agosto?", "correct": "luglio", "options": ["maggio", "settembre", "luglio"] },
+      { "id": "q6", "text": "In quale stagione in Italia cade la neve in montagna e fa molto freddo?", "correct": "in inverno", "options": ["in inverno", "in primavera", "in estate"] },
+      { "id": "q7", "text": "In quale mese si festeggia la Festa nazionale del Camerun (20 maggio)?", "correct": "maggio", "options": ["aprile", "maggio", "giugno"] },
+      { "id": "q8", "text": "Quale stagione viene subito dopo l'estate?", "correct": "l'autunno", "options": ["la primavera", "l'inverno", "l'autunno"] },
+      { "id": "q9", "text": "Qual è il nono mese dell'anno (dopo agosto e prima di ottobre)?", "correct": "settembre", "options": ["settembre", "novembre", "luglio"] },
+      { "id": "q10", "text": "In quale stagione l'anno solare registra le temperature più calde in Europa?", "correct": "in estate", "options": ["in inverno", "in estate", "in autunno"] }
+    ]
+  },
+  {
+    "id": "0007",
+    "titre": "Le date e il calendario",
+    "definition": "Per esprimere una data in italiano si usa l'articolo determinativo maschile ('il' davanti a consonante, 'l'' davanti a vocale) seguito dal numero cardinale per tutti i giorni del mese, TRANNE il primo giorno del mese per cui si usa il numero ordinale ('il primo'): 'Oggi è il primo maggio', 'Oggi è il quattro dicembre', 'Siamo nell'anno duemilaventisei'.",
+    "examples": [
+      "Che data è oggi? / Quanti ne abbiamo oggi? — Oggi è il primo gennaio. / È l'otto marzo. / È il venticinque dicembre."
+    ],
+    "exampleSentences": [
+      "Il mio compleanno è il quindici ottobre.",
+      "Oggi è il primo settembre e comincia il nuovo mese.",
+      "Un secolo dura cento anni e un anno bisestile ha trecentosessantasei giorni."
+    ],
+    "instruction": "Scegli l'espressione corretta per le date e il calendario:",
+    "questions": [
+      { "id": "q1", "text": "Come si dice correttamente la data '1st May' in italiano?", "correct": "il primo maggio (con il numero ordinale)", "options": ["l'uno maggio", "il primo maggio (con il numero ordinale)", "la prima maggio"] },
+      { "id": "q2", "text": "Quale articolo si usa davanti ai giorni del mese che iniziano per vocale ('8 marzo', '11 novembre')?", "correct": "l' (l'otto marzo, l'undici novembre)", "options": ["il", "la", "l' (l'otto marzo, l'undici novembre)"] },
+      { "id": "q3", "text": "Quanti giorni ha un anno normale non bisestile?", "correct": "365 giorni", "options": ["365 giorni", "360 giorni", "366 giorni"] },
+      { "id": "q4", "text": "Come si chiede la data del giorno in italiano?", "correct": "Che data è oggi? / Quanti ne abbiamo oggi?", "options": ["Che ora è oggi?", "Che data è oggi? / Quanti ne abbiamo oggi?", "Quanto costa oggi?"] },
+      { "id": "q5", "text": "Quanti anni formano un 'decennio'?", "correct": "10 anni", "options": ["100 anni", "1.000 anni", "10 anni"] },
+      { "id": "q6", "text": "Quanti anni formano un 'secolo'?", "correct": "100 anni", "options": ["100 anni", "10 anni", "50 anni"] },
+      { "id": "q7", "text": "Come si scrive correttamente la data '20 maggio' in italiano?", "correct": "il venti maggio (numero cardinale)", "options": ["il ventesimo maggio", "il venti maggio (numero cardinale)", "la venti maggio"] },
+      { "id": "q8", "text": "Quante settimane complete ci sono in un anno solare?", "correct": "52 settimane", "options": ["48 settimane", "12 settimane", "52 settimane"] },
+      { "id": "q9", "text": "Come si chiama il periodo di due settimane (14 giorni)?", "correct": "una quindicina di giorni (due settimane)", "options": ["una quindicina di giorni (due settimane)", "un trimestre", "un semestre"] },
+      { "id": "q10", "text": "Qual è il modo corretto di scrivere l'anno '2026' in lettere?", "correct": "duemilaventisei", "options": ["due mille ventisei", "duemilaventisei", "ventisei duemila"] }
+    ]
+  },
+  {
+    "id": "0008",
+    "titre": "I colori e le forme",
+    "definition": "I colori descrivono l'aspetto cromatico degli oggetti: alcuni concordano in genere e numero (bianco/a/i/e, nero/a/i/e, rosso/a/i/e, giallo/a/i/e, azzurro/a/i/e), altri hanno due forme (verde/i, arancione/i, marrone/i) e altri sono invariabili (blu, rosa, viola, grigio variabile: grigio/a/i/e). Le forme geometriche principali sono il cerchio, il quadrato, il triangolo, il rettangolo e l'ovale.",
+    "examples": [
+      "rosso, blu, giallo, verde, bianco, nero, grigio, marrone, arancione, rosa, viola / il cerchio, il quadrato, il triangolo, il rettangolo"
+    ],
+    "exampleSentences": [
+      "La bandiera del Camerun è verde, rossa e gialla con una stella gialla.",
+      "Un pallone da calcio è rotondo come una sfera o un cerchio.",
+      "Ho comprato due camicie blu (invariabile) e una gonna bianca."
+    ],
+    "instruction": "Scegli il colore o la forma geometrica corretta:",
+    "questions": [
+      { "id": "q1", "text": "Quale colore si ottiene mescolando il giallo e il blu?", "correct": "verde", "options": ["arancione", "verde", "viola"] },
+      { "id": "q2", "text": "Quale forma geometrica ha esattamente tre lati e tre angoli?", "correct": "il triangolo", "options": ["il quadrato", "il cerchio", "il triangolo"] },
+      { "id": "q3", "text": "Quale tra questi aggettivi di colore è completamente INVARIABILE al singolare e al plurale ('le scarpe ___')?", "correct": "blu (o rosa / viola)", "options": ["blu (o rosa / viola)", "bianco", "rosso"] },
+      { "id": "q4", "text": "Quale colore si ottiene mescolando il rosso e il bianco?", "correct": "rosa", "options": ["grigio", "rosa", "marrone"] },
+      { "id": "q5", "text": "Quale forma geometrica ha quattro lati tutti uguali e quattro angoli retti?", "correct": "il quadrato", "options": ["il rettangolo", "l'ovale", "il quadrato"] },
+      { "id": "q6", "text": "Quale colore ha il cielo sereno senza nuvole durante il giorno?", "correct": "azzurro (blu)", "options": ["azzurro (blu)", "nero", "marrone"] },
+      { "id": "q7", "text": "Quale colore si ottiene mescolando il rosso e il giallo?", "correct": "arancione", "options": ["verde", "arancione", "grigio"] },
+      { "id": "q8", "text": "Quale forma ha una moneta o una ruota di bicicletta?", "correct": "rotonda (un cerchio)", "options": ["rotonda (un cerchio)", "triangolare", "rettangolare"] },
+      { "id": "q9", "text": "Quale colore si ottiene mescolando il nero e il bianco?", "correct": "grigio", "options": ["viola", "giallo", "grigio"] },
+      { "id": "q10", "text": "Quale forma geometrica ha un normale foglio di carta A4 o una porta?", "correct": "il rettangolo (rettangolare)", "options": ["il cerchio", "il rettangolo (rettangolare)", "il triangolo"] }
+    ]
+  },
+  {
+    "id": "0009",
+    "titre": "La famiglia e i parenti",
+    "definition": "Il lessico della famiglia indica i legami di parentela stretti (i genitori, il padre/papà, la madre/mamma, il figlio, la figlia, il fratello, la sorella) e quelli allargati (i nonni, il nonno, la nonna, lo zio, la zia, il cugino, la cugina, il nipote, la nipote, il marito, la moglie, i suoceri).",
+    "examples": [
+      "il padre, la madre, il fratello, la sorella, il nonno, la nonna, lo zio, la zia, il cugino, la cugina, il nipote, la nipote"
+    ],
+    "exampleSentences": [
+      "I miei genitori hanno tre figli: due maschi e una femmina.",
+      "La sorella di mia madre è mia zia e i suoi figli sono i miei cugini.",
+      "Ogni domenica andiamo a trovare i nostri nonni."
+    ],
+    "instruction": "Scegli il membro della famiglia o il parente corretto:",
+    "questions": [
+      { "id": "q1", "text": "Come si chiama il fratello di tuo padre o di tua madre?", "correct": "lo zio", "options": ["il cugino", "lo zio", "il nipote"] },
+      { "id": "q2", "text": "Come si chiama la figlia di tuo zio e di tua zia?", "correct": "la cugina", "options": ["la nipote", "la sorella", "la cugina"] },
+      { "id": "q3", "text": "Come si chiama la madre di tuo padre o di tua madre?", "correct": "la nonna", "options": ["la nonna", "la suocera", "la madrina"] },
+      { "id": "q4", "text": "Quale parola italiana indica sia il figlio di tuo fratello/sorella sia il figlio di tuo figlio/figlia?", "correct": "il nipote / la nipote", "options": ["il cugino", "il nipote / la nipote", "il cognato"] },
+{ "id": "q5", "text": "Quale parola indica insieme il padre e la madre?", "correct": "i genitori", "options": ["i nonni", "i fratelli", "i genitori"] },
+{ "id": "q6", "text": "Come si chiama l'uomo con cui una donna è sposata?", "correct": "il marito", "options": ["il marito", "il fidanzato", "il genero"] },
+{ "id": "q7", "text": "Come si chiama la madre di tuo marito o di tua moglie?", "correct": "la suocera", "options": ["la zia", "la suocera", "la cognata"] },
+{ "id": "q8", "text": "Come si chiama un bambino o una bambina che non ha né fratelli né sorelle?", "correct": "figlio unico / figlia unica", "options": ["gemello / gemella", "nipote", "figlio unico / figlia unica"] },
+{ "id": "q9", "text": "Come si chiama la sorella di tuo marito o di tua moglie?", "correct": "la cognata", "options": ["la cognata", "la nuora", "la cugina"] },
+{ "id": "q10", "text": "Quale parola indica insieme fratelli e sorelle?", "correct": "i fratelli (fratelli e sorelle)", "options": ["i genitori", "i fratelli (fratelli e sorelle)", "i suoceri"] }
+]
+},
+{
+"id": "0010",
+"titre": "Le professioni e i mestieri",
+"definition": "Le professioni e i mestieri indicano l'attività lavorativa delle persone. Molti nomi di professione hanno una forma maschile e una femminile (il maestro / la maestra, l'infermiere / l'infermiera, il commesso / la commessa, l'attore / l'attrice), mentre altri terminano in '-ista' e sono invariabili al singolare (il/la giornalista, il/la dentista, l'autista).",
+"examples": [
+"il medico, l'insegnante, il panettiere, il cuoco, l'ingegnere, l'avvocato, il giornalista, il pompiere, il meccanico"
+],
+"exampleSentences": [
+"Mio padre lavora come ingegnere e mia madre è insegnante.",
+"Il panettiere prepara il pane fresco ogni mattina presto.",
+"Il meccanico ripara le automobili in officina."
+],
+"instruction": "Scegli la professione o il mestiere corrispondente alla descrizione:",
+"questions": [
+{ "id": "q1", "text": "Chi cura i malati in ospedale o in ambulatorio?", "correct": "il medico (il dottore / la dottoressa)", "options": ["l'architetto", "il medico (il dottore / la dottoressa)", "il giudice"] },
+{ "id": "q2", "text": "Chi spegne gli incendi e salva le persone in caso di emergenza?", "correct": "il pompiere (il vigile del fuoco)", "options": ["il postino", "il cameriere", "il pompiere (il vigile del fuoco)"] },
+{ "id": "q3", "text": "Chi prepara e vende pane, panini e focacce?", "correct": "il panettiere / la panettiera (il fornaio)", "options": ["il panettiere / la panettiera (il fornaio)", "il macellaio", "il farmacista"] },
+{ "id": "q4", "text": "Chi insegna agli alunni e agli studenti a scuola?", "correct": "l'insegnante (il maestro / il professore)", "options": ["il notaio", "l'insegnante (il maestro / il professore)", "il parrucchiere"] },
+{ "id": "q5", "text": "Chi cucina i piatti nella cucina di un ristorante?", "correct": "il cuoco / la cuoca (lo chef)", "options": ["il commesso", "l'idraulico", "il cuoco / la cuoca (lo chef)"] },
+{ "id": "q6", "text": "Chi taglia, lava e acconcia i capelli dei clienti in salone?", "correct": "il parrucchiere / la parrucchiera", "options": ["il parrucchiere / la parrucchiera", "il sarto", "il falegname"] },
+{ "id": "q7", "text": "Chi controlla e cura i denti dei pazienti?", "correct": "il dentista / la dentista", "options": ["l'oculista", "il dentista / la dentista", "il veterinario"] },
+{ "id": "q8", "text": "Chi consegna lettere e pacchi alle abitazioni?", "correct": "il postino / la postina", "options": ["l'autista", "il contadino", "il postino / la postina"] },
+{ "id": "q9", "text": "Chi cura gli animali malati o feriti?", "correct": "il veterinario / la veterinaria", "options": ["il veterinario / la veterinaria", "il giardiniere", "il farmacista"] },
+{ "id": "q10", "text": "Chi progetta case, ponti ed edifici?", "correct": "l'architetto / l'architetta", "options": ["il farmacista", "l'architetto / l'architetta", "il cassiere"] }
 ]
 }
 ]
