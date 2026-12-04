@@ -1,188 +1,131 @@
-[
 {
-  "titre": "English Exercise 1",
-  "id": "exercise-1",
-  "slug": "exercise-1",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-1"
-},
-{
-  "titre": "English Exercise 2",
-  "id": "exercise-2",
-  "slug": "exercise-2",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/Vocab-2"
-},
-{
-  "titre": "English Exercise 3",
-  "id": "exercise-3",
-  "slug": "exercise-3",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-3"
-},
-{
-  "titre": "English Exercise 4",
-  "id": "exercise-4",
-  "slug": "exercise-4",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/Vocab-4"
-},
-{
-  "titre": "English Exercise 5",
-  "id": "exercise-5",
-  "slug": "exercise-5",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-5"
-},
-{
-  "titre": "English Exercise 6",
-  "id": "exercise-6",
-  "slug": "exercise-6",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-6"
-},
-{
-  "titre": "English Exercise 7",
-  "id": "exercise-7",
-  "slug": "exercise-7",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-7"
-},
-{
-  "titre": "English Exercise 8",
-  "id": "exercise-8",
-  "slug": "exercise-8",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-8"
-},
-{
-  "titre": "English Exercise 9",
-  "id": "exercise-9",
-  "slug": "exercise-9",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-9"
-},
-{
-  "titre": "English Exercise 10",
-  "id": "exercise-10",
-  "slug": "exercise-10",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-10"
-},
-{
-  "titre": "English Exercise 11",
-  "id": "exercise-11",
-  "slug": "exercise-11",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-11"
-},
-{
-  "titre": "English Exercise 12",
-  "id": "exercise-12",
-  "slug": "exercise-12",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-12"
-},
-{
-  "titre": "English Exercise 13",
-  "id": "exercise-13",
-  "slug": "exercise-13",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-13"
-},
-{
-  "titre": "English Exercise 14",
-  "id": "exercise-14",
-  "slug": "exercise-14",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-14"
-},
-{
-  "titre": "English Exercise 15",
-  "id": "exercise-15",
-  "slug": "exercise-15",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-15"
-},
-{
-  "titre": "English Exercise 16",
-  "id": "exercise-16",
-  "slug": "exercise-16",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-16"
-},
-{
-  "titre": "English Exercise 17",
-  "id": "exercise-17",
-  "slug": "exercise-17",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-17"
-},
-{
-  "titre": "English Exercise 18",
-  "id": "exercise-18",
-  "slug": "exercise-18",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-18"
-},
-{
-  "titre": "English Exercise 19",
-  "id": "exercise-19",
-  "slug": "exercise-19",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-19"
-},
-{
-  "titre": "English Exercise 20",
-  "id": "exercise-20",
-  "slug": "exercise-20",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-20"
-},
-{
-  "titre": "English Exercise 21",
-  "id": "exercise-21",
-  "slug": "exercise-21",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-21"
-},
- {
-    "titre": "English Exercise 22",
-    "id": "exercise-22",
-    "slug": "exercise-22",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-22"
+    "id": "0001",
+    "titre": "L'alfabeto italiano e la pronuncia",
+    "definition": "L'alfabeto italiano ha 21 lettere (5 vocali: a, e, i, o, u e 16 consonanti) più 5 lettere straniere (j, k, w, x, y). I suoni speciali come 'ci/ce' (dolce), 'chi/che' (duro), 'gli' (figlio), 'gn' (bagno) e 'sci/sce' (pesce) seguono regole fonetiche precise e costanti.",
+    "examples": [
+      "A come Ancona, B come Bologna, C come Como / ciao, cena, chiave, gelato, ghiaccio, figlio, montagna, pesce"
+    ],
+    "exampleSentences": [
+      "Come si scrive il tuo cognome? Puoi fare lo spelling?",
+      "La lettera 'h' in italiano è sempre muta, come in 'hotel' e 'ho'.",
+      "Le doppie consonanti in parole come 'pizza' e 'mamma' vanno pronunciate con forza."
+    ],
+    "instruction": "Scegli la risposta corretta sull'alfabeto italiano e sulla pronuncia:",
+    "questions": [
+      { "id": "q1", "text": "Quante lettere ha l'alfabeto italiano tradizionale (senza le 5 lettere straniere)?", "correct": "21 lettere", "options": ["26 lettere", "21 lettere", "24 lettere"] },
+      { "id": "q2", "text": "Come si pronuncia la lettera 'c' nella parola 'ciao'?", "correct": "con suono dolce (come 'ci')", "options": ["con suono duro (come 'k')", "è muta", "con suono dolce (come 'ci')"] },
+      { "id": "q3", "text": "Quale lettera si aggiunge dopo 'c' e 'g' davanti a 'e' e 'i' per ottenere un suono duro (es. 'chiave', 'spaghetti')?", "correct": "la lettera H", "options": ["la lettera H", "la lettera Q", "la lettera Z"] },
+      { "id": "q4", "text": "Come si pronuncia il gruppo 'gn' nella parola 'lavagna' o 'bagno'?", "correct": "come 'gn' nella parola francese 'montagne'", "options": ["come 'g' seguita da 'n' separati", "come 'gn' nella parola francese 'montagne'", "come 'n' semplice"] },
+      { "id": "q5", "text": "In quale di queste parole la lettera 'g' ha un suono dolce?", "correct": "gelato", "options": ["gatto", "guanto", "gelato"] },
+      { "id": "q6", "text": "Quali sono le 5 vocali dell'alfabeto italiano?", "correct": "A, E, I, O, U", "options": ["A, E, I, O, U", "A, E, I, O, Y", "B, C, D, F, G"] },
+      { "id": "q7", "text": "Come si pronuncia la lettera 'h' all'inizio di parole come 'hotel' o 'ora/ho'?", "correct": "non si pronuncia mai (è completamente muta)", "options": ["si pronuncia come una 'k'", "non si pronuncia mai (è completamente muta)", "si pronuncia molto aspirata"] },
+      { "id": "q8", "text": "Quale combinazione di lettere produce il suono dolce 'sci' nella parola 'pesce'?", "correct": "sc + e / i", "options": ["sch + e", "sk + e", "sc + e / i"] },
+      { "id": "q9", "text": "Quale lettera viene subito prima della 'R' nell'alfabeto italiano?", "correct": "Q", "options": ["Q", "S", "P"] },
+      { "id": "q10", "text": "Nello spelling telefonico italiano, quale città corrisponde di solito alla lettera 'R'?", "correct": "R come Roma", "options": ["R come Parigi", "R come Roma", "R come Londra"] }
+    ]
   },
   {
-    "titre": "English Exercise 23",
-    "id": "exercise-23",
-    "slug": "exercise-23",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-23"
+    "id": "0002",
+    "titre": "I saluti e le espressioni di cortesia",
+    "definition": "I saluti e le espressioni di cortesia permettono di comunicare in modo educato e amichevole in ogni momento della giornata, distinguendo tra situazioni informali (Ciao, A presto) e formali (Buongiorno, Buonasera, Arrivederci).",
+    "examples": [
+      "Ciao, Buongiorno, Buonasera, Buonanotte, Arrivederci, Grazie, Prego, Per favore, Scusa, Mi scusi"
+    ],
+    "exampleSentences": [
+      "Buongiorno, Signora Rossi! Come sta oggi?",
+      "Grazie mille per il tuo aiuto! — Prego, di niente!",
+      "Mi scusi, può dirmi dov'è la stazione?"
+    ],
+    "instruction": "Scegli il saluto o l'espressione di cortesia più adatta alla situazione:",
+    "questions": [
+      { "id": "q1", "text": "Come si saluta educatamente una persona la mattina o nel primo pomeriggio?", "correct": "Buongiorno!", "options": ["Buonanotte!", "Buongiorno!", "A domani!"] },
+      { "id": "q2", "text": "Cosa si risponde cortesemente quando qualcuno dice 'Grazie mille!'?", "correct": "Prego! / Di niente! / Figurati!", "options": ["Scusa!", "Buonanotte!", "Prego! / Di niente! / Figurati!"] },
+      { "id": "q3", "text": "Cosa si dice la sera prima di andare a dormire?", "correct": "Buonanotte!", "options": ["Buonanotte!", "Buon appetito!", "Salve!"] },
+      { "id": "q4", "text": "Come si chiede gentilmente qualcosa ('please') in italiano?", "correct": "per favore (per piacere / per cortesia)", "options": ["prego", "per favore (per piacere / per cortesia)", "salute"] },
+      { "id": "q5", "text": "Urti per sbaglio una persona sconosciuta sull'autobus. Cosa dici?", "correct": "Mi scusi! (Scusi!)", "options": ["Buon viaggio!", "Auguri!", "Mi scusi! (Scusi!)"] },
+      { "id": "q6", "text": "Come ci si congeda in modo formale da un professore o da un negoziante?", "correct": "Arrivederci! (ArrivederLa!)", "options": ["Arrivederci! (ArrivederLa!)", "Ciao ciao!", "Buongiorno!"] },
+      { "id": "q7", "text": "Cosa si augura agli amici o alla famiglia prima di iniziare a mangiare?", "correct": "Buon appetito!", "options": ["Buona notte!", "Buon appetito!", "Salute!"] },
+      { "id": "q8", "text": "Cosa si dice in Italia quando qualcuno vicino a te starnutisce?", "correct": "Salute!", "options": ["Salute!", "Prego!", "Scusa!"] },
+      { "id": "q9", "text": "Quale saluto informale si usa tra amici e giovani sia per salutare all'arrivo sia per congedarsi?", "correct": "Ciao!", "options": ["ArrivederLa!", "Ciao!", "Buonasera!"] },
+      { "id": "q10", "text": "Cosa si dice quando si incontra qualcuno per la prima volta?", "correct": "Piacere (di conoscerti / di conoscerLa)!", "options": ["Buon lavoro!", "Ci vediamo ieri!", "Piacere (di conoscerti / di conoscerLa)!"] }
+    ]
   },
   {
-    "titre": "English Exercise 24",
-    "id": "exercise-24",
-    "slug": "exercise-24",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-24"
+    "id": "0003",
+    "titre": "La presentazione personale",
+    "definition": "La presentazione personale serve per dire il proprio nome e cognome, l'età, la nazionalità, la città di residenza, la professione o gli studi e i recapiti personali (indirizzo, numero di telefono, e-mail).",
+    "examples": [
+      "Mi chiamo..., Ho ... anni, Sono camerunese, Abito a Yaoundé, Studio all'università, Il mio numero di telefono è..."
+    ],
+    "exampleSentences": [
+      "Ciao! Mi chiamo Samuel, ho ventun anni e vengo dal Camerun.",
+      "Abito a Soa e studio lingue straniere all'università.",
+      "Piacere di conoscerti! Di dove sei esattamente?"
+    ],
+    "instruction": "Scegli l'espressione corretta per presentarsi o chiedere informazioni personali:",
+    "questions": [
+      { "id": "q1", "text": "Quale domanda si fa a un amico per sapere il suo nome?", "correct": "Come ti chiami?", "options": ["Quanti anni hai?", "Come ti chiami?", "Dove abiti?"] },
+      { "id": "q2", "text": "Come si dice in italiano 'I am 20 years old' (usando il verbo 'avere')?", "correct": "Ho venti anni (vent'anni).", "options": ["Sono venti anni.", "Faccio venti anni.", "Ho venti anni (vent'anni)."] },
+      { "id": "q3", "text": "Quale domanda serve per conoscere la città o il paese di origine di qualcuno?", "correct": "Di dove sei?", "options": ["Di dove sei?", "Che lavoro fai?", "Come stai?"] },
+      { "id": "q4", "text": "Come si risponde alla domanda 'Dove abiti?'", "correct": "Abito a Yaoundé (o Vivo a Douala).", "options": ["Ho ventidue anni.", "Abito a Yaoundé (o Vivo a Douala).", "Sono studente."] },
+      { "id": "q5", "text": "Come si chiama il nome di famiglia (es. 'Rossi', 'Mbarga') in un modulo di iscrizione?", "correct": "il cognome", "options": ["il soprannome", "il nome di battesimo", "il cognome"] },
+      { "id": "q6", "text": "Quale domanda si fa per sapere la professione o l'occupazione di una persona?", "correct": "Che lavoro fai? (Cosa fai nella vita?)", "options": ["Che lavoro fai? (Cosa fai nella vita?)", "Quanti fratelli hai?", "Che ore sono?"] },
+      { "id": "q7", "text": "Come si legge il simbolo '@' in un indirizzo e-mail in italiano (es. 'marco@mail.it')?", "correct": "chiocciola", "options": ["stella", "chiocciola", "trattino"] },
+      { "id": "q8", "text": "Quale espressione indica che una persona non è sposata?", "correct": "celibe (per un uomo) / nubile (per una donna) / single", "options": ["sposato / sposata", "vedovo / vedova", "celibe (per un uomo) / nubile (per una donna) / single"] },
+      { "id": "q9", "text": "Quale domanda formale si usa per chiedere l'età a un adulto?", "correct": "Quanti anni ha (Lei)?", "options": ["Quanti anni ha (Lei)?", "Come si chiama?", "Di dov'è?"] },
+      { "id": "q10", "text": "Come si dice 'My first name is Clara and my last name is Conti'?", "correct": "Il mio nome è Clara e il mio cognome è Conti.", "options": ["Il mio cognome è Clara e il mio nome è Conti.", "Il mio nome è Clara e il mio cognome è Conti.", "Sono nome Clara Conti."] }
+    ]
   },
   {
-    "titre": "English Exercise 25",
-    "id": "exercise-25",
-    "slug": "exercise-25",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-25"
-  },
-  {
-    "titre": "English Exercise 26",
-    "id": "exercise-26",
-    "slug": "exercise-26",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-26"
-  },
-  {
-    "titre": "English Exercise 27",
-    "id": "exercise-27",
-    "slug": "exercise-27",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-27"
-  },
-  {
-    "titre": "English Exercise 28",
-    "id": "exercise-28",
-    "slug": "exercise-28",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-28"
-  },
-  {
-    "titre": "English Exercise 29",
-    "id": "exercise-29",
-    "slug": "exercise-29",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-29"
-  },
-  {
-    "titre": "English Exercise 30",
-    "id": "exercise-30",
-    "slug": "exercise-30",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-30"
-  },
-  {
-    "titre": "English Exercise 31",
-    "id": "exercise-31",
-    "slug": "exercise-31",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab31"
-  }
+    "id": "0004",
+    "titre": "I numeri cardinali e ordinali",
+    "definition": "I numeri cardinali esprimono una quantità (zero, uno, dieci, venti, cento, mille); i numeri ordinali indicano l'ordine o la posizione in una classifica e concordano in genere e numero (primo, secondo, terzo, quarto, quinto, sesto, settimo, ottavo, nono, decimo; dall'undicesimo si usa il suffisso '-esimo').",
+    "examples": [
+      "Cardinali: 12 = dodici, 15 = quindici, 20 = venti, 30 = trenta, 50 = cinquanta, 100 = cento / Ordinali: 1° = primo, 2° = secondo, 3° = terzo, 12° = dodicesimo"
+    ],
+    "exampleSentences": [
+      "In questa classe ci sono venticinque studenti.",
+      "Abito al quarto piano di un palazzo moderno.",
+      "Oggi è il primo giorno del nuovo corso di italiano."
+    ],
+    "instruction": "Scegli il numero cardinale o ordinale corretto:",
+    "questions": [
+      { "id": "q1", "text": "Come si scrive il numero cardinale '15' in italiano?", "correct": "quindici", "options": ["cinquanta", "quindici", "cinque"] },
+{ "id": "q2", "text": "Qual è il numero ordinale corrispondente a '1' (maschile singolare)?", "correct": "primo", "options": ["unesimo", "secondo", "primo"] },
+{ "id": "q3", "text": "Quanto fa dodici più otto?", "correct": "venti", "options": ["venti", "diciotto", "ventidue"] },
+{ "id": "q4", "text": "Qual è il numero ordinale corrispondente a '3' (femminile singolare, es. 'la ___ strada a destra')?", "correct": "terza", "options": ["tresa", "terza", "seconda"] },
+{ "id": "q5", "text": "Come si scrive il numero cardinale '40' in italiano?", "correct": "quaranta", "options": ["quattordici", "quattrocento", "quaranta"] },
+{ "id": "q6", "text": "Quanto fa cinquanta meno diciassette?", "correct": "trentatré", "options": ["trentatré", "quarantatré", "ventitré"] },
+{ "id": "q7", "text": "Qual è il numero ordinale corrispondente a '10' (maschile singolare)?", "correct": "decimo", "options": ["diecesimo", "decimo", "nono"] },
+{ "id": "q8", "text": "Come si scrive il numero cardinale '1.000' in italiano?", "correct": "mille", "options": ["cento", "milione", "mille"] },
+{ "id": "q9", "text": "Qual è il numero ordinale corrispondente a '4' (maschile singolare)?", "correct": "quarto", "options": ["quarto", "quattresimo", "quinto"] },
+{ "id": "q10", "text": "Quanto fa sei per sette?", "correct": "quarantadue", "options": ["trentasei", "quarantadue", "quarantotto"] }
+]
+},
+{
+"id": "0005",
+"titre": "I giorni della settimana",
+"definition": "La settimana italiana inizia il lunedì e comprende sette giorni: lunedì, martedì, mercoledì, giovedì, venerdì, sabato e domenica. I primi sei giorni sono maschili e terminano con l'accento ('-dì'), mentre 'la domenica' è femminile.",
+"examples": [
+"lunedì, martedì, mercoledì, giovedì, venerdì, sabato, domenica / il fine settimana (weekend)"
+],
+"exampleSentences": [
+"Il lunedì ricominciano le lezioni all'università.",
+"Il sabato e la domenica formano il fine settimana.",
+"Ogni mercoledì pomeriggio vado in biblioteca."
+],
+"instruction": "Scegli il giorno della settimana corretto:",
+"questions": [
+{ "id": "q1", "text": "Qual è il primo giorno della settimana lavorativa in Italia?", "correct": "lunedì", "options": ["domenica", "lunedì", "martedì"] },
+{ "id": "q2", "text": "Quale giorno della settimana viene subito dopo il mercoledì?", "correct": "giovedì", "options": ["martedì", "venerdì", "giovedì"] },
+{ "id": "q3", "text": "Qual è l'unico giorno della settimana di genere FEMMINILE in italiano?", "correct": "la domenica", "options": ["la domenica", "il sabato", "il venerdì"] },
+{ "id": "q4", "text": "Se oggi è venerdì, che giorno sarà domani?", "correct": "sabato", "options": ["giovedì", "sabato", "domenica"] },
+{ "id": "q5", "text": "Quale giorno si trova esattamente a metà tra lunedì e venerdì?", "correct": "mercoledì", "options": ["martedì", "giovedì", "mercoledì"] },
+{ "id": "q6", "text": "Se oggi è martedì, che giorno era ieri?", "correct": "lunedì", "options": ["lunedì", "mercoledì", "domenica"] },
+{ "id": "q7", "text": "Quali due giorni formano il fine settimana (weekend)?", "correct": "sabato e domenica", "options": ["venerdì e sabato", "sabato e domenica", "domenica e lunedì"] },
+{ "id": "q8", "text": "Quale giorno viene subito prima del sabato?", "correct": "venerdì", "options": ["giovedì", "domenica", "venerdì"] },
+{ "id": "q9", "text": "Come si indicano i giorni della settimana in italiano rispetto alle lettere maiuscole?", "correct": "si scrivono sempre con l'iniziale minuscola (es. 'lunedì', 'sabato')", "options": ["si scrivono sempre con l'iniziale minuscola (es. 'lunedì', 'sabato')", "si scrivono sempre con l'iniziale maiuscola", "si scrivono tutti al plurale"] },
+{ "id": "q10", "text": "Quale giorno viene subito dopo la domenica?", "correct": "lunedì", "options": ["sabato", "lunedì", "martedì"] }
+]
+}
 ]
