@@ -1,188 +1,132 @@
 [
-{
-  "titre": "English Exercise 1",
-  "id": "exercise-1",
-  "slug": "exercise-1",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-1"
-},
-{
-  "titre": "English Exercise 2",
-  "id": "exercise-2",
-  "slug": "exercise-2",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/Vocab-2"
-},
-{
-  "titre": "English Exercise 3",
-  "id": "exercise-3",
-  "slug": "exercise-3",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-3"
-},
-{
-  "titre": "English Exercise 4",
-  "id": "exercise-4",
-  "slug": "exercise-4",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/Vocab-4"
-},
-{
-  "titre": "English Exercise 5",
-  "id": "exercise-5",
-  "slug": "exercise-5",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-5"
-},
-{
-  "titre": "English Exercise 6",
-  "id": "exercise-6",
-  "slug": "exercise-6",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-6"
-},
-{
-  "titre": "English Exercise 7",
-  "id": "exercise-7",
-  "slug": "exercise-7",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-7"
-},
-{
-  "titre": "English Exercise 8",
-  "id": "exercise-8",
-  "slug": "exercise-8",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-8"
-},
-{
-  "titre": "English Exercise 9",
-  "id": "exercise-9",
-  "slug": "exercise-9",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-9"
-},
-{
-  "titre": "English Exercise 10",
-  "id": "exercise-10",
-  "slug": "exercise-10",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-10"
-},
-{
-  "titre": "English Exercise 11",
-  "id": "exercise-11",
-  "slug": "exercise-11",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-11"
-},
-{
-  "titre": "English Exercise 12",
-  "id": "exercise-12",
-  "slug": "exercise-12",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-12"
-},
-{
-  "titre": "English Exercise 13",
-  "id": "exercise-13",
-  "slug": "exercise-13",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-13"
-},
-{
-  "titre": "English Exercise 14",
-  "id": "exercise-14",
-  "slug": "exercise-14",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-14"
-},
-{
-  "titre": "English Exercise 15",
-  "id": "exercise-15",
-  "slug": "exercise-15",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-15"
-},
-{
-  "titre": "English Exercise 16",
-  "id": "exercise-16",
-  "slug": "exercise-16",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-16"
-},
-{
-  "titre": "English Exercise 17",
-  "id": "exercise-17",
-  "slug": "exercise-17",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-17"
-},
-{
-  "titre": "English Exercise 18",
-  "id": "exercise-18",
-  "slug": "exercise-18",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-18"
-},
-{
-  "titre": "English Exercise 19",
-  "id": "exercise-19",
-  "slug": "exercise-19",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-19"
-},
-{
-  "titre": "English Exercise 20",
-  "id": "exercise-20",
-  "slug": "exercise-20",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-20"
-},
-{
-  "titre": "English Exercise 21",
-  "id": "exercise-21",
-  "slug": "exercise-21",
-  "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-21"
-},
- {
-    "titre": "English Exercise 22",
-    "id": "exercise-22",
-    "slug": "exercise-22",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-22"
+  {
+    "id": "0001",
+    "titre": "汉语拼音与声调",
+    "definition": "汉语拼音（Pīnyīn）是用拉丁字母给汉字注音的系统，包括声母、韵母和声调。普通话有四个基本声调（第一声阴平ˉ、第二声阳平ˊ、第三声上声ˇ、第四声去声ˋ）和一个轻声（无调号）。声调不同，汉字的意思完全不同（如：mā 妈、má 麻、mǎ 马、mà 骂）。",
+    "examples": [
+      "mā (第一声 ˉ) / má (第二声 ˊ) / mǎ (第三声 ˇ) / mà (第四声 ˋ) / ma (轻声) / nǐ hǎo -> ní hǎo (三声变调)"
+    ],
+    "exampleSentences": [
+      "你好 (Nǐ hǎo)！两个第三声连读时，第一个第三声变读为第二声。",
+      "妈妈 (māma) 的第二个音节读轻声，又轻又短。",
+      "声调标在主要元音上，顺序是 a、o、e、i、u、ü。"
+    ],
+    "instruction": "请选择关于汉语拼音与声调的正确答案：",
+    "questions": [
+      { "id": "q1", "text": "普通话一共有几个基本声调（不含轻声）？", "correct": "四个基本声调（第一声、第二声、第三声、第四声）", "options": ["三个基本声调", "四个基本声调（第一声、第二声、第三声、第四声）", "五个基本声调"] },
+      { "id": "q2", "text": "汉字“马”（horse）的正确拼音和声调是哪一个？", "correct": "mǎ（第三声）", "options": ["mā（第一声）", "mà（第四声）", "mǎ（第三声）"] },
+      { "id": "q3", "text": "在“你好（nǐ hǎo）”中，两个第三声连在一起时，实际口语发音应该怎么变调？", "correct": "第一个“你”变读为第二声（ní hǎo）", "options": ["第一个“你”变读为第二声（ní hǎo）", "第二个“好”变读为第一声", "两个都读第四声"] },
+      { "id": "q4", "text": "在“妈妈（māma）”、“爸爸（bàba）”等亲属称谓词中，第二个音节通常读什么调？", "correct": "轻声（不标调号，读得轻而短）", "options": ["第一声", "轻声（不标调号，读得轻而短）", "第四声"] },
+      { "id": "q5", "text": "按照拼音标调规则，如果一个音节里同时有元音“a”和“i”（如“lai”），声调符号应该标在哪个字母上？", "correct": "标在“a”上（lái）", "options": ["标在“i”上", "标在“l”上", "标在“a”上（lái）"] },
+      { "id": "q6", "text": "汉字“妈”（mother）的正确拼音是哪一个？", "correct": "mā（第一声，高平调）", "options": ["mā（第一声，高平调）", "má（第二声，升调）", "mǎ（第三声，曲折调）"] },
+      { "id": "q7", "text": "拼音字母“ü”跟声母“j、q、x”相拼时，书写规则是什么（如“去 qù”）？", "correct": "省去上面的两点，写成 u（但仍读 ü 的音）", "options": ["保留两点写成 qǜ", "省去上面的两点，写成 u（但仍读 ü 的音）", "变成 o"] },
+      { "id": "q8", "text": "汉字“谢谢”（thank you）的正确拼音是哪一个？", "correct": "xièxie（第四声 + 轻声）", "options": ["xiéxié", "xīexīe", "xièxie（第四声 + 轻声）"] },
+      { "id": "q9", "text": "下列哪个声调的调值是全降调（从最高降到最低，51调）？", "correct": "第四声（去声 ˋ）", "options": ["第四声（去声 ˋ）", "第一声（阴平 ˉ）", "第二声（阳平 ˊ）"] },
+      { "id": "q10", "text": "当音节里有“i”和“u”并列时（如“liù 六”或“duì 对”），声调符号标在哪里？", "correct": "标在后面的元音上（如 liù、duì）", "options": ["标在前面的元音上", "标在后面的元音上（如 liù、duì）", "不标声调"] }
+    ]
   },
   {
-    "titre": "English Exercise 23",
-    "id": "exercise-23",
-    "slug": "exercise-23",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-23"
+    "id": "0002",
+    "titre": "汉语基本语序",
+    "definition": "汉语的基本语序是“主语 + 谓语（动词）+ 宾语”（SVO），与英语和法语相似。时间词和地点词通常放在主语之后、谓语动词之前（主语 + 时间 + 地点 + 动词 + 宾语）。汉语动词没有词形变化（不随人称、单复数或时态改变形态）。",
+    "examples": [
+      "我喝茶。（主语 + 动词 + 宾语） / 我明天在图书馆学习汉语。（主语 + 时间 + 地点 + 动词 + 宾语）"
+    ],
+    "exampleSentences": [
+      "我（主语）学习（谓语）汉语（宾语）。",
+      "他每天在学校吃午饭。",
+      "大卫是中国人，他喜欢看书。"
+    ],
+    "instruction": "请选择符合汉语基本语序的正确句子：",
+    "questions": [
+      { "id": "q1", "text": "请把下列词语组成符合汉语基本语序的句子：“苹果 / 吃 / 我”：", "correct": "我吃苹果。", "options": ["吃我苹果。", "我吃苹果。", "我苹果吃。"] },
+      { "id": "q2", "text": "在汉语基本句子中，地点状语（如“在图书馆”）一般放在什么位置？", "correct": "放在主语之后、主要动词之前（我 + 在图书馆 + 看书）", "options": ["放在句子的最后面（我看书在图书馆）", "放在动词和宾语中间", "放在主语之后、主要动词之前（我 + 在图书馆 + 看书）"] },
+      { "id": "q3", "text": "下列哪个句子的语序完全正确？", "correct": "他明天去北京。", "options": ["他明天去北京。", "他去北京明天。", "明天去他北京。"] },
+      { "id": "q4", "text": "请把下列词语组成正确的句子：“汉语 / 学习 / 在大学 / 玛丽”：", "correct": "玛丽在大学学习汉语。", "options": ["玛丽学习汉语在大学。", "玛丽在大学学习汉语。", "在大学学习玛丽汉语。"] },
+      { "id": "q5", "text": "汉语动词在主语从“我”变成“他们”时，动词本身会发生什么变化？", "correct": "完全不变化，汉语没有动词变位", "options": ["必须在动词后面加 s", "必须改变声调", "完全不变化，汉语没有动词变位"] },
+      { "id": "q6", "text": "下列哪个句子符合“主语 + 时间 + 地点 + 动词 + 宾语”的语序？", "correct": "我晚上在家看电视。", "options": ["我晚上在家看电视。", "我看电视晚上在家。", "在家我晚上看电视。"] },
+      { "id": "q7", "text": "汉语中定语（修饰名词的成分，如“新的”）放在中心语（名词，如“书”）的什么位置？", "correct": "放在名词的前面（如：新的书）", "options": ["放在名词的后面（书新的）", "放在句子的末尾", "放在名词的前面（如：新的书）"] },
+      { "id": "q8", "text": "请排列正确语序：“咖啡 / 喝 / 喜欢 / 爸爸”：", "correct": "爸爸喜欢喝咖啡。", "options": ["爸爸喝喜欢咖啡。", "喜欢爸爸喝咖啡。", "爸爸喜欢喝咖啡。"] },
+      { "id": "q9", "text": "在“她每天早上八点去公司”中，“每天早上八点”属于什么成分？", "correct": "时间状语（放在主语后、动词前）", "options": ["时间状语（放在主语后、动词前）", "宾语", "谓语动词"] },
+      { "id": "q10", "text": "下列哪项是汉语最基本的句子语序结构？", "correct": "主语 + 谓语 + 宾语（SVO）", "options": ["谓语 + 主语 + 宾语（VSO）", "主语 + 谓语 + 宾语（SVO）", "宾语 + 主语 + 谓语（OSV）"] }
+    ]
   },
   {
-    "titre": "English Exercise 24",
-    "id": "exercise-24",
-    "slug": "exercise-24",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-24"
+    "id": "0003",
+    "titre": "人称代词",
+    "definition": "汉语的人称代词分为单数和复数：单数有“我（wǒ）”、“你（nǐ）”、“您（nín，敬称）”、“他（tā，男性）”、“她（tā，女性）”、“它（tā，事物/动物）”；复数在单数代词后加“们（men）”构成：“我们”、“你们”、“他们”、“她们”、“它们”（注意：“您”一般不加“们”）。",
+    "examples": [
+      "我 / 你 / 您 / 他 / 她 / 它 / 我们 / 你们 / 他们 / 她们 / 它们"
+    ],
+    "exampleSentences": [
+      "老师，您好！请问您贵姓？",
+      "我们都是大学生，他们是留学生。",
+      "她是我姐姐，她是医生。"
+    ],
+    "instruction": "请选择最恰当的人称代词填空或回答问题：",
+    "questions": [
+      { "id": "q1", "text": "对长辈、老师或陌生人表示尊敬时，应该用哪个人称代词代替“你”？", "correct": "您（nín）", "options": ["他", "您（nín）", "们"] },
+      { "id": "q2", "text": "人称代词单数变成复数时，通常在后面加上哪个字？", "correct": "们（如：我们、你们、他们）", "options": ["的", "了", "们（如：我们、你们、他们）"] },
+      { "id": "q3", "text": "“玛丽是我的好朋友，___ 是法国人。”（玛丽是女性）", "correct": "她", "options": ["她", "他", "它"] },
+      { "id": "q4", "text": "“这是我的小猫，___ 很可爱。”（指代动物或事物）", "correct": "它", "options": ["他", "它", "她"] },
+      { "id": "q5", "text": "当一个群体中既有男性又有女性时，复数第三人称代词应该用哪一个？", "correct": "他们", "options": ["她们", "它们", "他们"] },
+      { "id": "q6", "text": "“___ 们是同班同学。”（我和大卫、安娜一起说话，表示“we”）", "correct": "我（我们）", "options": ["我（我们）", "你（你们）", "他（他们）"] },
+      { "id": "q7", "text": "“他”、“她”、“它”这三个汉字在普通话里的读音有什么特点？", "correct": "读音完全相同，都读作 tā（第一声）", "options": ["声调完全不同", "读音完全相同，都读作 tā（第一声）", "“她”读轻声"] },
+      { "id": "q8", "text": "在正式场合面对多位听众表示尊敬时，通常怎么表达“你们（敬称）”？", "correct": "各位 / 大家 / 你们（一般不说“您们”）", "options": ["您们", "他们", "各位 / 大家 / 你们（一般不说“您们”）"] },
+      { "id": "q9", "text": "“王老师，请问 ___ 明天有时间吗？”", "correct": "您", "options": ["您", "它", "我"] },
+      { "id": "q10", "text": "表示“我 + 你（包含听话人在内的‘我们’）”时，北方口语中还常用哪个词？", "correct": "咱们（zánmen）", "options": ["他们", "咱们（zánmen）", "你们"] }
+    ]
   },
   {
-    "titre": "English Exercise 25",
-    "id": "exercise-25",
-    "slug": "exercise-25",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-25"
+    "id": "0004",
+    "titre": "指示代词：这和那",
+    "definition": "指示代词“这（zhè）”指代距离说话人较近的人或事物（this）；“那（nà）”指代距离说话人较远的人或事物（that）。它们可以直接作主语（这是书，那是笔），也可以与量词搭配修饰名词，结构为“这 / 那 + 量词 + 名词”（这本书、那个人），复数时用“这些”、“那些”。",
+    "examples": [
+      "这是我的手机。 / 那是图书馆。 / 这本书很有意思。 / 那个人是谁？ / 这些苹果 / 那些学生"
+    ],
+    "exampleSentences": [
+      "这是我爸爸，那是我妈妈。",
+      "这件衣服很漂亮，多少钱？",
+      "那些书都是图书馆的。"
+    ],
+    "instruction": "请选择正确的指示代词（这、那、这些、那些）：",
+    "questions": [
+      { "id": "q1", "text": "手里拿着一本书向朋友介绍时，应该说：“___ 是我的汉语词典。”（近指）", "correct": "这", "options": ["那", "这", "哪"] },
+      { "id": "q2", "text": "指着远处的一栋大楼问路人：“请问，___ 是银行吗？”（远指）", "correct": "那", "options": ["这", "哪", "那"] },
+      { "id": "q3", "text": "指示代词“这”或“那”修饰可数名词时，中间通常需要加上什么词（如“___ 本书”）？", "correct": "量词（如：这本书、那个人）", "options": ["量词（如：这本书、那个人）", "否定词", "疑问词"] },
+      { "id": "q4", "text": "表示近指的复数（these，如“___ 水果很新鲜”）时，应该用哪个词？", "correct": "这些", "options": ["那个", "这些", "那些"] },
+      { "id": "q5", "text": "表示远指的复数（those，如“___ 同学都是留学生”）时，应该用哪个词？", "correct": "那些", "options": ["这个", "这里", "那些"] },
+      { "id": "q6", "text": "请注意区分字形：“这（zhè）”和“那（nà）”加上“口”字旁变成“哪（nǎ）”时，意思是什么？", "correct": "疑问代词“which”（如：哪国人？哪本书？）", "options": ["疑问代词“which”（如：哪国人？哪本书？）", "表示近指的“this”", "表示远指的“that”"] },
+      { "id": "q7", "text": "“我喜欢 ___ 辆红色的自行车，不喜欢远处的那辆。”（近指）", "correct": "这", "options": ["那", "这", "哪"] },
+      { "id": "q8", "text": "指示地点时，“这里 / 这儿”和“那里 / 那儿”分别表示什么意思？", "correct": "“这里/这儿”表示近处（here），“那里/那儿”表示远处（there）", "options": ["都表示疑问“where”", "都表示时间", "“这里/这儿”表示近处（here），“那里/那儿”表示远处（there）"] },
+      { "id": "q9", "text": "“___ 个人是谁？我以前没见过他。”（指着远处站着的人）", "correct": "那", "options": ["那", "这", "些"] },
+      { "id": "q10", "text": "用“这些”或“那些”修饰名词时，中间还需要再加其他量词吗（如“这些书”）？", "correct": "不需要，因为“些”本身就是不定量的量词", "options": ["必须再加“个”", "不需要，因为“些”本身就是不定量的量词", "必须再加“们”"] }
+    ]
   },
   {
-    "titre": "English Exercise 26",
-    "id": "exercise-26",
-    "slug": "exercise-26",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-26"
-  },
-  {
-    "titre": "English Exercise 27",
-    "id": "exercise-27",
-    "slug": "exercise-27",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab-27"
-  },
-  {
-    "titre": "English Exercise 28",
-    "id": "exercise-28",
-    "slug": "exercise-28",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-28"
-  },
-  {
-    "titre": "English Exercise 29",
-    "id": "exercise-29",
-    "slug": "exercise-29",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-29"
-  },
-  {
-    "titre": "English Exercise 30",
-    "id": "exercise-30",
-    "slug": "exercise-30",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/VOCAB-30"
-  },
-  {
-    "titre": "English Exercise 31",
-    "id": "exercise-31",
-    "slug": "exercise-31",
-    "url": "https://secretlengua.com/English-advanced-vocabulary/vocab31"
+    "id": "0005",
+    "titre": "疑问代词：谁、什么、哪里",
+    "definition": "汉语中带有疑问代词的特殊疑问句（特指问句）语序与陈述句完全相同，不需要把疑问词提前，句末也不用加“吗”。常见疑问代词有：“谁（shéi，问人）”、“什么（shénme，问事物或性质）”、“哪里 / 哪儿（nǎli / nǎr，问地点）”。",
+    "examples": [
+      "他是谁？ / 你叫什么名字？ / 这是什么？ / 你去哪里？ / 图书馆在哪儿？"
+    ],
+    "exampleSentences": [
+      "请问，那位老师是谁？ — 他是我们的汉语老师。",
+      "你喜欢喝什么？ — 我喜欢喝茶。",
+      "洗手间在哪里？ — 就在前面左边。"
+    ],
+    "instruction": "请选择最恰当的疑问代词（谁、什么、哪里/哪儿）：",
+    "questions": [
+      { "id": "q1", "text": "“请问，你叫 ___ 名字？”（询问姓名）", "correct": "什么", "options": ["谁", "什么", "哪里"] },
+      { "id": "q2", "text": "“那个穿红衣服的女孩是 ___ ？”（询问人物身份）", "correct": "谁", "options": ["什么", "哪里", "谁"] },
+      { "id": "q3", "text": "“明天周末，你想去 ___ 玩儿？”（询问地点）", "correct": "哪里（哪儿）", "options": ["哪里（哪儿）", "什么", "谁"] },
+      { "id": "q4", "text": "带疑问代词“谁、什么、哪里”的疑问句，句末还能再加疑问助词“吗”吗（如“他是谁吗？”）？", "correct": "不能，特指疑问句句末不能加“吗”", "options": ["必须加“吗”", "不能，特指疑问句句末不能加“吗”", "只能加“不”"] },
+      { "id": "q5", "text": "“桌子上放着 ___ ？” — “放着一本书和一支笔。”", "correct": "什么", "options": ["谁", "哪儿", "什么"] },
+      { "id": "q6", "text": "“你的汉语词典在 ___ ？” — “在我的书包里。”", "correct": "哪里（哪儿）", "options": ["哪里（哪儿）", "谁", "什么"] },
+      { "id": "q7", "text": "在汉语特殊疑问句中，疑问代词“什么”或“谁”应该放在句子的什么位置？", "correct": "放在被提问成分在陈述句中所处的原来位置（语序不变）", "options": ["一律放在句子的最开头", "放在主语的前面", "放在被提问成分在陈述句中所处的原来位置（语序不变）"] },
+      { "id": "q8", "text": "“___ 教你汉语？” — “李老师教我汉语。”", "correct": "谁", "options": ["谁", "什么", "哪里"] },
+      { "id": "q9", "text": "“你昨天在商店买了 ___ ？” — “我买了一件毛衣。”", "correct": "什么", "options": ["哪里", "什么", "谁"] },
+      { "id": "q10", "text": "“请问，地铁站在 ___ ？” — “往前走两百米就是。”", "correct": "哪儿（哪里）", "options": ["谁", "什么", "哪儿（哪里）"] }
+    ]
   }
 ]
