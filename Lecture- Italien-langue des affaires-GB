@@ -1,0 +1,1392 @@
+[ 
+  {
+    "id": "AFF-001",
+    "id2": "AFF-001",
+    "titre": "L'architettura della decisione: la struttura organizzativa e il funzionamento di un'impresa",
+    "titre2": "Esercizio 1",
+    "audios": [
+      {
+        "id": "audio-it-read-aff-001-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-aff-001-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Ogni impresa, indipendentemente dal settore produttivo o dalla dimensione geografica in cui opera, costituisce un sistema socio-tecnico complesso che per creare valore economico nel tempo necessita di un'architettura organizzativa coerente. La struttura organizzativa definisce infatti le modalità formali attraverso cui vengono suddivise le responsabilità, allocate le risorse, tracciate le linee gerarchiche e coordinati i flussi decisionali e informativi tra i diversi attori aziendali.",
+      "Nella teoria e nella prassi del management moderno, non esiste un modello organizzativo universalmente superiore agli altri: l'efficacia di un assetto interno dipende dalla sua capacità di allinearsi alla strategia competitiva dell'azienda, al grado di complessità del mercato e alla velocità con cui mutano le tecnologie e le preferenze dei clienti.",
+      "Il modello più tradizionale e diffuso nelle imprese di dimensioni medio-piccole o caratterizzate da una gamma produttiva relativamente omogenea è la struttura 'funzionale'. In tale configurazione, le attività aziendali vengono raggruppate per specializzazione tecnica omogenea — produzione, finanza, marketing, vendite, risorse umane — sotto la direzione di responsabili di funzione che rispondono direttamente al vertice aziendale. Questo assetto favorisce elevata efficienza operativa, economie di scala e approfondimento delle competenze specialistiche, ma può soffrire di lentezza comunicativa e di isolamento reciproco tra reparti ('silos organizzativi') quando l'azienda cresce o diversifica eccessivamente.",
+      "Per superare tali rigidità, le imprese multiprodotto o attive su più mercati geografici adottano frequentemente la struttura 'divisionale'. In questo caso l'organizzazione viene articolata in unità semiautonome — le divisioni — strutturate per linea di prodotto, area geografica o tipologia di clientela, ciascuna dotata delle proprie funzioni operative essenziali e responsabile di un proprio conto economico. Pur garantendo maggiore reattività commerciale e vicinanza al mercato locale, il modello divisionale comporta tuttavia una duplicazione dei costi amministrativi e il rischio di conflitti nell'allocazione delle risorse centrali.",
+      "Un'evoluzione più sofisticata è rappresentata dall'organizzazione 'a matrice', tipica delle grandi società di consulenza, dell'ingegneria complessa e dei gruppi multinazionali orientati ai progetti. La matrice incrocia stabilmente due linee di autorità: da un lato i responsabili funzionali, garanti della qualità metodologica e dello sviluppo professionale del personale; dall'altro i responsabili di progetto o di linea di business, incaricati del rispetto dei tempi, dei costi e dei risultati verso il cliente. Sebbene ottimale per gestire iniziative interdisciplinari ad alta complessità, la doppia dipendenza gerarchica esige una cultura aziendale matura per prevenire ambiguità decisionali e sovraccarichi negoziali.",
+      "Parallelamente agli organi di linea direttamente coinvolti nella produzione e nella vendita, ogni impresa strutturata integra organi di 'staff' — quali l'ufficio legale, il controllo di gestione, l'audit interno e la pianificazione strategica — con il compito di fornire supporto specialistico, analisi predittive e presidio dei rischi all'alta direzione.",
+      "Un nodo cruciale nel funzionamento concreto di qualsiasi organizzazione riguarda infine il bilanciamento tra 'accentramento' e 'decentramento' decisionale. Mentre un elevato accentramento al vertice assicura uniformità strategica e controllo rigoroso nei momenti di crisi, un eccesso di verticalismo rallenta le risposte operative sul campo e demotiva i quadri intermedi; al contrario, una delega ben calibrata accompagnata da chiari indicatori di prestazione ('KPI') responsabilizza i team e accelera l'innovazione.",
+      "Negli ultimi anni, la digitalizzazione dei processi e la diffusione del lavoro ibrido hanno inoltre spinto molte aziende a sperimentare assetti più agili e orizzontali — come i team interfunzionali autonomi — riducendo i livelli gerarchici intermedi senza però rinunciare a una governance chiara delle responsabilità.",
+      "In definitiva, la struttura organizzativa non deve mai essere concepita come un organigramma statico appeso a una parete, bensì come un organismo vivente da monitorare e riadattare periodicamente affinché la forma interna dell'impresa sostenga — anziché frenare — la sua capacità di competere, innovare e generare valore sostenibile."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "type": "comprensione",
+        "question": "Quale funzione principale svolge la struttura organizzativa all'interno di un'impresa secondo il primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Definisce le regole formali con cui si dividono le responsabilità, si distribuiscono le risorse, si stabiliscono le gerarchie e si coordinano le decisioni e le informazioni tra i vari reparti.",
+        "mots_cles": [
+          { "mot": "suddivise le responsabilità", "variantes": ["allocate le risorse", "linee gerarchiche"], "poids": 0.6 },
+          { "mot": "flussi decisionali e informativi", "variantes": ["coordinati", "valore economico"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "type": "comprensione",
+        "question": "Quali vantaggi e quali limiti presenta la struttura organizzativa 'funzionale' descritta nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Garantisce alta efficienza operativa, economie di scala e forte specializzazione tecnica, ma diventa lenta nel comunicare e crea isolamento tra reparti ('silos organizzativi') quando l'impresa cresce troppo.",
+        "mots_cles": [
+          { "mot": "economie di scala", "variantes": ["efficienza operativa", "competenze specialistiche"], "poids": 0.5 },
+          { "mot": "silos organizzativi", "variantes": ["lentezza comunicativa", "isolamento tra reparti"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "type": "comprensione",
+        "question": "Come si articola la struttura 'divisionale' e quali costi aggiuntivi comporta secondo il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Divide l'azienda in unità semiautonome per prodotto, area geografica o clientela con un proprio bilancio, ma duplica i costi amministrativi e può creare conflitti nella distribuzione delle risorse centrali.",
+        "mots_cles": [
+          { "mot": "unità semiautonome", "variantes": ["linea di prodotto", "conto economico"], "poids": 0.5 },
+          { "mot": "duplicazione dei costi amministrativi", "variantes": ["conflitti", "risorse centrali"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "type": "comprensione",
+        "question": "Quale requisito culturale è indispensabile per il buon funzionamento di un'organizzazione 'a matrice' nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Richiede una cultura aziendale matura capace di gestire la doppia autorità tra responsabili di funzione e responsabili di progetto evitando ambiguità nelle decisioni.",
+        "mots_cles": [
+          { "mot": "cultura aziendale matura", "variantes": ["doppia dipendenza gerarchica", "ambiguità decisionali"], "poids": 0.6 },
+          { "mot": "responsabili funzionali", "variantes": ["responsabili di progetto", "matrice"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "type": "comprensione",
+        "question": "Quale compito svolgono gli organi di 'staff' rispetto agli organi di linea secondo il sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Forniscono supporto specialistico, analisi previsionali e controllo dei rischi all'alta direzione attraverso uffici come legale, controllo di gestione, audit e pianificazione.",
+        "mots_cles": [
+          { "mot": "supporto specialistico", "variantes": ["analisi predittive", "presidio dei rischi"], "poids": 0.6 },
+          { "mot": "controllo di gestione", "variantes": ["ufficio legale", "alta direzione"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "type": "analisi",
+        "question": "Perché secondo il secondo paragrafo non esiste un modello organizzativo universalmente migliore degli altri?",
+        "points": 1,
+        "reponse_modele": "Perché l'efficacia di una struttura dipende dalla sua coerenza con la strategia dell'impresa, con la complessità del mercato e con la rapidità con cui cambiano tecnologie e clienti.",
+        "mots_cles": [
+          { "mot": "allinearsi alla strategia competitiva", "variantes": ["complessità del mercato", "tecnologie"], "poids": 0.6 },
+          { "mot": "non universalmente superiore", "variantes": ["preferenze dei clienti", "assetto"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "type": "analisi",
+        "question": "Quale equilibrio gestionale viene raccomandato nel settimo paragrafo tra accentramento e decentramento decisionale?",
+        "points": 1,
+        "reponse_modele": "Unire la coerenza strategica al vertice con una delega ben calibrata e misurata tramite KPI, così da responsabilizzare i team e accelerare l'innovazione senza paralizzare le operazioni.",
+        "mots_cles": [
+          { "mot": "delega ben calibrata", "variantes": ["indicatori di prestazione", "KPI"], "poids": 0.6 },
+          { "mot": "non eccesso di verticalismo", "variantes": ["responsabilizza i team", "uniformità strategica"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "type": "analisi",
+        "question": "Analizza la metafora finale dell''organismo vivente' utilizzata nell'ultimo paragrafo.",
+        "points": 1,
+        "reponse_modele": "Significa che la struttura interna non deve restare un disegno rigido e immutabile, ma va controllata e adattata nel tempo affinché sostenga la competitività e l'innovazione dell'azienda.",
+        "mots_cles": [
+          { "mot": "non organigramma statico", "variantes": ["monitorare e riadattare", "organismo vivente"], "poids": 0.6 },
+          { "mot": "competere, innovare e generare valore", "variantes": ["sostenga", "periodicamente"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "type": "vocabolario",
+        "question": "Spiega il significato commerciale ed economico dell'espressione 'economie di scala' nel terzo paragrafo.",
+        "points": 1,
+        "reponse_modele": "Indica la riduzione progressiva del costo medio unitario di produzione di un bene o servizio ottenuta aumentando i volumi produttivi complessivi dell'impresa.",
+        "mots_cles": [
+          { "mot": "riduzione del costo unitario", "variantes": ["aumentando i volumi produttivi", "quantità"], "poids": 0.7 },
+          { "mot": "efficienza produttiva", "variantes": ["scala", "costo medio"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q10",
+        "type": "vocabolario",
+        "question": "Che cosa indica l'espressione 'quadri intermedi' nel settimo paragrafo ('rallenta le risposte operative sul campo e demotiva i quadri intermedi')?",
+        "points": 1,
+        "reponse_modele": "Indica i responsabili e manager di livello intermedio ('middle management') che collegano l'alta direzione strategica ai team operativi sul campo.",
+        "mots_cles": [
+          { "mot": "responsabili di livello intermedio", "variantes": ["middle management", "collegano"], "poids": 0.7 },
+          { "mot": "tra alta direzione e operativi", "variantes": ["coordinamento", "manager"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AFF-002",
+    "id2": "AFF-002",
+    "titre": "Sinergie e competenze specialistiche: le principali funzioni dei diversi dipartimenti aziendali",
+    "titre2": "Esercizio 2",
+    "audios": [
+      {
+        "id": "audio-it-read-aff-002-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-aff-002-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Il successo competitivo di un'impresa moderna dipende dalla capacità di integrare armoniosamente competenze specialistiche profondamente diverse all'interno di un unico processo coordinato di creazione del valore. Ciascun dipartimento aziendale presidia infatti una fase specifica della catena operativa e strategica, e soltanto attraverso il dialogo costante tra queste funzioni l'organizzazione riesce a trasformare risorse finanziarie, tecnologiche e umane in prodotti e servizi apprezzati dal mercato.",
+      "Il cuore propulsivo dell'offerta aziendale risiede anzitutto nella funzione 'Ricerca e Sviluppo' (R&S), incaricata di esplorare nuove soluzioni tecnologiche, progettare prototipi, migliorare le prestazioni dei prodotti esistenti e tutelare la proprietà intellettuale attraverso brevetti. Nelle economie avanzate, la R&S lavora in stretto contatto con il marketing strategico per assicurare che l'innovazione tecnica risponda a reali bisogni latenti dei consumatori anziché risolversi in esercizi ingegneristici autoreferenziali.",
+      "Accanto alla progettazione opera il dipartimento 'Produzione e Operations' (spesso integrato nella gestione della 'Supply Chain'), responsabile della trasformazione efficiente delle materie prime e dei componenti in beni finiti o servizi erogati. Questo comparto governa l'approvvigionamento dei fornitori, la pianificazione degli impianti, il controllo della qualità, la gestione delle scorte di magazzino e la logistica distributiva, bilanciando continuamente tre obiettivi critici: contenimento dei costi unitari, rispetto dei tempi di consegna e flessibilità di fronte alle oscillazioni della domanda.",
+      "Sul versante dell'interfaccia con il mercato agiscono in sinergia le funzioni 'Marketing' e 'Vendite' (Commerciale). Mentre il marketing analizza i segmenti di clientela, studia il posizionamento competitivo del marchio, definisce le politiche di prezzo e orchestra la comunicazione multicanale, la direzione vendite gestisce direttamente la rete commerciale, negozia i contratti con i clienti B2B o i canali distributivi e cura la fidelizzazione post-vendita.",
+      "Un presidio indispensabile per l'equilibrio economico-finanziario dell'intera organizzazione è affidato alla direzione 'Amministrazione, Finanza e Controllo' (AFC). Questo dipartimento cura la redazione del bilancio d'esercizio secondo i principi contabili vigenti, gestisce la tesoreria e i flussi di cassa ('cash flow'), valuta la sostenibilità finanziaria degli investimenti e, attraverso il controllo di gestione, monitora gli scostamenti tra budget previsionali e risultati consuntivi per fornire al management dati tempestivi di correzione.",
+      "Parimenti strategico risulta oggi il ruolo della direzione 'Risorse Umane' (HR - Human Resources), evolutasi da semplice ufficio amministrativo addetto alle buste paga a partner strategico dello sviluppo organizzativo. Essa sovrintende alla selezione dei talenti, ai percorsi di formazione continua ('upskilling' e 'reskilling'), ai sistemi di valutazione delle prestazioni, alle politiche retributive e di welfare aziendale, nonché alle relazioni sindacali e alla tutela della sicurezza sul lavoro.",
+      "Negli ultimi decenni hanno acquisito rilievo crescente anche le funzioni 'Sistemi Informativi e Trasformazione Digitale' (IT) — incaricate della sicurezza informatica, dell'infrastruttura cloud e dell'analisi dei dati aziendali — e l'area 'Legale, Compliance e Sostenibilità' (ESG), preposta a garantire la conformità normativa e l'integrazione dei criteri ambientali, sociali e di governance nei processi decisionali.",
+      "Tuttavia, uno dei rischi più frequenti nella gestione aziendale consiste nella nascita di obiettivi conflittuali tra dipartimenti: ad esempio, la direzione vendite può spingere per personalizzazioni rapide e sconti aggressivi, mentre la produzione chiede standardizzazione dei lotti e l'area finanziaria impone rigore sui margini e sui tempi di incasso.",
+      "Superare queste tensioni fisiologiche richiede processi trasversali di pianificazione integrata — come il 'Sales & Operations Planning' — e una cultura collaborativa in cui ogni funzione comprenda di essere parte di un'unica catena del valore al servizio del cliente finale."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "type": "comprensione",
+        "question": "Perché la funzione 'Ricerca e Sviluppo' deve collaborare con il marketing strategico secondo il secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Per garantire che le innovazioni tecniche rispondano a bisogni concreti dei consumatori invece di restare progetti ingegneristici isolati dal mercato.",
+        "mots_cles": [
+          { "mot": "bisogni latenti dei consumatori", "variantes": ["non esercizi autoreferenziali", "marketing strategico"], "poids": 0.6 },
+          { "mot": "brevetti", "variantes": ["prototipi", "soluzioni tecnologiche"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "type": "comprensione",
+        "question": "Quali tre obiettivi critici deve bilanciare continuamente il dipartimento 'Produzione e Operations' nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Il contenimento dei costi unitari, il rispetto dei tempi di consegna e la flessibilità di fronte ai cambiamenti della domanda.",
+        "mots_cles": [
+          { "mot": "contenimento dei costi unitari", "variantes": ["tempi di consegna", "flessibilità"], "poids": 0.6 },
+          { "mot": "oscillazioni della domanda", "variantes": ["Supply Chain", "scorte"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "type": "comprensione",
+        "question": "Quale differenza operativa distingue la funzione 'Marketing' dalla direzione 'Vendite' nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Il marketing analizza il mercato, definisce posizionamento, prezzi e comunicazione, mentre le vendite gestiscono la rete commerciale, negoziano i contratti e curano la fidelizzazione post-vendita.",
+        "mots_cles": [
+          { "mot": "posizionamento", "variantes": ["politiche di prezzo", "comunicazione"], "poids": 0.5 },
+          { "mot": "negozia i contratti", "variantes": ["rete commerciale", "fidelizzazione post-vendita"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "type": "comprensione",
+        "question": "Quale compito svolge il 'controllo di gestione' all'interno della direzione Amministrazione, Finanza e Controllo nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Confronta i budget previsionali con i risultati reali consuntivi per segnalare gli scostamenti e fornire al management dati utili a correggere le scelte.",
+        "mots_cles": [
+          { "mot": "scostamenti tra budget e risultati consuntivi", "variantes": ["dati tempestivi di correzione", "monitora"], "poids": 0.6 },
+          { "mot": "cash flow", "variantes": ["tesoreria", "bilancio"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "type": "comprensione",
+        "question": "Come si è trasformato negli ultimi anni il ruolo della direzione 'Risorse Umane' (HR) secondo il sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Da semplice ufficio amministrativo che preparava le buste paga è diventato un partner strategico che cura selezione, formazione continua, valutazione, welfare aziendale e sicurezza.",
+        "mots_cles": [
+          { "mot": "partner strategico dello sviluppo organizzativo", "variantes": ["non semplice ufficio buste paga", "formazione continua"], "poids": 0.6 },
+          { "mot": "welfare aziendale", "variantes": ["relazioni sindacali", "sicurezza"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "type": "analisi",
+        "question": "Perché nell'ottavo paragrafo si afferma che possono nascere obiettivi conflittuali tra vendite, produzione e finanza?",
+        "points": 1,
+        "reponse_modele": "Perché ogni area punta a ottimizzare i propri parametri specifici: le vendite vogliono sconti e prodotti su misura, la produzione preferisce lotti standardizzati e la finanza difende i margini e gli incassi.",
+        "mots_cles": [
+          { "mot": "personalizzazioni e sconti", "variantes": ["standardizzazione dei lotti", "rigore sui margini"], "poids": 0.6 },
+          { "mot": "tempi di incasso", "variantes": ["conflittuali", "dipartimenti"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "type": "analisi",
+        "question": "Quale funzione svolgono processi come il 'Sales & Operations Planning' citati nell'ultimo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Servono a coordinare in modo trasversale le previsioni commerciali con la capacità produttiva e finanziaria affinché tutti i reparti lavorino insieme al servizio del cliente.",
+        "mots_cles": [
+          { "mot": "pianificazione integrata", "variantes": ["processi trasversali", "cultura collaborativa"], "poids": 0.6 },
+          { "mot": "catena del valore", "variantes": ["cliente finale", "tensioni"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "type": "analisi",
+        "question": "Che cosa dimostra l'importanza crescente attribuita alle funzioni IT e ESG nel settimo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Dimostra che la gestione moderna non riguarda più solo produzione e vendite, ma richiede di integrare cybersicurezza, gestione dei dati, conformità legale e sostenibilità ambientale e sociale.",
+        "mots_cles": [
+          { "mot": "sicurezza informatica", "variantes": ["criteri ambientali, sociali e di governance", "ESG"], "poids": 0.6 },
+          { "mot": "conformità normativa", "variantes": ["analisi dei dati", "cloud"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "type": "vocabolario",
+        "question": "Spiega il significato commerciale dell'espressione 'cash flow' (flussi di cassa) nel quinto paragrafo.",
+        "points": 1,
+        "reponse_modele": "Indica la differenza tra le entrate e le uscite monetarie effettive di un'impresa in un determinato periodo, misurando la liquidità reale generata o assorbita dall'attività.",
+        "mots_cles": [
+          { "mot": "entrate e uscite monetarie", "variantes": ["liquidità reale", "tesoreria"], "poids": 0.7 },
+          { "mot": "determinato periodo", "variantes": ["generata", "finanziaria"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q10",
+        "type": "vocabolario",
+        "question": "Che cosa indicano i termini 'upskilling' e 'reskilling' nel sesto paragrafo ('ai percorsi di formazione continua upskilling e reskilling')?",
+        "points": 1,
+        "reponse_modele": "L''upskilling' indica l'aggiornamento e il potenziamento delle competenze attuali nel proprio ruolo, mentre il 'reskilling' indica la riqualificazione professionale verso nuove competenze e mansioni.",
+        "mots_cles": [
+          { "mot": "potenziamento delle competenze attuali", "variantes": ["aggiornamento", "upskilling"], "poids": 0.5 },
+          { "mot": "riqualificazione verso nuove mansioni", "variantes": ["nuove competenze", "reskilling"], "poids": 0.5 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AFF-003",
+    "id2": "AFF-003",
+    "titre": "Il timone della complessità: il ruolo del direttore generale nella gestione di un'impresa",
+    "titre2": "Esercizio 3",
+    "audios": [
+      {
+        "id": "audio-it-read-aff-003-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-aff-003-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Al vertice operativo di un'impresa strutturata, la figura del direttore generale — spesso coincidente nelle società di capitali con l'amministratore delegato ('Chief Executive Officer' o CEO) — incarna il punto di raccordo decisivo tra l'indirizzo strategico definito dal consiglio di amministrazione e l'esecuzione quotidiana affidata alle diverse direzioni funzionali. Governare un'azienda contemporanea significa infatti esercitare una leadership multidimensionale capace di coniugare visione prospettica, rigore gestionale e sensibilità relazionale.",
+      "La prima responsabilità fondamentale del direttore generale consiste nella traduzione della visione aziendale in una strategia competitiva coerente e sostenibile. Ciò implica interpretare con lucidità l'evoluzione dello scenario macroeconomico, le mosse dei concorrenti, le discontinuità tecnologiche e le trasformazioni regolatorie, individuando dove l'impresa debba allocare i propri capitali, quali mercati presidiare e quali attività dismettere perché non più generatrici di valore.",
+      "Accanto alla formulazione strategica si colloca il presidio rigoroso dell'esecuzione operativa e della performance economico-finanziaria. Il direttore generale coordina i direttori di funzione e di divisione, approva i budget annuali, monitora periodicamente gli indicatori chiave di redditività, liquidità e produttività, e interviene tempestivamente con misure correttive ogniqualvolta emergano scostamenti significativi rispetto agli obiettivi concordati con gli azionisti.",
+      "Un terzo pilastro insostituibile del suo mandato riguarda la selezione, la motivazione e lo sviluppo della squadra dirigente. Nessun direttore generale, per quanto brillante sul piano analitico, può governare da solo la complessità di un'organizzazione moderna: la qualità della sua leadership si misura pertanto dalla capacità di circondarsi di collaboratori competenti e complementari, di delegare con fiducia evitando la micro-gestione paralizzante e di favorire una cultura fondata sulla responsabilità condivisa e sul merito.",
+      "Nelle fasi di crisi improvvisa — siano esse generate da shock di approvvigionamento, crolli della domanda, crisi reputazionali o attacchi informatici — il direttore generale assume inoltre il ruolo cruciale di garante della continuità operativa e della lucidità decisionale. In tali frangenti egli deve saper decidere rapidamente in condizioni di informazione incompleta, mantenere la calma dell'organizzazione e comunicare con trasparenza agli stakeholder interni ed esterni.",
+      "Parallelamente alla gestione interna, il direttore generale svolge una funzione essenziale di rappresentanza istituzionale e relazionale verso l'ecosistema esterno dell'impresa: dialoga con gli investitori e gli istituti di credito, negozia alleanze strategiche con partner industriali, cura i rapporti con le istituzioni pubbliche e le parti sociali, e incarna pubblicamente i valori e la reputazione del marchio.",
+      "Negli ultimi anni, la portata stessa di questo ruolo si è ulteriormente ampliata sotto la spinta della transizione ecologica e digitale. Al direttore generale moderno non viene più richiesto soltanto di massimizzare il profitto trimestrale per gli azionisti ('shareholder value'), bensì di perseguire una creazione di valore duratura ed equilibrata per tutti i portatori d'interesse ('stakeholder value'): dipendenti, clienti, fornitori, comunità locali e ambiente.",
+      "Questa molteplicità di aspettative espone tuttavia il vertice aziendale a un rischio costante di solitudine decisionale e di sovraccarico cognitivo. Per preservare lucidità di giudizio, i dirigenti più efficaci coltivano l'ascolto attivo verso le voci critiche interne, si avvalgono di comitati consultivi qualificati e dedicano tempo strutturato alla riflessione strategica di lungo periodo sottraendosi all'urgenza continua delle emergenze quotidiane.",
+      "In definitiva, il direttore generale eccellente non è un comandante solitario che accentra ogni scelta, bensì un architetto organizzativo e un catalizzatore di energie collettive capace di orientare l'intera impresa verso obiettivi ambiziosi, condivisi e sostenibili nel tempo."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "type": "comprensione",
+        "question": "Quale posizione di raccordo occupa il direttore generale all'interno della governance aziendale secondo il primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Collega l'indirizzo strategico fissato dal consiglio di amministrazione con l'esecuzione operativa quotidiana svolta dalle varie direzioni funzionali.",
+        "mots_cles": [
+          { "mot": "consiglio di amministrazione", "variantes": ["esecuzione quotidiana", "direzioni funzionali"], "poids": 0.6 },
+          { "mot": "punto di raccordo", "variantes": ["indirizzo strategico", "CEO"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "type": "comprensione",
+        "question": "Quali scelte fondamentali comporta la definizione della strategia competitiva da parte del direttore generale nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Stabilire dove investire i capitali, quali mercati presidiare e quali attività abbandonare perché non generano più valore economico.",
+        "mots_cles": [
+          { "mot": "allocare i propri capitali", "variantes": ["mercati presidiare", "attività dismettere"], "poids": 0.6 },
+          { "mot": "scenario macroeconomico", "variantes": ["concorrenti", "non più generatrici di valore"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "type": "comprensione",
+        "question": "In che modo si misura la qualità della leadership del direttore generale verso i propri collaboratori secondo il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Dalla capacità di scegliere collaboratori competenti e complementari, delegare con fiducia evitando la micro-gestione e promuovere una cultura basata sul merito e sulla responsabilità condivisa.",
+        "mots_cles": [
+          { "mot": "collaboratori competenti e complementari", "variantes": ["delegare con fiducia", "non micro-gestione"], "poids": 0.6 },
+          { "mot": "responsabilità condivisa e merito", "variantes": ["squadra dirigente", "motivazione"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "type": "comprensione",
+        "question": "Quale comportamento deve tenere il direttore generale durante una crisi aziendale improvvisa secondo il quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Deve prendere decisioni rapide anche con informazioni incomplete, mantenere la calma dentro l'azienda e comunicare con trasparenza agli stakeholder interni ed esterni.",
+        "mots_cles": [
+          { "mot": "decidere rapidamente con informazione incompleta", "variantes": ["mantenere la calma", "comunicare con trasparenza"], "poids": 0.6 },
+          { "mot": "continuità operativa", "variantes": ["lucidità decisionale", "stakeholder"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "type": "comprensione",
+        "question": "Quale evoluzione negli obiettivi del direttore generale viene descritta nel settimo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Il passaggio dalla sola massimizzazione del profitto trimestrale per gli azionisti ('shareholder value') alla creazione di valore duraturo per tutti gli stakeholder (dipendenti, clienti, fornitori, comunità e ambiente).",
+        "mots_cles": [
+          { "mot": "stakeholder value", "variantes": ["non soltanto profitto trimestrale", "shareholder value"], "poids": 0.6 },
+          { "mot": "dipendenti, clienti, fornitori e ambiente", "variantes": ["portatori d'interesse", "duratura"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "type": "analisi",
+        "question": "Perché nell'ottavo paragrafo si sottolinea che i dirigenti più efficaci coltivano l'ascolto verso le voci critiche interne?",
+        "points": 1,
+        "reponse_modele": "Perché aiuta a superare la solitudine decisionale e il sovraccarico mentale del vertice, evitando di farsi assorbire soltanto dalle emergenze quotidiane.",
+        "mots_cles": [
+          { "mot": "solitudine decisionale", "variantes": ["sovraccarico cognitivo", "voci critiche interne"], "poids": 0.6 },
+          { "mot": "riflessione strategica di lungo periodo", "variantes": ["comitati consultivi", "emergenze"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "type": "analisi",
+        "question": "Quale duplice dimensione — interna ed esterna — emerge confrontando il terzo e il sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Il direttore generale deve sia governare l'operatività interna attraverso budget e indicatori finanziari sia rappresentare l'impresa all'esterno dialogando con banche, investitori, partner e istituzioni.",
+        "mots_cles": [
+          { "mot": "approva i budget e monitora gli indicatori", "variantes": ["esecuzione operativa", "interna"], "poids": 0.5 },
+          { "mot": "rappresentanza istituzionale", "variantes": ["investitori", "istituti di credito"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "type": "analisi",
+        "question": "Analizza la contrapposizione finale nell'ultimo paragrafo tra 'comandante solitario' e 'catalizzatore di energie collettive'.",
+        "points": 1,
+        "reponse_modele": "Afferma che il direttore generale moderno non accentra ogni scelta su di sé, ma progetta l'organizzazione in modo da attivare e orientare le competenze di tutta la squadra verso traguardi condivisi.",
+        "mots_cles": [
+          { "mot": "non comandante solitario", "variantes": ["architetto organizzativo", "catalizzatore di energie"], "poids": 0.6 },
+          { "mot": "obiettivi ambiziosi, condivisi e sostenibili", "variantes": ["accentra", "impresa"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "type": "vocabolario",
+        "question": "Spiega il significato commerciale del verbo 'dismettere' nel secondo paragrafo ('quali mercati presidiare e quali attività dismettere perché non più generatrici di valore').",
+        "points": 1,
+        "reponse_modele": "Indica il cessare, liquidare, vendere o abbandonare un'attività produttiva, un impianto o un ramo d'azienda ritenuto non più strategico né redditizio.",
+        "mots_cles": [
+          { "mot": "cessare o vendere un'attività", "variantes": ["ramo d'azienda", "non più redditizio"], "poids": 0.7 },
+          { "mot": "liquidare", "variantes": ["abbandonare", "strategico"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q10",
+        "type": "vocabolario",
+        "question": "Che cosa indica il termine 'stakeholder' (portatori d'interesse) nel settimo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Indica tutti i soggetti interni ed esterni all'impresa (dipendenti, clienti, fornitori, azionisti, comunità locali e ambiente) che hanno un interesse o subiscono gli effetti delle sue decisioni.",
+        "mots_cles": [
+          { "mot": "soggetti interni ed esterni influenzati dall'impresa", "variantes": ["dipendenti, clienti, fornitori", "comunità"], "poids": 0.7 },
+          { "mot": "portatori d'interesse", "variantes": ["decisioni", "ambiente"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AFF-004",
+    "id2": "AFF-004",
+    "titre": "Tracciare la rotta nell'incertezza: la pianificazione strategica e la definizione degli obiettivi aziendali",
+    "titre2": "Esercizio 4",
+    "audios": [
+      {
+        "id": "audio-it-read-aff-004-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-aff-004-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Navigare nei mercati contemporanei senza una chiara pianificazione strategica equivale a governare una nave in mare aperto affidandosi esclusivamente alle correnti del momento: anche un'impresa dotata di ottimi prodotti rischia di disperdere risorse preziose in iniziative frammentarie se non definisce con lucidità dove intende posizionarsi nel medio-lungo periodo e attraverso quali vantaggi competitivi intende arrivarci.",
+      "La pianificazione strategica rappresenta il processo strutturato mediante cui l'organizzazione analizza il proprio contesto competitivo, chiarisce la propria identità di fondo — articolata nella 'missione' (lo scopo attuale dell'impresa) e nella 'visione' (l'orizzonte futuro cui aspira) — e traduce tali direttrici in obiettivi concreti, piani d'azione e allocazioni finanziarie pluriennali.",
+      "Il punto di partenza rigoroso di ogni piano strategico consiste nella diagnosi incrociata dell'ambiente esterno e delle risorse interne, sintetizzata tradizionalmente attraverso l'analisi 'SWOT' (Punti di forza, Punti di debolezza, Opportunità e Minacce). Sul fronte esterno, l'impresa valuta le tendenze macroeconomiche, normative, demografiche e tecnologiche (analisi PESTEL) nonché le forze competitive del settore teorizzate da Michael Porter: rivalità tra concorrenti, potere contrattuale di clienti e fornitori, minaccia di nuovi entranti e prodotti sostitutivi.",
+      "Sul fronte interno, l'organizzazione esamina con onestà analitica le proprie competenze distintive, la solidità patrimoniale, l'efficienza dei processi e le eventuali vulnerabilità operative, evitando l'errore frequente di sovrastimare i propri punti di forza o di sottovalutare i segnali deboli di cambiamento provenienti dal mercato.",
+      "Una volta completata la fase diagnostica, l'impresa formula le proprie scelte strategiche di fondo: decidere se competere attraverso la leadership di costo, la differenziazione qualitativa e tecnologica oppure la focalizzazione su nicchie specialistiche ad alto valore aggiunto. Come insegnava lo studioso Michael Porter, l'essenza stessa della strategia risiede infatti tanto nello scegliere che cosa fare quanto nel decidere con coraggio a che cosa rinunciare.",
+      "Affinché la strategia non resti un documento astratto confinato nei cassetti della direzione, gli indirizzi pluriennali devono essere declinati in obiettivi operativi chiari, condivisi e misurabili. A tale scopo, il management adotta metodologie consolidate quali i criteri 'SMART' — obiettivi Specifici, Misurabili, Raggiungibili, Rilevanti e Temporalmente definiti — oppure il sistema degli 'OKR' ('Objectives and Key Results'), che collega obiettivi qualitativi ambiziosi a risultati chiave quantificabili trimestralmente.",
+      "Uno strumento particolarmente efficace per tradurre la strategia in azione equilibrata è la 'Balanced Scorecard' (Scheda di Valutazione Bilanciata), la quale affianca ai tradizionali indicatori economico-finanziari tre ulteriori prospettive strategiche: la soddisfazione e fidelizzazione dei clienti, l'eccellenza dei processi interni e la crescita delle competenze e dell'innovazione organizzativa.",
+      "Tuttavia, nell'attuale contesto economico caratterizzato da elevata volatilità geopolitica, tecnologica e climatica, un piano strategico quinquennale rigido rischia di diventare obsoleto pochi mesi dopo la sua approvazione. Le imprese più evolute affiancano pertanto alla pianificazione di lungo periodo meccanismi di 'strategia adattiva' e pianificazione per scenari ('scenario planning'), predisponendo piani alternativi attivabili rapidamente al mutare delle condizioni esterne.",
+      "In definitiva, la pianificazione strategica autentica non è un esercizio burocratico di previsione matematica del futuro, bensì una disciplina collettiva di orientamento, scelta e apprendimento continuo che consente all'impresa di governare il cambiamento anziché subirlo passivamente."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "type": "comprensione",
+        "question": "Quale distinzione concettuale viene tracciata nel secondo paragrafo tra 'missione' e 'visione' aziendale?",
+        "points": 1,
+        "reponse_modele": "La missione definisce lo scopo attuale per cui l'impresa esiste oggi, mentre la visione indica l'orizzonte futuro cui essa aspira nel medio-lungo periodo.",
+        "mots_cles": [
+          { "mot": "scopo attuale dell'impresa", "variantes": ["missione", "identità"], "poids": 0.5 },
+          { "mot": "orizzonte futuro cui aspira", "variantes": ["visione", "direttrici"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "type": "comprensione",
+        "question": "Che cosa esamina un'impresa sul fronte esterno durante la fase diagnostica descritta nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Valuta le tendenze macroeconomiche, normative, demografiche e tecnologiche (analisi PESTEL) insieme alle cinque forze competitive del settore (concorrenti, clienti, fornitori, nuovi entranti e prodotti sostitutivi).",
+        "mots_cles": [
+          { "mot": "tendenze macroeconomiche, normative e tecnologiche", "variantes": ["PESTEL", "SWOT"], "poids": 0.5 },
+          { "mot": "forze competitive del settore", "variantes": ["Michael Porter", "potere contrattuale"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "type": "comprensione",
+        "question": "Quale principio fondamentale della strategia viene richiamato citando Michael Porter nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "L'essenza della strategia sta tanto nello scegliere che cosa fare quanto nel decidere con coraggio a che cosa rinunciare.",
+        "mots_cles": [
+          { "mot": "scegliere che cosa fare", "variantes": ["decidere a che cosa rinunciare", "Michael Porter"], "poids": 0.6 },
+          { "mot": "leadership di costo", "variantes": ["differenziazione", "focalizzazione"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "type": "comprensione",
+        "question": "Quali quattro prospettive integra la 'Balanced Scorecard' descritta nel settimo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Integra gli indicatori economico-finanziari con la soddisfazione dei clienti, l'eccellenza dei processi interni e la crescita delle competenze e dell'innovazione.",
+        "mots_cles": [
+          { "mot": "indicatori economico-finanziari", "variantes": ["soddisfazione dei clienti", "fidelizzazione"], "poids": 0.5 },
+          { "mot": "processi interni", "variantes": ["crescita delle competenze", "innovazione"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "type": "comprensione",
+        "question": "Come reagiscono le imprese più evolute all'elevata volatilità dei mercati contemporanei secondo l'ottavo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Affiancano alla pianificazione di lungo periodo la 'strategia adattiva' e lo 'scenario planning', preparando piani alternativi attivabili subito se cambiano le condizioni esterne.",
+        "mots_cles": [
+          { "mot": "strategia adattiva", "variantes": ["scenario planning", "piani alternativi"], "poids": 0.6 },
+          { "mot": "volatilità", "variantes": ["non rigido", "mutare delle condizioni"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "type": "analisi",
+        "question": "Perché nell'analisi interna (quarto paragrafo) è fondamentale non sottovalutare i 'segnali deboli' del mercato?",
+        "points": 1,
+        "reponse_modele": "Perché un'autovalutazione onesta deve cogliere per tempo i primi indizi di cambiamento tecnologico o competitivo prima che diventino crisi gravi per l'azienda.",
+        "mots_cles": [
+          { "mot": "segnali deboli di cambiamento", "variantes": ["non sottovalutare", "onestà analitica"], "poids": 0.6 },
+          { "mot": "vulnerabilità operative", "variantes": ["competenze distintive", "mercato"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "type": "analisi",
+        "question": "Quale problema operativo risolvono metodologie come 'SMART' e 'OKR' descritte nel sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Evitano che la strategia resti un documento teorico nei cassetti traducendola in obiettivi operativi chiari, condivisi e misurabili nel tempo.",
+        "mots_cles": [
+          { "mot": "non documento astratto", "variantes": ["obiettivi operativi misurabili", "SMART"], "poids": 0.6 },
+          { "mot": "OKR", "variantes": ["risultati chiave quantificabili", "condivisi"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "type": "analisi",
+        "question": "Analizza la sintesi finale dell'ultimo paragrafo secondo cui la pianificazione strategica non è una 'previsione matematica del futuro'.",
+        "points": 1,
+        "reponse_modele": "Afferma che pianificare non serve a indovinare matematicamente il futuro, ma rappresenta una disciplina collettiva di scelta e apprendimento continuo per guidare il cambiamento anziché subirlo.",
+        "mots_cles": [
+          { "mot": "non previsione matematica", "variantes": ["disciplina collettiva di orientamento", "apprendimento continuo"], "poids": 0.6 },
+          { "mot": "governare il cambiamento anziché subirlo", "variantes": ["scelta", "futuro"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "type": "vocabolario",
+        "question": "Spiega il significato strategico dell'espressione 'leadership di costo' nel quinto paragrafo.",
+        "points": 1,
+        "reponse_modele": "Indica la strategia competitiva volta a diventare il produttore con i costi operativi più bassi del settore mantenendo livelli qualitativi accettabili.",
+        "mots_cles": [
+          { "mot": "produttore con i costi più bassi", "variantes": ["strategia competitiva", "settore"], "poids": 0.7 },
+          { "mot": "vantaggio di costo", "variantes": ["qualità", "prezzi"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q10",
+        "type": "vocabolario",
+        "question": "Che cosa indica l'aggettivo 'pluriennali' nel secondo paragrafo ('allocazioni finanziarie pluriennali')?",
+        "points": 1,
+        "reponse_modele": "Indica ciò che si estende, dura o viene pianificato su un arco temporale di più anni consecutivi.",
+        "mots_cles": [
+          { "mot": "più anni consecutivi", "variantes": ["arco temporale", "pianificato"], "poids": 0.7 },
+          { "mot": "lungo periodo", "variantes": ["anni", "finanziarie"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AFF-005",
+    "id2": "AFF-005",
+    "titre": "Efficienza senza sprechi: la gestione delle risorse e l'ottimizzazione dei processi interni",
+    "titre2": "Esercizio 5",
+    "audios": [
+      {
+        "id": "audio-it-read-aff-005-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-aff-005-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "In un contesto economico globale caratterizzato da margini operativi sempre più compressi, costi energetici volatili e clientela esigente, la competitività di un'impresa non si gioca soltanto sulla qualità dell'idea imprenditoriale o sull'efficacia commerciale, bensì sulla capacità quotidiana di gestire con intelligenza le proprie risorse e di ottimizzare i processi interni. Ogni inefficienza nascosta nei flussi operativi — tempi morti, duplicazioni burocratiche, difetti di fabbricazione o scorte eccessive — erode silenziosamente la redditività aziendale.",
+      "Per governare efficacemente i processi interni, le organizzazioni moderne adottano un approccio 'per processi' ('Business Process Management' o BPM) anziché limitarsi a una visione compartimentata per singoli uffici. Mappare sistematicamente ciascun flusso di lavoro dall'inizio alla fine — dall'ordine del cliente fino alla consegna e all'incasso — consente infatti di individuare i cosiddetti 'colli di bottiglia', ossia i passaggi critici che rallentano l'intera catena operativa.",
+      "Un contributo rivoluzionario all'ottimizzazione dei processi è stato offerto dalla filosofia gestionale del 'Lean Management' (produzione snella), nata nell'industria automobilistica giapponese e oggi applicata con successo anche nei servizi, nella sanità e nel settore digitale. Il principio cardine dell'approccio Lean consiste nell'identificare ed eliminare sistematicamente ogni forma di spreco ('muda') — sovrapproduzione, attese inutili, trasporti superflui, scorte immobilizzate e rilavorazioni — concentrando tutte le energie esclusivamente sulle attività che generano valore reale per il cliente.",
+      "Accanto al Lean Management opera frequentemente la metodologia 'Six Sigma', focalizzata sulla riduzione rigorosa della variabilità e dei difetti nei processi attraverso l'analisi statistica dei dati. L'integrazione tra queste due discipline ('Lean Six Sigma') permette alle imprese di coniugare velocità di esecuzione ed elevatissima affidabilità qualitativa.",
+      "Altrettanto decisiva risulta l'ottimizzazione nella gestione delle risorse materiali e finanziarie circolanti. Una gestione scientifica delle scorte di magazzino — mediante tecniche quali il 'Just-in-Time' o modelli predittivi della domanda — riduce il capitale immobilizzato e i costi di stoccaggio, pur richiedendo oggi un attento bilanciamento con la resilienza della catena di fornitura per evitare blocchi produttivi in caso di interruzioni logistiche internazionali.",
+      "Sul piano delle risorse umane e cognitive, ottimizzare i processi non significa affatto intensificare meccanicamente i ritmi di lavoro fino all'esaurimento del personale, bensì liberare i collaboratori da compiti ripetitivi e a basso valore aggiunto affinché possano dedicarsi ad attività creative, relazionali e decisionali.",
+      "In questa direzione, la trasformazione digitale e l'automazione intelligente dei processi ('Robotic Process Automation' e intelligenza artificiale operativa) offrono oggi leve straordinarie: automatizzare la fatturazione, la riconciliazione contabile, la gestione documentale o la manutenzione predittiva degli impianti riduce drasticamente gli errori umani e i tempi di attraversamento ('lead time').",
+      "Tuttavia, una regola aurea della consulenza organizzativa ammonisce a non automatizzare mai un processo inefficiente o disordinato: digitalizzare flussi burocratici ridondanti non fa che accelerare l'inefficienza. Prima di introdurre qualsiasi software avanzato occorre pertanto riprogettare e semplificare la logica stessa del processo ('Business Process Reengineering').",
+      "In definitiva, l'ottimizzazione dei processi interni non è un intervento straordinario da eseguire una tantum in periodi di difficoltà, bensì una cultura del miglioramento continuo ('kaizen') che coinvolge ogni livello dell'organizzazione nella ricerca quotidiana di qualità, sobrietà ed eccellenza operativa."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "type": "comprensione",
+        "question": "Che cosa consente di individuare la mappatura dei flussi di lavoro secondo il 'Business Process Management' nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Permette di individuare i cosiddetti 'colli di bottiglia', ossia i passaggi critici che rallentano l'intera catena operativa dall'ordine del cliente fino alla consegna e all'incasso.",
+        "mots_cles": [
+          { "mot": "colli di bottiglia", "variantes": ["passaggi critici", "rallentano"], "poids": 0.6 },
+          { "mot": "mappare sistematicamente", "variantes": ["dall'ordine alla consegna", "BPM"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "type": "comprensione",
+        "question": "Qual è il principio cardine della filosofia gestionale del 'Lean Management' descritta nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Identificare ed eliminare ogni tipo di spreco ('muda') come attese, sovrapproduzione e scorte inutili, concentrando le energie solo sulle attività che creano valore per il cliente.",
+        "mots_cles": [
+          { "mot": "eliminare ogni forma di spreco", "variantes": ["muda", "valore reale per il cliente"], "poids": 0.6 },
+          { "mot": "sovrapproduzione", "variantes": ["attese inutili", "scorte immobilizzate"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "type": "comprensione",
+        "question": "Quale bilanciamento è oggi necessario nella gestione delle scorte di magazzino secondo il quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Bisogna bilanciare la riduzione delle scorte e del capitale immobilizzato con la resilienza della catena di fornitura per non fermare la produzione in caso di crisi logistiche.",
+        "mots_cles": [
+          { "mot": "resilienza della catena di fornitura", "variantes": ["blocchi produttivi", "interruzioni logistiche"], "poids": 0.6 },
+          { "mot": "capitale immobilizzato", "variantes": ["Just-in-Time", "costi di stoccaggio"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "type": "comprensione",
+        "question": "Quale regola fondamentale viene enunciata nell'ottavo paragrafo prima di introdurre software di automazione?",
+        "points": 1,
+        "reponse_modele": "Non automatizzare mai un processo inefficiente o disordinato, ma riprogettarne e semplificarne prima la logica ('Business Process Reengineering') per non accelerare semplicemente l'inefficienza.",
+        "mots_cles": [
+          { "mot": "non automatizzare un processo inefficiente", "variantes": ["accelera l'inefficienza", "ridondanti"], "poids": 0.6 },
+          { "mot": "riprogettare e semplificare", "variantes": ["Business Process Reengineering", "logica"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "type": "comprensione",
+        "question": "Come viene definita l'ottimizzazione dei processi interni nell'ultimo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Non è un intervento straordinario isolato, ma una cultura quotidiana del miglioramento continuo ('kaizen') che coinvolge tutta l'organizzazione.",
+        "mots_cles": [
+          { "mot": "miglioramento continuo", "variantes": ["kaizen", "non una tantum"], "poids": 0.6 },
+          { "mot": "ogni livello dell'organizzazione", "variantes": ["qualità", "sobrietà"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "type": "analisi",
+        "question": "Quale sinergia operativa nasce dall'integrazione tra 'Lean Management' e 'Six Sigma' nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Unisce la velocità di esecuzione ottenuta eliminando gli sprechi (Lean) con l'altissima qualità e riduzione statistica dei difetti (Six Sigma).",
+        "mots_cles": [
+          { "mot": "velocità di esecuzione", "variantes": ["affidabilità qualitativa", "Lean Six Sigma"], "poids": 0.6 },
+          { "mot": "riduzione della variabilità e dei difetti", "variantes": ["analisi statistica", "spreco"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "type": "analisi",
+        "question": "Quale concezione del lavoro umano emerge dal sesto e settimo paragrafo riguardo all'automazione dei processi?",
+        "points": 1,
+        "reponse_modele": "L'automazione non serve a spremere fisicamente i lavoratori, ma a liberarli da mansioni ripetitive affinché possano dedicarsi ad attività creative, relazionali e decisionali.",
+        "mots_cles": [
+          { "mot": "liberare da compiti ripetitivi", "variantes": ["attività creative, relazionali e decisionali", "non intensificare"], "poids": 0.6 },
+          { "mot": "basso valore aggiunto", "variantes": ["automazione intelligente", "personale"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "type": "analisi",
+        "question": "Perché nel primo paragrafo si afferma che le inefficienze operative 'erodono silenziosamente la redditività aziendale'?",
+        "points": 1,
+        "reponse_modele": "Perché sprechi nascosti come attese, duplicazioni, difetti e scorte eccessive aumentano i costi e riducono i margini operativi senza essere sempre visibili a prima vista.",
+        "mots_cles": [
+          { "mot": "tempi morti, duplicazioni e difetti", "variantes": ["scorte eccessive", "inefficienza nascosta"], "poids": 0.6 },
+          { "mot": "margini operativi compressi", "variantes": ["redditività", "costi"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "type": "vocabolario",
+        "question": "Spiega il significato commerciale e logistico dell'espressione 'lead time' (tempo di attraversamento) nel settimo paragrafo.",
+        "points": 1,
+        "reponse_modele": "Indica l'intervallo di tempo complessivo che trascorre dall'avvio di un processo o ordine del cliente fino al suo completamento e consegna finale.",
+        "mots_cles": [
+          { "mot": "tempo complessivo dall'ordine alla consegna", "variantes": ["completamento", "intervallo"], "poids": 0.7 },
+          { "mot": "attraversamento di un processo", "variantes": ["riduce", "logistica"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q10",
+        "type": "vocabolario",
+        "question": "Che cosa indica l'espressione 'capitale immobilizzato' nel quinto paragrafo ('riduce il capitale immobilizzato e i costi di stoccaggio')?",
+        "points": 1,
+        "reponse_modele": "Indica le risorse finanziarie dell'azienda vincolate in scorte di magazzino invendute o in beni non immediatamente trasformabili in denaro liquido.",
+        "mots_cles": [
+          { "mot": "risorse finanziarie vincolate in scorte o beni", "variantes": ["non immediatamente liquide", "bloccate"], "poids": 0.7 },
+          { "mot": "magazzino", "variantes": ["denaro", "stoccaggio"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AFF-006",
+    "id2": "AFF-006",
+    "titre": "Governare l'urgenza senza perdere la rotta: le sfide quotidiane nella direzione di un'azienda",
+    "titre2": "Esercizio 6",
+    "audios": [
+      {
+        "id": "audio-it-read-aff-006-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-aff-006-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Dirigere quotidianamente un'impresa moderna significa confrontarsi con una tensione strutturale permanente tra la gestione delle emergenze operative immediate e il presidio degli obiettivi strategici di medio-lungo periodo. Ogni mattina il manager o l'imprenditore si trova immerso in un flusso incessante di sollecitazioni contrastanti — ritardi di fornitura, reclami di clienti strategici, tensioni interne ai team, variazioni improvvise dei tassi finanziari o guasti tecnici — che rischiano di assorbire interamente il tempo disponibile relegando ai margini la riflessione progettuale.",
+      "Una delle prime sfide critiche nella direzione quotidiana risiede pertanto nella gestione rigorosa delle priorità e del tempo dirigenziale. Come insegnava la celebre matrice elaborata da Dwight Eisenhower e resa popolare dal teorico del management Stephen Covey, i dirigenti più efficaci sanno distinguere con lucidità ciò che è 'urgente' (ciò che reclama attenzione immediata) da ciò che è realmente 'importante' (ciò che contribuisce alla crescita strutturale e alla solidità competitiva dell'azienda), evitando di restare prigionieri della cosiddetta 'tirannia dell'urgenza'.",
+      "Un secondo fronte quotidiano particolarmente delicato riguarda la presa di decisioni in condizioni di incertezza e asimmetria informativa. Nella realtà aziendale concreta, quasi mai il vertice dispone del cento per cento dei dati prima di dover deliberare su un investimento, una riorganizzazione commerciale o una politica di prezzo: attendere la certezza assoluta equivale spesso a perdere finestre competitive decisive, mentre decidere impulsivamente espone l'impresa a rischi finanziari evitabili. La competenza dirigenziale consiste dunque nel saper combinare l'analisi quantitativa dei dati ('data-driven management') con l'intuito maturato dall'esperienza e con una valutazione prudente degli scenari alternativi.",
+      "Altrettanto impegnativa si rivela la gestione delle dinamiche interpersonali, della motivazione e dei conflitti all'interno dell'organizzazione. La direzione quotidiana richiede di armonizzare personalità, generazioni e sensibilità professionali diverse, prevenendo sia il calo del coinvolgimento ('disengagement') dei collaboratori sia le frizioni comunicative tra reparti che perseguono obiettivi operativi differenti.",
+      "Sul piano economico-finanziario, inoltre, il governo quotidiano impone un monitoraggio costante della liquidità aziendale e del capitale circolante. Anche un'impresa con un portafoglio ordini in crescita può attraversare tensioni gravi qualora i tempi di incasso dai clienti si allunghino eccessivamente rispetto alle scadenze di pagamento verso fornitori, banche e amministrazione fiscale.",
+      "A queste pressioni tradizionali si aggiungono oggi sfide inedite legate all'accelerazione tecnologica e alla vulnerabilità delle infrastrutture digitali. La continuità operativa quotidiana dipende sempre più dall'affidabilità dei sistemi informatici, dalla protezione contro gli attacchi cibernetici ('ransomware' e furti di dati) e dalla capacità di aggiornare rapidamente le competenze del personale di fronte all'introduzione di strumenti di intelligenza artificiale.",
+      "Parallelamente, la direzione aziendale è chiamata quotidianamente a presidiare la conformità normativa ('compliance'), la sicurezza sui luoghi di lavoro e la reputazione del marchio presso consumatori e comunità locali sempre più attenti alla trasparenza etica e ambientale.",
+      "Per reggere senza logoramento psicofisico questa complessità multidimensionale, i dirigenti più maturi costruiscono rituali organizzativi chiari — brevi riunioni quotidiane di allineamento operativo ('daily stand-up'), cruscotti sintetici di indicatori chiave e momenti settimanali protetti dedicati esclusivamente all'analisi strategica.",
+      "In definitiva, dirigere un'impresa giorno dopo giorno non significa spegnere continuamente incendi improvvisi in solitudine, bensì creare sistemi organizzativi affidabili, delegare con chiarezza e mantenere saldo il timone tra l'attenzione meticolosa al dettaglio operativo e la fedeltà alla visione d'insieme."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "type": "comprensione",
+        "question": "Quale tensione permanente caratterizza il lavoro quotidiano di chi dirige un'impresa secondo il primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Il conflitto continuo tra il dover risolvere subito le emergenze operative quotidiane e il riuscire a dedicare tempo agli obiettivi strategici di medio-lungo periodo.",
+        "mots_cles": [
+          { "mot": "emergenze operative immediate", "variantes": ["obiettivi strategici di medio-lungo periodo", "tensione"], "poids": 0.6 },
+          { "mot": "flusso di sollecitazioni", "variantes": ["riflessione progettuale", "relegando"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "type": "comprensione",
+        "question": "Quale distinzione operativa traccia la matrice di Eisenhower e Covey descritta nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Separa ciò che è semplicemente 'urgente' (che chiede attenzione immediata) da ciò che è davvero 'importante' (che fa crescere e rafforza l'azienda nel tempo).",
+        "mots_cles": [
+          { "mot": "urgente", "variantes": ["importante", "Eisenhower"], "poids": 0.6 },
+          { "mot": "tirannia dell'urgenza", "variantes": ["crescita strutturale", "priorità"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "type": "comprensione",
+        "question": "Come deve comportarsi un dirigente quando deve prendere decisioni senza avere tutti i dati completi secondo il terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Deve evitare sia l'attesa paralizzante sia l'impulsività, unendo l'analisi dei dati disponibili all'esperienza pratica e alla valutazione prudente degli scenari alternativi.",
+        "mots_cles": [
+          { "mot": "analisi quantitativa dei dati", "variantes": ["intuito maturato dall'esperienza", "data-driven"], "poids": 0.6 },
+          { "mot": "scenari alternativi", "variantes": ["incertezza", "non attendere la certezza assoluta"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "type": "comprensione",
+        "question": "Perché anche un'azienda con molti ordini può subire gravi difficoltà finanziarie quotidiane secondo il quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché se i clienti pagano troppo tardi rispetto alle scadenze fissate da fornitori, banche e fisco, l'azienda può restare senza liquidità immediata per pagare le spese correnti.",
+        "mots_cles": [
+          { "mot": "tempi di incasso dai clienti", "variantes": ["scadenze di pagamento", "liquidità aziendale"], "poids": 0.6 },
+          { "mot": "capitale circolante", "variantes": ["fornitori", "banche"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "type": "comprensione",
+        "question": "Quali abitudini organizzative adottano i dirigenti più maturi per gestire la complessità senza esaurirsi secondo l'ottavo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Usano brevi riunioni quotidiane di allineamento ('daily stand-up'), cruscotti chiari di indicatori chiave e momenti settimanali protetti dedicati solo all'analisi strategica.",
+        "mots_cles": [
+          { "mot": "riunioni quotidiane di allineamento", "variantes": ["daily stand-up", "cruscotti di indicatori"], "poids": 0.6 },
+          { "mot": "momenti settimanali protetti", "variantes": ["analisi strategica", "rituali organizzativi"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "type": "analisi",
+        "question": "Quali nuove vulnerabilità operative si sono aggiunte alla direzione quotidiana nell'era digitale secondo il sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "La continuità del lavoro dipende ormai dalla sicurezza informatica contro attacchi come i 'ransomware' e dal rapido aggiornamento del personale sull'uso dell'intelligenza artificiale.",
+        "mots_cles": [
+          { "mot": "attacchi cibernetici", "variantes": ["ransomware", "furti di dati"], "poids": 0.6 },
+          { "mot": "aggiornare le competenze", "variantes": ["intelligenza artificiale", "continuità operativa"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "type": "analisi",
+        "question": "Che cosa comporta la gestione del fattore umano nella direzione quotidiana secondo il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Significa integrare persone e generazioni diverse evitando sia la perdita di motivazione ('disengagement') dei dipendenti sia i conflitti comunicativi tra uffici.",
+        "mots_cles": [
+          { "mot": "armonizzare personalità e generazioni", "variantes": ["disengagement", "frizioni comunicative"], "poids": 0.6 },
+          { "mot": "motivazione", "variantes": ["conflitti", "reparti"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "type": "analisi",
+        "question": "Analizza la metafora conclusiva dell'ultimo paragrafo ('non significa spegnere continuamente incendi improvvisi in solitudine').",
+        "points": 1,
+        "reponse_modele": "Afferma che dirigere bene non vuol dire correre affannosamente dietro a ogni emergenza da soli, ma costruire regole affidabili e delegare per unire cura operativa e visione strategica.",
+        "mots_cles": [
+          { "mot": "creare sistemi organizzativi affidabili", "variantes": ["delegare con chiarezza", "non spegnere incendi"], "poids": 0.6 },
+          { "mot": "dettaglio operativo e visione d'insieme", "variantes": ["timone", "solitudine"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "type": "vocabolario",
+        "question": "Spiega il significato economico-aziendale dell'espressione 'capitale circolante' nel quinto paragrafo.",
+        "points": 1,
+        "reponse_modele": "Indica l'insieme delle risorse finanziarie e operative a breve termine (liquidità, crediti verso clienti e scorte di magazzino al netto dei debiti verso fornitori) necessarie a finanziare il ciclo produttivo quotidiano.",
+        "mots_cles": [
+          { "mot": "risorse finanziarie a breve termine per l'attività quotidiana", "variantes": ["crediti, scorte e liquidità", "ciclo produttivo"], "poids": 0.7 },
+          { "mot": "incassi e pagamenti correnti", "variantes": ["breve periodo", "gestione"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q10",
+        "type": "vocabolario",
+        "question": "Che cosa indica il termine aziendale 'compliance' nel settimo paragrafo ('presidiare la conformità normativa compliance')?",
+        "points": 1,
+        "reponse_modele": "Indica l'insieme delle attività, procedure e controlli interni volti a garantire che l'impresa rispetti rigorosamente tutte le leggi, i regolamenti esterni e i codici etici aziendali.",
+        "mots_cles": [
+          { "mot": "rispetto delle leggi, regolamenti e codici etici", "variantes": ["conformità normativa", "controlli interni"], "poids": 0.7 },
+          { "mot": "prevenire sanzioni e rischi legali", "variantes": ["procedure", "aziendali"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AFF-007",
+    "id2": "AFF-007",
+    "titre": "Il codice invisibile dell'organizzazione: la cultura aziendale e la costruzione di un ambiente produttivo",
+    "titre2": "Esercizio 7",
+    "audios": [
+      {
+        "id": "audio-it-read-aff-007-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-aff-007-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Una celebre massima attribuita al teorico del management Peter Drucker afferma che 'la cultura aziendale si mangia la strategia a colazione'. Con questa immagine incisiva si intende sottolineare che anche il piano industriale più sofisticato è destinato a fallire qualora si scontri con abitudini informali, valori impliciti, stili di leadership e comportamenti quotidiani radicati nell'organizzazione che remano in direzione opposta.",
+      "Secondo il modello classico elaborato dallo psicologo organizzativo Edgar Schein, la cultura aziendale si articola su tre livelli concentrici di profondità: gli 'artefatti visibili' (l'architettura degli uffici, il linguaggio utilizzato, i rituali interni e i codici di abbigliamento), i 'valori dichiarati' nei documenti ufficiali dell'impresa, e infine gli 'assunti taciti condivisi', ossia le convinzioni profonde e spesso inconsce che determinano realmente come le persone collaborano, affrontano gli errori e prendono decisioni quando nessuno le controlla.",
+      "Costruire un ambiente di lavoro autenticamente produttivo non significa affatto instaurare un clima di pressione coercitiva o di competizione interna distruttiva tra colleghi. Le ricerche empiriche di psicologia organizzativa dimostrano al contrario che la produttività sostenibile e l'innovazione fioriscono laddove regna quella che la studiosa di Harvard Amy Edmondson ha definito 'sicurezza psicologica': la convinzione condivisa che ciascun membro del team possa esprimere idee originali, segnalare criticità operative o ammettere un errore senza timore di essere ridicolizzato, umiliato o punito.",
+      "Laddove invece prevale una cultura della paura e della ricerca immediata del capro espiatorio, i collaboratori tendono a nascondere i problemi nascenti, a evitare qualsiasi iniziativa innovativa rischiosa e a limitarsi all'esecuzione burocratica minima ('quiet quitting' o disimpegno silenzioso).",
+      "Un secondo pilastro fondamentale di una cultura aziendale sana risiede nella chiarezza delle aspettative, nell'equità dei sistemi di riconoscimento e nella valorizzazione sostanziale del merito. Quando i criteri di valutazione delle prestazioni, di promozione interna e di retribuzione sono trasparenti e coerenti con i valori proclamati dal vertice, si rafforza il senso di giustizia organizzativa e di fiducia reciproca.",
+      "Altrettanto decisiva appare la promozione attiva della diversità, dell'equità e dell'inclusione ('DEI') nonché il rispetto concreto dell'equilibrio tra vita professionale e vita privata ('work-life balance'). Team composti da persone con percorsi formativi, generazioni e sensibilità culturali differenti — purché guidati da una leadership inclusiva — generano soluzioni più creative rispetto a gruppi omogenei inclini al conformismo ('groupthink').",
+      "Nell'era contemporanea del lavoro ibrido e da remoto, inoltre, la cultura aziendale non può più affidarsi esclusivamente alla prossimità fisica spontanea negli uffici. Le organizzazioni più lungimiranti coltivano intenzionalmente momenti qualificati di incontro in presenza dedicati alla co-progettazione e alla socialità, affiancandoli a pratiche digitali chiare che tutelino il diritto alla disconnessione.",
+      "Tuttavia, la cultura aziendale non si costruisce attraverso poster motivazionali appesi nei corridoi, bensì attraverso l'esempio quotidiano coerente dei vertici e dei responsabili intermedi: ciò che i leader premiano, tollerano o sanzionano nella pratica concreta comunica molto più efficacemente di qualsiasi manifesto valoriale.",
+      "In definitiva, una cultura aziendale solida, inclusiva e orientata all'apprendimento costituisce il vero vantaggio competitivo inimitabile di un'impresa: un capitale relazionale intangibile capace di attrarre i talenti migliori, liberare l'energia creativa delle persone e sostenere prestazioni eccellenti nel tempo."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "type": "comprensione",
+        "question": "Che cosa significa la celebre frase di Peter Drucker citata nel primo paragrafo secondo cui 'la cultura aziendale si mangia la strategia a colazione'?",
+        "points": 1,
+        "reponse_modele": "Significa che anche il miglior piano strategico fallisce se le abitudini reali, i comportamenti quotidiani e i valori informali dei lavoratori e dei capi vanno nella direzione opposta.",
+        "mots_cles": [
+          { "mot": "abitudini informali e valori impliciti", "variantes": ["piano industriale destinato a fallire", "Peter Drucker"], "poids": 0.6 },
+          { "mot": "comportamenti quotidiani", "variantes": ["direzione opposta", "strategia"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "type": "comprensione",
+        "question": "Quali tre livelli concentrici compongono la cultura aziendale secondo il modello di Edgar Schein nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Gli artefatti visibili (spazi, linguaggio e rituali), i valori ufficiali dichiarati nei documenti e gli assunti taciti profondi che guidano davvero i comportamenti reali.",
+        "mots_cles": [
+          { "mot": "artefatti visibili", "variantes": ["valori dichiarati", "assunti taciti condivisi"], "poids": 0.6 },
+          { "mot": "Edgar Schein", "variantes": ["tre livelli", "convinzioni profonde"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "type": "comprensione",
+        "question": "Che cosa indica il concetto di 'sicurezza psicologica' elaborato da Amy Edmondson nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "La certezza condivisa che ogni membro del gruppo possa proporre idee nuove, segnalare problemi o ammettere uno sbaglio senza paura di essere deriso, umiliato o punito.",
+        "mots_cles": [
+          { "mot": "esprimere idee o ammettere un errore", "variantes": ["senza timore di essere ridicolizzato o punito", "Amy Edmondson"], "poids": 0.6 },
+          { "mot": "segnalare criticità", "variantes": ["sicurezza psicologica", "team"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "type": "comprensione",
+        "question": "Quali comportamenti difensivi nascono in un'azienda dominata dalla paura secondo il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "I dipendenti nascondono i problemi per non essere accusati, evitano di proporre novità rischiose e si limitano a fare il minimo indispensabile senza entusiasmo ('quiet quitting').",
+        "mots_cles": [
+          { "mot": "nascondere i problemi nascenti", "variantes": ["evitare iniziative innovative", "quiet quitting"], "poids": 0.6 },
+          { "mot": "capro espiatorio", "variantes": ["disimpegno silenzioso", "paura"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "type": "comprensione",
+        "question": "In che modo si costruisce realmente una cultura aziendale credibile secondo l'ottavo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Non con slogan o manifesti sui muri, ma con l'esempio quotidiano coerente dei dirigenti, cioè attraverso ciò che i capi premiano, tollerano o puniscono nei fatti.",
+        "mots_cles": [
+          { "mot": "esempio quotidiano coerente dei vertici", "variantes": ["non poster motivazionali", "premiano o sanzionano"], "poids": 0.6 },
+          { "mot": "pratica concreta", "variantes": ["responsabili intermedi", "manifesto"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "type": "analisi",
+        "question": "Perché la diversità nei gruppi di lavoro aumenta la creatività aziendale secondo il sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché persone con formazioni, età e culture diverse portano punti di vista differenti, evitando che il gruppo cada nel conformismo chiuso ('groupthink').",
+        "mots_cles": [
+          { "mot": "soluzioni più creative", "variantes": ["non conformismo", "groupthink"], "poids": 0.6 },
+          { "mot": "percorsi, generazioni e sensibilità differenti", "variantes": ["leadership inclusiva", "diversità"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "type": "analisi",
+        "question": "Quale sfida nuova pone il lavoro ibrido e da remoto alla tenuta della cultura aziendale secondo il settimo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Non potendo più contare sull'incontro spontaneo quotidiano in ufficio, le aziende devono organizzare momenti mirati in presenza per collaborare e rispettare il diritto alla disconnessione.",
+        "mots_cles": [
+          { "mot": "non più prossimità fisica spontanea", "variantes": ["momenti di incontro in presenza", "co-progettazione"], "poids": 0.6 },
+          { "mot": "diritto alla disconnessione", "variantes": ["lavoro ibrido", "pratiche digitali"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "type": "analisi",
+        "question": "Analizza la definizione finale della cultura aziendale nell'ultimo paragrafo come 'vantaggio competitivo inimitabile'.",
+        "points": 1,
+        "reponse_modele": "Afferma che mentre i concorrenti possono copiare facilmente un prodotto o un prezzo, non possono copiare la fiducia, la motivazione e la qualità umana di un ambiente di lavoro sano.",
+        "mots_cles": [
+          { "mot": "capitale relazionale intangibile", "variantes": ["attrarre i talenti migliori", "inimitabile"], "poids": 0.6 },
+          { "mot": "liberare l'energia creativa", "variantes": ["prestazioni eccellenti", "apprendimento"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "type": "vocabolario",
+        "question": "Spiega il significato dell'espressione inglese 'quiet quitting' (disimpegno silenzioso) nel quarto paragrafo.",
+        "points": 1,
+        "reponse_modele": "Indica l'atteggiamento di chi non si dimette formalmente ma riduce al minimo indispensabile il proprio impegno lavorativo, rinunciando a qualsiasi iniziativa o coinvolgimento emotivo per demotivazione o malessere.",
+        "mots_cles": [
+          { "mot": "limitarsi al minimo indispensabile senza dimettersi", "variantes": ["disimpegno silenzioso", "demotivazione"], "poids": 0.7 },
+          { "mot": "rinunciare a iniziative", "variantes": ["esecuzione minima", "lavoro"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q10",
+        "type": "vocabolario",
+        "question": "Che cosa indica il termine 'groupthink' (pensiero di gruppo) nel sesto paragrafo ('rispetto a gruppi omogenei inclini al conformismo groupthink')?",
+        "points": 1,
+        "reponse_modele": "Indica una dinamica psicologica disfunzionale in cui i membri di un gruppo troppo omogeneo evitano il dissenso e il pensiero critico pur di mantenere armonia e consenso unanime, prendendo decisioni errate.",
+        "mots_cles": [
+          { "mot": "conformismo che sopprime il dissenso critico", "variantes": ["consenso unanime", "decisioni errate"], "poids": 0.7 },
+          { "mot": "gruppo omogeneo", "variantes": ["armonia", "critica"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AFF-008",
+    "id2": "AFF-008",
+    "titre": "Accompagnare la transizione: la gestione del cambiamento all'interno delle organizzazioni",
+    "titre2": "Esercizio 8",
+    "audios": [
+      {
+        "id": "audio-it-read-aff-008-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-aff-008-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Nelle economie contemporanee attraversate da rivoluzioni tecnologiche accelerate, transizioni ecologiche e riorganizzazioni delle catene globali del valore, il cambiamento organizzativo non rappresenta più un evento straordinario episodico, bensì la condizione fisiologica permanente della vita d'impresa. Eppure, le ricerche internazionali di management mostrano che oltre due terzi dei grandi progetti di trasformazione aziendale — fusioni, digitalizzazioni profonde o cambi di modello di business — falliscono o non raggiungono gli obiettivi attesi proprio per l'incapacità di governarne la dimensione umana e culturale.",
+      "La disciplina del 'Change Management' (gestione del cambiamento) nasce precisamente per colmare lo scarto tra la progettazione tecnica di una riforma e la sua adozione reale da parte delle persone. Ogni trasformazione organizzativa incontra infatti fisiologicamente resistenze psicologiche, cognitive e politiche che non devono essere liquidate superficialmente come semplice pigrizia dei dipendenti.",
+      "Dietro la resistenza al cambiamento si celano spesso timori legittimi e razionali: la paura di perdere competenze consolidate o prestigio professionale, l'incertezza riguardo al proprio futuro lavorativo, il sovraccarico operativo durante la fase di transizione e la diffidenza generata da precedenti riorganizzazioni annunciate con enfasi ma mai portate a compimento.",
+      "Un modello classico per comprendere la dinamica psicologica della trasformazione è stato formulato dallo psicologo Kurt Lewin attraverso le tre fasi dello 'scongelamento' ('unfreezing'), del 'cambiamento' ('changing') e del 'ricongelamento' ('refreezing'): prima di introdurre nuove pratiche è necessario rendere evidente perché lo status quo non sia più sostenibile, accompagnare poi l'apprendimento dei nuovi comportamenti e infine consolidare le nuove abitudini nelle procedure e nei sistemi premianti.",
+      "Ampliando tale prospettiva, il professore di Harvard John Kotter ha individuato otto passaggi decisivi per guidare con successo una trasformazione complessa, tra cui spiccano la creazione di un autentico 'senso d'urgenza' condiviso, la costituzione di una coalizione guida autorevole e trasversale, la comunicazione chiara e ripetuta della visione futura e il conseguimento rapido di 'vittorie a breve termine' ('quick wins') capaci di dimostrare concretamente la validità del nuovo percorso.",
+      "Particolarmente determinante per il successo del Change Management risulta il coinvolgimento attivo dei collaboratori fin dalle fasi iniziali della progettazione. Quando un cambiamento viene calato autoritariamente dall'alto senza ascolto né spiegazioni, esso genera opposizione passiva; al contrario, quando i team operativi partecipano all'individuazione dei problemi e alla sperimentazione delle soluzioni, essi sviluppano un senso di appartenenza ('ownership') verso la trasformazione.",
+      "Un ruolo insostituibile in questo processo è svolto dai responsabili intermedi ('middle manager'), i quali fungono da traduttori operativi ed emotivi della strategia: se i quadri intermedi non vengono adeguatamente formati, ascoltati e coinvolti dal vertice, essi diventano involontariamente il principale collo di bottiglia del cambiamento.",
+      "Altrettanto essenziale appare l'investimento mirato nella formazione pratica e nel supporto psicologico durante la curva fisiologica di apprendimento, accettando che nei primi mesi di adozione di nuovi strumenti o processi la produttività possa subire un temporaneo rallentamento prima di risalire stabilmente.",
+      "In definitiva, gestire con successo il cambiamento organizzativo significa riconoscere che le aziende non cambiano per decreto del consiglio di amministrazione, bensì soltanto quando le singole persone che le abitano comprendono il senso della trasformazione, si sentono ascoltate e acquisiscono gli strumenti concreti per esserne protagoniste."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "type": "comprensione",
+        "question": "Qual è la causa principale del fallimento di oltre due terzi dei grandi progetti di trasformazione aziendale secondo il primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "L'incapacità del management di governare gli aspetti umani, psicologici e culturali del cambiamento, concentrandosi solo su quelli tecnici.",
+        "mots_cles": [
+          { "mot": "incapacità di governarne la dimensione umana e culturale", "variantes": ["oltre due terzi", "falliscono"], "poids": 0.6 },
+          { "mot": "trasformazione aziendale", "variantes": ["digitalizzazioni", "fusioni"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "type": "comprensione",
+        "question": "Quali timori concreti spiegano spesso la resistenza dei lavoratori al cambiamento secondo il terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "La paura di perdere competenze o prestigio, l'incertezza sul futuro lavorativo, l'aumento temporaneo del carico di lavoro e la sfiducia dovuta a riforme passate rimaste incomplete.",
+        "mots_cles": [
+          { "mot": "perdere competenze o prestigio", "variantes": ["incertezza lavorativa", "timori legittimi"], "poids": 0.6 },
+          { "mot": "sovraccarico operativo", "variantes": ["diffidenza", "precedenti riorganizzazioni"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "type": "comprensione",
+        "question": "In quali tre fasi si articola il modello del cambiamento elaborato da Kurt Lewin nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Nello 'scongelamento' (spiegare perché non si può restare fermi), nel 'cambiamento' (imparare i nuovi modi di lavorare) e nel 'ricongelamento' (consolidare le nuove abitudini nelle regole aziendali).",
+        "mots_cles": [
+          { "mot": "scongelamento", "variantes": ["cambiamento", "ricongelamento"], "poids": 0.6 },
+          { "mot": "Kurt Lewin", "variantes": ["status quo", "consolidare"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "type": "comprensione",
+        "question": "Perché i 'middle manager' (responsabili intermedi) sono decisivi nella gestione del cambiamento secondo il settimo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché traducono operativamente ed emotivamente la strategia ai team: se il vertice non li forma e non li ascolta prima, diventano il principale ostacolo al cambiamento.",
+        "mots_cles": [
+          { "mot": "traduttori operativi ed emotivi", "variantes": ["middle manager", "collo di bottiglia"], "poids": 0.6 },
+          { "mot": "formati, ascoltati e coinvolti", "variantes": ["vertice", "quadri intermedi"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "type": "comprensione",
+        "question": "Quale fenomeno fisiologico va previsto e accettato nei primi mesi di introduzione di nuovi processi secondo l'ottavo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Un temporaneo rallentamento della produttività legato al tempo necessario affinché le persone imparino a usare i nuovi strumenti prima di migliorare stabilmente.",
+        "mots_cles": [
+          { "mot": "temporaneo rallentamento della produttività", "variantes": ["curva di apprendimento", "primi mesi"], "poids": 0.6 },
+          { "mot": "formazione pratica", "variantes": ["supporto", "risalire stabilmente"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "type": "analisi",
+        "question": "Quale funzione svolgono le 'vittorie a breve termine' ('quick wins') nel modello di John Kotter illustrato nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Servono a mostrare subito risultati concreti e visibili che convincono anche gli scettici che il cambiamento funziona e vale lo sforzo richiesto.",
+        "mots_cles": [
+          { "mot": "dimostrare concretamente la validità", "variantes": ["quick wins", "John Kotter"], "poids": 0.6 },
+          { "mot": "senso d'urgenza", "variantes": ["coalizione guida", "visione"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "type": "analisi",
+        "question": "Quale differenza di reazione nei dipendenti emerge nel sesto paragrafo tra un cambiamento imposto dall'alto e uno co-progettato?",
+        "points": 1,
+        "reponse_modele": "Se imposto con autoritarismo crea opposizione silenziosa, mentre se i lavoratori partecipano alla progettazione sviluppano senso di responsabilità e appartenenza ('ownership').",
+        "mots_cles": [
+          { "mot": "opposizione passiva", "variantes": ["calato autoritariamente", "dall'alto"], "poids": 0.5 },
+          { "mot": "senso di appartenenza", "variantes": ["ownership", "partecipano"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "type": "analisi",
+        "question": "Analizza la conclusione formulata nell'ultimo paragrafo ('le aziende non cambiano per decreto del consiglio di amministrazione').",
+        "points": 1,
+        "reponse_modele": "Afferma che una delibera formale dei dirigenti non basta a trasformare un'impresa se i lavoratori non capiscono il senso del cambiamento e non ricevono gli strumenti per attuarlo.",
+        "mots_cles": [
+          { "mot": "non per decreto", "variantes": ["comprendono il senso", "singole persone"], "poids": 0.6 },
+          { "mot": "ascoltate e protagoniste", "variantes": ["strumenti concreti", "trasformazione"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "type": "vocabolario",
+        "question": "Spiega il significato commerciale dell'espressione inglese 'quick wins' (vittorie a breve termine) nel quinto paragrafo.",
+        "points": 1,
+        "reponse_modele": "Indica risultati positivi concreti, visibili e facilmente raggiungibili nelle prime fasi di un progetto, utili a creare fiducia, slancio e consenso attorno al cambiamento.",
+        "mots_cles": [
+          { "mot": "risultati concreti e visibili in tempi rapidi", "variantes": ["prime fasi", "creare fiducia"], "poids": 0.7 },
+          { "mot": "slancio e consenso", "variantes": ["progetto", "vittorie"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q10",
+        "type": "vocabolario",
+        "question": "Che cosa indica il termine inglese 'ownership' nel sesto paragrafo ('sviluppano un senso di appartenenza ownership verso la trasformazione')?",
+        "points": 1,
+        "reponse_modele": "Indica nel linguaggio manageriale l'assunzione personale di responsabilità, iniziativa e coinvolgimento diretto verso un progetto sentito come proprio anziché imposto da altri.",
+        "mots_cles": [
+          { "mot": "assunzione personale di responsabilità e coinvolgimento", "variantes": ["sentire proprio un progetto", "iniziativa"], "poids": 0.7 },
+          { "mot": "non imposto", "variantes": ["appartenenza", "manageriale"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AFF-009",
+    "id2": "AFF-009",
+    "titre": "L'ossatura artigiana e industriale del Paese: le piccole e medie imprese nel sistema economico italiano",
+    "titre2": "Esercizio 9",
+    "audios": [
+      {
+        "id": "audio-it-read-aff-009-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-aff-009-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Nel panorama delle principali economie industriali avanzate, il sistema produttivo italiano presenta una fisionomia strutturale del tutto peculiare: oltre il novantanove per cento delle imprese attive nel Paese appartiene alla categoria delle micro, piccole e medie imprese (PMI), le quali generano circa i due terzi del valore aggiunto nazionale e assorbono quasi l'ottanta per cento dell'occupazione complessiva del settore privato.",
+      "Questa straordinaria capillarità imprenditoriale affonda le proprie radici storiche nella tradizione artigiana rinascimentale e si è consolidata nel secondo dopoguerra attraverso il modello celebre dei 'distretti industriali' — dalla meccanica di precisione in Emilia-Romagna e Lombardia alla pelletteria e al tessile in Toscana, fino all'occhialeria in Veneto e all'agroalimentare d'eccellenza nel Mezzogiorno — dove decine di imprese specializzate cooperano e competono sullo stesso territorio condividendo saperi tecnici taciti e filiere integrate.",
+      "I punti di forza competitivi delle PMI italiane spiegano il primato internazionale del 'Made in Italy' in numerosi settori manifatturieri di nicchia: un'elevatissima flessibilità produttiva capace di realizzare commesse personalizzate in tempi rapidi, una cura maniacale per la qualità estetica e ingegneristica, un radicamento profondo nelle comunità locali e uno spirito imprenditoriale resiliente.",
+      "Tuttavia, questa medesima frammentazione dimensionale costituisce oggi anche il principale tallone d'Achille strutturale dell'economia italiana dinanzi alle sfide della globalizzazione tecnologica e della transizione ecologica. Le imprese di dimensioni molto ridotte dispongono infatti di minori risorse finanziarie per investire in ricerca e sviluppo avanzata, faticano ad attrarre manager e ingegneri altamente qualificati e scontano una minore forza contrattuale nei mercati esteri rispetto ai grandi gruppi industriali tedeschi, francesi o asiatici.",
+      "A queste fragilità dimensionali si aggiungono due nodi storici del capitalismo familiare italiano: l'eccessiva dipendenza dal credito bancario tradizionale rispetto ai mercati dei capitali (azioni, obbligazioni e fondi di 'private equity') e la delicatezza critica del 'passaggio generazionale'. Quando la guida dell'impresa passa dal fondatore carismatico alla seconda o terza generazione senza un'adeguata pianificazione della governance né l'apertura a manager esterni, il rischio di conflitti familiari o di declino operativo diviene elevato.",
+      "Negli ultimi anni, tuttavia, una fascia dinamica di 'medie imprese eccellenti' — spesso definite dagli economisti il 'quarto capitalismo' italiano — ha dimostrato come sia possibile superare i limiti della piccola dimensione senza perdere agilità: internazionalizzando la produzione, investendo nell'automazione dell'Industria 4.0 e conquistando posizioni di leadership mondiale in nicchie tecnologiche ad altissimo valore aggiunto.",
+      "Per accompagnare l'intero tessuto delle PMI verso questa evoluzione competitiva risultano fondamentali strumenti associativi e istituzionali mirati: i 'contratti di rete' tra imprese per condividere investimenti commerciali e tecnologici senza perdere autonomia giuridica, il rafforzamento degli Istituti Tecnici Superiori (ITS) per colmare il divario di competenze tecniche e incentivi fiscali stabili per la patrimonializzazione e la digitalizzazione.",
+      "Altrettanto decisivo appare l'accompagnamento delle piccole imprese nella transizione sostenibile ed energetica, affinché i nuovi requisiti europei di rendicontazione ambientale lungo le filiere non diventino una barriera burocratica insormontabile per i piccoli subfornitori.",
+      "In definitiva, le piccole e medie imprese rappresentano non soltanto il cuore produttivo e occupazionale dell'economia italiana, bensì un patrimonio civile e sociale insostituibile la cui vitalità futura dipenderà dalla capacità di coniugare l'ingegno artigianale della tradizione con l'apertura manageriale, finanziaria e tecnologica richiesta dai mercati globali."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "type": "comprensione",
+        "question": "Quale peso economico e occupazionale hanno le micro, piccole e medie imprese in Italia secondo il primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Rappresentano oltre il 99% delle aziende italiane, producono circa i due terzi della ricchezza nazionale e danno lavoro a quasi l'80% degli occupati del settore privato.",
+        "mots_cles": [
+          { "mot": "oltre il novantanove per cento", "variantes": ["due terzi del valore aggiunto", "ottanta per cento dell'occupazione"], "poids": 0.6 },
+          { "mot": "settore privato", "variantes": ["PMI", "capillarità"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "type": "comprensione",
+        "question": "Che cosa caratterizza il modello dei 'distretti industriali' italiani descritto nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Sono aree territoriali in cui molte aziende specializzate nello stesso settore lavorano vicine, competendo e collaborando mentre si trasmettono conoscenze tecniche e filiere integrate.",
+        "mots_cles": [
+          { "mot": "cooperano e competono sullo stesso territorio", "variantes": ["saperi tecnici taciti", "filiere integrate"], "poids": 0.6 },
+          { "mot": "distretti industriali", "variantes": ["meccanica", "tessile"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "type": "comprensione",
+        "question": "Quali svantaggi incontrano oggi le aziende molto piccole rispetto ai grandi gruppi stranieri secondo il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Hanno meno soldi da investire nella ricerca avanzata, faticano ad assumere manager e ingegneri molto qualificati e hanno meno forza nel negoziare sui mercati internazionali.",
+        "mots_cles": [
+          { "mot": "minori risorse per ricerca e sviluppo", "variantes": ["faticano ad attrarre manager", "minore forza contrattuale"], "poids": 0.6 },
+          { "mot": "frammentazione dimensionale", "variantes": ["tallone d'Achille", "mercati esteri"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "type": "comprensione",
+        "question": "Quali due problemi storici del capitalismo familiare italiano vengono segnalati nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "La troppa dipendenza dai prestiti bancari rispetto alla borsa o ai fondi privati e la difficoltà di gestire bene il passaggio dell'azienda dal fondatore ai figli o nipoti.",
+        "mots_cles": [
+          { "mot": "dipendenza dal credito bancario", "variantes": ["mercati dei capitali", "private equity"], "poids": 0.5 },
+          { "mot": "passaggio generazionale", "variantes": ["fondatore", "manager esterni"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "type": "comprensione",
+        "question": "Quali strumenti concreti vengono indicati nel settimo paragrafo per aiutare le PMI a crescere e innovarsi?",
+        "points": 1,
+        "reponse_modele": "I contratti di rete per condividere investimenti restando autonomi, il potenziamento delle scuole tecniche superiori (ITS) per formare tecnici e aiuti fiscali stabili per la digitalizzazione.",
+        "mots_cles": [
+          { "mot": "contratti di rete", "variantes": ["Istituti Tecnici Superiori", "ITS"], "poids": 0.6 },
+          { "mot": "incentivi fiscali", "variantes": ["patrimonializzazione", "digitalizzazione"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "type": "analisi",
+        "question": "Che cosa indica l'espressione 'quarto capitalismo' italiano utilizzata nel sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Indica un gruppo dinamico di medie imprese eccellenti che sono riuscite a internazionalizzarsi, usare le tecnologie dell'Industria 4.0 e diventare leader mondiali in nicchie ad alta tecnologia.",
+        "mots_cles": [
+          { "mot": "medie imprese eccellenti", "variantes": ["internazionalizzando", "Industria 4.0"], "poids": 0.6 },
+          { "mot": "leadership mondiale in nicchie tecnologiche", "variantes": ["quarto capitalismo", "agilità"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "type": "analisi",
+        "question": "Quale attenzione politica viene raccomandata nell'ottavo paragrafo riguardo alle norme ambientali europee?",
+        "points": 1,
+        "reponse_modele": "Occorre aiutare e accompagnare le piccole imprese nella transizione verde affinché gli obblighi burocratici sui bilanci ambientali non diventino un ostacolo insormontabile per i piccoli fornitori.",
+        "mots_cles": [
+          { "mot": "non barriera burocratica insormontabile", "variantes": ["rendicontazione ambientale", "piccoli subfornitori"], "poids": 0.6 },
+          { "mot": "accompagnamento nella transizione sostenibile", "variantes": ["requisiti europei", "filiere"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "type": "analisi",
+        "question": "Analizza la sintesi finale dell'ultimo paragrafo sulla condizione necessaria per il futuro delle PMI italiane.",
+        "points": 1,
+        "reponse_modele": "Afferma che per restare vitali le PMI devono unire la qualità artigianale della tradizione italiana con una gestione moderna aperta ai manager, ai mercati esteri e alle nuove tecnologie.",
+        "mots_cles": [
+          { "mot": "ingegno artigianale della tradizione", "variantes": ["apertura manageriale, finanziaria e tecnologica", "mercati globali"], "poids": 0.6 },
+          { "mot": "patrimonio civile e sociale", "variantes": ["vitalità futura", "cuore produttivo"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "type": "vocabolario",
+        "question": "Spiega il significato economico-giuridico dell'espressione 'contratti di rete' nel settimo paragrafo.",
+        "points": 1,
+        "reponse_modele": "Indica accordi giuridici formali con cui più imprese si impegnano a collaborare stabilmente scambiandosi informazioni, tecnologie o servizi commerciali per accrescere la propria competitività pur restando aziende indipendenti.",
+        "mots_cles": [
+          { "mot": "accordi di collaborazione tra imprese per condividere risorse", "variantes": ["senza perdere autonomia giuridica", "competitività"], "poids": 0.7 },
+          { "mot": "indipendenti", "variantes": ["tecnologie", "commerciali"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q10",
+        "type": "vocabolario",
+        "question": "Che cosa indica il sostantivo 'patrimonializzazione' nel settimo paragrafo ('incentivi fiscali stabili per la patrimonializzazione e la digitalizzazione')?",
+        "points": 1,
+        "reponse_modele": "Indica il rafforzamento del capitale proprio e delle riserve finanziarie interne di un'impresa affinché sia più solida, autonoma e meno dipendente dai prestiti bancari.",
+        "mots_cles": [
+          { "mot": "rafforzamento del capitale proprio dell'impresa", "variantes": ["solidità finanziaria", "meno dipendente dalle banche"], "poids": 0.7 },
+          { "mot": "riserve interne", "variantes": ["capitale", "stabile"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "AFF-010",
+    "id2": "AFF-010",
+    "titre": "Costruire valore che dura nel tempo: i fattori determinanti per il successo e la sostenibilità di un'impresa",
+    "titre2": "Esercizio 10",
+    "audios": [
+      {
+        "id": "audio-it-read-aff-010-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-aff-010-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Nella storia economica dei mercati moderni, conquistare un rapido successo commerciale iniziale è spesso più facile che riuscire a mantenerlo intatto nell'arco di più decenni. Molte imprese brillanti che avevano dominato il proprio settore grazie a un'innovazione dirompente sono poi scomparse perché incapaci di rinnovarsi, mentre altre organizzazioni hanno saputo attraversare crisi finanziarie, rivoluzioni tecnologiche e mutamenti generazionali preservando vitalità e reputazione.",
+      "Analizzando le caratteristiche ricorrenti delle imprese longeve ed eccellenti, emerge anzitutto la centralità di una 'proposta di valore distintiva e centrata sul cliente'. Un'impresa sostenibile nel tempo non compete esclusivamente sul prezzo più basso — terreno vulnerabile a qualsiasi concorrente con costi inferiori — bensì risolve problemi reali dei clienti offrendo qualità affidabile, servizio impeccabile e ascolto continuo dei bisogni emergenti.",
+      "Un secondo pilastro determinante risiede nella capacità di praticare quella che gli studiosi di management definiscono 'ambidestria organizzativa': saper gestire con estrema efficienza e disciplina il business attuale ('exploitation') dedicando contemporaneamente risorse protette, talenti e libertà sperimentale all'esplorazione di nuove tecnologie e modelli futuri ('exploration'), senza cadere nella trappola del successo passato.",
+      "Sul piano finanziario e patrimoniale, la longevità aziendale poggia su una gestione prudente ed equilibrata del capitale: mantenere una solida patrimonializzazione, evitare un indebitamento speculativo eccessivo, reinvestire regolarmente una quota significativa degli utili nell'innovazione e nella formazione, e preservare riserve di liquidità sufficienti ad assorbire shock esterni imprevisti.",
+      "Altrettanto decisivo si rivela il capitale umano e la qualità della governance interna. Le imprese che durano nel tempo investono sistematicamente nella crescita professionale dei propri collaboratori, selezionano leader capaci di anteporre il bene dell'organizzazione all'ego personale e adottano regole di governo trasparenti ed etiche che prevengono conflitti d'interesse e abusi.",
+      "Nell'economia contemporanea del XXI secolo, infine, il concetto stesso di 'sostenibilità d'impresa' ha acquisito una doppia valenza inscindibile: accanto alla sostenibilità economico-finanziaria si colloca oggi come fattore competitivo imprescindibile la sostenibilità ambientale e sociale ('ESG').",
+      "Ridurre l'impronta carbonica dei processi produttivi, progettare prodotti secondo i principi dell'economia circolare, garantire condizioni di lavoro dignitose lungo l'intera catena di fornitura e contribuire positivamente al benessere delle comunità locali non rappresentano più semplici costi filantropici accessori: essi riducono i rischi regolatori ed energetici, facilitano l'accesso ai capitali finanziari sostenibili e rafforzano la fedeltà dei consumatori e dei giovani talenti.",
+      "Parimenti essenziale risulta la cura costante della reputazione e dell'integrità etica del marchio. Come osservava celebremente l'investitore Warren Buffett, occorrono vent'anni per costruire una reputazione solida e cinque minuti per distruggerla attraverso un comportamento opaco o opportunista.",
+      "In definitiva, il successo autentico e sostenibile di un'impresa non nasce mai da una scorciatoia speculativa di breve periodo, bensì dalla sintesi paziente tra rigore finanziario, innovazione continua, rispetto delle persone, integrità etica e armoniosa responsabilità verso l'ambiente e la società in cui l'azienda opera."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "type": "comprensione",
+        "question": "Perché un'impresa sostenibile non deve basare la propria competitività esclusivamente sul prezzo più basso secondo il secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché chi punta solo sul prezzo basso può essere battuto in qualsiasi momento da un concorrente con costi inferiori, mentre occorre offrire qualità affidabile, servizio ottimo e soluzioni ai bisogni reali dei clienti.",
+        "mots_cles": [
+          { "mot": "proposta di valore distintiva", "variantes": ["non esclusivamente sul prezzo più basso", "qualità affidabile"], "poids": 0.6 },
+          { "mot": "risolve problemi reali", "variantes": ["ascolto continuo", "concorrente"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "type": "comprensione",
+        "question": "Che cosa indica il concetto di 'ambidestria organizzativa' spiegato nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Indica la capacità dell'azienda di gestire con efficienza gli affari attuali ('exploitation') e allo stesso tempo investire risorse e talenti per esplorare tecnologie e mercati futuri ('exploration').",
+        "mots_cles": [
+          { "mot": "gestire il business attuale", "variantes": ["exploitation", "esplorazione di nuove tecnologie"], "poids": 0.6 },
+          { "mot": "exploration", "variantes": ["ambidestria organizzativa", "successo passato"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "type": "comprensione",
+        "question": "Quali regole di prudenza finanziaria garantiscono la longevità di un'impresa secondo il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Avere un capitale proprio solido, non accumulare troppi debiti rischiosi, reinvestire buona parte degli utili in innovazione e formazione e tenere riserve di liquidità per le emergenze.",
+        "mots_cles": [
+          { "mot": "solida patrimonializzazione", "variantes": ["evitare indebitamento eccessivo", "reinvestire gli utili"], "poids": 0.6 },
+          { "mot": "riserve di liquidità", "variantes": ["shock esterni", "formazione"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "type": "comprensione",
+        "question": "Quali vantaggi competitivi concreti porta oggi il rispetto dei criteri ambientali e sociali ('ESG') secondo il settimo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Diminuisce i rischi legati alle leggi e ai costi dell'energia, rende più facile ottenere finanziamenti sostenibili e aumenta la fiducia dei clienti e dei giovani lavoratori qualificati.",
+        "mots_cles": [
+          { "mot": "riducono i rischi regolatori ed energetici", "variantes": ["accesso ai capitali sostenibili", "economia circolare"], "poids": 0.6 },
+          { "mot": "fedeltà dei consumatori e dei giovani talenti", "variantes": ["non costi filantropici", "ESG"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "type": "comprensione",
+        "question": "Quale insegnamento di Warren Buffett sulla reputazione viene ricordato nell'ottavo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Che ci vogliono vent'anni di lavoro serio per costruire una buona reputazione aziendale, mentre bastano cinque minuti di comportamento scorretto o opaco per distruggerla.",
+        "mots_cles": [
+          { "mot": "vent'anni per costruire una reputazione", "variantes": ["cinque minuti per distruggerla", "Warren Buffett"], "poids": 0.6 },
+          { "mot": "comportamento opaco o opportunista", "variantes": ["integrità etica", "marchio"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "type": "analisi",
+        "question": "Che cosa si intende nel terzo paragrafo per 'trappola del successo passato'?",
+        "points": 1,
+        "reponse_modele": "Indica l'errore di molte aziende che, dopo aver avuto successo con un prodotto innovativo, si adagiano sui risultati raggiunti smettendo di esplorare nuove idee finché vengono superate dal mercato.",
+        "mots_cles": [
+          { "mot": "incapaci di rinnovarsi", "variantes": ["esplorazione", "tecnologie future"], "poids": 0.6 },
+          { "mot": "business attuale", "variantes": ["successo passato", "scomparse"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "type": "analisi",
+        "question": "Quale legame viene evidenziato nel sesto e settimo paragrafo tra sostenibilità economica e sostenibilità socio-ambientale?",
+        "points": 1,
+        "reponse_modele": "Mostra che oggi i due aspetti non sono più separati: tutelare l'ambiente, i lavoratori e le comunità locali non è beneficenza facoltativa, ma una condizione essenziale per durare e competere sul mercato.",
+        "mots_cles": [
+          { "mot": "doppia valenza inscindibile", "variantes": ["fattore competitivo imprescindibile", "non costi accessori"], "poids": 0.6 },
+          { "mot": "catena di fornitura", "variantes": ["impronta carbonica", "sostenibilità"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "type": "analisi",
+        "question": "Analizza la sintesi finale dell'ultimo paragrafo sui cinque pilastri del successo imprenditoriale duraturo.",
+        "points": 1,
+        "reponse_modele": "Afferma che un'impresa dura nel tempo non grazie a speculazioni rapide, ma unendo conti in ordine, innovazione continua, cura delle persone, onestà morale e rispetto per ambiente e società.",
+        "mots_cles": [
+          { "mot": "non scorciatoia speculativa", "variantes": ["rigore finanziario", "innovazione continua"], "poids": 0.5 },
+          { "mot": "rispetto delle persone, integrità etica e responsabilità ambientale", "variantes": ["sintesi paziente", "società"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "type": "vocabolario",
+        "question": "Spiega il significato commerciale dell'espressione 'economia circolare' nel settimo paragrafo ('progettare prodotti secondo i principi dell'economia circolare').",
+        "points": 1,
+        "reponse_modele": "Indica un modello economico e produttivo progettato per rigenerarsi riducendo al minimo gli sprechi, riutilizzando, riparando e riciclando materiali e prodotti esistenti il più a lungo possibile.",
+        "mots_cles": [
+          { "mot": "riutilizzare, riparare e riciclare materiali", "variantes": ["ridurre al minimo gli sprechi", "rigenerarsi"], "poids": 0.7 },
+          { "mot": "modello produttivo sostenibile", "variantes": ["prodotti", "ciclo"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q10",
+        "type": "vocabolario",
+        "question": "Che cosa indica l'espressione 'innovazione dirompente' nella prima frase del testo ('grazie a un'innovazione dirompente')?",
+        "points": 1,
+        "reponse_modele": "Indica un'innovazione tecnologica o di modello di business ('disruptive innovation') così radicale da trasformare profondamente un intero mercato, sostituendo rapidamente prodotti e imprese tradizionali.",
+        "mots_cles": [
+          { "mot": "trasforma radicalmente un intero mercato", "variantes": ["disruptive innovation", "sostituendo prodotti tradizionali"], "poids": 0.7 },
+          { "mot": "cambiamento profondo", "variantes": ["tecnologica", "settore"], "poids": 0.3 }
+        ]
+      }
+    ]
+  }
+]
