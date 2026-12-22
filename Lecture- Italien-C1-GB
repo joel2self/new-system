@@ -9202,5 +9202,2365 @@
         ]
       }
     ]
+  },
+  {
+    "id": "C1-081b",
+    "id2": "C1-081b",
+    "titre": "Il bisturi e la coscienza: i dilemmi etici legati ai progressi della medicina contemporanea",
+    "titre2": "Esercizio 81",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-081b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-081b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Negli ultimi cinquant'anni, la medicina contemporanea ha compiuto progressi tanto straordinari da ridefinire i confini stessi tra la vita e la morte. Dalle tecniche di rianimazione intensiva e dai trapianti d'organo fino alla procreazione medicalmente assistita, alla diagnosi genetica prenatale e alla chirurgia guidata dall'intelligenza artificiale, la scienza clinica dispone oggi di strumenti capaci di prolungare la sopravvivenza biologica ben oltre i limiti considerati invalicabili dalle generazioni precedenti. Eppure, proprio questa potenza terapeutica inedita ha aperto interrogativi morali e giuridici di straordinario spessore.",
+      "Come aveva intuito l'oncologo americano Van Rensselaer Potter quando all'inizio degli anni Settanta coniò il termine 'bioetica' per invocare un ponte necessario tra la conoscenza biologica e i valori umani, non tutto ciò che la tecnologia medica rende materialmente eseguibile risulta automaticamente desiderabile o rispettoso della persona. Quando le macchine di supporto vitale possono mantenere attive per anni le funzioni respiratorie e cardiache di un paziente in stato vegetativo irreversibile, il confine tra la cura salvavita e l'accanimento terapeutico diventa sottile e lacerante.",
+      "In tale contesto, la cultura medica occidentale ha progressivamente abbandonato il tradizionale modello paternalistico — in cui il medico decideva unilateralmente ciò che riteneva migliore per un paziente passivo — per affermare il principio fondamentale dell'alleanza terapeutica e del consenso informato. Riconoscere che ogni persona adulta e consapevole ha il diritto costituzionale di accettare o rifiutare un trattamento sanitario, anche attraverso disposizioni anticipate di trattamento, significa tutelare l'autodeterminazione individuale contro ogni imposizione esterna.",
+      "Un secondo fronte di dilemmi etici riguarda le frontiere della genetica clinica e della medicina predittiva. La possibilità di sequenziare l'intero genoma di un individuo fin dalla nascita consente oggi di individuare con decenni di anticipo la predisposizione a gravi patologie oncologiche o neurodegenerative. Sebbene tale conoscenza apra prospettive preziose di prevenzione mirata, essa solleva anche il rischio di una nuova discriminazione genetica in ambito assicurativo e lavorativo, oltre al peso psicologico di vivere sotto l'ombra di una diagnosi probabilistica.",
+      "Altrettanto delicato appare l'ingresso degli algoritmi di intelligenza artificiale nella diagnostica clinica e nell'allocazione delle risorse ospedaliere. Quando un software suggerisce una terapia o stabilisce priorità di accesso alle cure intensive sulla base di calcoli statistici di sopravvivenza, occorre vigilare affinché l'efficienza algoritmica non sostituisca mai l'empatia clinica né penalizzi silenziosamente pazienti anziani o appartenenti a minoranze sottorappresentate nei dati di addestramento.",
+      "A complicare ulteriormente il quadro contribuisce la questione dell'equità nell'accesso alle terapie più innovative. Farmaci biologici personalizzati e terapie geniche di ultima generazione raggiungono oggi costi talmente elevati da mettere a dura prova i bilanci dei sistemi sanitari pubblici, ponendo ai medici e ai legislatori il dilemma tragico di come distribuire risorse finite senza trasformare il diritto alla cura in un privilegio riservato ai soli ceti facoltosi.",
+      "Affrontare questi nodi senza cadere né in un tecnocratismo privo di scrupoli né in divieti dogmatici insensibili alla sofferenza dei malati richiede il rafforzamento di comitati etici ospedalieri indipendenti, un dialogo aperto tra medici, giuristi, filosofi e cittadini e una formazione umanistica rigorosa nelle facoltà di medicina.",
+      "In definitiva, i progressi della medicina contemporanea conservano tutta la loro grandezza civile soltanto quando ricordano che il fine ultimo dell'arte medica non è la vittoria tecnica a ogni costo sulla biologia, bensì la cura integrale della dignità, dell'autonomia e della qualità umana della vita."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale dilemma morale emerge dall'uso prolungato delle macchine di rianimazione intensiva secondo il secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Diventa difficile distinguere tra una vera cura utile a salvare la vita e l'accanimento terapeutico che prolunga artificialmente una condizione irreversibile.",
+        "mots_cles": [
+          { "mot": "accanimento terapeutico", "variantes": ["cura salvavita", "confine"], "poids": 0.6 },
+          { "mot": "irreversibile", "variantes": ["supporto vitale", "prolungare"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Quale cambiamento storico nel rapporto tra medico e paziente viene descritto nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Si è passati dal modello in cui il medico decideva tutto da solo a un rapporto basato sul consenso informato e sul diritto del paziente di scegliere o rifiutare le cure.",
+        "mots_cles": [
+          { "mot": "consenso informato", "variantes": ["alleanza terapeutica", "autodeterminazione"], "poids": 0.6 },
+          { "mot": "non paternalistico", "variantes": ["rifiutare", "unilateralmente"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Quali rischi etici e psicologici comporta la medicina genetica predittiva nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Può portare assicurazioni e aziende a discriminare chi ha rischi genetici e causare forte ansia psicologica a chi scopre in anticipo di potersi ammalare.",
+        "mots_cles": [
+          { "mot": "discriminazione genetica", "variantes": ["assicurativo", "lavorativo"], "poids": 0.6 },
+          { "mot": "peso psicologico", "variantes": ["predisposizione", "diagnostica"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Quali precauzioni sono necessarie nell'uso dell'intelligenza artificiale in ospedale secondo il quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Bisogna evitare che i calcoli statistici sostituiscano il rapporto umano del medico o penalizzino gli anziani e le minoranze poco presenti nei dati dei computer.",
+        "mots_cles": [
+          { "mot": "empatia clinica", "variantes": ["non sostituisca", "algoritmica"], "poids": 0.5 },
+          { "mot": "anziani", "variantes": ["minoranze", "dati"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quale problema economico ed etico sollevano i nuovi farmaci biologici e le terapie geniche nel sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Hanno costi altissimi che rischiano di far saltare i conti della sanità pubblica e di rendere le cure migliori accessibili soltanto ai più ricchi.",
+        "mots_cles": [
+          { "mot": "costi elevati", "variantes": ["bilanci", "pubblici"], "poids": 0.5 },
+          { "mot": "privilegio", "variantes": ["facoltosi", "distribuire"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Quali strumenti istituzionali ed educativi propone l'autore nel settimo paragrafo per governare i dilemmi bioetici?",
+        "points": 1,
+        "reponse_modele": "Propone di rafforzare i comitati etici indipendenti negli ospedali, favorire il confronto tra esperti e cittadini e insegnare anche materie umanistiche ai futuri medici.",
+        "mots_cles": [
+          { "mot": "comitati etici", "variantes": ["indipendenti", "dialogo"], "poids": 0.6 },
+          { "mot": "formazione umanistica", "variantes": ["facoltà di medicina", "filosofi"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza la tesi conclusiva dell'autore nell'ultimo paragrafo sul vero scopo della medicina.",
+        "points": 1,
+        "reponse_modele": "Sostiene che il compito del medico non è prolungare meccanicamente le funzioni del corpo a ogni costo, ma proteggere la dignità, la libertà e il benessere umano del malato.",
+        "mots_cles": [
+          { "mot": "non vittoria tecnica", "variantes": ["a ogni costo", "biologia"], "poids": 0.5 },
+          { "mot": "dignità", "variantes": ["autonomia", "qualità umana"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'espressione 'accanimento terapeutico' nel secondo paragrafo.",
+        "points": 1,
+        "reponse_modele": "Indica l'insistenza nell'applicare cure mediche invasive e sproporzionate a un malato terminale quando non c'è più alcuna speranza reale di guarigione né di miglioramento.",
+        "mots_cles": [
+          { "mot": "cure sproporzionate", "variantes": ["invasive", "insistenza"], "poids": 0.6 },
+          { "mot": "senza speranza", "variantes": ["irreversibile", "guarigione"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica il verbo 'sequenziare' nel quarto paragrafo ('la possibilità di sequenziare l'intero genoma di un individuo')?",
+        "points": 1,
+        "reponse_modele": "Indica l'analizzare e decifrare in laboratorio l'ordine esatto delle basi chimiche che compongono il DNA di un organismo.",
+        "mots_cles": [
+          { "mot": "decifrare", "variantes": ["analizzare", "ordine"], "poids": 0.6 },
+          { "mot": "DNA", "variantes": ["genoma", "laboratorio"], "poids": 0.4 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-082b",
+    "id2": "C1-082b",
+    "titre": "La cura come diritto o come merce? La privatizzazione della salute e il rischio di esclusione sociale",
+    "titre2": "Esercizio 82",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-082b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-082b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Quando nel 1978 l'Italia istituì il Servizio Sanitario Nazionale universalistico — dando piena attuazione all'articolo 32 della Costituzione che tutela la salute come fondamentale diritto dell'individuo e interesse della collettività — compì una delle conquiste civili più avanzate d'Europa. Garantire a ogni persona cure gratuite o accessibili esclusivamente in base al bisogno clinico, indipendentemente dal reddito o dalla condizione lavorativa, ha permesso al Paese di raggiungere tra i più alti livelli di aspettativa di vita al mondo. Oggi, tuttavia, il sottofinanziamento cronico della sanità pubblica e l'avanzata silenziosa della privatizzazione stanno incrinando seriamente questo pilastro di uguaglianza.",
+      "La privatizzazione della salute raramente avviene attraverso un'abolizione formale del sistema pubblico; essa si realizza piuttosto mediante una strategia graduale di 'privatizzazione strisciante'. Quando i tagli ai bilanci regionali, il blocco delle assunzioni di medici e infermieri e la riduzione dei posti letto ospedalieri allungano a dismisura le liste d'attesa per una visita specialistica o un esame diagnostico, milioni di cittadini si trovano di fatto costretti a rivolgersi alle cliniche private a pagamento.",
+      "Come hanno documentato numerosi rapporti indipendenti sulla sanità italiana, questa dinamica genera una pericolosa sanità a due velocità. Chi dispone di risorse economiche sufficienti o di polizze assicurative aziendali riesce a ottenere diagnosi tempestive e interventi rapidi nel settore privato; al contrario, le famiglie a basso reddito, i lavoratori precari e gli anziani con pensioni modeste subiscono ritardi rischiosi oppure finiscono per rinunciare del tutto alle cure mediche, con gravi conseguenze sulla mortalità evitabile.",
+      "Inoltre, l'ingresso crescente dei grandi gruppi finanziari e dei fondi d'investimento nella gestione delle strutture sanitarie introduce una distorsione strutturale nelle priorità cliniche. Mentre un ospedale pubblico ha il mandato istituzionale di farsi carico di ogni patologia — comprese le emergenze complesse, le malattie croniche e la prevenzione territoriale poco redditizie — gli operatori privati orientati al profitto tendono naturalmente a concentrarsi sulle prestazioni ambulatoriali e chirurgiche più remunerative, lasciando al settore pubblico i casi più onerosi.",
+      "Un'ulteriore conseguenza critica della mercificazione sanitaria riguarda la crisi vocazionale e professionale del personale medico e infermieristico. Turni estenuanti, retribuzioni inferiori alla media europea e carichi burocratici opprimenti spingono migliaia di professionisti a lasciare gli ospedali pubblici per trasferirsi nel settore privato o emigrare all'estero, aggravando ulteriormente l'emorragia di competenze del servizio pubblico.",
+      "Tuttavia, difendere il primato della sanità pubblica universalistica non significa negare il ruolo complementare che il privato accreditato può svolgere entro una programmazione pubblica rigorosa e trasparente, bensì impedire che la salute venga ridotta a una merce soggetta alle leggi della domanda e dell'offerta.",
+      "Invertire la rotta richiede pertanto una precisa volontà politica: riportare il finanziamento sanitario pubblico almeno alla media dei principali Paesi europei, investire massicciamente nella medicina territoriale e nella prevenzione, e valorizzare economicamente il lavoro dei medici e degli infermieri pubblici.",
+      "In definitiva, la salute non è un bene di consumo opzionale come un'automobile o un viaggio, bensì la condizione primaria per esercitare qualsiasi altra libertà umana: difendere una sanità pubblica universale significa custodire il patto stesso di solidarietà su cui si regge una società civile."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Su quale principio costituzionale si fonda il Servizio Sanitario Nazionale italiano istituito nel 1978 secondo il primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Si basa sull'articolo 32 della Costituzione, che garantisce cure a tutti i cittadini in base al bisogno medico senza distinzioni di reddito o lavoro.",
+        "mots_cles": [
+          { "mot": "articolo 32", "variantes": ["bisogno clinico", "diritto"], "poids": 0.6 },
+          { "mot": "indipendentemente dal reddito", "variantes": ["universalismo", "collettività"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "In che cosa consiste il meccanismo della 'privatizzazione strisciante' descritto nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Senza chiudere ufficialmente gli ospedali pubblici, li si indebolisce tagliando fondi e personale finché le liste d'attesa diventano così lunghe da spingere i malati verso il privato.",
+        "mots_cles": [
+          { "mot": "liste d'attesa", "variantes": ["tagli", "assunzioni"], "poids": 0.6 },
+          { "mot": "non abolizione formale", "variantes": ["costretti", "cliniche private"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Quali disuguaglianze sociali produce la nascita di una 'sanità a due velocità' secondo il terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Chi ha soldi o assicurazioni si cura subito privatamente, mentre i poveri e gli anziani devono aspettare troppo o addirittura rinunciano a curarsi.",
+        "mots_cles": [
+          { "mot": "polizze assicurative", "variantes": ["tempestive", "risorse"], "poids": 0.5 },
+          { "mot": "rinunciare alle cure", "variantes": ["basso reddito", "anziani"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Quale differenza nelle scelte cliniche esiste tra gli ospedali pubblici e i grandi gruppi sanitari privati nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Il pubblico cura tutte le malattie anche se costose, mentre i privati scelgono soprattutto gli esami e gli interventi più facili e redditizi lasciando allo Stato i casi gravi.",
+        "mots_cles": [
+          { "mot": "più remunerative", "variantes": ["profitto", "privati"], "poids": 0.5 },
+          { "mot": "più onerosi", "variantes": ["emergenze", "croniche"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Perché molti medici e infermieri abbandonano gli ospedali pubblici secondo il quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "A causa degli orari pesanti, degli stipendi più bassi rispetto ad altri Paesi europei e dell'eccessiva burocrazia, preferendo il settore privato o l'estero.",
+        "mots_cles": [
+          { "mot": "turni estenuanti", "variantes": ["retribuzioni", "burocratici"], "poids": 0.6 },
+          { "mot": "estero", "variantes": ["privato", "emorragia"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Quali misure concrete propone l'autore nel settimo paragrafo per salvare il sistema sanitario pubblico?",
+        "points": 1,
+        "reponse_modele": "Aumentare i fondi pubblici per portarli al livello degli altri grandi Paesi europei, potenziare i medici sul territorio e pagare meglio il personale sanitario.",
+        "mots_cles": [
+          { "mot": "finanziamento", "variantes": ["media europea", "territoriale"], "poids": 0.5 },
+          { "mot": "valorizzare economicamente", "variantes": ["medici", "infermieri"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza il senso dell'ultima frase del testo riguardo alla natura del diritto alla salute.",
+        "points": 1,
+        "reponse_modele": "Afferma che la salute non è una merce facoltativa da comprare sul mercato, ma la base indispensabile per poter vivere liberamente e mantenere unita la società.",
+        "mots_cles": [
+          { "mot": "non bene di consumo", "variantes": ["opzionale", "libertà"], "poids": 0.5 },
+          { "mot": "patto di solidarietà", "variantes": ["universale", "civile"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'aggettivo 'strisciante' nel secondo paragrafo ('una strategia graduale di privatizzazione strisciante').",
+        "points": 1,
+        "reponse_modele": "Indica un processo lento, silenzioso e poco visibile che avanza progressivamente senza essere dichiarato apertamente fino a cambiare l'intero sistema.",
+        "mots_cles": [
+          { "mot": "silenzioso", "variantes": ["lento", "poco visibile"], "poids": 0.7 },
+          { "mot": "progressivamente", "variantes": ["non dichiarato", "avanza"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'mortalità evitabile' nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Indica i decessi che non sarebbero avvenuti se i pazienti avessero ricevuto in tempo diagnosi, prevenzione e cure mediche adeguate.",
+        "mots_cles": [
+          { "mot": "decessi", "variantes": ["morti", "prevenibili"], "poids": 0.6 },
+          { "mot": "cure in tempo", "variantes": ["diagnosi", "adeguate"], "poids": 0.4 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-083b",
+    "id2": "C1-083b",
+    "titre": "L'inverno demografico e la sfida della longevità: l'invecchiamento della popolazione e la sanità",
+    "titre2": "Esercizio 83",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-083b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-083b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Nel corso dell'ultimo secolo, i progressi dell'igiene pubblica, della medicina preventiva e delle condizioni alimentari hanno regalato alle società europee una delle conquiste più straordinarie della storia umana: il raddoppio dell'aspettativa di vita media. Eppure, in Paesi come l'Italia — che figura oggi tra le nazioni più longeve ma anche più anziane del pianeta — questa vittoria biologica si accompagna a un crollo persistente della natalità, generando un profondo squilibrio demografico che mette alla prova la sostenibilità economica e organizzativa del sistema sanitario.",
+      "Il nodo centrale non risiede soltanto nell'aumento numerico degli ultrasettantacinquenni e dei grandi anziani, bensì nella trasformazione qualitativa dei bisogni di salute. Mentre l'architettura ospedaliera del Novecento era stata concepita prevalentemente per trattare patologie acute e infezioni improvvise attraverso ricoveri brevi, la popolazione anziana contemporanea presenta sempre più frequentemente patologie croniche multiple — dal diabete alle malattie cardiovascolari e neurodegenerative — che richiedono assistenza continua, riabilitazione e cure domiciliari per decenni.",
+      "Quando un sistema sanitario resta eccessivamente sbilanciato verso il modello ospedalocentrico tradizionale, la gestione della cronicità e della non autosufficienza rischia di trasformarsi in una fonte permanente di inefficienza e sofferenza. Il ricorso improprio ai pronto soccorso ospedalieri da parte di anziani fragili privi di assistenza territoriale adeguata congestiona i reparti, moltiplica i costi pubblici e sottopone i pazienti più vulnerabili a ricoveri traumatici e disorientanti.",
+      "A questa criticità clinica si aggiunge il peso silenzioso che grava oggi sulle famiglie, e in particolare sulle donne, sulle quali ricade ancora in misura preponderante il lavoro informale di cura ('caregiving') verso genitori anziani non autosufficienti. Senza una rete pubblica capillare di assistenza domiciliare integrata, centri diurni e sostegni economici, la longevità rischia di trasformarsi da conquista civile in un fattore di impoverimento materiale e di esaurimento emotivo per i nuclei familiari.",
+      "Nel dibattito bioetico ed economico internazionale — come aveva provocatoriamente sostenuto il filosofo americano Daniel Callahan nel suo controverso saggio 'Mettere un limite' — si è persino affacciata l'ipotesi di razionare le cure tecnologiche più costose in base all'età anagrafica dei pazienti. Eppure, introdurre criteri discriminatori basati esclusivamente sull'età violerebbe il principio costituzionale della pari dignità di ogni essere umano, ignorando inoltre l'enorme eterogeneità biologica tra individui coetanei.",
+      "La risposta più etica ed efficace alla sfida demografica non consiste nel tagliare i diritti degli anziani, bensì nel ridisegnare radicalmente l'organizzazione sanitaria e sociale: potenziare le case della comunità e la medicina territoriale di prossimità, investire nella telemedicina e nella domotica assistenziale per favorire la permanenza degli anziani nel proprio ambiente domestico, e promuovere un invecchiamento attivo e sano fin dall'età adulta.",
+      "Parallelamente, la sostenibilità finanziaria dei sistemi sanitari richiede politiche strutturali capaci di ampliare la base produttiva e contributiva del Paese: favorire l'occupazione giovanile e femminile attraverso servizi per l'infanzia adeguati, contrastare l'evasione fiscale e governare con lungimiranza i flussi migratori regolari anche per formare nuovo personale infermieristico e socio-sanitario.",
+      "In definitiva, una società civile non si giudica dalla rapidità con cui scarta chi diventa fragile, bensì dalla sua capacità di accompagnare con rispetto, competenza e solidarietà tutte le stagioni della vita umana, trasformando la longevità in una risorsa condivisa tra le generazioni."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale cambiamento nella natura delle malattie mette in difficoltà gli ospedali tradizionali secondo il secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Gli ospedali erano pensati per malattie improvvise da curare in pochi giorni, mentre oggi gli anziani hanno malattie croniche lunghe che richiedono assistenza continua a casa.",
+        "mots_cles": [
+          { "mot": "croniche", "variantes": ["multiple", "neurodegenerative"], "poids": 0.6 },
+          { "mot": "non acute", "variantes": ["domiciliari", "ricoveri brevi"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Quali danni provoca un sistema sanitario troppo concentrato solo sugli ospedali nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Spinge gli anziani senza aiuto a casa a riempire i pronto soccorso, aumentando molto le spese pubbliche e causando ricoveri traumatici ai pazienti.",
+        "mots_cles": [
+          { "mot": "pronto soccorso", "variantes": ["congestiona", "costi"], "poids": 0.5 },
+          { "mot": "assistenza territoriale", "variantes": ["traumatici", "fragili"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Su chi ricade oggi principalmente il peso dell'assistenza agli anziani non autosufficienti secondo il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Grava soprattutto sulle famiglie e sulle donne, che rischiano di impoverirsi ed esaurirsi emotivamente se lo Stato non offre servizi domiciliari adeguati.",
+        "mots_cles": [
+          { "mot": "donne", "variantes": ["famiglie", "caregiving"], "poids": 0.6 },
+          { "mot": "impoverimento", "variantes": ["esaurimento", "rete pubblica"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Perché l'autore respinge la proposta di Daniel Callahan di limitare le cure costose in base all'età nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché negare cure per ragioni d'età viola l'uguaglianza morale tra le persone e dimentica che anziani della stessa età hanno condizioni fisiche molto diverse.",
+        "mots_cles": [
+          { "mot": "pari dignità", "variantes": ["costituzionale", "discriminatori"], "poids": 0.6 },
+          { "mot": "eterogeneità", "variantes": ["biologica", "coetanei"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quali soluzioni sanitarie e tecnologiche propone l'autore nel sesto paragrafo per assistere meglio gli anziani?",
+        "points": 1,
+        "reponse_modele": "Propone di creare presidi medici nei quartieri, usare la telemedicina e la tecnologia domestica per curarli a casa loro e promuovere stili di vita sani.",
+        "mots_cles": [
+          { "mot": "medicina territoriale", "variantes": ["case della comunità", "telemedicina"], "poids": 0.6 },
+          { "mot": "ambiente domestico", "variantes": ["domotica", "invecchiamento attivo"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Quali politiche economiche e sociali sono necessarie secondo il settimo paragrafo per finanziare la sanità in un Paese che invecchia?",
+        "points": 1,
+        "reponse_modele": "Bisogna far lavorare più giovani e donne, combattere l'evasione fiscale e accogliere migranti regolari da formare come infermieri e operatori sanitari.",
+        "mots_cles": [
+          { "mot": "occupazione giovanile", "variantes": ["femminile", "evasione"], "poids": 0.5 },
+          { "mot": "flussi migratori", "variantes": ["personale infermieristico", "socio-sanitario"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza il criterio etico indicato nell'ultima frase del testo per misurare il grado di civiltà di una società.",
+        "points": 1,
+        "reponse_modele": "Afferma che una società davvero civile non abbandona chi diventa vecchio e debole, ma sa prendersi cura con rispetto di ogni fase della vita umana.",
+        "mots_cles": [
+          { "mot": "non scarta", "variantes": ["fragile", "solidarietà"], "poids": 0.5 },
+          { "mot": "stagioni della vita", "variantes": ["longevità", "generazioni"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'aggettivo 'ospedalocentrico' nel terzo paragrafo ('eccessivamente sbilanciato verso il modello ospedalocentrico tradizionale').",
+        "points": 1,
+        "reponse_modele": "Indica un'organizzazione sanitaria che concentra quasi tutte le risorse e le cure negli ospedali, trascurando l'assistenza sul territorio e a domicilio.",
+        "mots_cles": [
+          { "mot": "ospedali", "variantes": ["concentra", "risorse"], "poids": 0.6 },
+          { "mot": "trascurando", "variantes": ["territorio", "domicilio"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica il termine 'eterogeneità' nel quinto paragrafo ('ignorando inoltre l'enorme eterogeneità biologica tra individui coetanei')?",
+        "points": 1,
+        "reponse_modele": "Indica la grande varietà e diversità di caratteristiche e condizioni fisiche esistenti tra persone che appartengono allo stesso gruppo.",
+        "mots_cles": [
+          { "mot": "diversità", "variantes": ["varietà", "differenze"], "poids": 0.7 },
+          { "mot": "condizioni", "variantes": ["coetanei", "gruppo"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-084b",
+    "id2": "C1-084b",
+    "titre": "L'essere umano non è una macchina da riparare: progresso biomedico e dignità della persona",
+    "titre2": "Esercizio 84",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-084b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-084b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "L'eccezionale accelerazione delle tecnologie biomediche — dalla diagnostica per immagini ad altissima risoluzione alla chirurgia robotica, fino all'ingegneria tissutale e alla medicina di precisione — ha trasformato profondamente la pratica clinica contemporanea. Grazie a strumenti sempre più sofisticati, i medici riescono oggi a osservare processi cellulari invisibili, intervenire con invasività minima e personalizzare i protocolli terapeutici sul profilo molecolare di ciascun paziente. Eppure, proprio questa straordinaria efficienza tecnologica rischia talvolta di offuscare la dimensione relazionale ed esistenziale della cura, riducendo la persona malata a un semplice organismo biologico guasto da riparare.",
+      "Come aveva già avvertito il filosofo e medico francese Georges Canguilhem nel suo celebre saggio 'Il normale e il patologico', la malattia non è mai soltanto un'alterazione biochimica rilevabile attraverso esami di laboratorio, bensì un'esperienza globale che coinvolge la biografia, le paure, le relazioni affettive e l'identità stessa di un soggetto umano. Curare efficacemente significa dunque occuparsi contemporaneamente della patologia organica e della persona che la vive.",
+      "Nella pratica quotidiana degli ospedali iper-tecnologici e iper-specializzati, tuttavia, la frammentazione del sapere medico in decine di sub-specialità rischia spesso di smarrire la visione unitaria del paziente. Quando un malato viene suddiviso in singoli organi o parametri numerici esaminati da specialisti che faticano a comunicare tra loro, viene meno quella figura di riferimento capace di ascoltare la narrazione complessiva della sua sofferenza.",
+      "A questa parcellizzazione clinica si somma la crescente pressione burocratica ed economicistica esercitata sulle strutture sanitarie. Quando i tempi delle visite mediche vengono compressi entro pochi minuti standardizzati per massimizzare la produttività aziendale, lo sguardo del medico tende inevitabilmente a spostarsi dal volto del paziente allo schermo del computer, sacrificando il tempo dell'ascolto e della spiegazione empatica.",
+      "Particolarmente delicata risulta la tutela della dignità della persona nelle fasi finali dell'esistenza e nelle malattie inguaribili. In una cultura occidentale che tende spesso a rimuovere l'idea stessa del limite e della morte come un fallimento tecnico della scienza, il ricorso alle cure palliative e alla terapia del dolore viene talvolta attivato con grave ritardo, privando i pazienti dell'accompagnamento umano e spirituale necessario per attraversare con serenità l'ultimo tratto della vita.",
+      "Altrettanto importante per salvaguardare la dignità umana è il rispetto dell'integrità fisica e psicologica nella sperimentazione clinica e nella raccolta dei dati sanitari. L'entusiasmo per i big data medici e per lo sviluppo di nuovi farmaci non può mai giustificare l'uso strumentale dei pazienti più vulnerabili né la cessione opaca di informazioni cliniche sensibili a interessi commerciali privati.",
+      "Per restituire centralità alla persona all'interno della medicina tecnologica, sta emergendo a livello internazionale il movimento della 'medicina narrativa', che integra le competenze biotecnologiche con l'educazione all'ascolto, alla comunicazione empatica e alla comprensione del vissuto soggettivo del malato.",
+      "In definitiva, il progresso biomedico raggiunge la propria espressione più alta non quando sostituisce l'incontro umano con l'automatismo tecnico, bensì quando mette le tecnologie più avanzate al servizio di una cura attenta, rispettosa e profondamente umana."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale rischio culturale e relazionale accompagna la grande efficienza tecnologica della medicina moderna secondo il primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Il rischio di dimenticare il lato umano ed emotivo della cura, trattando il malato soltanto come un corpo o una macchina rotta da aggiustare.",
+        "mots_cles": [
+          { "mot": "organismo biologico", "variantes": ["macchina", "riparare"], "poids": 0.6 },
+          { "mot": "relazionale", "variantes": ["esistenziale", "offuscare"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Che cosa sostiene Georges Canguilhem riguardo al significato della malattia nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Spiega che ammalarsi non è solo un problema chimico misurato dalle analisi, ma un'esperienza profonda che tocca la vita, le emozioni e l'identità della persona.",
+        "mots_cles": [
+          { "mot": "esperienza globale", "variantes": ["biografia", "paure"], "poids": 0.6 },
+          { "mot": "non soltanto biochimica", "variantes": ["laboratorio", "identità"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Quale conseguenza negativa produce l'eccessiva specializzazione dei medici negli ospedali moderni secondo il terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Il paziente viene diviso in tanti singoli organi studiati da dottori diversi che non si parlano, perdendo una visione completa della sua persona.",
+        "mots_cles": [
+          { "mot": "frammentazione", "variantes": ["singoli organi", "sub-specialità"], "poids": 0.6 },
+          { "mot": "visione unitaria", "variantes": ["ascoltare", "sofferenza"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Perché i medici guardano sempre più spesso lo schermo del computer invece del paziente secondo il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché le regole burocratiche e aziendali impongono visite brevissime di pochi minuti, togliendo tempo al dialogo e all'ascolto umano.",
+        "mots_cles": [
+          { "mot": "tempi compressi", "variantes": ["pochi minuti", "produttività"], "poids": 0.6 },
+          { "mot": "ascolto", "variantes": ["burocratica", "empatica"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Che cosa ostacola spesso un ricorso tempestivo alle cure palliative secondo il quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "La mentalità moderna che rifiuta di accettare la morte e il limite naturale della vita, considerandoli erroneamente come una sconfitta tecnica della scienza.",
+        "mots_cles": [
+          { "mot": "rimuovere", "variantes": ["limite", "morte"], "poids": 0.5 },
+          { "mot": "fallimento tecnico", "variantes": ["ritardo", "accompagnamento"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Che cosa propone il movimento della 'medicina narrativa' citato nel settimo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Propone di affiancare alle tecnologie scientifiche la capacità dei medici di ascoltare la storia personale e le emozioni del paziente per curarlo meglio.",
+        "mots_cles": [
+          { "mot": "ascolto", "variantes": ["vissuto soggettivo", "comunicazione"], "poids": 0.6 },
+          { "mot": "integra", "variantes": ["competenze biotecnologiche", "malato"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza la sintesi conclusiva dell'autore nell'ultimo paragrafo sul rapporto tra tecnologia e umanità nella medicina.",
+        "points": 1,
+        "reponse_modele": "Afferma che gli strumenti scientifici moderni non devono sostituire il rapporto umano con il dottore, ma aiutarlo a curare il malato con ancora maggiore rispetto e attenzione.",
+        "mots_cles": [
+          { "mot": "non sostituisce", "variantes": ["incontro umano", "automatismo"], "poids": 0.5 },
+          { "mot": "al servizio", "variantes": ["rispettosa", "umana"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato del termine 'parcellizzazione' nel quarto paragrafo ('a questa parcellizzazione clinica si somma la crescente pressione burocratica').",
+        "points": 1,
+        "reponse_modele": "Indica la suddivisione eccessiva e frammentata di un'attività o di un corpo in tante piccole parti separate tra loro, perdendo la visione d'insieme.",
+        "mots_cles": [
+          { "mot": "suddivisione", "variantes": ["frammentazione", "piccole parti"], "poids": 0.7 },
+          { "mot": "separate", "variantes": ["insieme", "eccessiva"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'uso strumentale' nel sesto paragrafo ('non può mai giustificare l'uso strumentale dei pazienti più vulnerabili')?",
+        "points": 1,
+        "reponse_modele": "Indica il trattare una persona come un semplice mezzo o oggetto utile per raggiungere un fine esterno, ignorando la sua dignità e i suoi diritti.",
+        "mots_cles": [
+          { "mot": "mezzo", "variantes": ["oggetto", "fine"], "poids": 0.6 },
+          { "mot": "ignorando la dignità", "variantes": ["sfruttare", "diritti"], "poids": 0.4 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-085b",
+    "id2": "C1-085b",
+    "titre": "Uscire dall'ombra dello stigma: la salute mentale come priorità centrale delle politiche pubbliche",
+    "titre2": "Esercizio 85",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-085b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-085b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Per lungo tempo, nelle politiche sanitarie dei Paesi occidentali, la salute mentale è stata relegata al ruolo di 'cenerentola' dei sistemi di welfare: sottofinanziata rispetto alla medicina fisica, circondata da pregiudizi culturali e spesso confinata entro istituzioni manicomiali separate dal resto della società. Eppure, come ricorda il motto celebre dell'Organizzazione Mondiale della Sanità — 'non c'è salute senza salute mentale' — il benessere psicologico rappresenta una componente inseparabile della salute umana e un indicatore decisivo della qualità democratica di un Paese.",
+      "In questo ambito, l'Italia ha scritto nel 1978 una delle pagine più rivoluzionarie e civili della storia psichiatrica mondiale con la celebre legge 180 ispirata dallo psichiatra Franco Basaglia. Chiudendo i manicomi concepiti come luoghi di reclusione ed esclusione sociale e sostituendoli con servizi territoriali aperti integrati nella comunità, la riforma basagliana affermò un principio etico radicale: la persona affetta da disagio psichico non è un soggetto pericoloso da internare, bensì un cittadino titolare di pieni diritti umani e affettivi.",
+      "A distanza di quasi mezzo secolo, tuttavia, la piena attuazione di quella visione lungimirante appare seriamente compromessa da un cronico sottofinanziamento pubblico. I dipartimenti di salute mentale e i centri di neuropsichiatria infantile soffrono oggi di una grave carenza di psichiatri, psicologi, educatori e infermieri territoriali, costringendo molte famiglie a rivolgersi al settore privato a pagamento o a lasciare privi di cure tempestive proprio i giovani più fragili.",
+      "Al contempo, la domanda di supporto psicologico è cresciuta esponenzialmente negli ultimi anni, in particolare tra gli adolescenti e i giovani adulti. L'impatto prolungato dell'isolamento pandemico, l'iper-esposizione competitiva sui social network, l'ansia legata alla precarietà lavorativa e l'incertezza climatica hanno fatto emergere forme diffuse di sofferenza emotiva, disturbi alimentari e ritiro sociale.",
+      "Nonostante una maggiore apertura culturale rispetto al passato, lo stigma sociale associato ai disturbi psichici continua inoltre a rappresentare una barriera silenziosa ma potente. Il timore di essere giudicati deboli, inaffidabili sul lavoro o socialmente emarginati spinge ancora moltissime persone a nascondere il proprio malessere e a rimandare per anni la richiesta di un aiuto professionale.",
+      "Un'ulteriore criticità riguarda la tendenza a rispondere al disagio psichico quasi esclusivamente attraverso la prescrizione farmacologica rapida, trascurando gli interventi psicoterapeutici, relazionali e sociali. Sebbene gli psicofarmaci svolgano un ruolo terapeutico prezioso nei casi clinicamente indicati, essi non possono sostituire l'ascolto umano né risolvere le radici sociali della sofferenza legate alla solitudine, alla povertà o allo sfruttamento lavorativo.",
+      "Elevare la salute mentale a priorità strategica delle politiche pubbliche richiede dunque un investimento strutturale coordinato: destinare almeno il cinque per cento della spesa sanitaria nazionale ai servizi psichiatrici e psicologici territoriali, istituire lo psicologo scolastico e di base accessibile gratuitamente a tutti, e integrare la tutela del benessere psichico nelle politiche abitative, lavorative ed educative.",
+      "In definitiva, prendersi cura della salute mentale della popolazione non costituisce una spesa assistenziale marginale, bensì uno degli investimenti più lungimiranti che una società possa compiere per rafforzare la propria coesione civile, la creatività collettiva e la dignità di ogni cittadino."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale svolta civile ed etica ha introdotto in Italia la legge 180 ispirata da Franco Basaglia nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Ha chiuso i manicomi chiusi e isolati, riconoscendo che chi soffre di disturbi mentali non va rinchiuso ma curato nella società come cittadino con pieni diritti.",
+        "mots_cles": [
+          { "mot": "manicomi", "variantes": ["reclusione", "chiudendo"], "poids": 0.5 },
+          { "mot": "cittadino", "variantes": ["diritti", "territoriali"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Perché oggi l'applicazione della riforma psichiatrica italiana è in difficoltà secondo il terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "A causa dei pochi fondi pubblici e della mancanza di psichiatri e psicologi negli ospedali, che costringono molte famiglie a pagare cure private o a restare senza aiuto.",
+        "mots_cles": [
+          { "mot": "sottofinanziamento", "variantes": ["carenza", "psichiatri"], "poids": 0.6 },
+          { "mot": "settore privato", "variantes": ["privi di cure", "famiglie"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Quali fattori contemporanei hanno fatto aumentare il disagio psicologico tra i giovani secondo il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Le conseguenze della pandemia, il confronto sui social network, la paura di non trovare un lavoro stabile e l'angoscia per il futuro climatico.",
+        "mots_cles": [
+          { "mot": "pandemico", "variantes": ["social network", "isolamento"], "poids": 0.5 },
+          { "mot": "precarietà", "variantes": ["climatica", "disturbi"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "In che modo lo stigma sociale impedisce a molte persone di curarsi secondo il quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "La paura di essere giudicati deboli o di perdere il lavoro spinge molti a vergognarsi e a nascondere i propri problemi senza chiedere aiuto a un medico.",
+        "mots_cles": [
+          { "mot": "giudicati deboli", "variantes": ["inaffidabili", "emarginati"], "poids": 0.6 },
+          { "mot": "nascondere", "variantes": ["rimandare", "aiuto"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quale limite segnala l'autore nel sesto paragrafo riguardo all'uso esclusivo dei farmaci per curare il disagio psichico?",
+        "points": 1,
+        "reponse_modele": "Pur essendo utili in certi casi, i farmaci da soli non bastano a sostituire la psicoterapia né risolvono problemi sociali come solitudine, povertà o sfruttamento.",
+        "mots_cles": [
+          { "mot": "non sostituire", "variantes": ["psicoterapeutici", "ascolto"], "poids": 0.5 },
+          { "mot": "radici sociali", "variantes": ["solitudine", "povertà"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Quali misure politiche concrete propone l'autore nel settimo paragrafo per potenziare la salute mentale pubblica?",
+        "points": 1,
+        "reponse_modele": "Aumentare i fondi sanitari per i servizi territoriali, garantire psicologi gratuiti nelle scuole e per tutti i cittadini e migliorare casa e lavoro.",
+        "mots_cles": [
+          { "mot": "cinque per cento", "variantes": ["spesa sanitaria", "territoriali"], "poids": 0.5 },
+          { "mot": "psicologo scolastico", "variantes": ["gratuitamente", "di base"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza la tesi conclusiva dell'autore nell'ultimo paragrafo riguardo al valore sociale ed economico della salute mentale.",
+        "points": 1,
+        "reponse_modele": "Sostiene che spendere soldi pubblici per il benessere psicologico non è un peso inutile, ma un investimento che rende la società più unita, creativa e civile.",
+        "mots_cles": [
+          { "mot": "non spesa assistenziale", "variantes": ["investimenti", "lungimiranti"], "poids": 0.6 },
+          { "mot": "coesione civile", "variantes": ["creatività", "dignità"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato della metafora 'relegata al ruolo di cenerentola' nella prima frase del testo.",
+        "points": 1,
+        "reponse_modele": "Indica l'essere trascurata, considerata inferiore e lasciata senza risorse rispetto ad altri settori più privilegiati.",
+        "mots_cles": [
+          { "mot": "trascurata", "variantes": ["inferiore", "senza risorse"], "poids": 0.7 },
+          { "mot": "privilegiati", "variantes": ["emarginata", "secondaria"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'ritiro sociale' nel quarto paragrafo ('forme diffuse di sofferenza emotiva, disturbi alimentari e ritiro sociale')?",
+        "points": 1,
+        "reponse_modele": "Indica il comportamento di chi si isola volontariamente dagli amici, dalla scuola e dalla vita pubblica chiudendosi in casa per ansia o disagio psicologico.",
+        "mots_cles": [
+          { "mot": "si isola", "variantes": ["chiudendosi", "amici"], "poids": 0.7 },
+          { "mot": "disagio", "variantes": ["vita pubblica", "scuola"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-086b",
+    "id2": "C1-086b",
+    "titre": "Il codice postale che decide la vita: le disuguaglianze sanitarie tra territori e gruppi sociali",
+    "titre2": "Esercizio 86",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-086b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-086b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Nel senso comune, la malattia viene spesso percepita come un evento puramente biologico o sfortunato che colpisce gli esseri umani in modo casuale, al di là della loro condizione sociale o del luogo in cui risiedono. Eppure, decenni di ricerche epidemiologiche condotte in Europa e nel mondo smentiscono radicalmente questa visione: la salute di una persona dipende in misura determinante dal suo livello di istruzione, dal reddito, dalla stabilità lavorativa e dalla qualità ambientale del territorio in cui nasce e vive.",
+      "Come ha magistralmente dimostrato l'epidemiologo britannico Sir Michael Marmot nei suoi celebre studi sul 'gradiente sociale della salute', esiste una correlazione sistematica e continua tra posizione socioeconomica e speranza di vita. Anche all'interno di una medesima metropoli europea dotata di un servizio sanitario universale, chi risiede nei quartieri periferici più svantaggiati vive in media diversi anni in meno rispetto a chi abita nei quartieri benestanti, e trascorre un numero ancora maggiore di anni affetto da patologie croniche invalidanti.",
+      "In Italia, queste fratture sociali si intrecciano profondamente con un storico divario territoriale tra Nord e Sud e tra i grandi centri urbani e le cosiddette 'aree interne' montane e rurali. Laddove nelle regioni settentrionali più attrezzate i cittadini dispongono di reti ospedaliere d'eccellenza e servizi territoriali capillari, nelle regioni meridionali sottoposte per anni a piani di rientro finanziario e nei piccoli borghi spopolati la carenza di presidi medici costringe centinaia di migliaia di pazienti alla cosiddetta 'mobilità sanitaria', ovvero a lunghi e costosi viaggi verso altre regioni per ricevere cure oncologiche o interventi complessi.",
+      "Le radici di queste disuguaglianze affondano nei cosiddetti 'determinanti sociali della salute', fattori esterni agli ospedali che incidono quotidianamente sull'organismo umano. Lavorare in mansioni fisicamente usuranti o precarie, abitare in edifici umidi e mal riscaldati, vivere in zone ad alta concentrazione di traffico o vicino a siti industriali inquinanti e avere un accesso più difficile a un'alimentazione fresca ed equilibrata espongono infatti i ceti popolari a un carico cumulativo di stress biologico.",
+      "A questa asimmetria materiale si aggiunge la cosiddetta 'legge dell'assistenza inversa', formulata dal medico gallese Julian Tudor Hart: paradossalmente, la disponibilità di cure mediche di qualità tende a essere inversamente proporzionale ai bisogni sanitari della popolazione servita. Proprio le fasce sociali più istruite e benestanti riescono infatti a orientarsi meglio nella burocrazia sanitaria, a partecipare maggiormente agli screening preventivi e a dialogare con maggiore autorevolezza con i medici, mentre chi dispone di minori strumenti culturali arriva spesso alla diagnosi quando la malattia è già in fase avanzata.",
+      "Un'ulteriore forma di esclusione silenziosa riguarda infine i gruppi sociali più marginalizzati — dai lavoratori agricoli irregolari ai migranti privi di documenti, fino alle persone senza dimora — che incontrano barriere linguistiche, amministrative e culturali tali da precludere loro persino l'accesso alle cure di base.",
+      "Colmare le disuguaglianze sanitarie richiede dunque di abbandonare una visione meramente ospedaliera della salute per adottare l'approccio della 'salute in tutte le politiche': investire nella bonifica ambientale delle aree inquinate, migliorare la qualità dell'edilizia popolare, garantire trasporti pubblici efficienti nelle aree interne e potenziare i consultori e gli ambulatori di prossimità nelle periferie urbane.",
+      "In definitiva, la persistenza di profonde disparità nell'aspettativa di vita tra cittadini dello stesso Paese costituisce la forma più radicale di ingiustizia sociale: perché nessuna uguaglianza giuridica può dirsi compiuta finché il codice postale o il conto in banca continuano a determinare quanti anni una persona potrà vivere in buona salute."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Che cosa dimostra la teoria del 'gradiente sociale della salute' elaborata da Michael Marmot nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Dimostra che chi vive in quartieri poveri e ha un reddito o un'istruzione più bassi vive diversi anni in meno e soffre di più malattie croniche rispetto ai ricchi.",
+        "mots_cles": [
+          { "mot": "speranza di vita", "variantes": ["anni in meno", "posizione socioeconomica"], "poids": 0.6 },
+          { "mot": "patologie croniche", "variantes": ["svantaggiati", "quartieri"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Che cosa si intende per 'mobilità sanitaria' nel terzo paragrafo e perché colpisce soprattutto il Mezzogiorno italiano?",
+        "points": 1,
+        "reponse_modele": "Indica il fenomeno per cui molti malati del Sud e dei piccoli paesi devono viaggiare a proprie spese verso gli ospedali del Nord per curarsi a causa dei tagli sanitari locali.",
+        "mots_cles": [
+          { "mot": "viaggi", "variantes": ["altre regioni", "costosi"], "poids": 0.5 },
+          { "mot": "meridionali", "variantes": ["Sud", "piani di rientro"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Quali sono i principali 'determinanti sociali della salute' descritti nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Sono fattori esterni agli ospedali come lavori pesanti e precari, case umide, inquinamento industriale o del traffico e dieta poco sana per mancanza di denaro.",
+        "mots_cles": [
+          { "mot": "lavorare", "variantes": ["usuranti", "edifici"], "poids": 0.5 },
+          { "mot": "inquinanti", "variantes": ["alimentazione", "esterni"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Che cosa afferma la 'legge dell'assistenza inversa' formulata da Julian Tudor Hart nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Spiega che proprio chi ha più bisogno di cure riceve meno assistenza, mentre i più istruiti e ricchi sanno muoversi meglio negli ospedali e fanno più prevenzione.",
+        "mots_cles": [
+          { "mot": "inversamente proporzionale", "variantes": ["bisogni", "disponibilità"], "poids": 0.5 },
+          { "mot": "screening", "variantes": ["burocrazia", "fase avanzata"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Che cosa significa adottare l'approccio della 'salute in tutte le politiche' secondo il settimo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Significa proteggere la salute non solo costruendo ospedali, ma bonificando i territori inquinati, migliorando le case popolari, i trasporti e gli ambulatori di quartiere.",
+        "mots_cles": [
+          { "mot": "non meramente ospedaliera", "variantes": ["bonifica", "edilizia popolare"], "poids": 0.6 },
+          { "mot": "trasporti", "variantes": ["ambulatori", "periferie"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Quali ostacoli impediscono ai gruppi sociali più marginali di accedere alle cure di base secondo il sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Migranti senza documenti, braccianti sfruttati e senzatetto sono bloccati dalla lingua straniera, dalle regole burocratiche e dal timore culturale.",
+        "mots_cles": [
+          { "mot": "barriere linguistiche", "variantes": ["amministrative", "culturali"], "poids": 0.6 },
+          { "mot": "senza dimora", "variantes": ["migranti", "irregolari"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza il senso dell'avvertimento morale conclusivo nell'ultimo paragrafo riguardo all'uguaglianza tra cittadini.",
+        "points": 1,
+        "reponse_modele": "Afferma che l'uguaglianza scritta nelle leggi resta finta finché il quartiere in cui si vive o la ricchezza della famiglia decidono la durata della vita.",
+        "mots_cles": [
+          { "mot": "non compiuta", "variantes": ["uguaglianza giuridica", "ingiustizia"], "poids": 0.5 },
+          { "mot": "codice postale", "variantes": ["conto in banca", "buona salute"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'espressione 'piani di rientro finanziario' nel terzo paragrafo ('nelle regioni meridionali sottoposte per anni a piani di rientro finanziario').",
+        "points": 1,
+        "reponse_modele": "Indica programmi rigidi imposti dallo Stato alle regioni indebitate per tagliare le spese pubbliche e ridurre i disavanzi di bilancio nella sanità.",
+        "mots_cles": [
+          { "mot": "tagliare le spese", "variantes": ["ridurre il debito", "bilancio"], "poids": 0.6 },
+          { "mot": "regioni indebitate", "variantes": ["programmi rigidi", "risanamento"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'carico cumulativo' nel quarto paragrafo ('espongono infatti i ceti popolari a un carico cumulativo di stress biologico')?",
+        "points": 1,
+        "reponse_modele": "Indica l'accumularsi e il sommarsi progressivo di molteplici fattori negativi che logorano insieme nel tempo la salute fisica e mentale.",
+        "mots_cles": [
+          { "mot": "sommarsi", "variantes": ["accumularsi", "molteplici"], "poids": 0.7 },
+          { "mot": "logorano", "variantes": ["nel tempo", "fattori"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-087b",
+    "id2": "C1-087b",
+    "titre": "Una pillola per ogni emozione: la medicalizzazione della vita quotidiana e i suoi effetti sociali",
+    "titre2": "Esercizio 87",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-087b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-087b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Negli ultimi decenni, i confini tradizionali tra ciò che viene considerato salute normale e ciò che viene classificato come patologia medica hanno subito una costante e silenziosa espansione. Esperienze esistenziali che per secoli hanno fatto parte della condizione umana ordinaria — la tristezza per un lutto, la timidezza giovanile, l'irrequietezza infantile, l'insonnia temporanea dovuta allo stress lavorativo o i cambiamenti fisiologici dell'invecchiamento — vengono sempre più frequentemente ridefinite come sindromi cliniche da diagnosticare e trattare farmacologicamente. Questo fenomeno è noto nelle scienze sociali come 'medicalizzazione della vita quotidiana'.",
+      "Già negli anni Settanta, il filosofo e critico sociale Ivan Illich aveva lanciato un monito profetico nel suo celebre saggio 'Nemesi medica', avvertendo che un'espansione incontrollata dell'istituzione medica rischia di espropriare gli individui e le comunità della capacità autonoma di affrontare il dolore, la fragilità e il ciclo naturale della vita, trasformando i cittadini in consumatori permanenti di prestazioni sanitarie e farmaci.",
+      "Un motore potente di questa deriva contemporanea risiede negli interessi commerciali dell'industria farmaceutica globale e nel cosiddetto 'disease mongering' — letteralmente la 'creazione mercantile delle malattie'. Attraverso campagne di sensibilizzazione sponsorizzate, l'abbassamento progressivo delle soglie diagnostiche di rischio per parametri come il colesterolo o la pressione arteriosa e l'ampliamento continuo delle categorie psichiatriche, intere fasce di popolazione sostanzialmente sana vengono trasformate in potenziali pazienti cronici.",
+      "Particolarmente preoccupante appare la medicalizzazione precoce dell'infanzia e dell'adolescenza. In molti Paesi occidentali si registra un incremento vertiginoso delle diagnosi di disturbi dell'attenzione o del comportamento tra i bambini in età scolare, accompagnato da una crescente prescrizione di psicofarmaci. Sebbene esistano indubbiamente disturbi neuroevolutivi reali che meritano supporto clinico specialistico, il ricorso affrettato alla diagnosi rischia talvolta di patologizzare la vivacità infantile o di mascherare le carenze pedagogiche di classi sovraffollate.",
+      "Sul piano sociale e politico, inoltre, la medicalizzazione del disagio produce un effetto profondamente conservatore: essa tende a tradurre problemi collettivi, economici e relazionali in disturbi biologici individuali. Quando l'esaurimento emotivo causato da ritmi lavorativi disumani o l'ansia prodotta dalla precarietà abitativa vengono affrontati esclusivamente prescrivendo ansiolitici o antidepressivi, si anestetizza il sintomo senza mai interrogare le strutture sociali che generano la sofferenza.",
+      "Parallelamente, l'eccesso di esami diagnostici preventivi non necessari ('sovradiagnosi') comporta anche rischi clinici concreti e uno spreco ingente di risorse pubbliche, esponendo persone asintomatiche all'ansia della malattia e agli effetti collaterali di terapie superflue.",
+      "Contrastare gli eccessi della medicalizzazione non significa affatto alimentare una diffidenza antiscientifica verso la medicina moderna né negare l'utilità salvavita dei farmaci quando sono clinicamente necessari. Significa piuttosto promuovere la cosiddetta 'medicina sobria' ('slow medicine') — fondata sul principio del 'fare di più non significa fare meglio' — e restituire valore agli strumenti non farmacologici di cura.",
+      "In definitiva, una società autenticamente sana non è quella che dispone di una pillola per silenziare ogni disagio dell'anima o del corpo, bensì quella capace di accogliere la vulnerabilità umana, coltivare relazioni solidali e modificare le condizioni di vita che rendono malate le persone."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Che cosa si intende per 'medicalizzazione della vita quotidiana' secondo il primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Indica la tendenza a trasformare emozioni e momenti normali della vita — come il dolore per un lutto, la timidezza o la vecchiaia — in malattie da curare con farmaci.",
+        "mots_cles": [
+          { "mot": "esperienze esistenziali", "variantes": ["ordinaria", "lutto"], "poids": 0.5 },
+          { "mot": "sindromi cliniche", "variantes": ["farmacologicamente", "patologia"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Quale pericolo denunciava Ivan Illich nel suo libro 'Nemesi medica' nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Avvertiva che la medicina eccessiva toglie alle persone la capacità autonoma di gestire il dolore e i passaggi naturali della vita, rendendole dipendenti dai farmaci.",
+        "mots_cles": [
+          { "mot": "espropriare", "variantes": ["autonoma", "dolore"], "poids": 0.6 },
+          { "mot": "consumatori permanenti", "variantes": ["farmaci", "prestazioni"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "In che modo l'industria farmaceutica favorisce il cosiddetto 'disease mongering' nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Abbassando i limiti normali di esami come colesterolo o pressione e allargando le definizioni di malattia per trasformare molte persone sane in consumatori cronici.",
+        "mots_cles": [
+          { "mot": "soglie diagnostiche", "variantes": ["colesterolo", "abbassamento"], "poids": 0.5 },
+          { "mot": "popolazione sana", "variantes": ["pazienti cronici", "mercantile"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Quali rischi presenta l'eccesso di diagnosi comportamentali nei bambini a scuola secondo il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Può portare a considerare malata la normale vivacità dei bambini e a usare psicofarmaci per coprire i problemi di classi troppo affollate e poco seguite.",
+        "mots_cles": [
+          { "mot": "vivacità infantile", "variantes": ["patologizzare", "psicofarmaci"], "poids": 0.6 },
+          { "mot": "carenze pedagogiche", "variantes": ["sovraffollate", "scolare"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Perché la medicalizzazione del disagio produce un effetto politicamente conservatore secondo il quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché cura solo con tranquillanti chi soffre per il lavoro precario o lo sfruttamento, evitando così di cambiare le ingiustizie sociali che causano il malessere.",
+        "mots_cles": [
+          { "mot": "anestetizza il sintomo", "variantes": ["antidepressivi", "ansiolitici"], "poids": 0.5 },
+          { "mot": "non interrogare", "variantes": ["strutture sociali", "lavorativi"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Che cosa propone il movimento della 'medicina sobria' ('slow medicine') menzionato nel settimo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Propone di evitare esami e farmaci inutili quando non servono davvero, valorizzando cure non farmacologiche e un rapporto più attento e umano.",
+        "mots_cles": [
+          { "mot": "fare di più non significa fare meglio", "variantes": ["sobria", "non farmacologici"], "poids": 0.6 },
+          { "mot": "non antiscientifica", "variantes": ["necessari", "equilibrio"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza la tesi conclusiva dell'autore nell'ultimo paragrafo sulla differenza tra una società iper-medicalizzata e una società sana.",
+        "points": 1,
+        "reponse_modele": "Sostiene che il vero benessere non si ottiene zittendo ogni dolore con una medicina, ma costruendo legami umani solidali e ambienti di vita e lavoro più giusti.",
+        "mots_cles": [
+          { "mot": "non pillola", "variantes": ["silenziare", "disagio"], "poids": 0.5 },
+          { "mot": "modificare le condizioni di vita", "variantes": ["relazioni solidali", "vulnerabilità"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato del termine 'sovradiagnosi' nel sesto paragrafo ('l'eccesso di esami diagnostici preventivi non necessari (sovradiagnosi)').",
+        "points": 1,
+        "reponse_modele": "Indica l'individuazione attraverso esami eccessivi di piccole anomalie che non avrebbero mai causato sintomi né danni nella vita del paziente, portando a cure inutili.",
+        "mots_cles": [
+          { "mot": "esami eccessivi", "variantes": ["asintomatiche", "anomalie"], "poids": 0.6 },
+          { "mot": "terapie superflue", "variantes": ["non necessari", "inutili"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica il verbo 'patologizzare' nel quarto paragrafo ('rischia talvolta di patologizzare la vivacità infantile')?",
+        "points": 1,
+        "reponse_modele": "Indica l'interpretare e trattare come una malattia clinica un comportamento, un'emozione o una caratteristica che rientra invece nella normalità.",
+        "mots_cles": [
+          { "mot": "trattare come malattia", "variantes": ["clinica", "interpretare"], "poids": 0.7 },
+          { "mot": "normalità", "variantes": ["comportamento", "fisiologico"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-088b",
+    "id2": "C1-088b",
+    "titre": "Prevenire prima di curare: la prevenzione sanitaria tra responsabilità individuale e intervento pubblico",
+    "titre2": "Esercizio 88",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-088b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-088b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Benché la saggezza medica popolare ripeta da secoli che 'prevenire è meglio che curare', l'architettura finanziaria e culturale dei sistemi sanitari occidentali resta tuttora sbilanciata verso la riparazione tardiva della malattia acuta piuttosto che verso la promozione attiva della salute. Nella maggior parte dei Paesi europei — inclusa l'Italia — meno del cinque per cento della spesa sanitaria pubblica viene destinato stabilmente alla prevenzione primaria e agli screening oncologici e cardiovascolari, mentre oltre il novanta per cento assorbe i costi crescenti delle cure ospedaliere e farmacologiche.",
+      "Le ragioni di questa miopia istituzionale sono tanto politiche quanto economiche. Mentre l'inaugurazione di un nuovo reparto ospedaliero ad alta tecnologia o l'acquisto di macchinari diagnostici sofisticati offrono ai decisori politici una visibilità mediatica immediata entro il ciclo elettorale, gli investimenti nella prevenzione producono risultati silenziosi e statisticamente diffusi nell'arco di dieci o vent'anni, rendendoli meno appetibili per una politica ossessionata dal consenso a breve termine.",
+      "Nel dibattito pubblico contemporaneo, inoltre, il discorso sulla prevenzione tende frequentemente a essere declinato in chiave esclusivamente individualistica e moralistica. Campagne informative ripetitive esortano il singolo cittadino a seguire una dieta equilibrata, praticare attività fisica regolare, astenersi dal fumo e gestire lo stress quotidiano, presentando la malattia cronica quasi come il risultato di una scarsa forza di volontà personale.",
+      "Eppure, come hanno ampiamente dimostrato gli studi di sanità pubblica e di economia comportamentale, le scelte individuali relative agli stili di vita non avvengono mai in un vuoto sociale, bensì sono profondamente condizionate dall'ambiente urbano, economico e commerciale in cui le persone vivono. Pretendere che un lavoratore precario con turni estenuanti e reddito modesto adotti spontaneamente abitudini salutari mentre i quartieri popolari sono privi di piste ciclabili, parchi pubblici e palestre accessibili e i supermercati promuovono aggressivamente alimenti ultra-processati a basso costo significa praticare una retorica ipocrita.",
+      "Proprio per questo motivo, una prevenzione sanitaria autenticamente efficace richiede un intervento pubblico strutturale capace di rendere 'facili e convenienti le scelte salutari'. Dalla tassazione mirata sulle bevande zuccherate e sul tabacco alla regolamentazione severa della pubblicità alimentare rivolta ai minori, fino alla bonifica dell'aria urbana attraverso il potenziamento del trasporto pubblico e delle zone pedonali, le politiche pubbliche incidono sulla salute collettiva assai più profondamente di qualsiasi opuscolo informativo.",
+      "Altrettanto decisiva risulta la medicina preventiva nei luoghi di lavoro e nelle scuole. Rafforzare i controlli sulla sicurezza lavorativa per prevenire gli infortuni e le malattie professionali, e integrare l'educazione alimentare e motoria fin dalla scuola primaria consente di ridurre drasticamente le patologie croniche nell'età adulta.",
+      "Tuttavia, l'intervento preventivo dello Stato deve sempre rispettare un delicato equilibrio etico per non scivolare in un paternalismo autoritario o in forme di colpevolizzazione assicurativa verso chi si ammala nonostante tutto, garantendo la piena libertà individuale accanto alla tutela del bene comune.",
+      "In definitiva, investire seriamente nella prevenzione sanitaria significa compiere una scelta di lungimiranza civile ed economica: non aspettare che le persone si ammalino per curarle in ospedale, ma costruire città, scuole e ambienti di lavoro che permettano a tutti di restare in salute."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale squilibrio finanziario caratterizza ancora oggi i sistemi sanitari europei secondo il primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Quasi tutto il denaro viene speso per curare in ospedale chi è già malato, mentre meno del cinque per cento serve a prevenire le malattie prima che arrivino.",
+        "mots_cles": [
+          { "mot": "meno del cinque per cento", "variantes": ["prevenzione", "spesa"], "poids": 0.6 },
+          { "mot": "novanta per cento", "variantes": ["ospedaliere", "tardiva"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Perché i governi tendono spesso a trascurare gli investimenti nella prevenzione rispetto agli ospedali nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché aprire nuovi reparti ospedalieri dà subito visibilità e voti ai politici, mentre i benefici della prevenzione si vedono solo dopo dieci o vent'anni.",
+        "mots_cles": [
+          { "mot": "visibilità mediatica", "variantes": ["elettorale", "immediata"], "poids": 0.5 },
+          { "mot": "dieci o vent'anni", "variantes": ["lungo termine", "silenziosi"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Quale limite presenta l'approccio che riduce la prevenzione soltanto alla responsabilità individuale nel terzo e quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Ignora che le abitudini dipendono dai soldi, dal lavoro e dal quartiere: chi è povero e vive in zone senza parchi o con cibo industriale fatica di più a vivere sano.",
+        "mots_cles": [
+          { "mot": "condizionate", "variantes": ["ambiente", "reddito"], "poids": 0.5 },
+          { "mot": "ultra-processati", "variantes": ["parchi", "turni"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Quali interventi pubblici concreti propone l'autore nel quinto paragrafo per favorire stili di vita salutari?",
+        "points": 1,
+        "reponse_modele": "Propone tasse su tabacco e bibite zuccherate, regole contro le pubblicità per bambini, trasporti pubblici migliori e strade pedonali per pulire l'aria.",
+        "mots_cles": [
+          { "mot": "tassazione", "variantes": ["zuccherate", "tabacco"], "poids": 0.5 },
+          { "mot": "trasporto pubblico", "variantes": ["aria urbana", "pubblicità"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quali rischi etici deve evitare l'intervento preventivo dello Stato secondo il settimo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Deve evitare di diventare autoritario limitando troppo la libertà personale e non deve punire o colpevolizzare chi si ammala lo stesso.",
+        "mots_cles": [
+          { "mot": "paternalismo autoritario", "variantes": ["libertà individuale", "equilibrio"], "poids": 0.5 },
+          { "mot": "colpevolizzazione", "variantes": ["assicurativa", "ammala"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Quale ruolo svolgono le scuole e i luoghi di lavoro nella prevenzione secondo il sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Controllare la sicurezza in fabbrica evita infortuni e malattie professionali, mentre insegnare sport ed educazione alimentare a scuola protegge i ragazzi da adulti.",
+        "mots_cles": [
+          { "mot": "sicurezza lavorativa", "variantes": ["infortuni", "professionali"], "poids": 0.5 },
+          { "mot": "educazione alimentare", "variantes": ["motoria", "scuola"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza la tesi conclusiva dell'autore nell'ultimo paragrafo sulla relazione tra urbanistica, lavoro e salute pubblica.",
+        "points": 1,
+        "reponse_modele": "Sostiene che la vera prevenzione non consiste solo nel fare campagne informative, ma nel progettare città, scuole e lavori che rendano sano l'ambiente quotidiano di tutti.",
+        "mots_cles": [
+          { "mot": "costruire città", "variantes": ["ambienti di lavoro", "scuole"], "poids": 0.6 },
+          { "mot": "non aspettare", "variantes": ["lungimiranza", "in salute"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'espressione 'screening oncologici' nel primo paragrafo ('destinato stabilmente alla prevenzione primaria e agli screening oncologici').",
+        "points": 1,
+        "reponse_modele": "Indica controlli ed esami medici periodici rivolti a tutta la popolazione sana per individuare precocemente eventuali tumori prima che diano sintomi.",
+        "mots_cles": [
+          { "mot": "controlli periodici", "variantes": ["esami", "precocemente"], "poids": 0.6 },
+          { "mot": "tumori", "variantes": ["popolazione", "sintomi"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'opuscolo informativo' nel quinto paragrafo ('incidono sulla salute collettiva assai più profondamente di qualsiasi opuscolo informativo')?",
+        "points": 1,
+        "reponse_modele": "Indica un piccolo libretto o volantino stampato che contiene consigli pratici o istruzioni educative per i cittadini.",
+        "mots_cles": [
+          { "mot": "libretto", "variantes": ["volantino", "stampato"], "poids": 0.7 },
+          { "mot": "consigli", "variantes": ["istruzioni", "educative"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-089b",
+    "id2": "C1-089b",
+    "titre": "Oltre i limiti biologici: le implicazioni etiche e sociali del potenziamento umano",
+    "titre2": "Esercizio 89",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-089b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-089b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Per tutta la storia della medicina, l'intervento tecnico sul corpo e sulla mente umana ha perseguito un obiettivo chiaro e condiviso: prevenire le malattie, alleviare la sofferenza e ripristinare le funzioni fisiologiche compromesse da un trauma o da una patologia. Oggi, tuttavia, la convergenza tra biotecnologie, neuroscienze, farmacologia cognitiva e interfacce cervello-computer sta aprendo una frontiera radicalmente nuova: il cosiddetto 'potenziamento umano' ('human enhancement'), ovvero l'uso di tecnologie avanzate non per curare un individuo malato, bensì per ampliare le capacità fisiche, intellettuali o sensoriali di una persona già sana.",
+      "Dagli psicofarmaci stimolanti utilizzati senza prescrizione clinica da studenti e manager per aumentare la concentrazione notturna, fino agli impianti neurali progettati per collegare direttamente la corteccia cerebrale ai sistemi informatici o all'editing genetico embrionale, il confine tradizionale tra terapia e miglioramento artificiale diventa sempre più sfumato. Questa evoluzione alimenta il movimento filosofico e tecnologico del 'transumanesimo', che auspica il superamento intenzionale dei limiti biologici della specie umana, inclusi l'invecchiamento e la mortalità.",
+      "Eppure, come ha acutamente osservato il filosofo politico americano Michael Sandel nel suo celebre saggio 'Contro la perfezione', l'ambizione di riprogettare artificialmente la natura umana solleva interrogativi morali e sociali profondissimi. Secondo Sandel, la vita umana e i talenti naturali possiedono un valore etico legato alla loro gratuità e imprevedibilità: trasformare il corpo e l'intelligenza in prodotti ingegneristici perfezionabili su misura rischia di erodere l'umiltà, la solidarietà verso chi è più fragile e il senso stesso dell'impegno personale.",
+      "Sul piano sociale ed economico, il rischio più immediato e concreto risiede nell'esplosione di nuove e radicali forme di disuguaglianza biologica. Poiché le tecnologie di potenziamento neurale, genetico o farmacologico comportano costi elevatissimi, esse resterebbero inevitabilmente accessibili soltanto alle élite più facoltose, creando una frattura senza precedenti tra una casta biologica 'potenziata' — dotata di memoria superiore, maggiore resistenza alla fatica e aspettativa di vita estesa — e una maggioranza umana 'naturale' relegata a ruoli subalterni.",
+      "A questa polarizzazione di classe si aggiungerebbe una potente pressione coercitiva indiretta nei contesti lavorativi e accademici. Anche qualora il ricorso al potenziamento cognitivo o farmacologico restasse formalmente libero, in ambienti iper-competitivi chi scegliesse di non assumere stimolanti cerebrali o di non impiantare interfacce neurali rischierebbe di essere escluso dalle carriere più prestigiose, trasformando la libertà di migliorarsi in un obbligo implicito.",
+      "Altrettanto inquietanti appaiono le implicazioni legate alla sicurezza informatica e all'autonomia interiore nel caso delle neurotecnologie invasive. Collegare direttamente l'attività cerebrale a reti digitali commerciali esporrebbe infatti il santuario più intimo della coscienza umana — i pensieri, le emozioni e le intenzioni — a rischi inediti di sorveglianza, manipolazione o violazione dei cosiddetti 'neurodiritti'.",
+      "Governare questa frontiera epocale non significa tuttavia opporsi ciecamente alla ricerca neuroscientifica o protesica, che offre già oggi speranze straordinarie per restituire movimento e parola a persone paralizzate. Significa piuttosto tracciare una linea giuridica internazionale chiara tra l'uso terapeutico riparativo — da sostenere e rendere accessibile a tutti — e il potenziamento competitivo commerciale, da regolamentare rigorosamente.",
+      "In definitiva, la grandezza dell'essere umano non risiede nel sognare un corpo invulnerabile simile a una macchina perfezionata, bensì nella capacità creativa e solidale di costruire una civiltà giusta a partire dalla nostra comune, preziosa e finita condizione umana."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Che cosa distingue il 'potenziamento umano' dalla medicina tradizionale secondo il primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Mentre la medicina cura chi è malato per riportarlo alla normalità, il potenziamento usa farmaci e tecnologie per aumentare le capacità di persone già sane.",
+        "mots_cles": [
+          { "mot": "non per curare", "variantes": ["già sana", "ampliare"], "poids": 0.6 },
+          { "mot": "capacità fisiche", "variantes": ["intellettuali", "ripristinare"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Quale critica etica muove Michael Sandel all'idea di riprogettare artificialmente l'uomo nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Afferma che trattare i talenti e il corpo come prodotti ingegneristici distrugge l'umiltà, la solidarietà verso i deboli e il valore dello sforzo personale.",
+        "mots_cles": [
+          { "mot": "umiltà", "variantes": ["solidarietà", "fragile"], "poids": 0.5 },
+          { "mot": "prodotti ingegneristici", "variantes": ["gratuità", "impegno"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Quale nuova divisione sociale potrebbe nascere dalla diffusione costosa delle tecnologie di potenziamento nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Potrebbe crearsi una frattura biologica tra una minoranza ricchissima con intelligenza e salute potenziate e una maggioranza normale condannata a lavori inferiori.",
+        "mots_cles": [
+          { "mot": "disuguaglianza biologica", "variantes": ["casta", "élite"], "poids": 0.6 },
+          { "mot": "ruoli subalterni", "variantes": ["costi elevatissimi", "maggioranza"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "In che modo il potenziamento cognitivo potrebbe diventare un obbligo nascosto sul lavoro e nello studio secondo il quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché in ambienti molto competitivi chi rifiuta di usare farmaci stimolanti o chip cerebrali resterebbe indietro e verrebbe escluso dalle carriere migliori.",
+        "mots_cles": [
+          { "mot": "pressione coercitiva", "variantes": ["obbligo implicito", "competitivi"], "poids": 0.6 },
+          { "mot": "escluso", "variantes": ["carriere", "non assumere"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quali pericoli per la libertà interiore comportano gli impianti cerebrali collegati a reti digitali nel sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Espongono i pensieri, le emozioni e la coscienza intima delle persone al rischio di essere spiati o manipolati da aziende private.",
+        "mots_cles": [
+          { "mot": "sorveglianza", "variantes": ["manipolazione", "coscienza"], "poids": 0.6 },
+          { "mot": "neurodiritti", "variantes": ["pensieri", "violazione"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Quale distinzione giuridica propone l'autore nel settimo paragrafo per regolamentare le neurotecnologie e le biotecnologie?",
+        "points": 1,
+        "reponse_modele": "Propone di sostenere e rendere accessibili a tutti le tecnologie che curano malattie o paralisi, mentre vanno limitate con leggi severe quelle usate solo per competere.",
+        "mots_cles": [
+          { "mot": "terapeutico riparativo", "variantes": ["paralizzate", "accessibile"], "poids": 0.5 },
+          { "mot": "potenziamento competitivo", "variantes": ["regolamentare", "linea giuridica"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza la riflessione conclusiva dell'autore nell'ultimo paragrafo sul valore dei limiti umani.",
+        "points": 1,
+        "reponse_modele": "Sostiene che l'umanità non migliora cercando di trasformarsi in macchine invincibili, ma costruendo una società giusta e solidale proprio partendo dalla propria fragilità.",
+        "mots_cles": [
+          { "mot": "non invulnerabile", "variantes": ["macchina", "limiti"], "poids": 0.5 },
+          { "mot": "finita condizione umana", "variantes": ["civiltà giusta", "solidale"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato del termine 'transumanesimo' nel secondo paragrafo ('questa evoluzione alimenta il movimento filosofico e tecnologico del transumanesimo').",
+        "points": 1,
+        "reponse_modele": "Indica una corrente culturale e scientifica che promuove l'uso avanzato delle tecnologie per superare i limiti fisici e mentali dell'uomo, compresi l'invecchiamento e la morte.",
+        "mots_cles": [
+          { "mot": "superamento", "variantes": ["limiti biologici", "tecnologie"], "poids": 0.7 },
+          { "mot": "invecchiamento", "variantes": ["mortalità", "potenziare"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica il neologismo 'neurodiritti' nel sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Indica i nuovi diritti umani fondamentali volti a proteggere la privacy mentale, il libero arbitrio e l'integrità del cervello dalle interferenze delle neurotecnologie.",
+        "mots_cles": [
+          { "mot": "privacy mentale", "variantes": ["cervello", "proteggere"], "poids": 0.6 },
+          { "mot": "coscienza", "variantes": ["neurotecnologie", "diritti"], "poids": 0.4 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-090b",
+    "id2": "C1-090b",
+    "titre": "Geografia della cura e della disuguaglianza: il diritto alla salute in un mondo diviso",
+    "titre2": "Esercizio 90",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-090b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-090b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Quando nel 1946 la Costituzione dell'Organizzazione Mondiale della Sanità proclamò solennemente che il godimento del più alto standard possibile di salute costituisce uno dei diritti fondamentali di ogni essere umano senza distinzione di razza, religione, opinione politica o condizione economica e sociale, la comunità internazionale affermò un principio etico di portata universale. A distanza di ottant'anni, tuttavia, la mappa epidemiologica mondiale restituisce una realtà drammaticamente lontana da quell'ideale: il luogo in cui un bambino viene al mondo continua a determinare in misura brutale la sua probabilità di sopravvivere all'infanzia e di ricevere cure adeguate.",
+      "Mentre nei Paesi ad alto reddito la ricerca biomedica sviluppa terapie oncologiche personalizzate e tecnologie chirurgiche d'avanguardia, centinaia di milioni di persone nei Paesi a basso e medio reddito restano prive dell'accesso alle cure sanitarie essenziali, all'acqua potabile, ai servizi igienici di base e ai vaccini pediatrici fondamentali. Ogni anno milioni di esseri umani muoiono ancora per patologie infettive pienamente prevenibili e curabili — come la malaria, la tubercolosi o le infezioni respiratorie infantili — non per mancanza di conoscenze scientifiche, bensì per povertà strutturale.",
+      "Un nodo cruciale di questa ingiustizia sanitaria globale riguarda il regime internazionale della proprietà intellettuale e dei brevetti farmaceutici. Sebbene la tutela brevettuale venga giustificata dall'industria come incentivo necessario per remunerare gli ingenti investimenti nella ricerca e sviluppo di nuovi farmaci, il monopolio esclusivo ventennale consente spesso alle grandi multinazionali di fissare prezzi proibitivi, escludendo interi sistemi sanitari pubblici del Sud globale dall'accesso ai medicinali salvavita.",
+      "Parallelamente, la ricerca farmaceutica globale guidata quasi esclusivamente dalle logiche di profitto del mercato dedica risorse immensamente sproporzionate alle patologie croniche o estetiche dei consumatori benestanti dei Paesi ricchi, trascurando le cosiddette 'malattie tropicali dimenticate' che colpiscono oltre un miliardo di persone nelle aree più povere del pianeta ma non garantiscono ritorni finanziari elevati.",
+      "A aggravare ulteriormente la fragilità dei sistemi sanitari dei Paesi in via di sviluppo contribuisce il fenomeno della 'fuga dei camici bianchi' ('brain drain' sanitario). Incapaci di offrire retribuzioni dignitose e strutture adeguate, molti Paesi africani e asiatici vedono emigrare migliaia di medici e infermieri formati nelle proprie università pubbliche verso gli ospedali europei e nordamericani in cerca di personale, subendo così un trasferimento silenzioso di capitale umano dal Sud al Nord del mondo.",
+      "Anche l'emergenza climatica sta agendo come un potente moltiplicatore delle disuguaglianze sanitarie planetarie: l'aumento delle temperature favorisce l'espansione geografica delle malattie trasmesse da vettori come la dengue o la malaria, aggrava la malnutrizione infantile e colpisce con particolare violenza le popolazioni prive di infrastrutture ospedaliere resilienti.",
+      "Rendere effettivo il diritto universale alla salute nel XXI secolo richiede pertanto una profonda riforma della governance sanitaria globale: potenziare i fondi internazionali per l'acquisto congiunto di vaccini e farmaci essenziali, favorire la produzione locale di medicinali generici nel Sud globale attraverso deroghe flessibili ai brevetti nelle emergenze, e finanziare la formazione e la permanenza del personale sanitario nei Paesi d'origine.",
+      "In definitiva, la salute globale non è una questione di beneficenza umanitaria affidata alla buona volontà occasionale dei Paesi ricchi, bensì un pilastro irrinunciabile della giustizia internazionale e della sicurezza comune: perché in un pianeta interconnesso, tutelare la dignità e la vita di ogni essere umano rappresenta la misura autentica della nostra civiltà."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale contraddizione tra principi internazionali e realtà mondiale viene denunciata nel primo e nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Nonostante l'OMS dichiari la salute un diritto universale per tutti, nei Paesi poveri milioni di persone muoiono ancora per malattie curabili a causa della miseria.",
+        "mots_cles": [
+          { "mot": "prevenibili", "variantes": ["curabili", "malaria"], "poids": 0.5 },
+          { "mot": "povertà strutturale", "variantes": ["non conoscenze", "luogo"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "In che modo il sistema attuale dei brevetti farmaceutici limita l'accesso alle cure nei Paesi poveri secondo il terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Il monopolio ventennale permette alle grandi aziende di tenere prezzi altissimi sui nuovi farmaci, rendendoli impossibili da comprare per gli ospedali dei Paesi in via di sviluppo.",
+        "mots_cles": [
+          { "mot": "monopolio", "variantes": ["prezzi proibitivi", "brevetti"], "poids": 0.6 },
+          { "mot": "salvavita", "variantes": ["escludendo", "Sud globale"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Perché le cosiddette 'malattie tropicali dimenticate' ricevono pochissimi investimenti dalla ricerca privata nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché colpiscono popolazioni povere che non possono pagare medicine costose, quindi le aziende preferiscono studiare malattie diffuse nei Paesi ricchi.",
+        "mots_cles": [
+          { "mot": "logiche di profitto", "variantes": ["ritorni finanziari", "ricchi"], "poids": 0.6 },
+          { "mot": "un miliardo", "variantes": ["trascurando", "povere"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Che cosa provoca la cosiddetta 'fuga dei camici bianchi' descritta nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Molti medici e infermieri formati nelle università pubbliche di Africa e Asia emigrano verso gli ospedali ricchi di Europa e America, lasciando sguarniti i loro Paesi.",
+        "mots_cles": [
+          { "mot": "emigrare", "variantes": ["medici", "infermieri"], "poids": 0.5 },
+          { "mot": "trasferimento silenzioso", "variantes": ["capitale umano", "africani"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quali interventi concreti propone l'autore nel settimo paragrafo per ridurre le disuguaglianze sanitarie nel mondo?",
+        "points": 1,
+        "reponse_modele": "Propone fondi mondiali per comprare vaccini e farmaci, regole flessibili sui brevetti per produrre medicinali generici locali e aiuti per trattenere i medici in patria.",
+        "mots_cles": [
+          { "mot": "medicinali generici", "variantes": ["deroghe", "brevetti"], "poids": 0.5 },
+          { "mot": "fondi internazionali", "variantes": ["personale sanitario", "vaccini"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "In che modo il cambiamento climatico aggrava ulteriormente le disuguaglianze sanitarie secondo il sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Il caldo estende malattie come malaria e dengue e aumenta la fame infantile soprattutto nei Paesi poveri privi di ospedali attrezzati.",
+        "mots_cles": [
+          { "mot": "vettori", "variantes": ["malaria", "dengue"], "poids": 0.5 },
+          { "mot": "malnutrizione", "variantes": ["prive di infrastrutture", "moltiplicatore"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza la distinzione finale nell'ultimo paragrafo tra 'beneficenza umanitaria' e 'giustizia internazionale'.",
+        "points": 1,
+        "reponse_modele": "Afferma che garantire cure a tutti i popoli non è un'elemosina facoltativa dei ricchi, ma un dovere morale e giuridico indispensabile per la sicurezza di tutti.",
+        "mots_cles": [
+          { "mot": "non beneficenza", "variantes": ["buona volontà", "occasionale"], "poids": 0.5 },
+          { "mot": "giustizia internazionale", "variantes": ["sicurezza comune", "civiltà"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'espressione 'medicinali generici' nel settimo paragrafo ('favorire la produzione locale di medicinali generici nel Sud globale').",
+        "points": 1,
+        "reponse_modele": "Indica farmaci equivalenti a quelli di marca — con lo stesso principio attivo ed efficacia — prodotti a prezzi molto più bassi una volta scaduto il brevetto.",
+        "mots_cles": [
+          { "mot": "equivalenti", "variantes": ["stesso principio attivo", "marca"], "poids": 0.6 },
+          { "mot": "prezzi più bassi", "variantes": ["economici", "brevetto"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'aggettivo 'resilienti' nel sesto paragrafo ('popolazioni prive di infrastrutture ospedaliere resilienti')?",
+        "points": 1,
+        "reponse_modele": "Indica strutture solide e flessibili capaci di resistere, adattarsi e continuare a funzionare anche di fronte a crisi gravi, disastri climatici o epidemie.",
+        "mots_cles": [
+          { "mot": "resistere", "variantes": ["adattarsi", "funzionare"], "poids": 0.7 },
+          { "mot": "crisi", "variantes": ["disastri", "solide"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-091b",
+    "id2": "C1-091b",
+    "titre": "L'opulenza solitaria: la contraddizione tra progresso materiale e impoverimento delle relazioni umane",
+    "titre2": "Esercizio 91",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-091b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-091b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Negli ultimi settant'anni, le società industrializzate avanzate hanno raggiunto livelli di prosperità materiale, comfort domestico, speranza di vita e connettività tecnologica che nessun sovrano del passato avrebbe potuto immaginare. Eppure, questa abbondanza esteriore convive oggi con un paradosso inquietante, documentato da numerose indagini sociologiche e sanitarie in Europa e Nord America: la cosiddetta 'epidemia silenziosa della solitudine' e un progressivo sfilacciamento dei legami comunitari profondi.",
+      "Come aveva già messo in luce il politologo americano Robert Putnam nel suo celebre studio 'Capitale sociale e individualismo', la modernità tardo-capitalistica ha registrato un declino costante delle forme tradizionali di socialità associativa — dai circoli civici ai sindacati, dalle cooperative di quartiere alle associazioni culturali — a favore di un ripiegamento sempre più marcato nello spazio privato domestico e nel consumo individuale.",
+      "A questo fenomeno contribuiscono paradossalmente proprio gli strumenti tecnologici concepiti per metterci continuamente in contatto. L'ubiquità degli schermi personali, delle piattaforme di intrattenimento domestico e del lavoro da remoto consente oggi di soddisfare quasi ogni esigenza materiale o ricreativa senza mai varcare la soglia di casa né confrontarsi con l'imprevedibilità dell'incontro fisico.",
+      "Tuttavia, come osserva il sociologo tedesco Hartmut Rosa nella sua teoria della 'risonanza', la comunicazione digitale istantanea e asincrona non può sostituire l'esperienza insostituibile della presenza corporea condivisa. Una conversazione faccia a faccia, un pranzo attorno allo stesso tavolo o la partecipazione a un progetto civico locale comportano infatti una disponibilità reciproca all'ascolto e alla vulnerabilità che i messaggi brevi o le reazioni virtuali non riescono a generare.",
+      "Un'ulteriore causa dell'impoverimento relazionale risiede nella colonizzazione del tempo umano da parte degli imperativi economici della produttività e del consumo. Quando le giornate lavorative si allungano, i tempi di pendolarismo si dilatano e persino il tempo libero viene organizzato come una sequenza frenetica di prestazioni individuali da ottimizzare, viene meno quella 'gratuità del tempo' indispensabile per coltivare amicizie profonde e prendersi cura dei legami familiari.",
+      "Anche la trasformazione urbanistica delle metropoli contemporanee ha spesso penalizzato la socialità spontanea. La sostituzione delle piazze pedonali, delle biblioteche di quartiere e dei mercati rionali con centri commerciali chiusi o quartieri dormitorio privi di luoghi d'incontro gratuiti riduce drasticamente le occasioni quotidiane di contatto tra cittadini di generazioni e condizioni sociali diverse.",
+      "Contrastare questa opulenza solitaria non significa tuttavia rinunciare al benessere materiale o alle conquiste tecnologiche, bensì riorientare le priorità delle politiche urbane, lavorative ed educative verso la ricostruzione del capitale sociale: ridurre l'orario di lavoro per restituire tempo alle relazioni, progettare città ricche di spazi pubblici accoglienti e sostenere l'associazionismo culturale e il volontariato.",
+      "In definitiva, la qualità autentica di una civiltà non si misura dalla quantità di oggetti accumulati dentro le mura domestiche, bensì dalla ricchezza, dalla fiducia e dal calore umano dei legami che uniscono le persone al di fuori di esse."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale contraddizione delle società ricche contemporanee viene denunciata nel primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Nonostante l'enorme benessere materiale e tecnologico raggiunto, crescono sempre più la solitudine individuale e l'indebolimento dei legami sociali profondi.",
+        "mots_cles": [
+          { "mot": "prosperità materiale", "variantes": ["comfort", "abbondanza"], "poids": 0.4 },
+          { "mot": "solitudine", "variantes": ["sfilacciamento", "legami comunitari"], "poids": 0.6 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Che cosa ha documentato il politologo Robert Putnam nel secondo paragrafo riguardo alla vita associativa moderna?",
+        "points": 1,
+        "reponse_modele": "Ha mostrato che le persone partecipano sempre meno a circoli, sindacati e associazioni locali, preferendo chiudersi in casa e dedicarsi ai consumi privati.",
+        "mots_cles": [
+          { "mot": "declino", "variantes": ["socialità associativa", "circoli"], "poids": 0.5 },
+          { "mot": "ripiegamento", "variantes": ["spazio privato", "individualismo"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Perché gli strumenti digitali possono favorire l'isolamento pur tenendoci sempre connessi secondo il terzo e il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché permettono di fare tutto da casa senza incontrare nessuno dal vivo, mentre i messaggi rapidi non sostituiscono il dialogo vero e l'ascolto faccia a faccia.",
+        "mots_cles": [
+          { "mot": "non sostituire", "variantes": ["presenza corporea", "faccia a faccia"], "poids": 0.6 },
+          { "mot": "soglia di casa", "variantes": ["schermi", "incontro fisico"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "In che modo i ritmi lavorativi moderni danneggiano l'amicizia e la famiglia secondo il quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Gli orari troppo lunghi, gli spostamenti e l'ossessione per l'efficienza rubano quel tempo libero e sereno necessario per stare davvero insieme agli altri.",
+        "mots_cles": [
+          { "mot": "gratuità del tempo", "variantes": ["produttività", "pendolarismo"], "poids": 0.6 },
+          { "mot": "amicizie", "variantes": ["legami familiari", "tempo libero"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quale ruolo gioca l'organizzazione fisica delle città nell'indebolimento dei rapporti umani secondo il sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Sostituire le piazze e i mercati aperti con centri commerciali chiusi e quartieri dormitorio toglie luoghi gratuiti dove persone diverse possano incontrarsi.",
+        "mots_cles": [
+          { "mot": "quartieri dormitorio", "variantes": ["centri commerciali", "piazze"], "poids": 0.5 },
+          { "mot": "luoghi d'incontro", "variantes": ["gratuiti", "socialità spontanea"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Quali tre linee d'intervento propone l'autore nel settimo paragrafo per ricostruire il tessuto relazionale?",
+        "points": 1,
+        "reponse_modele": "Propone di lavorare meno ore per avere più tempo umano, creare spazi pubblici cittadini accoglienti e sostenere le associazioni culturali e di volontariato.",
+        "mots_cles": [
+          { "mot": "orario di lavoro", "variantes": ["spazi pubblici", "tempo"], "poids": 0.5 },
+          { "mot": "associazionismo", "variantes": ["volontariato", "capitale sociale"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza il criterio conclusivo indicato nell'ultimo paragrafo per valutare il vero livello di una civiltà.",
+        "points": 1,
+        "reponse_modele": "Afferma che una società progredita non si riconosce dalla quantità di oggetti posseduti in casa, ma dalla fiducia e dalla solidarietà tra i suoi abitanti.",
+        "mots_cles": [
+          { "mot": "non oggetti accumulati", "variantes": ["mura domestiche", "quantità"], "poids": 0.5 },
+          { "mot": "fiducia", "variantes": ["calore umano", "legami"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato del termine 'sfilacciamento' nel primo paragrafo ('un progressivo sfilacciamento dei legami comunitari profondi').",
+        "points": 1,
+        "reponse_modele": "Indica il lento indebolirsi, disfarsi e logorarsi dei rapporti sociali e affettivi fino alla loro progressiva rottura.",
+        "mots_cles": [
+          { "mot": "indebolirsi", "variantes": ["disfarsi", "logorarsi"], "poids": 0.7 },
+          { "mot": "rottura", "variantes": ["lento", "rapporti"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'quartieri dormitorio' nel sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Indica zone residenziali periferiche prive di servizi culturali, negozi di vicinato e luoghi di ritrovo, dove gli abitanti tornano soltanto la sera per dormire.",
+        "mots_cles": [
+          { "mot": "prive di servizi", "variantes": ["solo per dormire", "residenziali"], "poids": 0.6 },
+          { "mot": "luoghi di ritrovo", "variantes": ["periferiche", "isolati"], "poids": 0.4 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-092b",
+    "id2": "C1-092b",
+    "titre": "La città dei quindici minuti e della giustizia spaziale: il futuro urbano tra ecologia e inclusione",
+    "titre2": "Esercizio 92",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-092b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-092b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Le città contemporanee si trovano al centro di un paradosso decisivo per il futuro dell'umanità: pur occupando meno del tre per cento della superficie terrestre emersa, esse ospitano oltre metà della popolazione mondiale, consumano circa il settanta per cento dell'energia globale e generano una quota analoga di emissioni climalteranti. Ripensare radicalmente il modello di sviluppo urbano non costituisce dunque una semplice questione estetica o architettonica, bensì la chiave strategica per coniugare la transizione ecologica con la coesione sociale.",
+      "Per gran parte del Novecento, l'urbanistica moderna — ispirata ai dogmi funzionalisti della separazione rigida tra quartieri residenziali, zone industriali e poli commerciali — ha progettato le metropoli attorno all'automobile privata. Questo modello espansivo ha generato periferie sterminate, traffico paralizzante, inquinamento atmosferico cronico e una profonda segregazione spaziale tra centri storici monumentali e periferie prive di servizi essenziali.",
+      "Contro questa eredità novecentesca sta emergendo oggi a livello internazionale un nuovo paradigma urbanistico che mette al centro la scala umana, la prossimità e la mobilità sostenibile. Come ha teorizzato l'urbanista danese Jan Gehl nella sua celebre opera 'Città per le persone', una metropoli vitale e sicura si costruisce restituendo le strade e le piazze ai pedoni, ai ciclisti, agli alberi e alla vita sociale di quartiere.",
+      "Su questa stessa linea si colloca il modello della 'città dei quindici minuti' formulato dall'urbanista Carlos Moreno e già sperimentato in diverse metropoli europee: l'idea secondo cui ogni cittadino, in qualunque quartiere risieda, dovrebbe poter raggiungere a piedi o in bicicletta entro un quarto d'ora dalla propria abitazione i servizi fondamentali — scuole, presidi sanitari, parchi pubblici, luoghi culturali, negozi di vicinato e spazi lavorativi condivisi.",
+      "Parallelamente, l'innovazione tecnologica e digitale offre strumenti preziosi per rendere le infrastrutture urbane più efficienti e resilienti. Attraverso reti elettriche intelligenti ('smart grid'), sistemi di monitoraggio ambientale in tempo reale, trasporti pubblici elettrici intermodali ed edifici ad alta efficienza energetica, le città possono ridurre drasticamente la propria impronta ecologica e adattarsi alle ondate di calore estive.",
+      "Eppure, come avvertono numerosi sociologi urbani, la trasformazione tecnologica ed ecologica delle città rischia di fallire sul piano democratico qualora venga concepita esclusivamente come un'operazione tecnocratica o immobiliare al servizio dei ceti più benestanti. La proliferazione di quartieri 'smart' iper-costosi e l'espulsione dei lavoratori e degli studenti dai centri urbani a causa della speculazione immobiliare e degli affitti brevi turistici minacciano infatti di trasformare le città in fortezze esclusive per pochi privilegiati.",
+      "Coniugare sostenibilità, innovazione e inclusione sociale richiede pertanto politiche urbane coraggiose: investire massicciamente nell'edilizia residenziale pubblica e sociale a canone calmierato, regolamentare gli affitti turistici nelle aree sature, estendere le reti di trasporto pubblico rapido fino alle periferie più esterne e coinvolgere direttamente gli abitanti nella progettazione partecipata degli spazi di quartiere.",
+      "In definitiva, la città del futuro non sarà misurata dall'altezza dei suoi grattacieli né dalla sofisticazione dei suoi sensori digitali, bensì dalla sua capacità di essere una casa comune accogliente, verde e accessibile in cui ciascun cittadino, dal bambino all'anziano, possa muoversi con dignità e sentirsi parte attiva della comunità."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quali dati statistici dimostrano l'importanza decisiva delle città nella lotta al cambiamento climatico secondo il primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Pur occupando meno del tre per cento delle terre, consumano circa il settanta per cento dell'energia mondiale e producono altrettanti gas serra.",
+        "mots_cles": [
+          { "mot": "settanta per cento", "variantes": ["energia", "emissioni"], "poids": 0.6 },
+          { "mot": "tre per cento", "variantes": ["superficie", "popolazione"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Quali effetti negativi ha prodotto l'urbanistica novecentesca progettata attorno all'automobile nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Ha creato periferie enormi e povere di servizi, traffico continuo, smog cronico e una forte divisione sociale tra il centro ricco e i quartieri esterni.",
+        "mots_cles": [
+          { "mot": "segregazione spaziale", "variantes": ["periferie", "automobile"], "poids": 0.5 },
+          { "mot": "inquinamento", "variantes": ["traffico", "prive di servizi"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "In che cosa consiste il modello della 'città dei quindici minuti' ideato da Carlos Moreno nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Prevede che ogni abitante possa raggiungere a piedi o in bici entro quindici minuti da casa scuola, medico, parco, negozi e cultura in qualsiasi quartiere viva.",
+        "mots_cles": [
+          { "mot": "a piedi o in bicicletta", "variantes": ["quarto d'ora", "prossimità"], "poids": 0.5 },
+          { "mot": "servizi fondamentali", "variantes": ["scuole", "parchi"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Quale rischio sociale minaccia l'accessibilità delle città moderne secondo il sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "La speculazione edilizia e gli affitti brevi per i turisti fanno salire troppo i prezzi delle case, cacciando studenti e lavoratori fuori dalle città.",
+        "mots_cles": [
+          { "mot": "speculazione immobiliare", "variantes": ["affitti brevi", "espulsione"], "poids": 0.6 },
+          { "mot": "privilegiati", "variantes": ["studenti", "lavoratori"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quali soluzioni concrete propone l'autore nel settimo paragrafo per garantire il diritto alla casa e l'inclusione urbana?",
+        "points": 1,
+        "reponse_modele": "Propone di costruire case popolari a prezzi bassi, limitare gli affitti turistici, portare i mezzi pubblici veloci nelle periferie e far partecipare i cittadini alle scelte.",
+        "mots_cles": [
+          { "mot": "edilizia residenziale pubblica", "variantes": ["canone calmierato", "affitti turistici"], "poids": 0.5 },
+          { "mot": "progettazione partecipata", "variantes": ["trasporto pubblico", "periferie"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "In che modo le tecnologie digitali possono migliorare l'ecologia urbana secondo il quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Attraverso reti elettriche intelligenti, sensori ambientali, trasporti pubblici elettrici e palazzi isolati che consumano meno energia e resistono al caldo.",
+        "mots_cles": [
+          { "mot": "smart grid", "variantes": ["elettrici", "efficienza energetica"], "poids": 0.6 },
+          { "mot": "impronta ecologica", "variantes": ["ondate di calore", "monitoraggio"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza il criterio conclusivo indicato nell'ultimo paragrafo per giudicare il successo della città del futuro.",
+        "points": 1,
+        "reponse_modele": "Sostiene che una città moderna non va giudicata dai grattacieli o dalla tecnologia, ma dalla sua capacità di essere verde, accogliente e accessibile a bambini, anziani e lavoratori.",
+        "mots_cles": [
+          { "mot": "non grattacieli", "variantes": ["sensori", "casa comune"], "poids": 0.5 },
+          { "mot": "bambino all'anziano", "variantes": ["accessibile", "dignità"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'espressione 'canone calmierato' nel settimo paragrafo ('investire massicciamente nell'edilizia residenziale pubblica e sociale a canone calmierato').",
+        "points": 1,
+        "reponse_modele": "Indica un prezzo d'affitto controllato e fissato per legge a un livello basso e accessibile, inferiore rispetto ai prezzi liberi del mercato immobiliare.",
+        "mots_cles": [
+          { "mot": "affitto basso", "variantes": ["controllato", "accessibile"], "poids": 0.7 },
+          { "mot": "inferiore al mercato", "variantes": ["legge", "prezzo"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'trasporti pubblici elettrici intermodali' nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Indica sistemi di trasporto ecologici integrati tra loro — come treni, metropolitane, autobus e biciclette condivise — che permettono di spostarsi facilmente cambiando mezzo.",
+        "mots_cles": [
+          { "mot": "integrati tra loro", "variantes": ["mezzi diversi", "collegati"], "poids": 0.6 },
+          { "mot": "spostarsi", "variantes": ["ecologici", "treni"], "poids": 0.4 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-093b",
+    "id2": "C1-093b",
+    "titre": "L'insoddisfazione programmata: la crisi del modello consumistico e la ricerca di nuovi stili di vita",
+    "titre2": "Esercizio 93",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-093b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-093b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Per gran parte della seconda metà del Novecento, il patto sociale implicito delle democrazie occidentali si è fondato su una promessa seducente: l'espansione continua dei consumi individuali come garanzia universale di benessere, emancipazione e stabilità politica. In Italia, gli anni del miracolo economico trasformarono rapidamente una società prevalentemente agricola e parsimoniosa in una società dei consumi di massa, portando nelle case beni fino ad allora inaccessibili. Eppure, a distanza di decenni, questo modello consumistico attraversa oggi una crisi profonda che è simultaneamente ecologica, economica ed esistenziale.",
+      "Come aveva già denunciato con straordinaria lucidità profetica Pier Paolo Pasolini negli anni Settanta nei suoi 'Scritti corsari', il consumismo moderno non si limita a soddisfare bisogni materiali oggettivi, ma si trasforma in una vera e propria ideologia totalizzante che plasma i desideri, omologa i comportamenti e riduce il valore delle persone alla loro capacità di acquisto. A differenza delle dittature politiche tradizionali che reprimono dall'esterno, la società dei consumi seduce dall'interno, alimentando un'insoddisfazione perenne affinché il ciclo della domanda non si arresti mai.",
+      "Su questa stessa linea critica, i sociologi Jean Baudrillard e Zygmunt Bauman hanno mostrato come nell'economia contemporanea gli oggetti vengano acquistati sempre meno per la loro utilità pratica durevole e sempre più per il loro valore simbolico effimero di status sociale. Attraverso i meccanismi dell'obsolescenza programmata — sia tecnica sia estetica, come dimostra il fenomeno del 'fast fashion' — le merci nascono già destinate a essere scartate dopo pochi mesi, trasformando i cittadini in consumatori compulsivi costretti a inseguire novità subito superate.",
+      "Sul piano ecologico, la compatibilità di questo stile di vita con i limiti fisici della biosfera risulta ormai definitivamente smentita dai fatti. Se l'intera popolazione mondiale adottasse i livelli attuali di consumo energetico e materiale dei Paesi occidentali, sarebbero necessari diversi pianeti Terra per rigenerare le risorse estratte e assorbire i rifiuti prodotti.",
+      "Al contempo, anche sul piano psicologico ed economico emerge una crescente disillusione. L'erosione del potere d'acquisto dei ceti medi e giovanili, unita alla consapevolezza che l'accumulo frenetico di beni materiali non colma il vuoto relazionale né l'ansia esistenziale, sta spingendo fasce sempre più ampie della popolazione europea a mettere in discussione l'equazione tra 'avere di più' e 'vivere meglio'.",
+      "Nascono così dal basso esperienze concrete di transizione culturale verso stili di vita più sobri, consapevoli e solidali: dai gruppi di acquisto solidale che sostengono l'agricoltura biologica locale alle reti di scambio, riparazione e riutilizzo ('repair café'), fino alla scelta del turismo lento, della mobilità ciclistica e della riduzione volontaria degli sprechi.",
+      "Tuttavia, affinché questi nuovi stili di vita non restino una scelta elitaria riservata a pochi cittadini benestanti e istruiti, occorre accompagnarli con politiche pubbliche strutturali che rendano i beni durevoli, il cibo sano e i trasporti collettivi economicamente più convenienti rispetto ai prodotti usa e getta.",
+      "In definitiva, superare la crisi del modello consumistico non significa rinunciare alla gioia del vivere o tornare a una povertà ascetica, bensì scoprire una nuova arte dell'abbondanza qualitativa: possedere meno oggetti superflui per guadagnare più tempo libero, relazioni più autentiche e un pianeta finalmente respirabile."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale meccanismo psicologico e culturale del consumismo viene denunciato da Pier Paolo Pasolini nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Spiega che il consumismo non risponde a bisogni reali, ma crea continuamente nuovi desideri artificiali e insoddisfazione per spingere le persone a comprare senza fine.",
+        "mots_cles": [
+          { "mot": "insoddisfazione perenne", "variantes": ["desideri", "non bisogni"], "poids": 0.6 },
+          { "mot": "capacità di acquisto", "variantes": ["omologa", "ideologia"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Perché oggi gli oggetti vengono sostituiti così rapidamente secondo Jean Baudrillard e Zygmunt Bauman nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché non si comprano più per la loro durata pratica, ma per mostrare uno status simbolico passeggero, aggravato da prodotti fatti apposta per rompersi o passare di moda presto.",
+        "mots_cles": [
+          { "mot": "valore simbolico", "variantes": ["status sociale", "non utilità"], "poids": 0.5 },
+          { "mot": "obsolescenza programmata", "variantes": ["fast fashion", "scartate"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Quale dato ecologico dimostra l'insostenibilità del modello consumistico occidentale nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Se tutti gli abitanti della Terra consumassero quanto i cittadini occidentali, non basterebbe un solo pianeta per fornire risorse e smaltire i rifiuti.",
+        "mots_cles": [
+          { "mot": "diversi pianeti", "variantes": ["limiti fisici", "intera popolazione"], "poids": 0.6 },
+          { "mot": "risorse estratte", "variantes": ["rifiuti", "biosfera"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Quali pratiche concrete stanno emergendo nella società per superare il consumismo secondo il sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Si diffondono i gruppi di acquisto solidale per il cibo locale, i laboratori per riparare gli oggetti rotti, l'uso della bicicletta e il turismo lento.",
+        "mots_cles": [
+          { "mot": "gruppi di acquisto solidale", "variantes": ["riparazione", "riutilizzo"], "poids": 0.6 },
+          { "mot": "turismo lento", "variantes": ["mobilità ciclistica", "sprechi"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Che cosa occorre fare secondo il settimo paragrafo affinché gli stili di vita ecologici non restino un privilegio solo per i ricchi?",
+        "points": 1,
+        "reponse_modele": "Servono leggi e aiuti pubblici che rendano il cibo sano, gli oggetti durevoli e i mezzi pubblici più economici rispetto ai prodotti usa e getta.",
+        "mots_cles": [
+          { "mot": "politiche pubbliche", "variantes": ["non elitaria", "convenienti"], "poids": 0.6 },
+          { "mot": "non usa e getta", "variantes": ["durevoli", "cibo sano"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Quali fattori economici e psicologici alimentano la crisi del consumismo anche tra i ceti medi e i giovani nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "La diminuzione degli stipendi reali e la scoperta che comprare tante cose non elimina la solitudine né l'ansia per il futuro.",
+        "mots_cles": [
+          { "mot": "potere d'acquisto", "variantes": ["erosione", "ceti medi"], "poids": 0.5 },
+          { "mot": "non colma il vuoto", "variantes": ["relazionale", "ansia"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza il concetto di 'abbondanza qualitativa' proposto nell'ultima frase del testo.",
+        "points": 1,
+        "reponse_modele": "Significa vivere meglio non accumulando oggetti inutili, ma guadagnando tempo libero, rapporti umani veri e un ambiente naturale sano.",
+        "mots_cles": [
+          { "mot": "meno oggetti superflui", "variantes": ["non povertà", "vivere"], "poids": 0.5 },
+          { "mot": "tempo libero", "variantes": ["relazioni", "pianeta respirabile"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'aggettivo 'parsimoniosa' nella prima frase del testo ('trasformarono rapidamente una società prevalentemente agricola e parsimoniosa').",
+        "points": 1,
+        "reponse_modele": "Indica una società sobria, moderata e attenta a risparmiare le risorse, che evita gli sprechi e le spese inutili.",
+        "mots_cles": [
+          { "mot": "sobria", "variantes": ["risparmiare", "moderata"], "poids": 0.7 },
+          { "mot": "evita sprechi", "variantes": ["attenta", "spese"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'povertà ascetica' nell'ultima frase del testo ('non significa rinunciare alla gioia del vivere o tornare a una povertà ascetica')?",
+        "points": 1,
+        "reponse_modele": "Indica una rinuncia rigida e severa a ogni piacere materiale e comodità della vita, tipica della disciplina rigorosa degli eremiti o dei monaci.",
+        "mots_cles": [
+          { "mot": "rinuncia rigida", "variantes": ["severa", "piaceri"], "poids": 0.6 },
+          { "mot": "comodità", "variantes": ["monaci", "sacrificio"], "poids": 0.4 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-094b",
+    "id2": "C1-094b",
+    "titre": "Chi racconta il mondo lo governa: il potere della narrazione nella costruzione della realtà",
+    "titre2": "Esercizio 94",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-094b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-094b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "L'essere umano non abita mai il mondo fisico in modo puramente immediato e oggettivo: fin dalle prime pitture rupestri e dai miti orali dell'antichità, la nostra specie ha compreso la realtà organizzando gli eventi sparsi dell'esperienza entro trame narrative dotate di un inizio, di uno sviluppo e di un significato morale. Come ha efficacemente osservato lo studioso americano Jonathan Gottschall definendo l'uomo 'l'animale che racconta storie', la narrazione non rappresenta soltanto un passatempo letterario, bensì la struttura cognitiva primaria attraverso cui diamo senso a noi stessi, alla storia e alla comunità politica.",
+      "Proprio per questa ragione antica quanto la civiltà, il controllo delle narrazioni collettive ha sempre costituito una delle leve fondamentali del potere. Chi riesce a imporre la propria cornice narrativa ('framing') su un evento storico, una crisi economica o un fenomeno sociale determina infatti quali fatti appaiano rilevanti, chi venga percepito come vittima o come minaccia e quali soluzioni politiche risultino naturali o addirittura inevitabili.",
+      "Come aveva lucidamente analizzato il semiologo francese Roland Barthes nei suoi celebri 'Miti d'oggi', l'operazione ideologica più efficace di una narrazione dominante consiste nel trasformare costruzioni storiche e interessi particolari in apparenti verità naturali e indiscutibili. Quando una determinata visione dell'economia, dei ruoli di genere o della sicurezza nazionale viene ripetuta quotidianamente attraverso i media, il cinema e il linguaggio politico, essa finisce per essere interiorizzata dai cittadini come semplice 'buon senso'.",
+      "Nell'era contemporanea dominata dai social network e dal marketing politico, la tecnica dello 'storytelling' ha raggiunto un livello di pervasività e sofisticazione senza precedenti. La psicologia cognitiva dimostra infatti che le storie emotivamente coinvolgenti attivano aree cerebrali legate all'empatia e all'identificazione assai più efficacemente dei dati statistici astratti, rendendo spesso una narrazione suggestiva ma infondata più persuasiva di una rigorosa dimostrazione scientifica.",
+      "Questa potenza seduttiva del racconto comporta rischi evidenti per la salute delle democrazie contemporanee. Attraverso narrazioni cospirative semplificate, mitologie nazionalistiche nostalgiche o campagne mediatiche che trasformano problemi sociali complessi in melodrammi emotivi con un unico colpevole da punire, la comunicazione manipolatoria può oscurare le cause strutturali delle ingiustizie e paralizzare il ragionamento critico.",
+      "Al contempo, tuttavia, la narrazione possiede anche una straordinaria forza emancipatrice quando restituisce voce a chi è stato storicamente escluso dal racconto ufficiale. Dai diari delle donne e delle classi lavoratrici fino alla letteratura post-coloniale e alle testimonianze dei sopravvissuti ai totalitarismi, raccontare la propria storia dall'interno ha permesso a milioni di individui di rompere il silenzio, smascherare i pregiudizi dominanti e conquistare dignità politica.",
+      "Sviluppare una cittadinanza matura nell'epoca dello storytelling permanente richiede pertanto di coltivare una solida 'alfabetizzazione narrativa': imparare a leggere dietro le quinte di ogni racconto mediatico o politico, chiedendosi sempre chi parla, da quale posizione di interesse, quali elementi vengono messi in luce e quali invece restano deliberatamente nell'ombra.",
+      "In definitiva, poiché non possiamo smettere di abitare le storie senza rinunciare alla nostra umanità, la vera libertà intellettuale consiste nel non subire passivamente le narrazioni altrui, bensì nel diventare lettori critici e co-autori consapevoli dei racconti con cui immaginiamo il futuro comune."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale funzione primaria svolge la narrazione per l'essere umano secondo Jonathan Gottschall nel primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Non è solo un passatempo, ma il modo naturale con cui il cervello umano ordina gli eventi della vita dando loro un significato personale e sociale.",
+        "mots_cles": [
+          { "mot": "struttura cognitiva", "variantes": ["senso", "non passatempo"], "poids": 0.6 },
+          { "mot": "organizzando", "variantes": ["trame narrative", "esperienza"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Che cosa riesce a determinare chi controlla la cornice narrativa ('framing') di un evento secondo il secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Decide quali fatti sembrino importanti, chi venga giudicato buono o colpevole e quali scelte politiche appaiano inevitabili agli occhi dei cittadini.",
+        "mots_cles": [
+          { "mot": "rilevanti", "variantes": ["vittima", "minaccia"], "poids": 0.5 },
+          { "mot": "soluzioni", "variantes": ["inevitabili", "cornice narrativa"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "In che modo una narrazione ideologica diventa efficace secondo Roland Barthes nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Ripetendo continuamente certe idee nei media e nella cultura finché le persone smettono di metterle in dubbio e le scambiano per verità naturali e ovvie.",
+        "mots_cles": [
+          { "mot": "verità naturali", "variantes": ["buon senso", "interiorizzata"], "poids": 0.6 },
+          { "mot": "interessi particolari", "variantes": ["costruzioni storiche", "indiscutibili"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Perché una storia emotiva risulta spesso più convincente dei numeri scientifici secondo il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché le storie coinvolgono subito le emozioni e l'empatia del cervello umano molto più delle statistiche fredde e astratte.",
+        "mots_cles": [
+          { "mot": "empatia", "variantes": ["emotivamente", "identificazione"], "poids": 0.6 },
+          { "mot": "non dati statistici", "variantes": ["persuasiva", "scientifica"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quale funzione positiva ed emancipatrice può svolgere invece il racconto secondo il sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Permette alle minoranze, alle donne, ai lavoratori e alle vittime della storia di raccontare la propria verità, abbattendo pregiudizi e ottenendo diritti.",
+        "mots_cles": [
+          { "mot": "restituisce voce", "variantes": ["esclusi", "donne"], "poids": 0.5 },
+          { "mot": "smascherare i pregiudizi", "variantes": ["dignità politica", "silenzio"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Che cosa significa praticare l''alfabetizzazione narrativa' suggerita nel settimo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Significa analizzare criticamente ogni discorso politico o mediatico chiedendosi chi lo ha costruito, con quali interessi e quali fatti sta nascondendo.",
+        "mots_cles": [
+          { "mot": "dietro le quinte", "variantes": ["chi parla", "interesse"], "poids": 0.6 },
+          { "mot": "nell'ombra", "variantes": ["deliberatamente", "chiedendosi"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza la conclusione dell'ultimo paragrafo riguardo al modo migliore per esercitare la propria libertà intellettuale.",
+        "points": 1,
+        "reponse_modele": "Sostiene che non possiamo vivere senza racconti, ma per essere liberi dobbiamo analizzarli con spirito critico e contribuire attivamente a scrivere storie migliori.",
+        "mots_cles": [
+          { "mot": "non subire passivamente", "variantes": ["lettori critici", "altrui"], "poids": 0.5 },
+          { "mot": "co-autori consapevoli", "variantes": ["futuro comune", "libertà"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'espressione 'leggere dietro le quinte' nel settimo paragrafo ('imparare a leggere dietro le quinte di ogni racconto mediatico').",
+        "points": 1,
+        "reponse_modele": "Indica la capacità di andare oltre le apparenze superficiali di un messaggio per scoprire i meccanismi nascosti, gli autori e gli scopi reali che lo hanno prodotto.",
+        "mots_cles": [
+          { "mot": "oltre le apparenze", "variantes": ["meccanismi nascosti", "scoprire"], "poids": 0.6 },
+          { "mot": "scopi reali", "variantes": ["interessi", "superficiali"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica il termine 'melodrammi' nel quinto paragrafo ('trasformano problemi sociali complessi in melodrammi emotivi con un unico colpevole')?",
+        "points": 1,
+        "reponse_modele": "Indica rappresentazioni teatrali ed esagerate che puntano tutto sulle emozioni facili, sulle lacrime e sullo scontro semplice tra buoni e cattivi.",
+        "mots_cles": [
+          { "mot": "esagerate", "variantes": ["emozioni facili", "teatrali"], "poids": 0.6 },
+          { "mot": "buoni e cattivi", "variantes": ["semplificate", "sentimentalismo"], "poids": 0.4 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-095b",
+    "id2": "C1-095b",
+    "titre": "Oltre il profitto degli azionisti: la responsabilità delle multinazionali verso le comunità locali",
+    "titre2": "Esercizio 95",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-095b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-095b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Per oltre mezzo secolo, la dottrina economica neoliberale formulata celebremente da Milton Friedman nel 1970 ha sostenuto che l'unica responsabilità sociale di un'impresa consiste nell'aumentare i propri profitti entro i limiti formali della legge. Nell'era della globalizzazione finanziaria, tuttavia, quando i bilanci delle grandi multinazionali superano il Prodotto Interno Lordo di interi Stati sovrani e le loro catene del valore attraversano decine di Paesi, questa visione riduttiva appare non soltanto moralmente insostenibile, ma anche pericolosa per la stabilità sociale ed ecologica dei territori.",
+      "Operando attraverso reti complesse di filiali estere, subappaltatori e fornitori sparsi nei Paesi a basso costo del lavoro, molte grandi imprese transnazionali hanno potuto per decenni beneficiare dei vantaggi della produzione globale eludendo al contempo la responsabilità diretta per le violazioni ambientali e sindacali avvenute lungo la filiera. Dalla deforestazione intensiva e dall'inquinamento delle falde acquifere fino allo sfruttamento della manodopera nei settori tessile ed estrattivo, il prezzo invisibile dei beni a basso costo consumati in Occidente viene spesso pagato dalle comunità locali del Sud del mondo.",
+      "Un analogo squilibrio si osserva frequentemente anche nei Paesi europei quando un grande gruppo industriale o logistico decide improvvisamente di delocalizzare uno stabilimento produttivo ancora redditizio verso aree con fiscalità più favorevole, lasciando interi distretti industriali privi di occupazione e lacerando il tessuto sociale costruito in generazioni di lavoro.",
+      "Altrettanto critica risulta la questione dell'elusione fiscale internazionale praticata attraverso il trasferimento contabile dei profitti verso giurisdizioni a fiscalità privilegiata ('paradisi fiscali'). Sottraendo miliardi di euro di gettito fiscale ai Paesi in cui operano concretamente e utilizzano infrastrutture pubbliche, scuole e ospedali, molte multinazionali indeboliscono le risorse necessarie per finanziare lo Stato sociale delle comunità locali.",
+      "Di fronte all'insufficienza dei codici etici aziendali volontari — spesso utilizzati come semplici strumenti di pubbliche relazioni per migliorare la reputazione del marchio senza modificare le pratiche reali — la comunità internazionale e l'Unione Europea hanno avviato negli ultimi anni una svolta normativa storica.",
+      "Ispirandosi ai Principi Guida delle Nazioni Unite su Imprese e Diritti Umani elaborati dal giurista John Ruggie, la nuova direttiva europea sul dovere di diligenza delle imprese ai fini della sostenibilità ('Corporate Sustainability Due Diligence Directive') impone finalmente alle grandi aziende l'obbligo giuridico vincolante di prevenire, attenuare e risarcire gli impatti negativi sui diritti umani e sull'ambiente lungo l'intera catena globale di fornitura.",
+      "Affinché questa responsabilità aziendale diventi autentica e duratura, occorre tuttavia affiancare alle sanzioni legali un nuovo modello di governance condivisa: coinvolgere i sindacati, le amministrazioni locali e le associazioni civiche nelle scelte strategiche che incidono sul territorio, e legare gli incentivi pubblici al mantenimento dell'occupazione e al rispetto ambientale.",
+      "In definitiva, un'impresa transnazionale non è un'entità astratta sospesa nel vuoto finanziario, bensì un attore sociale radicato in territori vivi: la sua legittimità futura dipenderà dalla capacità di sostituire una logica predatoria 'mordi e fuggi' con un'alleanza trasparente e duratura con le comunità e gli ecosistemi che ne rendono possibile la prosperità."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale tesi economica formulata da Milton Friedman nel 1970 viene criticata nel primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Smentisce l'idea che un'azienda debba preoccuparsi soltanto di aumentare i guadagni dei propri azionisti ignorando gli effetti sociali e ambientali.",
+        "mots_cles": [
+          { "mot": "aumentare i propri profitti", "variantes": ["unica responsabilità", "Friedman"], "poids": 0.6 },
+          { "mot": "insostenibile", "variantes": ["territori", "riduttiva"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "In che modo molte multinazionali hanno evitato per anni le responsabilità lungo le loro filiere globali secondo il secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Affidando la produzione a fornitori e subappaltatori nei Paesi poveri, approfittavano dei bassi costi scaricando su quelle comunità l'inquinamento e lo sfruttamento.",
+        "mots_cles": [
+          { "mot": "subappaltatori", "variantes": ["fornitori", "basso costo"], "poids": 0.5 },
+          { "mot": "violazioni ambientali", "variantes": ["sfruttamento", "eludendo"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Quali conseguenze sociali provocano le delocalizzazioni improvvise anche in Europa secondo il terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Quando un'azienda chiude una fabbrica sana per spostarla dove si pagano meno tasse, distrugge migliaia di posti di lavoro e rovina intere comunità locali.",
+        "mots_cles": [
+          { "mot": "delocalizzare", "variantes": ["fiscalità", "occupazione"], "poids": 0.5 },
+          { "mot": "tessuto sociale", "variantes": ["distretti", "lacerando"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Perché l'elusione fiscale nei 'paradisi fiscali' danneggia direttamente i cittadini dei Paesi in cui le aziende operano nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché le multinazionali usano strade, scuole e ospedali pubblici ma non pagano le tasse dovute, togliendo soldi allo Stato sociale e ai servizi per i cittadini.",
+        "mots_cles": [
+          { "mot": "gettito fiscale", "variantes": ["sottraendo", "paradisi fiscali"], "poids": 0.6 },
+          { "mot": "Stato sociale", "variantes": ["infrastrutture pubbliche", "ospedali"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Che cosa stabilisce di nuovo la direttiva europea sul dovere di diligenza ('Due Diligence') citata nel sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Obbliga legalmente le grandi aziende a controllare, prevenire e risarcire i danni ambientali e le violazioni dei diritti umani commessi anche dai loro fornitori esteri.",
+        "mots_cles": [
+          { "mot": "obbligo giuridico", "variantes": ["vincolante", "risarcire"], "poids": 0.6 },
+          { "mot": "catena globale", "variantes": ["diritti umani", "ambiente"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Perché i semplici codici etici volontari delle aziende si sono rivelati insufficienti secondo il quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché senza leggi obbligatorie servivano spesso solo a fare bella figura nella pubblicità senza cambiare davvero il modo inquinante o ingiusto di produrre.",
+        "mots_cles": [
+          { "mot": "pubbliche relazioni", "variantes": ["reputazione", "volontari"], "poids": 0.6 },
+          { "mot": "non modificare", "variantes": ["pratiche reali", "marchio"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza la contrapposizione finale nell'ultimo paragrafo tra una logica 'mordi e fuggi' e un'alleanza con i territori.",
+        "points": 1,
+        "reponse_modele": "Sostiene che le grandi imprese non possono sfruttare rapidamente un territorio e poi abbandonarlo, ma devono collaborare stabilmente rispettando i lavoratori e la natura.",
+        "mots_cles": [
+          { "mot": "non predatoria", "variantes": ["mordi e fuggi", "vuoto finanziario"], "poids": 0.5 },
+          { "mot": "alleanza", "variantes": ["comunità", "ecosistemi"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato del termine 'elusione fiscale' nel quarto paragrafo ('la questione dell'elusione fiscale internazionale praticata attraverso il trasferimento contabile').",
+        "points": 1,
+        "reponse_modele": "Indica l'uso di espedienti contabili e scappatoie legali per ridurre artificialmente o azzerare le tasse da pagare nello Stato in cui si producono i guadagni.",
+        "mots_cles": [
+          { "mot": "ridurre le tasse", "variantes": ["scappatoie", "espedienti"], "poids": 0.6 },
+          { "mot": "guadagni", "variantes": ["contabili", "pagare"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'falde acquifere' nel secondo paragrafo ('dall'inquinamento delle falde acquifere')?",
+        "points": 1,
+        "reponse_modele": "Indica i depositi e i corsi d'acqua naturali presenti nel sottosuolo da cui si estrae l'acqua potabile e per l'irrigazione.",
+        "mots_cles": [
+          { "mot": "acqua nel sottosuolo", "variantes": ["depositi", "sotterranee"], "poids": 0.7 },
+          { "mot": "potabile", "variantes": ["naturale", "irrigazione"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+   {
+    "id": "C1-096b",
+    "id2": "C1-096b",
+    "titre": "L'intreccio inscindibile: la trasformazione dei rapporti tra uomo, natura e tecnologia",
+    "titre2": "Esercizio 96",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-096b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-096b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Per oltre tre secoli, la modernità occidentale si è edificata attorno a una separazione concettuale netta tra tre sfere ritenute autonome: da un lato il soggetto umano dotato di ragione e volontà, dall'altro la natura concepita come un insieme passivo di leggi meccaniche e risorse inerti da dominare, e infine la tecnologia intesa come uno strumento neutrale interposto tra l'uomo e l'ambiente. Oggi, nell'epoca dell'emergenza ecologica planetaria e della rivoluzione digitale e biotecnologica, questa tripartizione rassicurante appare definitivamente crollata, costringendoci a ripensare l'intreccio profondo che lega umanità, biosfera e tecnica.",
+      "Alle origini della Rivoluzione scientifica, filosofi come Francis Bacon e René Descartes avevano celebrato il sapere tecnico-scientifico come il mezzo destinato a rendere gli esseri umani 'padroni e possessori della natura'. Questa visione strumentale ha indubbiamente alimentato conquiste straordinarie nel campo della medicina, dell'agricoltura e delle comunicazioni; tuttavia, essa ha anche favorito un'illusione pericolosa: l'idea che la specie umana possa sottrarsi impunemente ai vincoli biologici ed ecologici della Terra.",
+      "Come aveva già avvertito il filosofo tedesco Martin Heidegger nella celebre conferenza 'La questione della tecnica', la tecnologia moderna non è mai un semplice utensile inerte nelle nostre mani, bensì un modo complessivo di disvelare e organizzare il mondo che tende a ridurre l'intera realtà — dai fiumi alle foreste, fino allo stesso essere umano — a un 'fondo' di energia e dati disponibili per lo sfruttamento illimitato.",
+      "Su un versante complementare, il sociologo e filosofo francese Bruno Latour ha mostrato nei suoi studi sull'ecologia politica come nel XXI secolo sia ormai impossibile tracciare un confine netto tra ciò che è puramente 'naturale' e ciò che è 'artificiale'. Dal clima atmosferico modificato dalle emissioni industriali fino alle biotecnologie genetiche e alle reti satellitari che avvolgono il pianeta, viviamo immersi in sistemi ibridi socio-tecnico-naturali in cui ogni azione tecnica produce retroazioni ecologiche immediate.",
+      "Altrettanto significativa è la riflessione della filosofa Donna Haraway sull'intreccio tra organismi viventi e artefatti tecnologici: riconoscere che l'essere umano non è un sovrano isolato al di sopra della creazione, bensì un nodo interdipendente entro una rete complessa di specie viventi e infrastrutture tecniche, impone di abbandonare tanto l'arroganza tecnocratica quanto il mito romantico di una natura vergine intatta.",
+      "Particolarmente promettente appare oggi l'emergere di un nuovo paradigma progettuale noto come 'biomimetica' e 'tecnologia rigenerativa'. Anziché progettare macchine e processi industriali che impongono forza bruta contro gli equilibri ecosistemici, scienziati e ingegneri studiano sempre più spesso le soluzioni evolutive elaborate in miliardi di anni dalla natura stessa — dalla fotosintesi artificiale ai materiali autoriparanti — per creare tecnologie leggere, circolari e compatibili con la vita.",
+      "Tuttavia, affinché l'innovazione tecnologica diventi una reale alleata della rigenerazione ecologica anziché un acceleratore dello sfruttamento minerario ed energetico, occorre sottoporre ogni grande scelta tecnologica a una valutazione rigorosa del suo intero ciclo di vita e del suo impatto sulla biodiversità.",
+      "In definitiva, la sfida filosofica e civile del nostro tempo consiste nel superare sia il delirio di onnipotenza tecnologica sia la nostalgia anti-moderna: imparare ad abitare la Terra con umiltà, sapienza tecnica e rispetto fraterno per ogni forma di vita con cui condividiamo questo fragile pianeta."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale visione moderna del rapporto tra uomo, natura e tecnologia viene smentita nel primo e nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Smentisce l'idea che l'uomo sia il padrone assoluto di una natura passiva e che la tecnologia sia solo uno strumento neutro privo di conseguenze ambientali.",
+        "mots_cles": [
+          { "mot": "padroni e possessori", "variantes": ["separazione", "strumentale"], "poids": 0.5 },
+          { "mot": "non neutrale", "variantes": ["vincoli biologici", "crollata"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Che cosa denuncia Martin Heidegger riguardo all'essenza della tecnica moderna nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Avverte che la tecnica moderna non è un semplice strumento neutro, ma una mentalità che riduce tutta la natura e persino l'uomo a risorse da sfruttare senza limiti.",
+        "mots_cles": [
+          { "mot": "non semplice utensile", "variantes": ["organizzare il mondo", "disvelare"], "poids": 0.5 },
+          { "mot": "fondo", "variantes": ["sfruttamento illimitato", "energia"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Perché secondo Bruno Latour nel quarto paragrafo non esiste più una divisione netta tra 'naturale' e 'artificiale'?",
+        "points": 1,
+        "reponse_modele": "Perché l'attività umana ha ormai trasformato il clima, i geni e l'atmosfera, creando un sistema unico in cui natura e tecnologia si influenzano continuamente.",
+        "mots_cles": [
+          { "mot": "ibridi", "variantes": ["socio-tecnico-naturali", "confine netto"], "poids": 0.6 },
+          { "mot": "retroazioni", "variantes": ["clima", "modificato"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Quale duplice illusione invita ad abbandonare la filosofa Donna Haraway nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Invita a superare sia la presunzione di dominare tutto con la tecnologia sia il sogno irrealistico di tornare a una natura selvaggia del tutto priva dell'uomo.",
+        "mots_cles": [
+          { "mot": "arroganza tecnocratica", "variantes": ["non sovrano", "interdipendente"], "poids": 0.5 },
+          { "mot": "natura vergine", "variantes": ["mito romantico", "specie viventi"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "In che cosa consiste il nuovo approccio della 'biomimetica' illustrato nel sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Consiste nel progettare tecnologie ecologiche e sostenibili imitando i meccanismi intelligenti sviluppati dagli organismi naturali in milioni di anni.",
+        "mots_cles": [
+          { "mot": "soluzioni evolutive", "variantes": ["imitando", "natura stessa"], "poids": 0.6 },
+          { "mot": "circolari", "variantes": ["fotosintesi", "compatibili"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Quale condizione è necessaria affinché la tecnologia aiuti davvero l'ecologia secondo il settimo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Occorre valutare con rigore tutti i costi ambientali dell'intero ciclo di vita di ogni nuova invenzione, dall'estrazione dei minerali fino allo smaltimento.",
+        "mots_cles": [
+          { "mot": "ciclo di vita", "variantes": ["valutazione", "intero"], "poids": 0.6 },
+          { "mot": "biodiversità", "variantes": ["minerario", "impatto"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza la sintesi filosofica conclusiva proposta dall'autore nell'ultimo paragrafo.",
+        "points": 1,
+        "reponse_modele": "Invita a evitare sia l'illusione di onnipotenza tecnologica sia il rifiuto del progresso, usando la scienza con umiltà e rispetto per tutti gli esseri viventi.",
+        "mots_cles": [
+          { "mot": "non onnipotenza", "variantes": ["non nostalgia", "anti-moderna"], "poids": 0.5 },
+          { "mot": "umiltà", "variantes": ["rispetto fraterno", "forma di vita"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato del termine 'retroazioni' nel quarto paragrafo ('in cui ogni azione tecnica produce retroazioni ecologiche immediate').",
+        "points": 1,
+        "reponse_modele": "Indica le reazioni e gli effetti di ritorno che un intervento umano provoca sull'ambiente e che a loro volta ricadono sull'uomo stesso.",
+        "mots_cles": [
+          { "mot": "effetti di ritorno", "variantes": ["reazioni", "risposte"], "poids": 0.7 },
+          { "mot": "ambiente", "variantes": ["ricadono", "conseguenze"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'forza bruta' nel sesto paragrafo ('che impongono forza bruta contro gli equilibri ecosistemici')?",
+        "points": 1,
+        "reponse_modele": "Indica un uso violento, massiccio e cieco dell'energia meccanica o industriale che distrugge gli equilibri naturali senza intelligenza né rispetto.",
+        "mots_cles": [
+          { "mot": "violento", "variantes": ["cieco", "massiccio"], "poids": 0.6 },
+          { "mot": "distrugge", "variantes": ["energia", "senza rispetto"], "poids": 0.4 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-097b",
+    "id2": "C1-097b",
+    "titre": "La vigilanza dei cittadini attivi: il ruolo della società civile nella difesa dei diritti fondamentali",
+    "titre2": "Esercizio 97",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-097b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-097b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Nelle democrazie costituzionali contemporanee, la tutela dei diritti fondamentali viene spesso affidata nel discorso pubblico esclusivamente all'azione delle istituzioni rappresentative, delle corti di giustizia e delle carte costituzionali. Eppure, la storia politica europea e mondiale dimostra che le leggi e le istituzioni, per quanto sapientemente progettate, restano involucri fragili qualora non siano costantemente animate, controllate e difese dalla partecipazione attiva della società civile.",
+      "Come aveva già intuito nell'Ottocento il pensatore francese Alexis de Tocqueville osservando la giovane democrazia americana, la vitalità delle associazioni libere, dei comitati civici e delle organizzazioni indipendenti costituisce l'argine più efficace contro due derive opposte ma ugualmente pericolose: da un lato l'onnipotenza centralistica dello Stato, dall'altro l'isolamento individualistico dei cittadini ripiegati esclusivamente sui propri interessi privati.",
+      "Nel corso del Novecento e del XXI secolo, quasi tutte le grandi conquiste civili e sociali — dall'estensione del suffragio universale e dai diritti dei lavoratori fino all'uguaglianza di genere, alla tutela ambientale e al riconoscimento dei diritti delle minoranze — non sono state concesse spontaneamente dall'alto dai governi in carica, bensì conquistate attraverso l'impegno tenace di movimenti civici, sindacati, associazioni umanitarie e reti di volontariato.",
+      "Oltre alla funzione propositiva di estensione dei diritti, la società civile svolge un ruolo insostituibile di 'sentinella democratica' e di controllo critico sull'operato dei poteri pubblici ed economici. Attraverso l'osservazione indipendente delle condizioni carcerarie, il monitoraggio della trasparenza amministrativa, la denuncia degli abusi ambientali e l'assistenza legale alle persone più vulnerabili, le organizzazioni non governative e i gruppi civici portano alla luce violazioni che altrimenti resterebbero occultate.",
+      "Proprio per la scomodità di questo sguardo critico, negli ultimi anni si assiste in numerose regioni del mondo — e talvolta persino all'interno di democrazie consolidate — a un preoccupante restringimento dello 'spazio civico'. Normative restrittive sui finanziamenti alle associazioni indipendenti, campagne mediatiche di delegittimazione contro le organizzazioni umanitarie che soccorrono i migranti o difendono l'ambiente e l'uso intimidatorio delle azioni giudiziarie mirano a indebolire la capacità di vigilanza dei cittadini organizzati.",
+      "Un'ulteriore sfida interna alla stessa società civile contemporanea riguarda la necessità di preservare la propria autonomia morale e finanziaria rispetto tanto ai governi quanto ai grandi gruppi economici privati, evitando di trasformarsi in una semplice stampella assistenziale che supplisce alle ritirate dello Stato sociale senza metterne in discussione le cause politiche.",
+      "Rafforzare il ruolo della società civile nella difesa dei diritti fondamentali richiede dunque un quadro giuridico abilitante e trasparente: garantire la libertà di associazione e di manifestazione pacifica, proteggere giuridicamente i difensori dei diritti umani e gli informatori civici ('whistleblowers'), e creare canali istituzionali stabili di consultazione pubblica.",
+      "In definitiva, i diritti umani non sono mai acquisiti una volta per tutte come un'eredità immobile: essi vivono e resistono soltanto finché esistono cittadini liberi disposti a unirsi, a vigilare e a far sentire la propria voce ogni volta che la dignità di una persona viene minacciata."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Perché le carte costituzionali e i tribunali non bastano da soli a garantire i diritti fondamentali secondo il primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché restano strumenti deboli e formali se non ci sono cittadini attivi e associazioni che controllano continuamente le istituzioni e difendono i diritti nella realtà.",
+        "mots_cles": [
+          { "mot": "involucri fragili", "variantes": ["leggi", "istituzioni"], "poids": 0.5 },
+          { "mot": "partecipazione attiva", "variantes": ["controllate", "società civile"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Da quali due pericoli opposti proteggono le libere associazioni secondo Alexis de Tocqueville nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Proteggono sia dall'eccesso di potere autoritario dello Stato centrale sia dall'egoismo di chi pensa solo ai propri affari privati isolandosi dagli altri.",
+        "mots_cles": [
+          { "mot": "onnipotenza", "variantes": ["Stato", "centralistica"], "poids": 0.5 },
+          { "mot": "isolamento individualistico", "variantes": ["interessi privati", "ripiegati"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Che cosa dimostra la storia riguardo all'origine delle grandi conquiste civili e sociali nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Dimostra che diritti come il voto universale, la parità tra uomo e donna e le tutele sul lavoro non sono stati regalati dai governi, ma ottenuti con le lotte dei cittadini.",
+        "mots_cles": [
+          { "mot": "non concesse dall'alto", "variantes": ["governi", "spontaneamente"], "poids": 0.5 },
+          { "mot": "movimenti civici", "variantes": ["sindacati", "conquistate"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Quali attività svolge la società civile nel suo ruolo di 'sentinella democratica' secondo il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Controlla la situazione nelle carceri, verifica la trasparenza dei conti pubblici, denuncia i danni all'ambiente e offre difesa legale ai più deboli.",
+        "mots_cles": [
+          { "mot": "carcerarie", "variantes": ["trasparenza", "abusi ambientali"], "poids": 0.5 },
+          { "mot": "assistenza legale", "variantes": ["vulnerabili", "controllo critico"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "In che modo viene oggi ostacolato lo 'spazio civico' in molti Paesi secondo il quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Attraverso leggi che bloccano i fondi alle associazioni, campagne mediatiche diffamatorie contro le ONG e processi intimidatori per zittirle.",
+        "mots_cles": [
+          { "mot": "normative restrittive", "variantes": ["finanziamenti", "delegittimazione"], "poids": 0.6 },
+          { "mot": "intimidatorio", "variantes": ["giudiziarie", "ong"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Quale rischio interno deve evitare la società civile nel suo rapporto con lo Stato secondo il sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Deve evitare di perdere la propria indipendenza critica limitandosi a sostituire i servizi pubblici tagliati dallo Stato senza denunciarne le scelte politiche.",
+        "mots_cles": [
+          { "mot": "autonomia", "variantes": ["non stampella", "assistenziale"], "poids": 0.6 },
+          { "mot": "Stato sociale", "variantes": ["cause politiche", "ritirate"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza la conclusione dell'ultimo paragrafo sul carattere vivo e non definitivo dei diritti umani.",
+        "points": 1,
+        "reponse_modele": "Afferma che i diritti non restano garantiti per sempre automaticamente, ma sopravvivono solo se i cittadini restano uniti e pronti a difenderli ogni volta che vengono violati.",
+        "mots_cles": [
+          { "mot": "non acquisiti una volta per tutte", "variantes": ["eredità immobile", "sopravvivono"], "poids": 0.5 },
+          { "mot": "vigilare", "variantes": ["unirsi", "minacciata"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato della metafora 'semplice stampella assistenziale' nel sesto paragrafo ('evitando di trasformarsi in una semplice stampella assistenziale').",
+        "points": 1,
+        "reponse_modele": "Indica un aiuto volontario subordinato che si limita a coprire temporaneamente le mancanze dei servizi pubblici senza cambiare le ingiustizie strutturali.",
+        "mots_cles": [
+          { "mot": "coprire le mancanze", "variantes": ["subordinato", "aiutare"], "poids": 0.6 },
+          { "mot": "non cambiare", "variantes": ["ingiustizie", "servizi pubblici"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica il termine 'whistleblowers' nel settimo paragrafo ('proteggere giuridicamente i difensori dei diritti umani e gli informatori civici (whistleblowers)')?",
+        "points": 1,
+        "reponse_modele": "Indica dipendenti o cittadini che denunciano pubblicamente atti illeciti, corruzione o gravi pericoli per la collettività commessi all'interno di enti pubblici o aziende.",
+        "mots_cles": [
+          { "mot": "denunciano", "variantes": ["atti illeciti", "corruzione"], "poids": 0.7 },
+          { "mot": "aziende", "variantes": ["enti pubblici", "pericoli"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-098b",
+    "id2": "C1-098b",
+    "titre": "L'io e il noi nell'arena civica: la tensione tra interessi individuali e bene comune",
+    "titre2": "Esercizio 98",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-098b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-098b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Una delle tensioni più antiche e feconde del pensiero politico occidentale riguarda il difficile equilibrio tra la tutela dei diritti e degli interessi dell'individuo e la promozione del bene comune della collettività. Laddove le culture pre-moderne tendevano spesso a subordinare interamente la persona alle gerarchie della comunità o dello Stato, la modernità liberale ha giustamente rivendicato l'inviolabilità della libertà individuale contro ogni arbitrio autoritario. Eppure, negli ultimi decenni, l'esasperazione dell'individualismo proprietario rischia di capovolgere quella conquista emancipatrice, dissolvendo il senso stesso della solidarietà civica.",
+      "Nella cultura economica e mediatica dominante, infatti, l'essere umano viene frequentemente rappresentato come un 'homo oeconomicus' isolato e calcolatore, mosso esclusivamente dalla massimizzazione del proprio tornaconto materiale immediato. Secondo questa visione antropologica riduttiva, la società non sarebbe altro che una somma meccanica di individui in competizione tra loro, mentre ogni vincolo fiscale, ambientale o urbanistico posto a tutela della collettività viene percepito con sospetto come un'intrusione fastidiosa nella sfera privata.",
+      "Le conseguenze di questo ripiegamento egoistico emergono con drammatica chiarezza nella crisi dei cosiddetti 'beni comuni', un tema magistralmente approfondito nella cultura giuridica italiana dal giurista Stefano Rodotà. Dall'acqua potabile alla qualità dell'aria, dal paesaggio costiero alla sanità e all'istruzione pubblica, esistono risorse e istituzioni essenziali per la dignità umana che non possono essere ridotte né alla proprietà privata esclusiva né alla gestione burocratica opaca, poiché appartengono all'intera comunità presente e futura.",
+      "Quando prevale la logica miope dell'interesse particolare immediato — dall'evasione fiscale considerata con indulgenza come furbizia privata fino all'abusivismo edilizio o al rifiuto di misure collettive di prevenzione sanitaria ed ecologica — ogni singolo attore crede di ottenere un vantaggio individuale, ma l'esito complessivo risulta catastrofico per tutti: servizi pubblici degradati, territori devastati e sfiducia reciproca generalizzata.",
+      "Come aveva lucidamente osservato il filosofo francese Alexis de Tocqueville analizzando le virtù civiche delle democrazie, l'antidoto più efficace all'individualismo distruttivo non consiste nell'imporre un collettivismo autoritario che soffochi l'iniziativa personale, bensì nel coltivare quello che egli definiva 'interesse ben inteso': la consapevolezza matura secondo cui il benessere autentico e duraturo di ciascun individuo dipende in modo inscindibile dalla qualità morale, ambientale e sociale della comunità in cui vive.",
+      "Anche la scienza economica contemporanea e la teoria dei giochi hanno ampiamente dimostrato che la cooperazione reciproca produce risultati nettamente superiori rispetto all'egoismo competitivo non regolato. In una città in cui tutti contribuiscono equamente al trasporto pubblico, ai parchi e alle biblioteche, persino il cittadino più benestante gode di una sicurezza, di un'aria pulita e di una serenità civile che nessuna ricchezza privata blindata potrebbe mai acquistare da sola.",
+      "Ricomporre il dialogo tra libertà individuale e bene comune richiede pertanto un profondo rinnovamento educativo e istituzionale: insegnare fin dalla scuola la cura condivisa degli spazi pubblici, introdurre forme di amministrazione condivisa dei beni comuni tra cittadini e comuni, e premiare fiscalmente i comportamenti economici socialmente responsabili.",
+      "In definitiva, l'individuo e la comunità non sono due avversari destinati a escludersi a vicenda: la vera libertà personale fiorisce soltanto dentro una società giusta e solidale, perché nessuno può dirsi realmente libero e al sicuro su un'isola privata circondata dal degrado collettivo."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale visione riduttiva dell'essere umano viene criticata dall'autore nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Critica l'idea dell'uomo visto solo come un calcolatore egoista interessato al proprio guadagno immediato, che considera fastidiose le regole comuni.",
+        "mots_cles": [
+          { "mot": "homo oeconomicus", "variantes": ["tornaconto", "calcolatore"], "poids": 0.6 },
+          { "mot": "intrusione", "variantes": ["vincolo", "collettività"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Che cosa caratterizza i 'beni comuni' secondo la riflessione del giurista Stefano Rodotà nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Sono risorse indispensabili per la vita dignitosa di tutti — come l'acqua, l'aria, il paesaggio, la scuola e la sanità — che non vanno trattate come merci private.",
+        "mots_cles": [
+          { "mot": "dignità umana", "variantes": ["acqua", "aria"], "poids": 0.5 },
+          { "mot": "non proprietà privata", "variantes": ["intera comunità", "futura"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Quale paradosso sociale nasce quando ciascuno cerca solo il proprio vantaggio egoistico secondo il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Comportamenti come non pagare le tasse o costruire abusivamente sembrano convenienti al singolo, ma alla fine rovinano i servizi e l'ambiente per tutti.",
+        "mots_cles": [
+          { "mot": "vantaggio individuale", "variantes": ["evasione fiscale", "abusivismo"], "poids": 0.5 },
+          { "mot": "catastrofico per tutti", "variantes": ["servizi degradati", "sfiducia"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Che cosa intendeva Alexis de Tocqueville per 'interesse ben inteso' nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Indica la saggezza di capire che il vero benessere personale di ognuno dipende dal vivere in una comunità giusta, sana e ben organizzata.",
+        "mots_cles": [
+          { "mot": "benessere autentico", "variantes": ["dipende", "comunità"], "poids": 0.6 },
+          { "mot": "non collettivismo", "variantes": ["consapevolezza", "inscindibile"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Perché la cooperazione pubblica conviene anche ai cittadini più ricchi secondo il sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché aria pulita, parchi sicuri e pace sociale sono beni condivisi che nemmeno una persona molto ricca può comprare da sola chiudendosi in casa.",
+        "mots_cles": [
+          { "mot": "aria pulita", "variantes": ["sicurezza", "benestante"], "poids": 0.5 },
+          { "mot": "nessuna ricchezza privata", "variantes": ["da sola", "acquistare"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Quali azioni educative e istituzionali propone l'autore nel settimo paragrafo per unire interesse individuale e bene comune?",
+        "points": 1,
+        "reponse_modele": "Propone di educare a scuola alla cura degli spazi pubblici, far gestire beni comuni insieme a cittadini e comuni e premiare con meno tasse chi agisce con responsabilità.",
+        "mots_cles": [
+          { "mot": "amministrazione condivisa", "variantes": ["spazi pubblici", "scuola"], "poids": 0.6 },
+          { "mot": "premiare fiscalmente", "variantes": ["responsabili", "beni comuni"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza la metafora finale dell'ultimo paragrafo ('su un'isola privata circondata dal degrado collettivo').",
+        "points": 1,
+        "reponse_modele": "Significa che è illusorio pensare di potersi salvare o vivere bene isolandosi nel proprio lusso individuale mentre il resto della società e dell'ambiente crolla.",
+        "mots_cles": [
+          { "mot": "non isolarsi", "variantes": ["illusorio", "salvare"], "poids": 0.5 },
+          { "mot": "società giusta", "variantes": ["solidale", "degrado"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'espressione 'individualismo proprietario' nella prima frase del testo.",
+        "points": 1,
+        "reponse_modele": "Indica una concezione egoistica della libertà ridotta esclusivamente al diritto di accumulare beni privati senza alcun dovere verso la collettività.",
+        "mots_cles": [
+          { "mot": "accumulare beni", "variantes": ["privati", "egoistica"], "poids": 0.6 },
+          { "mot": "senza doveri", "variantes": ["collettività", "libertà"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica il termine 'indulgenza' nel quarto paragrafo ('dall'evasione fiscale considerata con indulgenza come furbizia privata')?",
+        "points": 1,
+        "reponse_modele": "Indica un atteggiamento eccessivamente tollerante e comprensivo che tende a scusare o minimizzare comportamenti scorretti e illegali.",
+        "mots_cles": [
+          { "mot": "tollerante", "variantes": ["scusare", "comprensivo"], "poids": 0.7 },
+          { "mot": "minimizzare", "variantes": ["scorretto", "perdonare"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-099b",
+    "id2": "C1-099b",
+    "titre": "Oltre il termometro del PIL: la ridefinizione del concetto di sviluppo nel XXI secolo",
+    "titre2": "Esercizio 99",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-099b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-099b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Per oltre ottant'anni, da quando negli anni Trenta l'economista Simon Kuznets elaborò il calcolo del Prodotto Interno Lordo per misurare la ripresa produttiva degli Stati Uniti dopo la Grande Depressione, il PIL si è imposto come l'indicatore supremo e quasi indiscutibile del successo di una nazione. Eppure, lo stesso Kuznets aveva avvertito con lungimiranza che il benessere di un Paese non può mai essere dedotto semplicemente dalla somma monetaria dei beni e dei servizi scambiati sul mercato. Nel XXI secolo, di fronte alla crisi climatica e alle crescenti disuguaglianze sociali, ridefinire il concetto stesso di sviluppo costituisce una priorità intellettuale e politica assoluta.",
+      "I limiti contabili ed etici del PIL tradizionale risultano ormai evidenti a qualsiasi osservatore critico. Misurando esclusivamente il flusso monetario delle transazioni di mercato, questo indicatore registra come un aumento di ricchezza nazionale tanto la costruzione di una scuola o di un ospedale quanto i costi sostenuti per riparare i danni di un disastro ambientale, di un incidente stradale o di una guerra, mentre ignora completamente il valore vitale del lavoro domestico di cura, del volontariato civico e della conservazione degli ecosistemi.",
+      "Una svolta concettuale decisiva nella ridefinizione dello sviluppo umano è stata compiuta dall'economista premio Nobel Amartya Sen con il suo celebre 'approccio delle capacità' ('capability approach'). Secondo Sen, lo sviluppo autentico non consiste nell'accumulo astratto di merci o di reddito nazionale medio, bensì nell'ampliamento delle libertà sostanziali reali di cui ciascuna persona gode per scegliere la vita che ha ragione di apprezzare: l'accesso effettivo a un'istruzione di qualità, a cure sanitarie universali, a un lavoro dignitoso, alla partecipazione politica e a un ambiente sano.",
+      "Su questa stessa linea si colloca il modello innovativo dell''economia della ciambella' ('doughnut economics') elaborato dall'economista britannica Kate Raworth. Secondo questa rappresentazione visiva efficace, lo spazio sicuro e giusto per lo sviluppo dell'umanità nel XXI secolo si colloca tra due confini invalicabili: un 'pavimento sociale' minimo sotto il quale nessuno dovrebbe mai cadere — garantendo cibo, acqua, casa, salute, istruzione e diritti civili a tutti — e un 'soffitto ecologico' massimo costituito dai nove limiti planetari della biosfera che non possiamo oltrepassare senza innescare collassi climatici e biologici.",
+      "Particolarmente significativo è il fatto che anche gli istituti statistici più autorevoli abbiano iniziato a tradurre questa visione in nuovi strumenti di misurazione. L'Italia è stata tra i primi Paesi al mondo a introdurre nel proprio ordinamento legislativo gli indicatori del 'Benessere Equo e Sostenibile' (BES), integrando accanto al PIL parametri relativi alla salute, all'istruzione, alla qualità dell'ambiente, alla sicurezza, alle relazioni sociali e alla ricerca scientifica.",
+      "Ridefinire lo sviluppo implica inoltre superare l'antica gerarchia eurocentrica che divideva il mondo tra Paesi 'sviluppati' — assunti come modello universale perfetto — e Paesi 'in via di sviluppo' chiamati semplicemente a imitarli. Di fronte all'insostenibilità ecologica dei consumi occidentali, appare oggi evidente che tutti i Paesi del pianeta sono in realtà 'in via di trasformazione' verso modelli più equi e rigenerativi.",
+      "Concretizzare questa nuova idea di sviluppo richiede scelte politiche coerenti: riorientare i bilanci pubblici premiando gli investimenti nella salute, nella scuola, nella ricerca e nella rigenerazione ecologica, tassare le rendite speculative e l'inquinamento, e ridurre le disuguaglianze di reddito e di genere.",
+      "In definitiva, lo sviluppo autentico nel XXI secolo non coincide con il correre sempre più velocemente verso una crescita quantitativa cieca, bensì con la capacità collettiva di far fiorire pienamente le potenzialità umane entro i limiti generosi ma finiti della nostra casa comune terrestre."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale limite paradossale del Prodotto Interno Lordo (PIL) viene denunciato nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Conta come crescita economica anche le spese per riparare disastri ambientali o incidenti, mentre non dà alcun valore al lavoro di cura in famiglia, al volontariato e alla natura.",
+        "mots_cles": [
+          { "mot": "disastro ambientale", "variantes": ["incidente", "riparare"], "poids": 0.5 },
+          { "mot": "ignora", "variantes": ["lavoro domestico", "volontariato"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Che cosa significa per Amartya Sen lo 'sviluppo autentico' secondo il terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Non si misura dalla quantità di denaro o merci prodotte in media, ma dalle libertà reali che ogni persona ha di istruirsi, curarsi, lavorare con dignità e vivere in un ambiente sano.",
+        "mots_cles": [
+          { "mot": "libertà sostanziali", "variantes": ["approccio delle capacità", "scegliere"], "poids": 0.6 },
+          { "mot": "istruzione", "variantes": ["cure sanitarie", "lavoro dignitoso"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Quali sono i due limiti tra cui deve muoversi lo sviluppo umano secondo l''economia della ciambella' di Kate Raworth nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Da un lato un livello sociale minimo per garantire a tutti cibo, casa, salute e diritti; dall'altro un limite ecologico massimo per non distruggere il clima e la natura.",
+        "mots_cles": [
+          { "mot": "pavimento sociale", "variantes": ["cibo", "casa", "salute"], "poids": 0.5 },
+          { "mot": "soffitto ecologico", "variantes": ["limiti planetari", "biosfera"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Quale innovazione statistica e legislativa ha introdotto l'Italia nel quinto paragrafo per superare la misura del solo PIL?",
+        "points": 1,
+        "reponse_modele": "Ha inserito nelle leggi di bilancio gli indicatori del Benessere Equo e Sostenibile (BES), che valutano anche salute, istruzione, ambiente e qualità delle relazioni sociali.",
+        "mots_cles": [
+          { "mot": "Benessere Equo e Sostenibile", "variantes": ["BES", "ordinamento"], "poids": 0.6 },
+          { "mot": "salute", "variantes": ["istruzione", "ambiente"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Perché l'autore critica nel sesto paragrafo la vecchia divisione tra Paesi 'sviluppati' e Paesi 'in via di sviluppo'?",
+        "points": 1,
+        "reponse_modele": "Perché lo stile di vita consumistico ed energetico dell'Occidente sta distruggendo il pianeta, quindi anche i Paesi ricchi devono trasformare profondamente la propria economia.",
+        "mots_cles": [
+          { "mot": "eurocentrica", "variantes": ["insostenibilità", "occidentali"], "poids": 0.5 },
+          { "mot": "in via di trasformazione", "variantes": ["tutti i Paesi", "rigenerativi"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Quali priorità politiche indica l'autore nel settimo paragrafo per realizzare questo nuovo modello di sviluppo?",
+        "points": 1,
+        "reponse_modele": "Investire nei servizi pubblici come scuola, sanità e ambiente, tassare chi inquina e chi specula senza lavorare e ridurre le disuguaglianze economiche e tra uomini e donne.",
+        "mots_cles": [
+          { "mot": "investimenti", "variantes": ["salute", "scuola", "ricerca"], "poids": 0.5 },
+          { "mot": "rendite speculative", "variantes": ["inquinamento", "disuguaglianze"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza la sintesi conclusiva dell'ultimo paragrafo sul vero significato dello sviluppo nel XXI secolo.",
+        "points": 1,
+        "reponse_modele": "Afferma che svilupparsi davvero non vuol dire produrre sempre più oggetti all'infinito, ma permettere a ogni persona di realizzarsi rispettando i limiti della Terra.",
+        "mots_cles": [
+          { "mot": "non crescita quantitativa", "variantes": ["cieca", "potenzialità"], "poids": 0.5 },
+          { "mot": "limiti", "variantes": ["finiti", "casa comune"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'aggettivo 'eurocentrica' nel sesto paragrafo ('superare l'antica gerarchia eurocentrica che divideva il mondo').",
+        "points": 1,
+        "reponse_modele": "Indica una visione del mondo che pone l'Europa e la cultura occidentale al centro assoluto, giudicando tutte le altre civiltà in base ai propri criteri.",
+        "mots_cles": [
+          { "mot": "Europa al centro", "variantes": ["occidentale", "criteri"], "poids": 0.7 },
+          { "mot": "giudicando", "variantes": ["altre civiltà", "superiore"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'rendite speculative' nel settimo paragrafo ('tassare le rendite speculative e l'inquinamento')?",
+        "points": 1,
+        "reponse_modele": "Indica guadagni finanziari o immobiliari ottenuti scommettendo sulle variazioni dei prezzi senza produrre alcun bene utile né creare lavoro reale.",
+        "mots_cles": [
+          { "mot": "guadagni finanziari", "variantes": ["scommettendo", "prezzi"], "poids": 0.6 },
+          { "mot": "senza produrre", "variantes": ["lavoro reale", "bene"], "poids": 0.4 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-100b",
+    "id2": "C1-100b",
+    "titre": "Nel guado della storia: il futuro dell'umanità di fronte alle grandi contraddizioni della modernità",
+    "titre2": "Esercizio 100",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-100b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-100b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "L'umanità contemporanea attraversa una stagione storica che il pensatore italiano Antonio Gramsci avrebbe descritto come un autentico 'interregno': un'epoca di transizione profonda in cui i vecchi modelli economici, geopolitici e culturali del Novecento mostrano ormai tutti i loro limiti, mentre le nuove forme di convivenza planetaria faticano ancora ad affermarsi pienamente. Mai nella storia la nostra specie ha posseduto tante conoscenze scientifiche, risorse tecnologiche e capacità comunicative per sradicare la fame, curare le malattie e unire i popoli; eppure, mai come oggi ci troviamo esposti a contraddizioni sistemiche capaci di compromettere la stabilità stessa della civiltà.",
+      "La prima grande contraddizione della modernità compiuta risiede nello scarto vertiginoso tra la potenza tecnica dell'umanità e la sua saggezza morale e politica. Come aveva già avvertito il filosofo tedesco Günther Anders nel secolo scorso, siamo diventati 'titani tecnologici' capaci di modificare il clima terrestre, manipolare il codice genetico e progettare algoritmi autonomi, ma restiamo spesso 'nani morali' incapaci di governare collettivamente gli effetti di lungo periodo delle nostre stesse creazioni.",
+      "Una seconda frattura strutturale oppone l'interdipendenza oggettiva del pianeta alla frammentazione nazionalistica della politica. Sul piano ecologico, sanitario, digitale ed economico viviamo ormai dentro un'unica comunità di destino planetaria; tuttavia, le istituzioni politiche restano prevalentemente ancorate agli egoismi sovrani degli Stati nazionali, incapaci di elaborare risposte cooperative all'altezza di sfide che non riconoscono frontiere.",
+      "Una terza contraddizione attraversa il cuore stesso delle nostre economie: mentre la rivoluzione digitale e l'intelligenza artificiale moltiplicano la capacità produttiva e liberano potenzialmente enormi quantità di tempo umano, la concentrazione estrema della ricchezza e dei dati rischia di generare nuove disuguaglianze sociali, precarietà lavorativa e solitudine esistenziale anche nel cuore delle società più opulente.",
+      "Di fronte all'accumularsi di queste tensioni, emergono oggi due atteggiamenti opposti ma ugualmente sterili: da un lato l'ottimismo tecnocratico ingenuo, secondo cui la scienza e il mercato risolveranno automaticamente ogni crisi senza richiedere alcun cambiamento nei nostri stili di vita o nei rapporti di potere; dall'altro il catastrofismo rassegnato, che annuncia l'inevitabilità del collasso ambientale e democratico paralizzando ogni volontà di azione civica.",
+      "Come insegnava con straordinaria lucidità Edgar Morin elaborando la sua 'etica della complessità', il futuro non è mai scritto in un determinismo meccanico: proprio nelle fasi di crisi profonda in cui gli equilibri tradizionali entrano in fibrillazione si aprono gli spazi più fertili per l'invenzione storica, il rinnovamento morale e la trasformazione pacifica delle istituzioni.",
+      "Attraversare questo guado storico richiede pertanto una nuova alleanza tra conoscenza scientifica, responsabilità ecologica, giustizia sociale e partecipazione democratica: educare le nuove generazioni al pensiero critico planetario, riformare la governance internazionale per tutelare i beni comuni della Terra e orientare l'innovazione tecnologica al servizio della dignità di ogni essere umano.",
+      "In ultima analisi, il destino del XXI secolo non dipende dal verdetto cieco degli algoritmi né dalle leggi fatali dell'economia, bensì dalla scelta libera e quotidiana di ciascuno di noi: coltivare quel 'pessimismo dell'intelligenza e ottimismo della volontà' che trasforma la consapevolezza lucida delle contraddizioni del presente nel coraggio solidale di costruire un futuro degno dell'umanità."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Che cosa indica il concetto gramsciano di 'interregno' utilizzato dall'autore nel primo paragrafo per descrivere l'epoca attuale?",
+        "points": 1,
+        "reponse_modele": "Indica un periodo storico di passaggio in cui il vecchio sistema economico e culturale è ormai in crisi, ma il nuovo ordine mondiale non è ancora nato del tutto.",
+        "mots_cles": [
+          { "mot": "transizione", "variantes": ["passaggio", "limiti"], "poids": 0.5 },
+          { "mot": "vecchi modelli", "variantes": ["nuove forme", "faticano"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Che cosa intendeva il filosofo Günther Anders definendo gli uomini moderni 'titani tecnologici' ma 'nani morali' nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Significa che abbiamo inventato tecnologie potentissime capaci di cambiare il clima e il DNA, ma non abbiamo ancora la maturità etica per gestirne le conseguenze.",
+        "mots_cles": [
+          { "mot": "potenza tecnica", "variantes": ["clima", "genetico"], "poids": 0.5 },
+          { "mot": "saggezza morale", "variantes": ["governare", "incapaci"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Quali sono le altre due grandi contraddizioni strutturali della modernità analizzate nel terzo e nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Il contrasto tra problemi mondiali senza confini e Stati chiusi nei propri egoismi, e il fatto che l'enorme ricchezza prodotta dalle macchine aumenta precarietà e disuguaglianze.",
+        "mots_cles": [
+          { "mot": "interdipendenza", "variantes": ["nazionalistica", "frontiere"], "poids": 0.5 },
+          { "mot": "concentrazione della ricchezza", "variantes": ["disuguaglianze", "precarietà"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Quali due reazioni opposte ma ugualmente inutili vengono criticate dall'autore nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Critica sia l'illusione ingenua che la tecnologia risolva tutto da sola sia il pessimismo totale di chi crede che il disastro sia inevitabile e smette di agire.",
+        "mots_cles": [
+          { "mot": "ottimismo tecnocratico", "variantes": ["automaticamente", "scienza"], "poids": 0.5 },
+          { "mot": "catastrofismo rassegnato", "variantes": ["paralizzando", "inevitabilità"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Perché secondo Edgar Morin nel sesto paragrafo le epoche di crisi possono offrire anche opportunità positive?",
+        "points": 1,
+        "reponse_modele": "Perché il futuro non è già deciso dal destino: proprio quando i vecchi schemi entrano in crisi si apre lo spazio per inventare nuove soluzioni e migliorare le istituzioni.",
+        "mots_cles": [
+          { "mot": "non determinismo", "variantes": ["non scritto", "crisi"], "poids": 0.5 },
+          { "mot": "invenzione storica", "variantes": ["rinnovamento", "spazi"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Quali pilastri indica l'autore nel settimo paragrafo per guidare l'umanità fuori dalla crisi attuale?",
+        "points": 1,
+        "reponse_modele": "Unire scienza, rispetto per l'ambiente, giustizia sociale e democrazia, educando i giovani al senso critico e mettendo la tecnologia al servizio della dignità umana.",
+        "mots_cles": [
+          { "mot": "pensiero critico", "variantes": ["giustizia sociale", "ecologica"], "poids": 0.5 },
+          { "mot": "dignità", "variantes": ["beni comuni", "governance"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza il senso della celebre formula gramsciana 'pessimismo dell'intelligenza e ottimismo della volontà' citata nell'ultima frase.",
+        "points": 1,
+        "reponse_modele": "Invita a guardare con realismo e senza illusioni la gravità dei problemi del mondo, mantenendo però il coraggio attivo e la speranza di poterli cambiare insieme.",
+        "mots_cles": [
+          { "mot": "consapevolezza lucida", "variantes": ["contraddizioni", "intelligenza"], "poids": 0.5 },
+          { "mot": "coraggio solidale", "variantes": ["scelta libera", "volontà"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato della metafora 'nel guado della storia' nel titolo e nel settimo paragrafo ('attraversare questo guado storico').",
+        "points": 1,
+        "reponse_modele": "Indica un momento delicato e rischioso di passaggio da una riva all'altra del tempo, in cui il vecchio mondo è alle spalle ma non si è ancora raggiunta una sponda sicura.",
+        "mots_cles": [
+          { "mot": "passaggio delicato", "variantes": ["transizione", "rischioso"], "poids": 0.7 },
+          { "mot": "tra due epoche", "variantes": ["sponda", "attraversare"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'entrano in fibrillazione' nel sesto paragrafo ('proprio nelle fasi di crisi profonda in cui gli equilibri tradizionali entrano in fibrillazione')?",
+        "points": 1,
+        "reponse_modele": "Indica l'entrare in uno stato di forte agitazione, instabilità e crisi improvvisa che rompe il funzionamento regolare precedente.",
+        "mots_cles": [
+          { "mot": "instabilità", "variantes": ["agitazione", "crisi"], "poids": 0.7 },
+          { "mot": "rompe l'equilibrio", "variantes": ["tensione", "regolare"], "poids": 0.3 }
+        ]
+      }
+    ]
   }
 ]
