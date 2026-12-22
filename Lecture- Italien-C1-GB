@@ -3302,5 +3302,2366 @@
         ]
       }
     ]
+  },
+  {
+    "id": "C1-031b",
+    "id2": "C1-031b",
+    "titre": "L'ombra dell'automa pensante: l'intelligenza artificiale e la ridefinizione dei confini tra uomo e macchina",
+    "titre2": "Esercizio 31",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-031b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-031b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Fin dall'antichità mitologica del Golem e attraverso gli esperimenti meccanici dell'Illuminismo, l'umanità ha nutrito insieme fascinazione e inquietudine di fronte all'idea di creare un artefatto capace di emulare il pensiero umano. Quando nel 1950 il matematico britannico Alan Turing formulò il celebre test sull'intelligenza delle macchine, la possibilità che un calcolatore potesse conversare indistinguibilmente da un essere umano appariva ancora un orizzonte teorico remoto. Oggi, con la diffusione fulminea dei grandi modelli linguistici e dell'intelligenza artificiale generativa, quella soglia simbolica sembra essere stata varcata, costringendoci a interrogare nuovamente ciò che definisce l'unicità dell'umano.",
+      "Per comprendere la portata filosofica di questa rivoluzione occorre tuttavia dissipare un equivoco lessicale assai diffuso. Sebbene tali sistemi vengano definiti 'intelligenti', essi non possiedono coscienza, intenzionalità né comprensione semantica reale del mondo. Come ha lucidamente chiarito il filosofo italiano Luciano Floridi, l'intelligenza artificiale contemporanea rappresenta una straordinaria forma di 'agire senza comprendere': una capacità statistica e probabilistica di individuare correlazioni in miliardi di dati, radicalmente diversa dall'esperienza vissuta, incarnata ed emotiva attraverso cui l'essere umano attribuisce senso alla realtà.",
+      "Ciò nonostante, il fatto che le macchine sappiano oggi redigere testi complessi, comporre brani musicali, diagnosticare patologie cliniche e generare immagini realistiche incide profondamente sul nostro immaginario antropologico. Per secoli abbiamo considerato il linguaggio articolato, il ragionamento logico e la creazione artistica come prerogative esclusive dell'anima o dell'intelletto umano; vederle riprodotte sinteticamente da un algoritmo mette in crisi il nostro tradizionale antropocentrismo cognitivo.",
+      "Un rischio sottile di questa evoluzione risiede nella tendenza all'antropomorfizzazione delle macchine. Quando interagiamo quotidianamente con assistenti vocali dal tono empatico e persuasivo, siamo psicologicamente portati ad attribuire al software sentimenti, affidabilità morale o saggezza interiore che esso non possiede affatto. Questa proiezione emotiva può indurre a forme inedite di dipendenza affettiva o a un'eccessiva deferenza intellettuale verso risposte generate statisticamente ma talvolta infondate.",
+      "Parallelamente, la delega crescente di compiti cognitivi — dalla scrittura alla traduzione, fino alla sintesi di documenti complessi — solleva interrogativi cruciali sul futuro delle nostre facoltà mentali. Così come la diffusione del navigatore satellitare ha progressivamente attenuato il nostro senso naturale dell'orientamento spaziale, l'affidamento acritico agli assistenti generativi potrebbe atrofizzare la fatica feconda della scrittura, dell'argomentazione autonoma e dell'immaginazione creativa.",
+      "Sul piano giuridico ed etico, inoltre, la crescente autonomia operativa dei sistemi intelligenti complica l'attribuzione della responsabilità morale. Quando un veicolo a guida autonoma provoca un incidente o un sistema diagnostico commette un errore fatale, il confine tra l'azione dello strumento e la decisione umana diventa sfumato, rendendo indispensabile riaffermare il principio secondo cui nessuna macchina può mai essere considerata un soggetto morale responsabile.",
+      "Tuttavia, cedere a un allarmismo apocalittico che dipinge l'intelligenza artificiale come un nemico destinato a soppiantare l'umanità significherebbe abdicare alla nostra responsabilità progettuale. Ogni tecnologia nasce infatti da scelte umane e può essere orientata al potenziamento anziché alla sostituzione delle capacità intellettuali.",
+      "Ridefinire i confini tra uomo e macchina nel XXI secolo significa dunque riscoprire che la grandezza dell'essere umano non risiede nella velocità di calcolo — terreno su cui le macchine ci hanno già superato — bensì nella coscienza etica, nella vulnerabilità condivisa, nella capacità di stupirsi e nel desiderio libero di dare significato alla propria esistenza."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale equivoco sul termine 'intelligenza artificiale' chiarisce Luciano Floridi nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Spiega che le macchine elaborano calcoli statistici su enormi quantità di dati senza però avere coscienza né capire davvero il significato delle parole.",
+        "mots_cles": [
+          { "mot": "agire senza comprendere", "variantes": ["statistica", "coscienza"], "poids": 0.6 },
+          { "mot": "esperienza vissuta", "variantes": ["emotiva", "senso"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Perché i progressi dell'intelligenza artificiale mettono in crisi il nostro 'antropocentrismo cognitivo' nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché attività un tempo ritenute esclusivamente umane, come scrivere testi, dipingere o comporre musica, oggi vengono imitate efficacemente dai computer.",
+        "mots_cles": [
+          { "mot": "prerogative", "variantes": ["esclusive", "linguaggio"], "poids": 0.5 },
+          { "mot": "creazione artistica", "variantes": ["riprodotte", "algoritmo"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Quali rischi comporta la tendenza ad antropomorfizzare gli assistenti digitali secondo il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Porta gli utenti a credere che il software provi emozioni o possieda saggezza morale, favorendo legami affettivi illusori e fiducia cieca in risposte sbagliate.",
+        "mots_cles": [
+          { "mot": "sentimenti", "variantes": ["empatico", "proiezione"], "poids": 0.5 },
+          { "mot": "dipendenza", "variantes": ["deferenza", "infondate"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Quale paragone usa l'autore nel quinto paragrafo per illustrare il rischio di indebolimento delle nostre capacità mentali?",
+        "points": 1,
+        "reponse_modele": "Paragona l'uso eccessivo dell'intelligenza artificiale per scrivere o ragionare all'uso continuo del navigatore GPS, che ha ridotto il nostro senso dell'orientamento.",
+        "mots_cles": [
+          { "mot": "navigatore satellitare", "variantes": ["orientamento", "spaziale"], "poids": 0.6 },
+          { "mot": "atrofizzare", "variantes": ["scrittura", "argomentazione"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quale problema etico e legale solleva l'autonomia delle macchine intelligenti nel sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Quando un'auto autonoma o un software medico commette un errore grave diventa difficile stabilire chi ne abbia la colpa legale e morale.",
+        "mots_cles": [
+          { "mot": "responsabilità morale", "variantes": ["errore", "incidente"], "poids": 0.6 },
+          { "mot": "non soggetto morale", "variantes": ["decisione umana", "confine"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Perché l'autore rifiuta nel settimo paragrafo gli scenari catastrofici sulla fine dell'umanità a causa delle macchine?",
+        "points": 1,
+        "reponse_modele": "Sostiene che il pessimismo totale serve solo a evitare le nostre responsabilità, dimenticando che sono gli uomini a progettare e governare le tecnologie.",
+        "mots_cles": [
+          { "mot": "abdicare", "variantes": ["responsabilità progettuale", "scelte umane"], "poids": 0.6 },
+          { "mot": "potenziamento", "variantes": ["non sostituzione", "apocalittico"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Qual è il criterio ultimo che distingue l'essere umano dalla macchina secondo la conclusione del testo?",
+        "points": 1,
+        "reponse_modele": "Non è la velocità nel fare calcoli, ma la coscienza morale, la sensibilità emotiva e la ricerca libera di un senso profondo della vita.",
+        "mots_cles": [
+          { "mot": "coscienza etica", "variantes": ["vulnerabilità", "non calcolo"], "poids": 0.6 },
+          { "mot": "significato", "variantes": ["stupirsi", "esistenza"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato del termine 'deferenza' nel quarto paragrafo ('un'eccessiva deferenza intellettuale verso risposte generate statisticamente').",
+        "points": 1,
+        "reponse_modele": "Indica un atteggiamento di rispetto sottomesso e acritico che porta ad accettare senza discutere l'autorità di qualcun altro o di una macchina.",
+        "mots_cles": [
+          { "mot": "rispetto sottomesso", "variantes": ["acritico", "obbedienza"], "poids": 0.7 },
+          { "mot": "senza discutere", "variantes": ["autorità", "accettare"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa significa il verbo 'abdicare' nel settimo paragrafo ('significherebbe abdicare alla nostra responsabilità progettuale')?",
+        "points": 1,
+        "reponse_modele": "Significa rinunciare volontariamente al proprio ruolo, potere o dovere di guida morale lasciando che altri decidano al posto nostro.",
+        "mots_cles": [
+          { "mot": "rinunciare", "variantes": ["abbandonare", "dovere"], "poids": 0.7 },
+          { "mot": "ruolo", "variantes": ["potere", "guida"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-032b",
+    "id2": "C1-032b",
+    "titre": "L'oracolo invisibile: il potere degli algoritmi nelle decisioni individuali e collettive",
+    "titre2": "Esercizio 32",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-032b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-032b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Ogni giorno, senza che ce ne rendiamo pienamente conto, centinaia di decisioni che orientano la nostra esistenza individuale e la vita delle nostre società vengono mediate, filtrate o direttamente assunte da sistemi algoritmici. Dalle notizie che appaiono sul nostro schermo alle proposte culturali che ascoltiamo, fino alla valutazione dell'affidabilità creditizia per ottenere un mutuo, alla selezione dei curricula aziendali o all'assegnazione delle risorse sanitarie e giudiziarie, gli algoritmi si sono trasformati negli arbitri silenziosi della contemporaneità.",
+      "Il fascino esercitato da questi strumenti presso amministrazioni pubbliche e aziende private risiede nella loro presunta oggettività matematica. Affidare una scelta delicata a una formula computazionale sembra promettere infatti neutralità, rapidità ed eliminazione dei pregiudizi soggettivi umani. Eppure, come ha dimostrato la matematica americana Cathy O'Neil nel suo celebre saggio 'Armi di distruzione matematica', l'idea che gli algoritmi siano neutrali costituisce uno dei miti più pericolosi dell'era digitale.",
+      "Un algoritmo non nasce mai in un vuoto morale, bensì viene progettato da esseri umani che definiscono quali obiettivi ottimizzare e addestrato su archivi storici di dati che incorporano inevitabilmente le disuguaglianze del passato. Se un software di selezione del personale viene istruito analizzando le assunzioni storiche di un'azienda dominata da dirigenti uomini, esso apprenderà automaticamente a penalizzare le candidature femminili, riproducendo e amplificando discriminazioni preesistenti sotto una patina di infallibilità scientifica.",
+      "A questa distorsione intrinseca si aggiunge il problema cruciale dell'opacità tecnica e giuridica, efficacemente sintetizzato dal giurista Frank Pasquale nella metafora della 'società della scatola nera'. Molti sistemi di intelligenza artificiale complessi operano attraverso reti neurali così articolate che persino i loro progettisti faticano a ricostruire esattamente il percorso logico che ha condotto a una determinata decisione, mentre il segreto industriale impedisce ai cittadini di verificare i criteri con cui vengono valutati.",
+      "Quando un cittadino si vede negare un prestito bancario, un sussidio pubblico o un'opportunità lavorativa da un sistema automatizzato senza poter ricevere una spiegazione comprensibile né presentare ricorso effettivo, viene intaccato uno dei pilastri fondamentali dello Stato di diritto: il diritto alla motivazione delle decisioni e alla difesa.",
+      "Sul piano collettivo, inoltre, la delega algoritmica rischia di svuotare gradualmente lo spazio della deliberazione politica democratica. Trasformare questioni profondamente etiche e sociali — come la distribuzione delle risorse pubbliche o la prevenzione della criminalità — in semplici problemi di ottimizzazione statistica significa sottrarre al confronto pubblico scelte che dovrebbero invece restare oggetto di dibattito tra cittadini.",
+      "Governare il potere degli algoritmi non significa rinunciare ai benefici dell'analisi dei dati, che può migliorare notevolmente la diagnosi medica, la gestione energetica e l'efficienza dei servizi pubblici. Significa piuttosto imporre rigorosi obblighi di trasparenza, audit indipendenti sui pregiudizi dei modelli e il principio irrinunciabile della supervisione umana significativa sulle decisioni che incidono sui diritti fondamentali.",
+      "In ultima analisi, in una democrazia matura gli algoritmi devono restare strumenti al servizio del giudizio umano e non trasformarsi in oracoli indiscutibili davanti ai quali il cittadino è costretto ad accettare passivamente il proprio destino."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Perché aziende e istituzioni pubbliche tendono ad affidarsi sempre più spesso agli algoritmi secondo il secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché credono che i calcoli matematici siano rapidi, imparziali e capaci di eliminare gli errori e i pregiudizi tipici degli esseri umani.",
+        "mots_cles": [
+          { "mot": "oggettività", "variantes": ["neutralità", "matematica"], "poids": 0.6 },
+          { "mot": "pregiudizi", "variantes": ["rapidità", "soggettivi"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "In che modo un software può riprodurre discriminazioni sociali secondo Cathy O'Neil nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Poiché impara da dati storici del passato che contengono già ingiustizie, finisce per ripetere automaticamente gli stessi pregiudizi contro donne o minoranze.",
+        "mots_cles": [
+          { "mot": "archivi storici", "variantes": ["passato", "dati"], "poids": 0.5 },
+          { "mot": "discriminazioni", "variantes": ["penalizzare", "amplificando"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Che cosa indica la metafora della 'società della scatola nera' elaborata da Frank Pasquale nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Indica il fatto che gli algoritmi prendono decisioni complesse e segrete di cui i cittadini non possono conoscere i criteri né il funzionamento interno.",
+        "mots_cles": [
+          { "mot": "opacità", "variantes": ["segreto industriale", "criteri"], "poids": 0.6 },
+          { "mot": "non verificare", "variantes": ["percorso logico", "reti neurali"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Quale diritto fondamentale dello Stato di diritto viene minacciato dalle decisioni automatizzate nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Viene violato il diritto di ogni cittadino a conoscere i motivi chiari di un rifiuto e a potersi difendere presentando un ricorso legale.",
+        "mots_cles": [
+          { "mot": "motivazione", "variantes": ["spiegazione", "decisioni"], "poids": 0.5 },
+          { "mot": "ricorso", "variantes": ["difesa", "Stato di diritto"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quali garanzie propone l'autore nel settimo paragrafo per regolamentare l'uso degli algoritmi?",
+        "points": 1,
+        "reponse_modele": "Propone regole severe di trasparenza, controlli esterni per scoprire eventuali discriminazioni e l'obbligo che un essere umano supervisori le scelte importanti.",
+        "mots_cles": [
+          { "mot": "trasparenza", "variantes": ["audit", "controlli"], "poids": 0.5 },
+          { "mot": "supervisione umana", "variantes": ["diritti fondamentali", "principio"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Quale pericolo politico denuncia l'autore nel sesto paragrafo riguardo alla trasformazione di scelte etiche in calcoli statistici?",
+        "points": 1,
+        "reponse_modele": "Avverte che si sottraggono al dibattito pubblico e al voto democratico decisioni politiche importanti sulla giustizia sociale facendole sembrare solo calcoli tecnici.",
+        "mots_cles": [
+          { "mot": "deliberazione politica", "variantes": ["confronto pubblico", "democratico"], "poids": 0.6 },
+          { "mot": "ottimizzazione", "variantes": ["etiche", "sottrarre"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza la metafora conclusiva degli 'oracoli indiscutibili' nell'ultimo paragrafo.",
+        "points": 1,
+        "reponse_modele": "Paragona gli algoritmi agli antichi oracoli religiosi le cui sentenze misteriose dovevano essere obbedite senza poterle capire né contestare.",
+        "mots_cles": [
+          { "mot": "misteriose", "variantes": ["contestare", "indiscutibili"], "poids": 0.5 },
+          { "mot": "passivamente", "variantes": ["giudizio umano", "destino"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'espressione 'sotto una patina di infallibilità scientifica' nel terzo paragrafo.",
+        "points": 1,
+        "reponse_modele": "Indica un'apparenza superficiale e ingannevole di precisione matematica che nasconde errori e ingiustizie umane sottostanti.",
+        "mots_cles": [
+          { "mot": "apparenza", "variantes": ["ingannevole", "superficiale"], "poids": 0.6 },
+          { "mot": "nasconde", "variantes": ["errori", "matematica"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica il termine 'audit' nel settimo paragrafo ('audit indipendenti sui pregiudizi dei modelli')?",
+        "points": 1,
+        "reponse_modele": "Indica una verifica tecnica approfondita e imparziale svolta da esperti esterni per controllare la correttezza e la trasparenza di un sistema.",
+        "mots_cles": [
+          { "mot": "verifica", "variantes": ["controllo", "ispezione"], "poids": 0.7 },
+          { "mot": "esterni", "variantes": ["imparziale", "correttezza"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-033b",
+    "id2": "C1-033b",
+    "titre": "Il panottico tascabile: la sorveglianza digitale e la progressiva erosione della riservatezza",
+    "titre2": "Esercizio 33",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-033b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-033b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Alla fine del Settecento, il filosofo utilitarista Jeremy Bentham progettò il 'Panopticon', un edificio carcerario circolare in cui un singolo sorvegliante collocato in una torre centrale poteva osservare continuamente tutti i detenuti senza che questi sapessero mai in quale preciso istante fossero guardati. Secoli dopo, il filosofo francese Michel Foucault individuò in quell'architettura la metafora perfetta del potere disciplinare moderno. Nell'ecosistema digitale contemporaneo, tuttavia, la sorveglianza non richiede più mura né torri d'avvistamento: essa si è miniaturizzata negli smartphone che portiamo volontariamente in tasca ventiquattr'ore su ventiquattro.",
+      "Ogni nostra interazione quotidiana — gli spostamenti registrati dal GPS, le ricerche sanitarie sul web, i messaggi privati, i battiti cardiaci rilevati dagli orologi intelligenti e persino i tempi di esitazione davanti a un contenuto digitale — lascia una scia permanente di metadati. Attraverso tecniche avanzate di incrocio statistico, aziende private e apparati statali sono oggi in grado di ricostruire con precisione inquietante non soltanto le nostre abitudini esteriori, ma anche le nostre vulnerabilità psicologiche, i nostri orientamenti politici e le nostre inclinazioni affettive.",
+      "Un aspetto particolarmente insidioso di questa erosione della riservatezza risiede nel fatto che essa avviene quasi sempre con il consenso apparentemente libero degli utenti. In cambio dell'accesso gratuito a servizi digitali comodi e seducenti, accettiamo quotidianamente condizioni contrattuali illeggibili che autorizzano la raccolta capillare delle nostre informazioni personali, trasformando la sfera intima in una risorsa commerciale inesauribile.",
+      "Di fronte alle denunce dei giuristi e degli attivisti per i diritti digitali, molti cittadini reagiscono con una frase diventata un vero e proprio luogo comune: 'Non ho nulla da nascondere, dunque non ho nulla da temere'. Come ha acutamente osservato il giurista americano Daniel Solove, questo argomento rivela una profonda incomprensione della funzione democratica della privacy. La riservatezza non serve infatti a proteggere azioni illecite, bensì a custodire quello spazio protetto di libertà interiore in cui ciascuno può sperimentare idee nuove, commettere errori senza marchio indelebile, coltivare il dissenso politico e vivere relazioni autentiche al riparo dallo sguardo giudicante del potere.",
+      "L'effetto psicologico più documentato della sorveglianza pervasiva è il cosiddetto 'effetto raggelante' ('chilling effect'): la consapevolezza di essere potenzialmente osservati e profilati induce gradualmente gli individui all'autocensura preventiva, spingendoli a evitare ricerche scomode, a moderare le proprie opinioni critiche e ad adeguarsi al conformismo dominante.",
+      "Inoltre, in un contesto geopolitico segnato da crescenti tensioni internazionali, i dati accumulati dalle piattaforme commerciali possono essere facilmente acquisiti o requisiti da governi autoritari o agenzie di sicurezza, trasformando infrastrutture nate per l'intrattenimento in formidabili strumenti di controllo sociale e repressione del dissenso.",
+      "Difendere la riservatezza nell'era dei big data non significa invocare l'anonimato assoluto per sottrarsi alle leggi, bensì riaffermare il principio costituzionale dell'autodeterminazione informativa: il diritto di ogni cittadino di sapere chi raccoglie i propri dati, per quali finalità e per quanto tempo, imponendo rigorosi limiti tecnici alla profilazione invasiva.",
+      "In definitiva, la privacy non è un capriccio individualistico di chi vuole isolarsi dal mondo, ma l'ossigeno invisibile della libertà democratica: senza una sfera privata inviolabile, anche la libertà di pensiero e di parola rischia di svuotarsi dall'interno."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale evoluzione storica della sorveglianza viene tracciata nel primo paragrafo dal 'Panopticon' di Bentham allo smartphone?",
+        "points": 1,
+        "reponse_modele": "Mentre un tempo il controllo richiedeva strutture fisiche come le prigioni, oggi avviene ovunque e in modo invisibile attraverso i telefoni che usiamo volontariamente.",
+        "mots_cles": [
+          { "mot": "miniaturizzata", "variantes": ["smartphone", "tasca"], "poids": 0.5 },
+          { "mot": "volontariamente", "variantes": ["non richiede mura", "torri"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Perché i dati raccolti dai dispositivi digitali risultano così rivelatori secondo il secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché incrociando spostamenti, ricerche e parametri fisici è possibile dedurre non solo cosa facciamo, ma anche i nostri pensieri, emozioni e idee politiche.",
+        "mots_cles": [
+          { "mot": "incrocio statistico", "variantes": ["metadati", "abitudini"], "poids": 0.5 },
+          { "mot": "vulnerabilità", "variantes": ["orientamenti politici", "psicologiche"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Come confuta il giurista Daniel Solove l'argomento del 'non ho nulla da nascondere' nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Spiega che la riservatezza non serve a coprire crimini, ma a garantire a tutti uno spazio libero dove pensare, sbagliare e criticare senza essere giudicati.",
+        "mots_cles": [
+          { "mot": "non illecite", "variantes": ["crimini", "spazio protetto"], "poids": 0.5 },
+          { "mot": "dissenso", "variantes": ["sperimentare", "libertà interiore"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Che cosa provoca il cosiddetto 'effetto raggelante' ('chilling effect') descritto nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Spinge le persone a censurarsi da sole per paura di essere controllate, evitando argomenti scomodi e adeguandosi alle opinioni della maggioranza.",
+        "mots_cles": [
+          { "mot": "autocensura", "variantes": ["preventiva", "osservati"], "poids": 0.6 },
+          { "mot": "conformismo", "variantes": ["evitare", "opinioni critiche"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Che cosa si intende per 'autodeterminazione informativa' nel settimo paragrafo?",
+        "points": 1,
+        "reponse_modele": "È il diritto di ogni persona di controllare i propri dati personali, sapendo chi li raccoglie, perché li usa e per quanto tempo li conserva.",
+        "mots_cles": [
+          { "mot": "diritto", "variantes": ["controllare", "sapere"], "poids": 0.6 },
+          { "mot": "finalità", "variantes": ["profilazione", "limiti"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Analizza il paradosso del consenso digitale evidenziato nel terzo paragrafo.",
+        "points": 1,
+        "reponse_modele": "Pur sembrando una scelta libera, gli utenti cedono la propria intimità firmando contratti incomprensibili pur di usare gratis applicazioni comode.",
+        "mots_cles": [
+          { "mot": "consenso apparentemente libero", "variantes": ["gratuito", "contratti"], "poids": 0.6 },
+          { "mot": "illeggibili", "variantes": ["sfera intima", "commerciale"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Spiega il valore della metafora conclusiva che definisce la privacy 'l'ossigeno invisibile della libertà democratica'.",
+        "points": 1,
+        "reponse_modele": "Significa che come l'ossigeno è indispensabile per respirare anche se non si vede, così la vita privata è essenziale per permettere ai cittadini di pensare liberamente.",
+        "mots_cles": [
+          { "mot": "indispensabile", "variantes": ["essenziale", "libertà di pensiero"], "poids": 0.6 },
+          { "mot": "non si vede", "variantes": ["inviolabile", "democratica"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato del termine 'scia' nel secondo paragrafo ('lascia una scia permanente di metadati').",
+        "points": 1,
+        "reponse_modele": "Indica una traccia continua e visibile di dati e segnali lasciata dietro di sé da ogni attività svolta online.",
+        "mots_cles": [
+          { "mot": "traccia", "variantes": ["impronta", "segnali"], "poids": 0.7 },
+          { "mot": "continua", "variantes": ["permanente", "dietro di sé"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica il verbo 'profilati' nel quinto paragrafo ('la consapevolezza di essere potenzialmente osservati e profilati')?",
+        "points": 1,
+        "reponse_modele": "Indica l'essere analizzati e classificati automaticamente da algoritmi in base ai propri gusti, abitudini, reddito e orientamenti.",
+        "mots_cles": [
+          { "mot": "classificati", "variantes": ["analizzati", "schedati"], "poids": 0.7 },
+          { "mot": "abitudini", "variantes": ["gusti", "algoritmi"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-034b",
+    "id2": "C1-034b",
+    "titre": "Strumenti che liberano o catene luminose? Il progresso tecnologico tra emancipazione e dipendenza",
+    "titre2": "Esercizio 34",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-034b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-034b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Ogni grande innovazione tecnica nella storia della civiltà ha posseduto un carattere intrinsecamente ambivalente: già Platone, nel celebre mito di Theuth narrato nel 'Fedro', avvertiva che l'invenzione della scrittura avrebbe esteso enormemente la trasmissione del sapere, ma al contempo avrebbe indebolito l'esercizio vivo della memoria interiore. Nel XXI secolo, la rivoluzione digitale e l'omnipresenza dei dispositivi connessi ripropongono su scala planetaria questa stessa tensione tra emancipazione umana e nuove forme sottili di dipendenza.",
+      "Sul versante dell'emancipazione, i benefici del progresso tecnologico appaiono innegabili e straordinari. Le tecnologie dell'informazione hanno abbattuto le distanze geografiche, permesso il lavoro da remoto, facilitato l'accesso alle cure mediche tramite la telemedicina e offerto alle persone con disabilità strumenti compensativi capaci di restituire autonomia comunicativa e lavorativa prima impensabile.",
+      "Eppure, accanto a queste conquiste liberatorie, emerge un fenomeno inquietante legato alla progettazione stessa degli ecosistemi digitali contemporanei. Come ha denunciato l'informatico e filosofo Jaron Lanier, molte applicazioni e piattaforme non vengono concepite come semplici strumenti neutrali al servizio dell'utente, bensì attraverso tecniche di ingegneria comportamentale — notifiche intermittenti, scorrimento infinito, ricompense sociali imprevedibili — studiate appositamente per catturare e trattenere l'attenzione umana.",
+      "Questa economia dell'attenzione genera forme diffuse di dipendenza psicologica e frammentazione cognitiva. Quando lo smartphone diventa una protesi emotiva indispensabile a cui ricorrere automaticamente nei momenti di noia, attesa o disagio, si riduce progressivamente la nostra tolleranza verso il silenzio, la solitudine feconda e l'introspezione profonda.",
+      "Come osserva la psicologa del MIT Sherry Turkle nei suoi studi sulle relazioni nell'era digitale, l'iper-connessione continua rischia inoltre di impoverire la qualità dell'empatia umana. Rifugiarsi nella comunicazione mediata da messaggi brevi e asincroni offre infatti l'illusione di controllare ogni interazione senza esporsi alla vulnerabilità imprevedibile della conversazione faccia a faccia, terreno indispensabile per sviluppare l'ascolto profondo.",
+      "Un'ulteriore forma di dipendenza riguarda l'esternalizzazione crescente delle nostre capacità pratiche e decisionali agli algoritmi. Affidarsi ciecamente ai sistemi di raccomandazione per scegliere quali libri leggere, quali film guardare, quali percorsi stradali seguire o persino quali persone incontrare rischia di restringere progressivamente l'orizzonte dell'imprevisto e dell'iniziativa autonoma.",
+      "Tuttavia, la soluzione a queste derive non risiede in un rifiuto luddista della tecnologia né in una nostalgia romantica per un passato analogico idealizzato. Risiede piuttosto nella promozione di un'etica della progettazione tecnologica centrata sul benessere umano — il cosiddetto 'humane tech' — accompagnata da un'educazione alla sobrietà digitale fin dall'infanzia.",
+      "In definitiva, la misura autentica del progresso tecnologico non risiede nella potenza di calcolo dei nostri dispositivi, ma nella loro capacità di lasciarci più liberi, più presenti a noi stessi e più capaci di relazioni umane profonde anche quando spegniamo lo schermo."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale analogia storica richiama l'autore nel primo paragrafo citando il mito platonico della scrittura?",
+        "points": 1,
+        "reponse_modele": "Mostra che ogni nuova tecnologia porta insieme grandi vantaggi pratici ma anche il rischio di indebolire alcune capacità naturali dell'uomo.",
+        "mots_cles": [
+          { "mot": "ambivalente", "variantes": ["memoria", "scrittura"], "poids": 0.6 },
+          { "mot": "emancipazione", "variantes": ["dipendenza", "tensione"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "In che modo Jaron Lanier spiega il carattere non neutrale di molte applicazioni moderne nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Spiega che sono costruite usando trappole psicologiche come le notifiche e lo scorrimento infinito proprio per creare abitudine e rubare tempo agli utenti.",
+        "mots_cles": [
+          { "mot": "ingegneria comportamentale", "variantes": ["notifiche", "scorrimento"], "poids": 0.6 },
+          { "mot": "attenzione", "variantes": ["catturare", "non neutrali"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Quali capacità interiori vengono danneggiate dall'uso continuo dello smartphone nei momenti di pausa secondo il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Riduce la capacità di sopportare la noia e il silenzio, ostacolando la riflessione personale e la conoscenza profonda di se stessi.",
+        "mots_cles": [
+          { "mot": "silenzio", "variantes": ["noia", "solitudine"], "poids": 0.5 },
+          { "mot": "introspezione", "variantes": ["cognitiva", "frammentazione"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Perché la comunicazione tramite messaggi digitali indebolisce l'empatia secondo Sherry Turkle nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché permette di controllare a distanza ciò che si dice evitando l'incontro dal vivo, dove invece si impara ad ascoltare davvero le emozioni altrui.",
+        "mots_cles": [
+          { "mot": "faccia a faccia", "variantes": ["ascolto", "vulnerabilità"], "poids": 0.5 },
+          { "mot": "controllare", "variantes": ["asincroni", "messaggi"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quali soluzioni propone l'autore nel settimo paragrafo per governare in modo sano le tecnologie?",
+        "points": 1,
+        "reponse_modele": "Suggerisce di progettare tecnologie rispettose della salute mentale umana e di educare i ragazzi fin da piccoli a un uso equilibrato degli schermi.",
+        "mots_cles": [
+          { "mot": "humane tech", "variantes": ["progettazione", "benessere"], "poids": 0.5 },
+          { "mot": "sobrietà digitale", "variantes": ["educazione", "infanzia"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Analizza il rischio legato ai sistemi di raccomandazione automatica evidenziato nel sesto paragrafo.",
+        "points": 1,
+        "reponse_modele": "Lasciare che gli algoritmi scelgano per noi libri, film o strade riduce lo spirito d'iniziativa e ci priva delle scoperte casuali e impreviste.",
+        "mots_cles": [
+          { "mot": "raccomandazione", "variantes": ["scegliere", "esternalizzazione"], "poids": 0.5 },
+          { "mot": "imprevisto", "variantes": ["iniziativa autonoma", "orizzonte"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Quale posizione equilibrata mantiene l'autore tra gli opposti estremi del tecno-entusiasmo e del rifiuto totale della tecnica?",
+        "points": 1,
+        "reponse_modele": "Riconosce i grandi vantaggi della tecnologia per la salute e l'inclusione, ma rifiuta che gli strumenti digitali diventino padroni della nostra attenzione.",
+        "mots_cles": [
+          { "mot": "non luddista", "variantes": ["non nostalgia", "benefici"], "poids": 0.5 },
+          { "mot": "più liberi", "variantes": ["relazioni", "padroni"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'aggettivo 'luddista' nel settimo paragrafo ('non risiede in un rifiuto luddista della tecnologia').",
+        "points": 1,
+        "reponse_modele": "Indica un atteggiamento di opposizione cieca e ostile alle macchine e all'innovazione tecnologica, ispirato agli operai inglesi che distruggevano i telai.",
+        "mots_cles": [
+          { "mot": "opposizione", "variantes": ["rifiuto", "ostile"], "poids": 0.6 },
+          { "mot": "macchine", "variantes": ["innovazione", "progresso"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica il termine 'esternalizzazione' nel sesto paragrafo ('l'esternalizzazione crescente delle nostre capacità pratiche e decisionali')?",
+        "points": 1,
+        "reponse_modele": "Indica il trasferire all'esterno — in questo caso a software e macchine — funzioni mentali e scelte che prima svolgevamo autonomamente.",
+        "mots_cles": [
+          { "mot": "trasferire", "variantes": ["affidare", "delegare"], "poids": 0.6 },
+          { "mot": "all'esterno", "variantes": ["macchine", "funzioni"], "poids": 0.4 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-035b",
+    "id2": "C1-035b",
+    "titre": "Il nuovo petrolio e i suoi custodi: la responsabilità delle imprese tecnologiche nell'era dei dati",
+    "titre2": "Esercizio 35",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-035b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-035b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Per oltre quindici anni, i colossi della Silicon Valley hanno costruito i propri imperi finanziari attorno a un mantra seducente: 'muoviti velocemente e rompi gli schemi'. Questa filosofia imprenditoriale, che celebrava l'innovazione priva di vincoli normativi come motore assoluto del progresso, ha indubbiamente favorito la nascita di servizi digitali rivoluzionari. Tuttavia, oggi che pochissime aziende private controllano le infrastrutture critiche della comunicazione, del cloud computing e dell'intelligenza artificiale mondiale, l'epoca dell'autoregolamentazione volontaria appare definitivamente tramontata.",
+      "Come ha più volte ribadito Tim Berners-Lee, l'inventore del World Wide Web, i dati personali non sono una materia prima grezza da estrarre indiscriminatamente come il petrolio nel sottosuolo, bensì il prolungamento digitale della dignità e dell'identità stessa delle persone. Quando un'impresa raccoglie, conserva ed elabora miliardi di informazioni intime, essa assume una responsabilità fiduciaria paragonabile a quella di un ospedale o di una banca centrale.",
+      "Eppure, i numerosi scandali legati alle violazioni della sicurezza informatica, alla vendita opaca di profili comportamentali a intermediari pubblicitari e all'uso non autorizzato di opere protette da diritto d'autore per addestrare modelli generativi dimostrano quanto spesso gli interessi commerciali prevalgano sulla tutela degli utenti.",
+      "Un aspetto particolarmente critico riguarda il cosiddetto 'design ingannevole' ('dark patterns'), ovvero interfacce grafiche progettate deliberatamente per confondere l'utente e indurlo a cedere il massimo volume possibile di dati personali, rendendo al contempo complesso e macchinoso l'esercizio del diritto di revoca o cancellazione.",
+      "La responsabilità delle grandi imprese tecnologiche non si limita tuttavia alla protezione tecnica contro gli attacchi informatici, ma investe direttamente l'impatto sociale e democratico dei loro prodotti. Le piattaforme che gestiscono flussi informativi globali non possono più trincerarsi dietro la finzione giuridica di essere semplici 'contenitori neutrali', dal momento che i loro algoritmi selezionano, amplificano o occultano attivamente i contenuti pubblici.",
+      "Di fronte all'insufficienza dei codici etici aziendali — spesso ridotti a operazioni di facciata — l'Unione Europea ha tracciato una strada normativa pionieristica con il Regolamento Generale sulla Protezione dei Dati (GDPR), il Digital Services Act e l'AI Act, affermando il principio fondamentale secondo cui la tutela dei diritti fondamentali prevale sulle logiche di mercato.",
+      "Pur tuttavia, la regolamentazione pubblica da sola non basta se non è accompagnata da una profonda evoluzione della cultura imprenditoriale stessa: integrare la privacy e l'etica fin dalla fase di progettazione ('privacy by design') e garantire la portabilità reale dei dati per favorire una sana concorrenza.",
+      "In definitiva, la legittimità futura delle grandi imprese tecnologiche dipenderà dalla loro capacità di passare da una logica estrattiva a un modello realmente responsabile: trattare i dati personali non come un bottino commerciale da sfruttare, ma come un bene prezioso affidato temporaneamente alla loro custodia."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale filosofia imprenditoriale ha guidato per anni le grandi aziende tecnologiche secondo il primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Puntavano a innovare il più rapidamente possibile senza aspettare leggi o regole, cercando di rompere gli schemi tradizionali del mercato.",
+        "mots_cles": [
+          { "mot": "velocemente", "variantes": ["rompi gli schemi", "vincoli"], "poids": 0.6 },
+          { "mot": "autoregolamentazione", "variantes": ["normativi", "innovazione"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Perché Tim Berners-Lee rifiuta nel secondo paragrafo di paragonare i dati personali al petrolio?",
+        "points": 1,
+        "reponse_modele": "Perché i dati non sono una risorsa naturale da estrarre per fare profitti, ma rappresentano l'identità stessa e la dignità degli esseri umani.",
+        "mots_cles": [
+          { "mot": "dignità", "variantes": ["identità", "prolungamento"], "poids": 0.6 },
+          { "mot": "non materia prima", "variantes": ["petrolio", "estrarre"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Che cosa sono i 'dark patterns' descritti nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Sono schemi grafici studiati apposta per ingannare gli utenti, spingendoli a cedere molti dati e rendendo difficilissimo cancellare il consenso.",
+        "mots_cles": [
+          { "mot": "confondere", "variantes": ["ingannevole", "interfacce"], "poids": 0.5 },
+          { "mot": "revoca", "variantes": ["cancellazione", "macchinoso"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Perché le piattaforme digitali non possono più definirsi semplici 'contenitori neutrali' secondo il quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché i loro algoritmi decidono attivamente quali notizie mostrare a milioni di persone e quali invece nascondere.",
+        "mots_cles": [
+          { "mot": "algoritmi", "variantes": ["selezionano", "amplificano"], "poids": 0.6 },
+          { "mot": "finzione", "variantes": ["attivamente", "occultano"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quali principi afferma l'Unione Europea attraverso regolamenti come il GDPR e l'AI Act nel sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Stabilisce che i diritti fondamentali dei cittadini e la protezione della privacy sono più importanti degli interessi economici delle aziende.",
+        "mots_cles": [
+          { "mot": "diritti fondamentali", "variantes": ["prevale", "tutela"], "poids": 0.6 },
+          { "mot": "non codici etici", "variantes": ["normativa", "mercato"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Che cosa significa l'approccio della 'privacy by design' menzionato nel settimo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Significa progettare fin dall'inizio i programmi e i servizi digitali in modo da proteggere automaticamente i dati personali degli utenti.",
+        "mots_cles": [
+          { "mot": "fin dalla progettazione", "variantes": ["inizio", "integrare"], "poids": 0.6 },
+          { "mot": "etica", "variantes": ["protezione", "servizi"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza la metafora finale che oppone il 'bottino commerciale' al 'bene affidato alla custodia' nell'ultimo paragrafo.",
+        "points": 1,
+        "reponse_modele": "Chiede alle aziende di smettere di sfruttare i dati come una preda conquistata per arricchirsi e di trattarli come un patrimonio delicato da proteggere.",
+        "mots_cles": [
+          { "mot": "non bottino", "variantes": ["estrattiva", "sfruttare"], "poids": 0.5 },
+          { "mot": "custodia", "variantes": ["responsabile", "temporaneamente"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'espressione 'trincerarsi dietro' nel quinto paragrafo ('non possono più trincerarsi dietro la finzione giuridica').",
+        "points": 1,
+        "reponse_modele": "Significa nascondersi o difendersi dietro una scusa formale per evitare di assumersi le proprie reali responsabilità.",
+        "mots_cles": [
+          { "mot": "nascondersi", "variantes": ["difendersi", "scusa"], "poids": 0.6 },
+          { "mot": "evitare responsabilità", "variantes": ["pretesto", "finzione"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'portabilità reale dei dati' nel settimo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Indica il diritto dell'utente di trasferire facilmente e gratuitamente i propri dati personali da una piattaforma digitale a un'altra concorrente.",
+        "mots_cles": [
+          { "mot": "trasferire", "variantes": ["spostare", "passare"], "poids": 0.6 },
+          { "mot": "piattaforma", "variantes": ["concorrenza", "servizio"], "poids": 0.4 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-036b",
+    "id2": "C1-036b",
+    "titre": "L'architettura invisibile del consenso: la manipolazione dell'opinione pubblica sulle piattaforme digitali",
+    "titre2": "Esercizio 36",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-036b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-036b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Già negli anni Venti del Novecento, il giornalista e politologo americano Walter Lippmann aveva coniato l'espressione 'fabbrica del consenso' per descrivere come i moderni mezzi di comunicazione di massa potessero orientare silenziosamente la percezione pubblica degli eventi politici. A un secolo di distanza, tuttavia, le piattaforme digitali e i social network hanno reso quelle tecniche di persuasione infinitamente più capillari, personalizzate e difficili da decifrare rispetto alla propaganda tradizionale della radio o della televisione.",
+      "Laddove i media novecenteschi trasmettevano un unico messaggio identico a milioni di spettatori simultaneamente — consentendo almeno una discussione collettiva su un testo condiviso — gli ecosistemi digitali contemporanei operano attraverso il cosiddetto 'micro-targeting' psicografico. Sfruttando enormi archivi di dati comportamentali, attori politici e agenzie di comunicazione possono inviare messaggi su misura a specifici segmenti dell'elettorato, calibrando il tono emotivo, le paure e le promesse in base al profilo psicologico di ciascun singolo utente.",
+      "A questa frammentazione invisibile del discorso pubblico si somma la logica stessa degli algoritmi di raccomandazione, progettati per massimizzare il coinvolgimento emotivo ('engagement'). Poiché le ricerche dimostrano che i contenuti capaci di suscitare indignazione morale, rabbia o paura vengono condivisi con una rapidità nettamente superiore rispetto alle analisi equilibrate, le piattaforme finiscono strutturalmente per amplificare le posizioni più estreme e polarizzanti, relegando ai margini le voci moderate e argomentate.",
+      "Come ha acutamente osservato il giurista americano Cass Sunstein nei suoi studi sulla polarizzazione di gruppo, la combinazione tra algoritmi selettivi e reti automatizzate di account falsi ('bot' e 'troll') può alterare artificialmente la percezione del consenso sociale. Quando un cittadino vede comparire ripetutamente sulla propria bacheca migliaia di commenti indignati su un determinato tema, tende inconsciamente a credere che quella sia l'opinione maggioritaria del Paese, cadendo vittima di quella che i sociologi chiamano 'spirale del silenzio'.",
+      "L'irruzione dell'intelligenza artificiale generativa ha ulteriormente abbattuto i costi di produzione della manipolazione informativa. La possibilità di creare in pochi secondi video iperrealistici manipolati ('deepfake'), registrazioni vocali clonate e articoli falsi ma stilisticamente impeccabili rischia di minare il fondamento stesso della prova documentale, alimentando un cinismo generalizzato in cui il cittadino non crede più a nulla perché tutto appare potenzialmente falsificabile.",
+      "Non meno insidiosa appare la censura opaca esercitata attraverso la riduzione algoritmica della visibilità ('shadow banning'), una pratica che consente di depotenziare silenziosamente voci critiche o inchieste scomode senza ricorrere a divieti espliciti, rendendo quasi impossibile per gli autori dimostrarne l'avvenuta limitazione.",
+      "Proteggere l'integrità della sfera pubblica democratica nell'era delle piattaforme richiede pertanto interventi strutturali su più livelli: imporre la piena trasparenza sulle inserzioni politiche mirate, vietare la profilazione basata su dati sensibili, garantire ai ricercatori indipendenti l'accesso ai dati degli algoritmi e investire massicciamente nell'educazione civica digitale.",
+      "In ultima analisi, la libertà d'opinione non può sopravvivere se lo spazio stesso in cui le idee si formano viene opaco e manipolato: solo restituendo trasparenza e pluralismo all'agorà digitale i cittadini potranno esercitare una sovranità realmente libera e informata."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "In che cosa si differenzia la persuasione sulle piattaforme digitali dalla propaganda dei media tradizionali del Novecento secondo il secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Mentre radio e TV mandavano lo stesso messaggio a tutti permettendo un dibattito comune, i social inviano messaggi segreti e personalizzati in base al profilo di ogni utente.",
+        "mots_cles": [
+          { "mot": "micro-targeting", "variantes": ["su misura", "personalizzate"], "poids": 0.6 },
+          { "mot": "unico messaggio", "variantes": ["simultaneamente", "condiviso"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Perché gli algoritmi dei social media tendono a premiare le opinioni più estreme e rabbiose secondo il terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché i post che provocano rabbia e indignazione vengono condivisi molto più velocemente degli articoli equilibrati, aumentando il tempo trascorso online.",
+        "mots_cles": [
+          { "mot": "indignazione", "variantes": ["rabbia", "paura"], "poids": 0.5 },
+          { "mot": "polarizzanti", "variantes": ["estreme", "coinvolgimento"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "In che modo i 'bot' e gli algoritmi possono ingannare i cittadini sul reale orientamento dell'opinione pubblica secondo Cass Sunstein nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Mostrando migliaia di falsi commenti tutti uguali, fanno credere agli utenti che quell'idea sia sostenuta dalla maggioranza, spingendo chi la pensa diversamente a tacere.",
+        "mots_cles": [
+          { "mot": "spirale del silenzio", "variantes": ["maggioritaria", "percezione"], "poids": 0.6 },
+          { "mot": "bot", "variantes": ["account falsi", "artificialmente"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Quale conseguenza culturale e democratica provoca la diffusione dei 'deepfake' secondo il quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Distrugge la fiducia nelle prove visive e sonore reali, spingendo i cittadini a dubitare di qualsiasi notizia vera perché tutto sembra falsificabile.",
+        "mots_cles": [
+          { "mot": "cinismo", "variantes": ["non crede più", "fiducia"], "poids": 0.5 },
+          { "mot": "prova documentale", "variantes": ["falsificabile", "iperrealistici"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quali misure legislative ed educative propone l'autore nel settimo paragrafo per tutelare l'opinione pubblica?",
+        "points": 1,
+        "reponse_modele": "Propone trasparenza totale sulla pubblicità politica, divieto di usare dati intimi per influenzare il voto, controlli indipendenti sugli algoritmi ed educazione digitale.",
+        "mots_cles": [
+          { "mot": "trasparenza", "variantes": ["inserzioni politiche", "vietare"], "poids": 0.5 },
+          { "mot": "ricercatori indipendenti", "variantes": ["educazione civica", "dati"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Analizza il funzionamento silenzioso dello 'shadow banning' descritto nel sesto paragrafo.",
+        "points": 1,
+        "reponse_modele": "È una censura nascosta che limita la diffusione di un autore senza avvisarlo né cancellare il post, rendendo quasi impossibile provare l'abuso subito.",
+        "mots_cles": [
+          { "mot": "riduzione", "variantes": ["visibilità", "opaca"], "poids": 0.6 },
+          { "mot": "senza divieti espliciti", "variantes": ["dimostrarne", "silenziosamente"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Quale nesso stabilisce l'autore nell'ultimo paragrafo tra la trasparenza degli spazi digitali e la libertà dei cittadini?",
+        "points": 1,
+        "reponse_modele": "Sostiene che il diritto di voto e d'opinione diventa illusorio se le informazioni su cui i cittadini basano le proprie scelte vengono filtrate e manipolate in segreto.",
+        "mots_cles": [
+          { "mot": "spazio", "variantes": ["opaco", "manipolato"], "poids": 0.5 },
+          { "mot": "pluralismo", "variantes": ["agorà digitale", "sovranità"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'espressione sociologica 'spirale del silenzio' nel quarto paragrafo.",
+        "points": 1,
+        "reponse_modele": "Indica il meccanismo per cui le persone che credono di avere un'opinione minoritaria evitano di esprimerla pubblicamente per timore dell'isolamento sociale.",
+        "mots_cles": [
+          { "mot": "evitano di esprimere", "variantes": ["tacere", "silenzio"], "poids": 0.6 },
+          { "mot": "minoranza", "variantes": ["isolamento", "maggioritaria"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica il verbo 'depotenziare' nel sesto paragrafo ('consentendo di depotenziare silenziosamente voci critiche')?",
+        "points": 1,
+        "reponse_modele": "Indica il ridurre drasticamente l'efficacia, la forza d'impatto e la capacità di diffusione di un messaggio o di un'inchiesta.",
+        "mots_cles": [
+          { "mot": "ridurre", "variantes": ["indebolire", "togliere forza"], "poids": 0.7 },
+          { "mot": "diffusione", "variantes": ["impatto", "efficacia"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-037b",
+    "id2": "C1-037b",
+    "titre": "Riscrivere il codice della vita: le sfide bioetiche della genetica e delle biotecnologie",
+    "titre2": "Esercizio 37",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-037b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-037b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Per millenni, l'evoluzione biologica degli esseri viventi ha seguito i tempi lenti e casuali della selezione naturale; oggi, per la prima volta nella storia della terra, una specie vivente — l'essere umano — dispone degli strumenti molecolari per riscrivere direttamente e intenzionalmente il proprio patrimonio genetico e quello degli altri organismi. Con lo sviluppo di tecnologie rivoluzionarie come l'editing genomico CRISPR-Cas9, la biologia molecolare ha varcato una soglia epocale, aprendo orizzonti terapeutici straordinari ma sollevando al contempo dilemmi etici senza precedenti.",
+      "Sul piano medico e preventivo, le promesse delle biotecnologie moderne appaiono immense e profondamente umane. Le terapie geniche mirate stanno già offrendo speranze concrete a pazienti affetti da patologie ereditarie gravissime — come l'anemia falciforme, alcune distrofie muscolari o forme rare di cecità congenita — intervenendo alla radice molecolare della malattia anziché limitarsi ad attenuarne i sintomi. Parallelamente, le biotecnologie applicate all'agricoltura consentono di sviluppare colture più resistenti alla siccità e ai parassiti, riducendo l'uso di pesticidi chimici.",
+      "Tuttavia, il confine concettuale ed etico tra 'terapia' e 'potenziamento umano' ('enhancement') si rivela estremamente scivoloso. Finché l'intervento genetico mira a correggere una mutazione patologica sulle cellule somatiche di un singolo paziente, il consenso bioetico appare ampio; ma quando si ipotizza di modificare la linea germinale — trasmettendo alterazioni genetiche alle generazioni future — oppure di selezionare caratteristiche non patologiche come l'altezza, la memoria o la resistenza fisica, emergono interrogativi inquietanti che richiamano le distopie letterarie di Aldous Huxley nel 'Mondo nuovo'.",
+      "Come ha acutamente osservato il filosofo tedesco Jürgen Habermas nel suo saggio 'Il futuro della natura umana', la programmazione genetica prenatale rischia di alterare profondamente la simmetria morale tra le generazioni. Un individuo le cui caratteristiche biologiche fossero state progettate intenzionalmente dai genitori non potrebbe più considerarsi l'unico autore responsabile della propria biografia, vedendo compromessa la propria autonomia originaria da una decisione irreversibile presa da altri prima della sua nascita.",
+      "Un'ulteriore preoccupazione riguarda il rischio di una nuova e radicale disuguaglianza biologica. Poiché le terapie geniche e le tecnologie riproduttive avanzate comportano costi elevatissimi, l'accesso al miglioramento biologico potrebbe restare prerogativa esclusiva delle élite più facoltose, trasformando le disparità economiche in differenze genetiche ereditarie e minando il principio stesso della pari dignità umana.",
+      "Altrettanto delicato appare il tema della brevettabilità degli organismi viventi e delle sequenze genetiche. Consentire a grandi gruppi biotecnologici di detenere diritti esclusivi su sementi modificate o su principi terapeutici essenziali rischia di creare pericolosi monopoli sulla biodiversità agricola e sull'accesso globale alle cure salvavita.",
+      "Governare questa frontiera scientifica non significa cedere a divieti oscurantisti che bloccherebbero cure preziose per milioni di malati, bensì stabilire una governance internazionale rigorosa e trasparente: distinguere nettamente tra cura medica e selezione eugenetica, vietare ogni manipolazione ereditaria non terapeutica e garantire l'accesso equo ed universale alle terapie geniche essenziali.",
+      "In definitiva, la capacità di intervenire sul codice della vita ci impone una saggezza morale proporzionata al nostro potere tecnico: perché il vero progresso biotecnologico consiste nel guarire la sofferenza umana senza mai trasformare la vita stessa in un prodotto industriale da progettare su catalogo."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale svolta storica senza precedenti ha compiuto la biologia moderna secondo il primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Per la prima volta l'uomo non subisce più solo l'evoluzione naturale lenta, ma può modificare volontariamente e rapidamente il proprio DNA e quello delle piante.",
+        "mots_cles": [
+          { "mot": "riscrivere", "variantes": ["intenzionalmente", "patrimonio genetico"], "poids": 0.6 },
+          { "mot": "selezione naturale", "variantes": ["CRISPR", "soglia epocale"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Quali benefici concreti offrono le biotecnologie in medicina e in agricoltura secondo il secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Permettono di curare alla radice gravi malattie genetiche ereditarie e di creare piante che resistono alla siccità riducendo l'uso di sostanze chimiche.",
+        "mots_cles": [
+          { "mot": "patologie ereditarie", "variantes": ["terapie geniche", "malattia"], "poids": 0.5 },
+          { "mot": "siccità", "variantes": ["pesticidi", "colture"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Che differenza etica individua l'autore nel terzo paragrafo tra 'terapia' e 'potenziamento umano'?",
+        "points": 1,
+        "reponse_modele": "La terapia cura una malattia in un paziente singolo, mentre il potenziamento modifica caratteristiche fisiche o mentali trasmettendole ai figli futuri.",
+        "mots_cles": [
+          { "mot": "patologica", "variantes": ["correggere", "somatiche"], "poids": 0.5 },
+          { "mot": "linea germinale", "variantes": ["potenziamento", "generazioni future"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Perché Jürgen Habermas critica la programmazione genetica dei figli prima della nascita nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché limita la libertà e l'uguaglianza morale del futuro individuo, imponendogli tratti biologici scelti da altri a cui non potrà mai opporsi.",
+        "mots_cles": [
+          { "mot": "autonomia", "variantes": ["simmetria morale", "irreversibile"], "poids": 0.6 },
+          { "mot": "autore", "variantes": ["biografia", "genitori"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quale nuova forma di ingiustizia sociale potrebbe nascere dall'alto costo delle terapie genetiche secondo il quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Solo i ricchi potrebbero permettersi di migliorare le proprie caratteristiche biologiche, creando una divisione ereditaria tra esseri umani.",
+        "mots_cles": [
+          { "mot": "disuguaglianza biologica", "variantes": ["élite", "costi"], "poids": 0.6 },
+          { "mot": "ereditarie", "variantes": ["dignità umana", "facoltose"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Quali rischi economici e sanitari comporta la brevettabilità degli organismi viventi denunciata nel sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Le grandi aziende potrebbero controllare in esclusiva i semi agricoli e le cure mediche essenziali, limitando la biodiversità e l'accesso ai farmaci.",
+        "mots_cles": [
+          { "mot": "monopoli", "variantes": ["esclusivi", "sementi"], "poids": 0.6 },
+          { "mot": "biodiversità", "variantes": ["cure salvavita", "brevettabilità"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza la distinzione conclusiva nell'ultimo paragrafo tra 'guarire la sofferenza' e 'progettare la vita su catalogo'.",
+        "points": 1,
+        "reponse_modele": "L'autore invita a usare la genetica solo per alleviare il dolore umano con rispetto etico, evitando di trattare i bambini come prodotti commerciali personalizzabili.",
+        "mots_cles": [
+          { "mot": "guarire", "variantes": ["sofferenza", "saggezza"], "poids": 0.5 },
+          { "mot": "non prodotto industriale", "variantes": ["catalogo", "progettare"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'aggettivo 'scivoloso' nel terzo paragrafo ('il confine concettuale ed etico tra terapia e potenziamento umano si rivela estremamente scivoloso').",
+        "points": 1,
+        "reponse_modele": "Indica un limite ambiguo, incerto e difficile da definire con precisione, oltre il quale è facile passare da un uso legittimo a uno pericoloso.",
+        "mots_cles": [
+          { "mot": "incerto", "variantes": ["ambiguo", "difficile"], "poids": 0.6 },
+          { "mot": "limite", "variantes": ["abuso", "pericoloso"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'selezione eugenetica' nel settimo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Indica l'intervento artificiale volto a scegliere o migliorare determinati caratteri ereditari umani, escludendo quelli giudicati inferiori.",
+        "mots_cles": [
+          { "mot": "scegliere", "variantes": ["caratteri ereditari", "migliorare"], "poids": 0.6 },
+          { "mot": "escludendo", "variantes": ["artificiale", "manipolazione"], "poids": 0.4 }
+        ]
+      }
+    ]
+  },
+   {
+    "id": "C1-038b",
+    "id2": "C1-038b",
+    "titre": "Oltre il posto fisso novecentesco: la metamorfosi del concetto di lavoro nell'era dell'automazione",
+    "titre2": "Esercizio 38",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-038b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-038b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Per oltre due secoli, le società industriali moderne hanno edificato la propria architettura morale, giuridica ed esistenziale attorno alla centralità del lavoro salariato. Non soltanto mezzo indispensabile per procurarsi il sostentamento materiale, l'impiego stabile ha rappresentato il principale canale di riconoscimento sociale, di strutturazione del tempo quotidiano e di accesso ai diritti di cittadinanza. Oggi, tuttavia, l'irruzione della robotica collaborativa e dell'intelligenza artificiale generativa sta ridisegnando in profondità non solo l'organizzazione delle mansioni, ma il significato stesso che attribuiamo all'operare umano.",
+      "Già nel 1930, nel celebre saggio 'Prospettive economiche per i nostri nipoti', l'economista britannico John Maynard Keynes aveva profetizzato che entro un secolo il progresso tecnico avrebbe risolto il problema economico della scarsità, riducendo la settimana lavorativa a sole quindici ore e ponendo l'umanità di fronte alla sfida inedita di impiegare saggiamente la propria libertà. Eppure, quasi cento anni dopo, ci troviamo di fronte a un paradosso sconcertante: mentre le macchine moltiplicano esponenzialmente la produttività, milioni di lavoratori sperimentano simultaneamente l'iper-lavoro stressante o, all'opposto, la disoccupazione tecnologica e la precarietà cronica.",
+      "Come aveva intuito con straordinaria lucidità la filosofa Hannah Arendt in 'Vita activa', questa contraddizione nasce dalla confusione moderna tra il 'lavoro' meramente ripetitivo finalizzato alla sopravvivenza e al consumo e l''opera' creativa attraverso cui l'essere umano lascia un'impronta duratura nel mondo. L'automazione avanzata mette oggi radicalmente in crisi tutte quelle attività impiegatizie, amministrative e produttive fondate sulla semplice elaborazione standardizzata di procedure, costringendoci a ripensare quali competenze rendano davvero insostituibile l'apporto umano.",
+      "In tale scenario, emerge con forza il valore strategico delle cosiddette 'mansioni ad alta densità relazionale ed empatica'. Se un algoritmo può redigere un contratto standard, tradurre un testo tecnico o analizzare migliaia di radiografie con straordinaria precisione, esso non può sostituire l'ascolto umano di un medico accanto a un paziente fragile, l'intuizione pedagogica di un insegnante in una classe difficile o la sensibilità etica di chi media un conflitto sociale. Paradossalmente, però, proprio questi lavori di cura e relazione continuano spesso a essere sottovalutati sul piano salariale e simbolico.",
+      "Parallelamente, la discontinuità delle carriere nell'era dell'automazione impone di scindere gradualmente il diritto a un'esistenza dignitosa dal possesso di un unico impiego a tempo indeterminato. Quando le ristrutturazioni tecnologiche rendono obsoleti interi settori nel giro di un decennio, i sistemi di protezione sociale devono evolvere verso forme di sicurezza attiva — dal reddito di transizione alla formazione permanente retribuita — che accompagnino le persone nei passaggi tra un'attività e l'altra senza abbandonarle all'indigenza.",
+      "Altrettanto urgente appare una ridistribuzione equa del tempo liberato dalle macchine. Se i guadagni di produttività generati dall'intelligenza artificiale restano concentrati esclusivamente nelle mani dei proprietari delle infrastrutture digitali, l'automazione rischia di produrre una società polarizzata tra una ristretta élite super-ricca e una massa superflua esclusa dal benessere.",
+      "Al contrario, governare democraticamente la transizione tecnologica consente di riscoprire una concezione più ricca e plurale dell'attività umana, in cui accanto al lavoro retribuito assumano pieno riconoscimento civico la cura familiare, il volontariato ambientale, la ricerca artistica e la partecipazione alla vita pubblica.",
+      "In ultima analisi, l'automazione avanzata ci offre l'occasione storica di superare l'identificazione riduttiva tra il valore di una persona e la sua utilità produttiva immediata, riaffermando che il lavoro deve restare uno strumento di dignità e fioritura umana, mai una gabbia esistenziale."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quali funzioni sociali ed esistenziali ha svolto tradizionalmente il lavoro salariato secondo il primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Oltre a garantire lo stipendio per vivere, dava identità sociale, organizzava le giornate e permetteva di accedere ai diritti di cittadinanza.",
+        "mots_cles": [
+          { "mot": "riconoscimento sociale", "variantes": ["cittadinanza", "tempo"], "poids": 0.6 },
+          { "mot": "sostentamento", "variantes": ["salariato", "impiego"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Quale paradosso contrappone l'autore alla previsione ottimistica di Keynes nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Nonostante le macchine aumentino enormemente la produzione, non lavoriamo tutti meno: molti lavorano troppo sotto stress mentre altri restano precari o disoccupati.",
+        "mots_cles": [
+          { "mot": "iper-lavoro", "variantes": ["precarietà", "disoccupazione"], "poids": 0.6 },
+          { "mot": "produttività", "variantes": ["quindici ore", "macchine"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Quali lavori restano insostituibili dalle macchine ma risultano spesso mal pagati secondo il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Sono le professioni basate sull'empatia e sul contatto umano diretto, come medici, insegnanti e assistenti sociali, ancora poco valorizzate economicamente.",
+        "mots_cles": [
+          { "mot": "relazionale", "variantes": ["empatica", "cura"], "poids": 0.6 },
+          { "mot": "sottovalutati", "variantes": ["salariale", "medico", "insegnante"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Come devono cambiare i sistemi di protezione sociale nell'era dell'automazione secondo il quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Devono garantire un reddito di sostegno e corsi pagati durante i cambi di lavoro, senza legare i diritti solo a un posto fisso per tutta la vita.",
+        "mots_cles": [
+          { "mot": "reddito di transizione", "variantes": ["formazione permanente", "scindere"], "poids": 0.6 },
+          { "mot": "passaggi", "variantes": ["sicurezza attiva", "obsoleti"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quale pericolo sociale deriverebbe da una mancata ridistribuzione dei guadagni dell'automazione nel sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "La società si dividerebbe tra pochissimi proprietari tecnologici ricchissimi e moltissime persone disoccupate ed escluse dal benessere.",
+        "mots_cles": [
+          { "mot": "polarizzata", "variantes": ["élite", "massa superflua"], "poids": 0.6 },
+          { "mot": "proprietari", "variantes": ["concentrati", "produttività"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Analizza la distinzione filosofica ripresa da Hannah Arendt nel terzo paragrafo tra 'lavoro' e 'opera'.",
+        "points": 1,
+        "reponse_modele": "Il lavoro è l'attività ripetitiva e meccanica necessaria solo a sopravvivere, mentre l'opera è la creazione originale attraverso cui l'uomo trasforma il mondo.",
+        "mots_cles": [
+          { "mot": "ripetitivo", "variantes": ["sopravvivenza", "standardizzata"], "poids": 0.5 },
+          { "mot": "creativa", "variantes": ["impronta duratura", "opera"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Quale trasformazione culturale viene auspicata negli ultimi due paragrafi riguardo al valore della persona?",
+        "points": 1,
+        "reponse_modele": "Invita a non giudicare più un essere umano soltanto in base a quanto guadagna o produce, dando valore anche alla cura, al volontariato e alla cultura.",
+        "mots_cles": [
+          { "mot": "non utilità produttiva", "variantes": ["valore", "persona"], "poids": 0.5 },
+          { "mot": "volontariato", "variantes": ["cura familiare", "dignità"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato del verbo 'scindere' nel quinto paragrafo ('impone di scindere gradualmente il diritto a un'esistenza dignitosa dal possesso di un unico impiego').",
+        "points": 1,
+        "reponse_modele": "Significa separare, dividere o rendere indipendenti due elementi che prima erano strettamente collegati tra loro.",
+        "mots_cles": [
+          { "mot": "separare", "variantes": ["dividere", "rendere indipendenti"], "poids": 0.7 },
+          { "mot": "collegati", "variantes": ["staccare", "legame"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'gabbia esistenziale' nell'ultima frase del testo?",
+        "points": 1,
+        "reponse_modele": "Indica una condizione lavorativa opprimente che limita la libertà, il tempo e la realizzazione complessiva della vita di una persona.",
+        "mots_cles": [
+          { "mot": "opprimente", "variantes": ["limita", "prigione"], "poids": 0.6 },
+          { "mot": "libertà", "variantes": ["vita", "realizzazione"], "poids": 0.4 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-039b",
+    "id2": "C1-039b",
+    "titre": "Connessi a metà: il divario tecnologico come nuova frontiera della disuguaglianza globale",
+    "titre2": "Esercizio 39",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-039b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-039b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Nel discorso pubblico contemporaneo, la rivoluzione digitale viene frequentemente celebrata attraverso metafore che evocano un mondo finalmente piatto, immediato e privo di barriere geografiche. Eppure, l'analisi rigorosa della distribuzione globale delle infrastrutture telematiche, delle competenze digitali e della capacità computazionale rivela una realtà assai diversa: lungi dall'aver livellato automaticamente le gerarchie internazionali, il progresso tecnologico sta tracciando nuove e profonde linee di frattura sia tra il Nord e il Sud del mondo sia all'interno delle stesse società avanzate.",
+      "Come aveva già intuito il sociologo Manuel Castells nella sua celebre trilogia sull''età dell'informazione', nell'economia globale contemporanea l'esclusione dalle reti tecnologiche e dai flussi della conoscenza equivale a una vera e propria condanna alla marginalità economica e politica. Ancora oggi, miliardi di persone — concentrate soprattutto nelle aree rurali dell'Africa subsahariana e dell'Asia meridionale — restano prive di un accesso stabile alla banda larga o subiscono costi di connessione proibitivi rispetto al proprio reddito, vedendosi preclusi servizi essenziali come l'istruzione a distanza, la telemedicina e i pagamenti digitali.",
+      "A questa disparità infrastrutturale di base si sovrappone oggi una nuova asimmetria ben più sofisticata legata all'intelligenza artificiale e al controllo dei dati. La progettazione e l'addestramento dei grandi modelli linguistici e computazionali richiedono infatti investimenti miliardari, supercomputer ad altissimo consumo energetico ed enormi archivi linguistici che risultano concentrati in pochissimi poli tecnologici negli Stati Uniti e in Cina.",
+      "Questa concentrazione senza precedenti rischia di generare una nuova forma di 'colonialismo digitale': i Paesi a basso e medio reddito forniscono spesso materie prime minerarie strategiche — come il litio o il cobalto — e manodopera digitale sottopagata per l'etichettatura dei dati, ma restano dipendenti da tecnologie progettate altrove, calibrate su lingue e modelli culturali occidentali e spesso inadeguate ai bisogni locali.",
+      "Un'analoga frattura attraversa silenziosamente anche le società europee, dove il divario tecnologico assume una fisionomia generazionale, territoriale e socioeconomica. La progressiva digitalizzazione esclusiva dei servizi pubblici — dalla prenotazione delle visite mediche alle pratiche previdenziali e bancarie — rischia di trasformarsi in una barriera invisibile per gli anziani soli, per chi vive nei borghi montani privi di copertura veloce e per le famiglie a basso reddito che non dispongono di dispositivi adeguati.",
+      "Come ha più volte ricordato l'economista Amartya Sen, il valore di uno strumento tecnologico non risiede nella sua esistenza astratta, bensì nella reale possibilità delle persone di convertirlo in capacità concreta di migliorare la propria vita. Distribuire dispositivi senza investire nell'alfabetizzazione critica, nelle infrastrutture energetiche e nell'assistenza umana produce soltanto un'inclusione apparente.",
+      "Colmare il divario tecnologico globale richiede pertanto una governance internazionale cooperativa: promuovere standard aperti, finanziare il trasferimento tecnologico sostenibile verso i Paesi in via di sviluppo, sviluppare modelli linguistici inclusivi che valorizzino anche le lingue meno rappresentate e garantire sempre sportelli fisici alternativi per i servizi pubblici essenziali.",
+      "In definitiva, la rivoluzione digitale sarà autenticamente universale soltanto quando smetterà di moltiplicare i privilegi di chi è già connesso per diventare uno strumento di giustizia globale, capace di includere chi oggi resta ai margini della rete."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale mito ottimistico sulla rivoluzione digitale viene smentito nel primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Smentisce l'idea che internet abbia eliminato le barriere e reso il mondo uguale, mostrando invece che crea nuove disuguaglianze tra Paesi e classi sociali.",
+        "mots_cles": [
+          { "mot": "mondo piatto", "variantes": ["livellato", "barriere"], "poids": 0.4 },
+          { "mot": "linee di frattura", "variantes": ["disuguaglianze", "gerarchie"], "poids": 0.6 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Che cosa significa l'espressione 'colonialismo digitale' utilizzata nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Indica il fatto che i Paesi poveri forniscono minerali e lavoro a basso costo alle grandi aziende straniere, ma dipendono da tecnologie create altrove per altre culture.",
+        "mots_cles": [
+          { "mot": "materie prime", "variantes": ["litio", "manodopera"], "poids": 0.5 },
+          { "mot": "dipendenti", "variantes": ["progettate altrove", "modelli culturali"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Quali categorie di cittadini europei rischiano di essere escluse dalla digitalizzazione dei servizi pubblici nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Sono penalizzati soprattutto gli anziani senza aiuto, gli abitanti delle zone rurali isolate con poca connessione e le famiglie povere senza computer.",
+        "mots_cles": [
+          { "mot": "anziani", "variantes": ["borghi montani", "copertura"], "poids": 0.5 },
+          { "mot": "basso reddito", "variantes": ["barriera invisibile", "dispositivi"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Perché Amartya Sen afferma nel sesto paragrafo che consegnare solo dispositivi elettronici non basta a creare vera inclusione?",
+        "points": 1,
+        "reponse_modele": "Perché senza elettricità stabile, formazione critica e supporto umano le persone non riescono a usare davvero quegli strumenti per migliorare la propria vita.",
+        "mots_cles": [
+          { "mot": "alfabetizzazione", "variantes": ["assistenza umana", "energetiche"], "poids": 0.5 },
+          { "mot": "capacità concreta", "variantes": ["inclusione apparente", "convertirlo"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quali soluzioni concrete propone l'autore nel settimo paragrafo per ridurre il divario tecnologico sia nel mondo sia in Europa?",
+        "points": 1,
+        "reponse_modele": "Propone di condividere tecnologie aperte con i Paesi poveri, creare software in molte più lingue e mantenere sempre uffici fisici accanto ai servizi online.",
+        "mots_cles": [
+          { "mot": "standard aperti", "variantes": ["trasferimento", "lingue"], "poids": 0.5 },
+          { "mot": "sportelli fisici", "variantes": ["alternativi", "servizi pubblici"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Perché lo sviluppo dell'intelligenza artificiale rischia di concentrare il potere in pochissimi Paesi secondo il terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché richiede enormi capitali, computer potentissimi e immensi archivi di dati che oggi possiedono quasi soltanto gli Stati Uniti e la Cina.",
+        "mots_cles": [
+          { "mot": "investimenti miliardari", "variantes": ["supercomputer", "dati"], "poids": 0.6 },
+          { "mot": "Stati Uniti", "variantes": ["Cina", "concentrati"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza il nesso stabilito da Manuel Castells nel secondo paragrafo tra accesso alle reti digitali e cittadinanza economica.",
+        "points": 1,
+        "reponse_modele": "Spiega che nell'economia moderna basata sull'informazione restare fuori da internet significa perdere l'accesso all'istruzione, alla salute e al lavoro.",
+        "mots_cles": [
+          { "mot": "marginalità", "variantes": ["esclusione", "reti"], "poids": 0.6 },
+          { "mot": "istruzione", "variantes": ["telemedicina", "conoscenza"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'aggettivo 'proibitivi' nel secondo paragrafo ('subiscono costi di connessione proibitivi rispetto al proprio reddito').",
+        "points": 1,
+        "reponse_modele": "Indica prezzi talmente elevati e sproporzionati da risultare del tutto inaccessibili e impossibili da pagare per chi ha pochi soldi.",
+        "mots_cles": [
+          { "mot": "inaccessibili", "variantes": ["elevatissimi", "impossibili"], "poids": 0.7 },
+          { "mot": "pagare", "variantes": ["reddito", "sproporzionati"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'etichettatura dei dati' nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Indica il lavoro ripetitivo svolto da operatori umani per classificare immagini, testi o suoni affinché gli algoritmi di intelligenza artificiale possano imparare.",
+        "mots_cles": [
+          { "mot": "classificare", "variantes": ["selezionare", "dati"], "poids": 0.6 },
+          { "mot": "imparare", "variantes": ["addestramento", "algoritmi"], "poids": 0.4 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-040b",
+    "id2": "C1-040b",
+    "titre": "Tecnica senza bussola o alleanza per l'umano? Innovazione scientifica, progresso e responsabilità sociale",
+    "titre2": "Esercizio 40",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-040b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-040b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Fin dall'epoca della Rivoluzione scientifica seicentesca e dell'Illuminismo, la cultura occidentale ha spesso coltivato una fede lineare e quasi provvidenziale nel progresso, identificando automaticamente ogni avanzamento delle conoscenze tecniche e scientifiche con un miglioramento morale e sociale dell'umanità. Tuttavia, le tragedie belliche del Novecento, la crisi ecologica planetaria e gli interrogativi posti oggi dall'intelligenza artificiale e dalle biotecnologie ci costringono a operare una distinzione fondamentale: l'innovazione tecnica non coincide affatto, di per sé, con il progresso umano.",
+      "Come aveva lucidamente osservato il sociologo tedesco Ulrich Beck nel suo celebre studio sulla 'società del rischio', lo sviluppo scientifico-industriale contemporaneo non si limita più a risolvere problemi materiali del passato, ma genera esso stesso rischi globali inediti — dalle scorie nucleari al riscaldamento climatico, fino all'instabilità algoritmica — che sfuggono ai confini nazionali e alle previsioni lineari.",
+      "Un errore frequente del dibattito pubblico contemporaneo consiste nel confondere il mezzo tecnico con il fine umano. In una cultura dominata dall'imperativo dell'efficienza e della velocità, tendiamo spesso a chiederci soltanto 'come' realizzare sempre più rapidamente una nuova applicazione tecnologica, trascurando la domanda filosofica e politica ben più essenziale: 'perché' realizzarla, a beneficio di chi e con quali conseguenze sulla coesione sociale e sulla biosfera.",
+      "La storia recente dimostra infatti che le scoperte scientifiche più straordinarie possono produrre esiti profondamente divergenti a seconda del quadro etico e istituzionale in cui vengono inserite. La medesima ricerca sul genoma o sui sistemi intelligenti può servire a debellare malattie rare e a ridurre le emissioni inquinanti, oppure a rafforzare apparati di sorveglianza autoritaria e ad ampliare il divario tra una minoranza super-connessa e una maggioranza esclusa.",
+      "Particolarmente urgente appare oggi la democratizzazione delle scelte scientifiche e tecnologiche. In una società matura, l'orientamento degli investimenti pubblici nella ricerca non può essere delegato esclusivamente alle logiche speculative dei mercati finanziari né deciso a porte chiuse da ristrette élite tecnocratiche; esso richiede invece il coinvolgimento informato dei cittadini attraverso assemblee deliberative, comitati etici pluralisti e una divulgazione scientifica rigorosa.",
+      "Altrettanto decisiva risulta la ricomposizione del dialogo tra cultura scientifica e cultura umanistica. Superare quella separazione tra le 'due culture' denunciata già a metà Novecento dallo scrittore e fisico Charles Percy Snow permette infatti di formare scienziati consapevoli delle implicazioni storiche e morali delle proprie ricerche e, al contempo, umanisti e decisori politici capaci di comprendere criticamente il linguaggio della scienza contemporanea.",
+      "Tuttavia, invocare la responsabilità sociale della scienza non significa affatto imbavagliare la curiosità intellettuale né subordinare la ricerca di base a rigidi controlli ideologici. La libertà d'indagine resta il motore vitale di ogni scoperta autentica, ma essa trova il proprio compimento più alto quando dialoga responsabilmente con i diritti fondamentali e la dignità delle persone.",
+      "In definitiva, la grande sfida del XXI secolo non consiste nel frenare l'ingegno umano, bensì nel dotarlo di una bussola morale e democratica: trasformare la potenza straordinaria della scienza contemporanea in un'alleanza solidale al servizio della giustizia sociale, della pace e della casa comune terrestre."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale illusione storica nata con l'Illuminismo viene messa in discussione nel primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "La convinzione automatica che ogni scoperta scientifica o tecnica porti necessariamente anche a un miglioramento morale e sociale dell'umanità.",
+        "mots_cles": [
+          { "mot": "automaticamente", "variantes": ["lineare", "provvidenziale"], "poids": 0.5 },
+          { "mot": "non coincide", "variantes": ["progresso umano", "innovazione tecnica"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Che cosa caratterizza la 'società del rischio' descritta dal sociologo Ulrich Beck nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Il fatto che lo stesso sviluppo tecnologico e industriale crea pericoli globali nuovi, come il cambio climatico o le scorie nucleari, difficili da prevedere e contenere.",
+        "mots_cles": [
+          { "mot": "genera", "variantes": ["rischi globali", "inediti"], "poids": 0.6 },
+          { "mot": "confini nazionali", "variantes": ["climatico", "nucleari"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Quale errore di prospettiva denuncia l'autore nel terzo paragrafo riguardo al rapporto tra 'come' e 'perché'?",
+        "points": 1,
+        "reponse_modele": "Ci si preoccupa solo di sviluppare nuove tecnologie sempre più veloci, dimenticando di chiedersi a chi servono davvero e quali effetti hanno su società e natura.",
+        "mots_cles": [
+          { "mot": "mezzo", "variantes": ["fine", "efficienza"], "poids": 0.5 },
+          { "mot": "beneficio di chi", "variantes": ["conseguenze", "biosfera"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Come dovrebbero essere decisi gli investimenti nella ricerca scientifica secondo il quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Non devono dipendere solo dai guadagni finanziari o da pochi tecnici, ma vanno discussi con i cittadini attraverso comitati etici e informazione scientifica chiara.",
+        "mots_cles": [
+          { "mot": "non mercati", "variantes": ["élite", "democratizzazione"], "poids": 0.5 },
+          { "mot": "cittadini", "variantes": ["comitati etici", "divulgazione"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Perché è importante superare la separazione tra le 'due culture' denunciata da Charles Percy Snow nel sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché aiuta gli scienziati a riflettere sull'etica delle loro scoperte e permette a politici e umanisti di capire davvero i temi scientifici moderni.",
+        "mots_cles": [
+          { "mot": "scientifica", "variantes": ["umanistica", "dialogo"], "poids": 0.5 },
+          { "mot": "implicazioni", "variantes": ["morali", "comprendere"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Analizza il duplice volto delle scoperte moderne illustrato dall'autore nel quarto paragrafo.",
+        "points": 1,
+        "reponse_modele": "Le stesse tecnologie genetiche o informatiche possono curare malattie e salvare l'ambiente, oppure essere usate per sorvegliare e aumentare le disuguaglianze.",
+        "mots_cles": [
+          { "mot": "debellare malattie", "variantes": ["emissioni", "genoma"], "poids": 0.5 },
+          { "mot": "sorveglianza", "variantes": ["divario", "divergenti"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Quale equilibrio difende l'autore negli ultimi due paragrafi tra libertà degli scienziati e tutela della società?",
+        "points": 1,
+        "reponse_modele": "Sostiene che non bisogna bloccare la libertà della ricerca pura, ma accompagnarla con una guida etica e democratica che protegga la dignità umana e la pace.",
+        "mots_cles": [
+          { "mot": "non imbavagliare", "variantes": ["libertà d'indagine", "non frenare"], "poids": 0.5 },
+          { "mot": "bussola morale", "variantes": ["dignità", "giustizia"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato del verbo 'imbavagliare' nel settimo paragrafo ('non significa affatto imbavagliare la curiosità intellettuale').",
+        "points": 1,
+        "reponse_modele": "Significa ridurre al silenzio, censurare o impedire con la forza a qualcuno di esprimersi e ricercare liberamente.",
+        "mots_cles": [
+          { "mot": "censurare", "variantes": ["silenzio", "impedire"], "poids": 0.7 },
+          { "mot": "liberamente", "variantes": ["reprimere", "ricercare"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'fede provvidenziale' nella prima frase del testo?",
+        "points": 1,
+        "reponse_modele": "Indica una fiducia cieca, quasi religiosa, nella convinzione che la storia e la scienza conducano sempre e inevitabilmente verso il bene.",
+        "mots_cles": [
+          { "mot": "fiducia cieca", "variantes": ["religiosa", "inevitabilmente"], "poids": 0.6 },
+          { "mot": "bene", "variantes": ["ottimistica", "progresso"], "poids": 0.4 }
+        ]
+      }
+    ]
+  },
+   {
+    "id": "C1-041b",
+    "id2": "C1-041b",
+    "titre": "Il conto della storia: la crisi climatica come sintomo delle contraddizioni del modello di sviluppo",
+    "titre2": "Esercizio 41",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-041b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-041b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Per lungo tempo, il riscaldamento globale è stato raccontato nel dibattito pubblico come una sorta di incidente meteorologico sfortunato o di emergenza tecnica risolvibile attraverso qualche accorgimento tecnologico marginale. Eppure, la climatologia moderna e la storia ambientale concordano oggi nel riconoscere che la crisi climatica non costituisce un'anomalia esterna al sistema economico, bensì il sintomo più evidente e drammatico delle contraddizioni strutturali del modello di sviluppo industriale affermatosi negli ultimi due secoli.",
+      "Come ha acutamente osservato lo storico indiano Dipesh Chakrabarty nei suoi studi sull''Antropocene', la modernità occidentale ha costruito le proprie libertà civili e il proprio benessere materiale su un presupposto geologico invisibile: l'abbondanza apparentemente illimitata dei combustibili fossili. Carbone, petrolio e gas naturale hanno permesso di moltiplicare la produttività e di affrancare milioni di esseri umani dalla fatica fisica estrema, ma al prezzo di immettere nell'atmosfera in pochi decenni quantità di carbonio che la Terra aveva impiegato milioni di anni a sedimentare nel sottosuolo.",
+      "Questa frattura metabolica tra i tempi rapidi dell'accumulazione economica e i tempi lenti della rigenerazione biogeochimica rivela una logica strutturale fondata sull''esternalizzazione' sistematica dei costi ambientali. Nei bilanci delle imprese e nelle contabilità nazionali tradizionali, l'inquinamento dell'aria, l'acidificazione degli oceani o la perdita di fertilità dei suoli sono stati a lungo trattati come 'esternalità negative' gratuite, scaricate sulla collettività e sulle generazioni future anziché essere incluse nel prezzo reale delle merci.",
+      "Altrettanto significativa è la critica avanzata dal sociologo ambientalista Jason Moore, il quale preferisce parlare di 'Capitalocene' anziché di Antropocene per sottolineare che la crisi ecologica non è stata causata indistintamente dall'intera specie umana, bensì da un'organizzazione economica specifica che concepisce la natura come una risorsa a basso costo da appropriare, semplificare e sfruttare senza limiti.",
+      "Un'ulteriore contraddizione risiede nel carattere profondamente asimmetrico con cui il cambiamento climatico distribuisce responsabilità e conseguenze. I Paesi industrializzati dell'Occidente, responsabili della stragrande maggioranza delle emissioni storiche accumulate nell'atmosfera, dispongono oggi delle risorse finanziarie e infrastrutturali per attenuare in parte gli effetti estremi del clima; al contrario, le popolazioni del Sud globale, che hanno contribuito in misura minima al problema, subiscono già ora siccità devastanti, inondazioni e carestie.",
+      "Di fronte a questa evidenza, continuare a proporre soluzioni puramente palliative — come la semplice compensazione simbolica delle emissioni o il marketing ecologico di facciata ('greenwashing') — equivale a spostare i mobili sul ponte di una nave che imbarca acqua senza riparare la falla nello scafo.",
+      "Affrontare alla radice la crisi climatica impone pertanto un ripensamento profondo dei criteri stessi con cui misuriamo il progresso: superare la dipendenza dai combustibili fossili, riorientare i sussidi pubblici verso le energie rinnovabili e la mobilità collettiva, e ridefinire l'idea di benessere privilegiando la qualità dei beni comuni rispetto all'accumulo infinito di merci.",
+      "In definitiva, la crisi climatica ci pone davanti a una scelta di civiltà ineludibile: o ridisegniamo consapevolmente il nostro modello di sviluppo entro i confini fisici della biosfera, oppure sarà la natura stessa a imporci un ridimensionamento traumatico e diseguale."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale lettura superficiale del riscaldamento globale viene smentita dall'autore nel primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Smentisce l'idea che sia solo un problema meteorologico isolato o tecnico, dimostrando che nasce dalle contraddizioni stesse del nostro sistema economico.",
+        "mots_cles": [
+          { "mot": "sintomo", "variantes": ["contraddizioni", "modello di sviluppo"], "poids": 0.6 },
+          { "mot": "non anomalia", "variantes": ["incidente", "tecnica"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Quale legame storico individua Dipesh Chakrabarty tra il benessere moderno e i combustibili fossili nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Spiega che la ricchezza e le libertà dell'Occidente si sono sviluppate bruciando velocemente carbone e petrolio accumulati dalla Terra in milioni di anni.",
+        "mots_cles": [
+          { "mot": "combustibili fossili", "variantes": ["carbone", "petrolio"], "poids": 0.5 },
+          { "mot": "carbonio", "variantes": ["milioni di anni", "atmosfera"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Che cosa significa che l'economia tradizionale ha trattato i danni ecologici come 'esternalità negative' nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Significa che le aziende non pagavano i costi dell'inquinamento o dello sfruttamento dei suoli, lasciando che a pagarli fossero tutti i cittadini e il futuro.",
+        "mots_cles": [
+          { "mot": "non incluse nel prezzo", "variantes": ["gratuite", "bilanci"], "poids": 0.5 },
+          { "mot": "scaricate", "variantes": ["collettività", "generazioni future"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Perché Jason Moore preferisce il termine 'Capitalocene' a 'Antropocene' nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché la distruzione della natura non è colpa di tutti gli uomini allo stesso modo, ma di un sistema economico basato sullo sfruttamento illimitato delle risorse.",
+        "mots_cles": [
+          { "mot": "non intera specie", "variantes": ["organizzazione economica", "specifica"], "poids": 0.6 },
+          { "mot": "sfruttare", "variantes": ["basso costo", "natura"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quale ingiustizia geografica e storica caratterizza gli effetti del cambiamento climatico secondo il quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "I Paesi ricchi che hanno inquinato di più nella storia hanno i mezzi per difendersi, mentre i Paesi poveri che hanno inquinato pochissimo subiscono i disastri peggiori.",
+        "mots_cles": [
+          { "mot": "emissioni storiche", "variantes": ["industrializzati", "risorse"], "poids": 0.5 },
+          { "mot": "Sud globale", "variantes": ["siccità", "carestie"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Analizza la metafora della 'nave che imbarca acqua' utilizzata nel sesto paragrafo per criticare il 'greenwashing'.",
+        "points": 1,
+        "reponse_modele": "Paragona le pubblicità ecologiche superficiali al sistemare i mobili mentre la nave affonda, perché non risolvono le vere cause dell'inquinamento.",
+        "mots_cles": [
+          { "mot": "falla", "variantes": ["non riparare", "superficiali"], "poids": 0.6 },
+          { "mot": "facciata", "variantes": ["palliative", "simbolica"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Quale alternativa drammatica viene posta nell'ultima frase del testo davanti all'umanità?",
+        "points": 1,
+        "reponse_modele": "O scegliamo volontariamente di cambiare economia rispettando i limiti della natura, oppure i disastri climatici ci costringeranno a farlo in modo violento e ingiusto.",
+        "mots_cles": [
+          { "mot": "consapevolmente", "variantes": ["confini", "ridisegniamo"], "poids": 0.5 },
+          { "mot": "traumatico", "variantes": ["diseguale", "imporci"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'espressione 'frattura metabolica' nel terzo paragrafo.",
+        "points": 1,
+        "reponse_modele": "Indica la rottura dell'equilibrio naturale dovuta al fatto che l'economia consuma risorse e produce scarti molto più velocemente di quanto la Terra riesca a rigenerarsi.",
+        "mots_cles": [
+          { "mot": "rottura", "variantes": ["squilibrio", "tempi rapidi"], "poids": 0.6 },
+          { "mot": "rigenerazione", "variantes": ["lenti", "naturale"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'aggettivo 'palliative' nel sesto paragrafo ('continuare a proporre soluzioni puramente palliative')?",
+        "points": 1,
+        "reponse_modele": "Indica rimedi provvisori e superficiali che attenuano momentaneamente i sintomi di un problema senza però curarne le cause profonde.",
+        "mots_cles": [
+          { "mot": "superficiali", "variantes": ["provvisori", "non curano"], "poids": 0.7 },
+          { "mot": "cause", "variantes": ["sintomi", "inefficaci"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-042b",
+    "id2": "C1-042b",
+    "titre": "Promesse verdi e freni fossili: la transizione ecologica tra ambizioni politiche e interessi economici",
+    "titre2": "Esercizio 42",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-042b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-042b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Dalla firma dell'Accordo di Parigi nel 2015 al lancio del Green Deal europeo, la transizione ecologica è diventata la parola d'ordine ufficiale delle cancellerie occidentali e dei vertici internazionali. Eppure, osservando lo scarto persistente tra gli impegni proclamati nei discorsi solenni e l'andamento reale delle emissioni globali, emerge con chiarezza che il passaggio da un'economia fossile a una decarbonizzata non è un processo lineare e consensuale, bensì un terreno aspro di conflitto tra ambizioni politiche di lungo periodo e potenti interessi economici consolidati.",
+      "Il primo grande ostacolo risiede nell'asimmetria temporale tipica delle democrazie contemporanee. Mentre gli effetti benefici della decarbonizzazione — aria più pulita, sicurezza energetica, prevenzione dei disastri climatici — si manifestano pienamente nell'arco di decenni, i costi politici ed economici della riconversione sono immediati. I governi in carica, condizionati dal ciclo breve delle scadenze elettorali, esitano spesso a varare riforme strutturali impopolari, temendo di perdere consenso nel breve termine.",
+      "A questa miopia elettorale si oppone la straordinaria capacità di pressione delle grandi lobby dei combustibili fossili e dei settori industriali ad alta intensità energetica. Disponendo di ingenti risorse finanziarie, reti mediatiche e influenza legislativa, tali gruppi tendono a rallentare l'eliminazione dei sussidi ambientali dannosi, a promuovere false soluzioni tecnologiche che prolungano l'uso del gas o del petrolio e a presentare ogni normativa ecologica come una minaccia mortale per l'occupazione e la competitività.",
+      "Proprio la questione sociale rappresenta il nodo politico più delicato dell'intera transizione. Quando le politiche ambientali vengono percepite dai ceti medi e popolari come un insieme di divieti costosi — dal rincaro dei carburanti all'obbligo di sostituire automobili o caldaie senza adeguati sostegni finanziari — cresce inevitabilmente il risentimento sociale, che movimenti populisti e conservatori sfruttano abilmente per dipingere l'ecologismo come un capriccio elitario delle grandi città.",
+      "A ciò si aggiunge la dimensione geopolitica della nuova corsa alle tecnologie pulite. La transizione verso le energie rinnovabili, le batterie elettriche e le reti intelligenti sta ridefinendo gli equilibri di potere mondiale, creando nuove dipendenze strategiche legate all'estrazione e alla raffinazione delle cosiddette 'terre rare' e dei minerali critici, spesso concentrati in pochi Paesi e talvolta estratti con gravi impatti ambientali e sociali.",
+      "Tuttavia, presentare la tutela ambientale e lo sviluppo economico come due obiettivi irreconciliabili costituisce un falso dilemma smentito dai fatti. I Paesi e le imprese che hanno investito con anticipo nell'efficienza energetica, nelle rinnovabili e nell'innovazione pulita godono oggi di costi energetici più stabili, maggiore autonomia geopolitica e nuovi posti di lavoro qualificati.",
+      "Affinché la transizione ecologica proceda con la rapidità richiesta dalla scienza senza spezzare la coesione sociale, occorre dunque coniugare rigore ambientale e giustizia redistributiva: eliminare gradualmente i sussidi fossili, tassare gli extra-profitti energetici e destinare tali risorse a finanziare il trasporto pubblico gratuito, la riqualificazione energetica delle case popolari e la riconversione tutelata dei lavoratori dei settori in declino.",
+      "In definitiva, la transizione ecologica non fallirà per mancanza di tecnologie adeguate, che esistono già in larga misura, ma potrà avere successo soltanto se la politica avrà il coraggio di anteporre il bene comune planetario agli interessi particolari di breve periodo."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale contraddizione tra teoria e pratica viene evidenziata nel primo paragrafo riguardo alla transizione ecologica?",
+        "points": 1,
+        "reponse_modele": "Nonostante i grandi accordi e i discorsi ufficiali dei governi, nella realtà le emissioni continuano a crescere a causa dello scontro con potenti interessi economici.",
+        "mots_cles": [
+          { "mot": "scarto", "variantes": ["impegni", "emissioni reali"], "poids": 0.5 },
+          { "mot": "interessi economici", "variantes": ["conflitto", "fossile"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "In che modo il calendario elettorale frena le scelte ambientali dei governi secondo il secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "I politici temono di perdere voti subito a causa dei costi immediati delle riforme, mentre i vantaggi ecologici si vedranno solo tra molti anni.",
+        "mots_cles": [
+          { "mot": "ciclo breve", "variantes": ["elettorali", "consenso"], "poids": 0.5 },
+          { "mot": "decenni", "variantes": ["immediati", "asimmetria temporale"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Quali strategie utilizzano le lobby dei combustibili fossili per rallentare il cambiamento nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Difendono i finanziamenti pubblici ai settori inquinanti, propongono soluzioni finte e spaventano i cittadini dicendo che le leggi verdi distruggono i posti di lavoro.",
+        "mots_cles": [
+          { "mot": "sussidi", "variantes": ["pressione", "false soluzioni"], "poids": 0.5 },
+          { "mot": "occupazione", "variantes": ["competitività", "minaccia"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Perché molti cittadini dei ceti popolari guardano talvolta con diffidenza alle norme ecologiche secondo il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché vengono imposti obblighi costosi su auto, riscaldamento e benzina senza offrire aiuti economici sufficienti a chi ha redditi bassi.",
+        "mots_cles": [
+          { "mot": "divieti costosi", "variantes": ["rincaro", "senza sostegni"], "poids": 0.6 },
+          { "mot": "elitario", "variantes": ["risentimento", "populisti"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quali nuovi rischi geopolitici e ambientali emergono nella corsa alle tecnologie pulite nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "La dipendenza dai pochi Paesi che controllano l'estrazione delle terre rare e dei minerali necessari per produrre batterie e impianti rinnovabili.",
+        "mots_cles": [
+          { "mot": "terre rare", "variantes": ["minerali critici", "batterie"], "poids": 0.6 },
+          { "mot": "dipendenze", "variantes": ["concentrati", "geopolitica"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Come dimostra l'autore nel sesto paragrafo che ecologia ed economia non sono nemiche?",
+        "points": 1,
+        "reponse_modele": "Osserva che gli Stati e le aziende che hanno puntato per primi sulle energie pulite oggi pagano meno l'energia, sono più indipendenti e creano nuovo lavoro.",
+        "mots_cles": [
+          { "mot": "falso dilemma", "variantes": ["smentito", "posti di lavoro"], "poids": 0.5 },
+          { "mot": "stabili", "variantes": ["autonomia", "innovazione"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Quale condizione politica decisiva indica l'autore nell'ultimo paragrafo per il successo della transizione?",
+        "points": 1,
+        "reponse_modele": "Afferma che gli strumenti tecnici esistono già, quindi tutto dipende dal coraggio dei governi di difendere il futuro del pianeta contro le pressioni economiche.",
+        "mots_cles": [
+          { "mot": "tecnologie esistono", "variantes": ["non mancanza", "coraggio"], "poids": 0.5 },
+          { "mot": "bene comune", "variantes": ["interessi particolari", "politica"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'espressione 'giustizia redistributiva' nel settimo paragrafo.",
+        "points": 1,
+        "reponse_modele": "Indica il principio politico di tassare maggiormente chi guadagna di più per finanziare servizi e aiuti a favore delle famiglie più svantaggiate durante la transizione.",
+        "mots_cles": [
+          { "mot": "tassare", "variantes": ["risorse", "svantaggiate"], "poids": 0.6 },
+          { "mot": "equità", "variantes": ["finanziare", "popolari"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'ceti medi e popolari' nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Indica l'insieme delle famiglie lavoratrici con redditi intermedi o modesti che costituiscono la maggioranza della popolazione.",
+        "mots_cles": [
+          { "mot": "lavoratrici", "variantes": ["redditi", "modesti"], "poids": 0.6 },
+          { "mot": "maggioranza", "variantes": ["famiglie", "intermedi"], "poids": 0.4 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-043b",
+    "id2": "C1-043b",
+    "titre": "Oltre le emergenze tampone: il fallimento delle politiche ambientali e l'urgenza di una svolta strutturale",
+    "titre2": "Esercizio 43",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-043b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-043b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Dalla conferenza delle Nazioni Unite di Stoccolma del 1972 fino alle più recenti conferenze sul clima, la comunità internazionale ha sottoscritto decine di trattati, protocolli e dichiarazioni solenni volti a scongiurare il collasso ecologico del pianeta. Eppure, mezzo secolo di diplomazia ambientale non è riuscito a invertire la curva delle emissioni climalteranti, della deforestazione né del consumo di suolo. Questo divario sistematico tra proclamazioni normative e risultati reali testimonia il fallimento di un approccio che ha tentato di curare una crisi strutturale con semplici interventi correttivi marginali.",
+      "La prima ragione di tale inefficacia risiede nella natura frammentata e settoriale delle politiche ambientali tradizionali. Nella maggior parte degli Stati moderni, il ministero dell'Ambiente viene spesso trattato come un dicastero subalterno, incaricato di mitigare a posteriori i danni provocati dalle decisioni prese altrove nei ministeri dell'Economia, dei Trasporti, dell'Agricoltura o dell'Industria. Finché la tutela ecologica resterà un capitolo separato e subordinato rispetto alla politica industriale ed energetica, ogni normativa ambientale rischierà di essere svuotata nei fatti da deroghe e compromessi al ribasso.",
+      "Un secondo limite strutturale riguarda l'eccessivo affidamento agli strumenti di mercato e all'autoregolamentazione volontaria delle imprese. Meccanismi come i mercati dei crediti di carbonio o le certificazioni ecologiche private, pur animati dall'intento di rendere economicamente conveniente la riduzione dell'inquinamento, hanno frequentemente generato distorsioni speculative e fenomeni di elusione, consentendo ai grandi gruppi industriali di acquistare permessi per continuare a inquinare anziché trasformare radicalmente i propri processi produttivi.",
+      "Sul piano giuridico e istituzionale, inoltre, la sovranità assoluta degli Stati nazionali si rivela sempre più inadeguata a governare beni comuni planetari che non riconoscono frontiere politiche. Come aveva già illustrato l'ecologo Garrett Hardin nella celebre metafora della 'tragedia dei beni comuni', quando ciascun attore persegue esclusivamente il proprio tornaconto immediato sfruttando una risorsa condivisa — l'atmosfera, gli oceani, le foreste tropicali — l'esito collettivo risulta inevitabilmente distruttivo.",
+      "Tuttavia, come ha dimostrato l'economista premio Nobel Elinor Ostrom confutando il fatalismo di Hardin, l'umanità non è affatto condannata all'autodistruzione qualora sappia costruire istituzioni cooperative dotate di regole chiare, controlli trasparenti e sanzioni effettive. Il fallimento attuale non dipende dunque dall'impossibilità tecnica di governare i beni comuni, bensì dall'assenza di meccanismi vincolanti capaci di sanzionare chi viola gli impegni ambientali internazionali.",
+      "Altrettanto fallimentare si è rivelata la strategia comunicativa che scarica quasi interamente il peso della svolta ecologica sulle scelte individuali dei consumatori — invitati a chiudere il rubinetto o a differenziare i rifiuti — mentre restano intatti i modelli urbanistici centrati sull'automobile privata, l'agricoltura intensiva e la produzione industriale usa e getta.",
+      "Superare questa stagione di riforme cosmetiche impone pertanto un cambiamento strutturale profondo: integrare i limiti ecologici direttamente nelle costituzioni nazionali e nei bilanci pubblici, sostituire i divieti tardivi con una pianificazione ecologica vincolante di lungo periodo e democratizzare le scelte energetiche e territoriali coinvolgendo attivamente le comunità locali.",
+      "In definitiva, la crisi ecologica non può essere risolta aggiustando qualche dettaglio del motore economico esistente: occorre cambiare radicalmente la rotta e il disegno stesso della nave prima che gli equilibri vitali della biosfera subiscano alterazioni irreversibili."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale limite istituzionale frena l'efficacia delle politiche ambientali all'interno dei governi secondo il secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "L'ambiente viene gestito da un ministero debole e separato, che interviene solo dopo per limitare i danni decisi dai ministeri economici e industriali.",
+        "mots_cles": [
+          { "mot": "subalterno", "variantes": ["separato", "ministero"], "poids": 0.5 },
+          { "mot": "a posteriori", "variantes": ["mitigare", "Economia"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Perché i meccanismi di mercato come i crediti di carbonio non hanno prodotto i risultati sperati nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché molte grandi aziende hanno sfruttato queste regole in modo speculativo per pagare e continuare a inquinare senza cambiare davvero produzione.",
+        "mots_cles": [
+          { "mot": "speculative", "variantes": ["elusione", "permessi"], "poids": 0.6 },
+          { "mot": "non trasformare", "variantes": ["processi produttivi", "inquinare"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "In che modo Elinor Ostrom supera il pessimismo di Garrett Hardin sui 'beni comuni' nel quarto e quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Dimostra che le comunità possono proteggere con successo le risorse condivise se creano regole chiare, controlli trasparenti e punizioni reali per chi trasgredisce.",
+        "mots_cles": [
+          { "mot": "istituzioni cooperative", "variantes": ["regole chiare", "sanzioni"], "poids": 0.6 },
+          { "mot": "vincolanti", "variantes": ["confutando", "fatalismo"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Quale critica rivolge l'autore nel sesto paragrafo alle campagne che puntano solo sui comportamenti individuali dei cittadini?",
+        "points": 1,
+        "reponse_modele": "Critica il fatto che si chiedano piccoli sacrifici ai singoli consumatori mentre lo Stato non cambia i trasporti, l'industria e l'agricoltura inquinanti.",
+        "mots_cles": [
+          { "mot": "scarica", "variantes": ["consumatori", "individuali"], "poids": 0.5 },
+          { "mot": "intatti", "variantes": ["automobile", "agricoltura intensiva"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quali riforme strutturali vengono proposte nel settimo paragrafo per superare le misure superficiali?",
+        "points": 1,
+        "reponse_modele": "Propone di inserire la tutela ecologica nelle costituzioni e nei bilanci dello Stato, pianificare a lungo termine e far decidere anche i territori.",
+        "mots_cles": [
+          { "mot": "costituzioni", "variantes": ["bilanci pubblici", "pianificazione"], "poids": 0.6 },
+          { "mot": "comunità locali", "variantes": ["vincolante", "territoriali"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Analizza il valore della metafora finale della 'nave' nell'ultimo paragrafo.",
+        "points": 1,
+        "reponse_modele": "Significa che non basta fare piccole riparazioni tecniche all'economia attuale, ma bisogna trasformare profondamente il nostro sistema di sviluppo prima del disastro.",
+        "mots_cles": [
+          { "mot": "non dettagli", "variantes": ["motore", "cambiare rotta"], "poids": 0.5 },
+          { "mot": "disegno", "variantes": ["irreversibili", "biosfera"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Perché la sovranità assoluta degli Stati nazionali rappresenta un ostacolo alla difesa dell'ambiente secondo il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché l'aria, gli oceani e il clima non hanno confini politici, quindi le decisioni egoistiche di un solo Paese danneggiano l'intero pianeta.",
+        "mots_cles": [
+          { "mot": "non riconoscono frontiere", "variantes": ["beni comuni", "planetari"], "poids": 0.6 },
+          { "mot": "tornaconto", "variantes": ["collettivo", "distruttivo"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'espressione 'riforme cosmetiche' nel settimo paragrafo ('superare questa stagione di riforme cosmetiche').",
+        "points": 1,
+        "reponse_modele": "Indica provvedimenti puramente superficiali ed estetici che servono a migliorare l'immagine politica senza risolvere le cause profonde del problema.",
+        "mots_cles": [
+          { "mot": "superficiali", "variantes": ["estetici", "apparenza"], "poids": 0.7 },
+          { "mot": "non risolvono", "variantes": ["immagine", "profonde"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'compromessi al ribasso' nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Indica accordi politici deboli e poco ambiziosi che riducono al minimo gli obblighi ambientali pur di accontentare gli interessi economici contrari.",
+        "mots_cles": [
+          { "mot": "accordi deboli", "variantes": ["riducono", "minimo"], "poids": 0.6 },
+          { "mot": "accontentare", "variantes": ["poco ambiziosi", "obblighi"], "poids": 0.4 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-044b",
+    "id2": "C1-044b",
+    "titre": "La trama spezzata della vita: la perdita della biodiversità e l'alterazione degli equilibri naturali",
+    "titre2": "Esercizio 44",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-044b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-044b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Mentre l'attenzione mediatica e politica si concentra giustamente sull'aumento delle temperature medie globali e sullo scioglimento dei ghiacciai, una crisi parallela altrettanto devastante ma assai più silenziosa sta compromettendo le fondamenta stesse della vita sulla Terra: il crollo accelerato della biodiversità. Secondo gli scienziati dell'IPBES, la piattaforma intergovernativa delle Nazioni Unite sulla biodiversità, circa un milione di specie animali e vegetali è oggi minacciato di estinzione entro i prossimi decenni, a un ritmo centinaia di volte superiore alla media naturale degli ultimi dieci milioni di anni.",
+      "Come aveva ammonito con straordinaria passione il biologo americano Edward O. Wilson, la biodiversità non è una semplice collezione estetica di specie rare da ammirare nei documentari naturalistici, bensì la trama complessa e interdipendente che rende abitabile il pianeta. Ogni ecosistema — dalla foresta pluviale alla barriera corallina, fino al microcosmo invisibile dei batteri del suolo — funziona come una rete delicata in cui ciascun organismo svolge funzioni insostituibili.",
+      "Da questa rete vivente dipendono direttamente i cosiddetti 'servizi ecosistemici' gratuiti senza i quali l'economia e la stessa sopravvivenza umana collasserebbero: l'impollinazione di oltre tre quarti delle colture agricole mondiali da parte di api e insetti selvatici, la purificazione delle acque dolci, la regolazione del ciclo del carbonio, la fertilità dei terreni e l'origine di gran parte dei principi attivi farmacologici.",
+      "Le cause principali di questa sesta estinzione di massa sono riconducibili direttamente alle attività antropiche contemporanee. La distruzione e la frammentazione degli habitat naturali per fare spazio all'agricoltura intensiva monocolturale e all'allevamento industriale rappresentano il primo fattore di pressione, seguiti dal sovrasfruttamento delle risorse ittiche e forestali, dall'inquinamento chimico da pesticidi e plastiche, dal riscaldamento climatico e dalla diffusione di specie aliene invasive.",
+      "Particolarmente insidioso appare l'effetto delle monocolture agricole industriali sulla sicurezza alimentare globale. Sostituire migliaia di varietà locali tradizionali di cereali e ortaggi con pochissime varietà geneticamente uniformi ad alta resa rende infatti i raccolti estremamente vulnerabili a nuovi parassiti e agli sbalzi climatici, cancellando un patrimonio agro-biodiverso selezionato dai contadini nell'arco di millenni.",
+      "Inoltre, come hanno evidenziato numerosi epidemiologi ed ecologi, l'alterazione degli ecosistemi forestali e il traffico illegale di fauna selvatica aumentano sensibilmente il rischio di 'spillover' zoonotico, ovvero il salto di agenti patogeni dagli animali all'uomo, favorendo l'insorgenza di nuove emergenze sanitarie globali.",
+      "Arrestare questa emorragia biologica richiede di superare la visione meramente museale della conservazione, che si limita a proteggere poche isole naturali recintate mentre il resto del territorio viene sfruttato senza freni. Occorre invece promuovere una vera e propria rigenerazione ecologica diffusa: tutelare almeno il trenta per cento delle terre e degli oceani, convertire l'agricoltura verso pratiche agroecologiche rispettose della vita del suolo e ripristinare i corridoi ecologici tra gli habitat.",
+      "In ultima analisi, difendere la biodiversità non significa compiere un gesto di generosità paternalistica verso la natura, bensì riconoscere con umiltà scientifica che l'essere umano non è il padrone esterno della creazione, ma un filo fragile intrecciato nella medesima tela della vita."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale dato allarmante emerge dal rapporto dell'IPBES citato nel primo paragrafo riguardo alla biodiversità globale?",
+        "points": 1,
+        "reponse_modele": "Circa un milione di specie animali e vegetali rischia di scomparire nei prossimi decenni a una velocità enormemente superiore a quella naturale.",
+        "mots_cles": [
+          { "mot": "un milione", "variantes": ["estinzione", "specie"], "poids": 0.6 },
+          { "mot": "ritmo", "variantes": ["superiore", "media naturale"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Che cosa sono i 'servizi ecosistemici' descritti nel terzo paragrafo e perché sono indispensabili per l'uomo?",
+        "points": 1,
+        "reponse_modele": "Sono processi naturali gratuiti — come l'impollinazione delle piante, la pulizia delle acque e la fertilità della terra — senza cui non avremmo né cibo né medicine.",
+        "mots_cles": [
+          { "mot": "impollinazione", "variantes": ["acque", "fertilità"], "poids": 0.5 },
+          { "mot": "sopravvivenza", "variantes": ["farmacologici", "colture"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Perché la diffusione delle monocolture agricole indebolisce la sicurezza alimentare secondo il quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché coltivare poche varietà tutte uguali elimina la diversità agricola antica e rende i raccolti molto più fragili davanti a malattie e crisi climatiche.",
+        "mots_cles": [
+          { "mot": "uniformi", "variantes": ["varietà locali", "sostituire"], "poids": 0.5 },
+          { "mot": "vulnerabili", "variantes": ["parassiti", "climatici"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Quale legame esiste tra la distruzione delle foreste e la salute umana secondo il sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Invadere gli ambienti selvatici e commerciare animali esotici facilita il passaggio di nuovi virus dagli animali all'uomo, aumentando il rischio di epidemie.",
+        "mots_cles": [
+          { "mot": "spillover", "variantes": ["patogeni", "salto"], "poids": 0.6 },
+          { "mot": "sanitarie", "variantes": ["fauna selvatica", "forestali"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Che cosa propone l'autore nel settimo paragrafo per sostituire la semplice 'visione museale' della natura?",
+        "points": 1,
+        "reponse_modele": "Propone di proteggere il trenta per cento del pianeta, diffondere l'agricoltura ecologica e ricollegare gli spazi naturali attraverso corridoi verdi.",
+        "mots_cles": [
+          { "mot": "trenta per cento", "variantes": ["agroecologiche", "rigenerazione"], "poids": 0.5 },
+          { "mot": "corridoi ecologici", "variantes": ["habitat", "non recintate"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Analizza la critica rivolta nel settimo paragrafo alla protezione di 'poche isole naturali recintate'.",
+        "points": 1,
+        "reponse_modele": "Spiega che non basta creare qualche parco naturale isolato se tutto il resto del territorio intorno viene cementificato, inquinato e sfruttato senza regole.",
+        "mots_cles": [
+          { "mot": "museale", "variantes": ["isolato", "parchi"], "poids": 0.5 },
+          { "mot": "resto del territorio", "variantes": ["sfruttato", "senza freni"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Spiega il valore filosofico della metafora finale dell'essere umano come 'un filo fragile intrecciato nella medesima tela della vita'.",
+        "points": 1,
+        "reponse_modele": "Significa che l'uomo non è superiore né separato dalla natura, ma fa parte dello stesso equilibrio biologico e soffre se distrugge le altre specie.",
+        "mots_cles": [
+          { "mot": "non padrone", "variantes": ["esterno", "umiltà"], "poids": 0.5 },
+          { "mot": "intrecciato", "variantes": ["tela", "interdipendente"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'espressione 'emorragia biologica' nel settimo paragrafo ('arrestare questa emorragia biologica').",
+        "points": 1,
+        "reponse_modele": "Indica la perdita continua, rapida e drammatica di specie viventi ed ecosistemi che sta svuotando la ricchezza naturale del pianeta.",
+        "mots_cles": [
+          { "mot": "perdita continua", "variantes": ["rapida", "scomparsa"], "poids": 0.6 },
+          { "mot": "specie", "variantes": ["ricchezza naturale", "svuotando"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'aggettivo 'antropiche' nel quarto paragrafo ('riconducibili direttamente alle attività antropiche contemporanee')?",
+        "points": 1,
+        "reponse_modele": "Indica ciò che è prodotto, causato o modificato direttamente dall'intervento e dall'attività dell'essere umano sulla natura.",
+        "mots_cles": [
+          { "mot": "essere umano", "variantes": ["uomo", "umane"], "poids": 0.7 },
+          { "mot": "causato", "variantes": ["intervento", "attività"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-045b",
+    "id2": "C1-045b",
+    "titre": "L'ossimoro dello sviluppo infinito: il paradosso della crescita sostenibile nelle economie industrializzate",
+    "titre2": "Esercizio 45",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-045b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-045b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Da quando nel 1987 il Rapporto Brundtland delle Nazioni Unite introdusse la celebre definizione di 'sviluppo sostenibile' — inteso come uno sviluppo capace di soddisfare i bisogni del presente senza compromettere la possibilità delle generazioni future di soddisfare i propri — questa formula ha conquistato un consenso pressoché universale nei documenti politici ed economici internazionali. Eppure, a distanza di quasi quarant'anni, un numero crescente di economisti ecologici e filosofi solleva un interrogativo radicale: nelle economie industrializzate già mature, l'espressione 'crescita sostenibile' non rischia di rivelarsi un vero e proprio ossimoro logico e materiale?",
+      "Il nodo concettuale risiede nella confusione frequente tra 'sviluppo' qualitativo e 'crescita' quantitativa del Prodotto Interno Lordo. Mentre lo sviluppo implica un miglioramento qualitativo delle condizioni di vita, della cultura, della salute e della giustizia sociale, la crescita economica misurata dal PIL presuppone un aumento continuo e composto del volume complessivo di beni e servizi scambiati sul mercato. Tuttavia, in un ecosistema terrestre finito e dotato di risorse materiali limitate, un'espansione quantitativa perpetua appare fisicamente insostenibile.",
+      "I sostenitori della cosiddetta 'crescita verde' ribattono che l'innovazione tecnologica e la dematerializzazione digitale dell'economia consentiranno di produrre sempre più valore economico consumando sempre meno energia e materie prime. Pur tuttavia, come ha documentato l'economista britannico Tim Jackson nel suo influente saggio 'Prosperità senza crescita', le evidenze empiriche mostrano che i guadagni di efficienza tecnologica vengono regolarmente neutralizzati dall'aumento assoluto della scala dei consumi.",
+      "Anche la transizione verso le energie rinnovabili, pur essendo indispensabile e urgente, non costituisce una bacchetta magica capace di sostenere un'espansione consumistica illimitata. Costruire milioni di turbine eoliche, pannelli fotovoltaici, reti elettriche e batterie per veicoli privati richiede comunque l'estrazione massiccia di litio, rame, cobalto e terre rare, con impatti ecologici e territoriali significativi qualora non si riduca contemporaneamente la domanda energetica complessiva.",
+      "Sul piano sociale, inoltre, l'ossessione delle economie ricche per l'incremento continuo del PIL rivela rendimenti decrescenti sul piano del benessere umano. Oltre una determinata soglia di prosperità materiale, ulteriori aumenti del reddito pro capite non si traducono in un incremento della speranza di vita o della felicità collettiva, specialmente se accompagnati da maggiori disuguaglianze, stress lavorativo e degrado ambientale.",
+      "Come ha provocatoriamente suggerito l'economista francese Serge Latouche attraverso la riflessione sulla 'decrescita serena', uscire dalla religione della crescita non significa condannare la società alla miseria, bensì emancipare l'immaginario collettivo dall'equazione secondo cui 'più merci' equivale automaticamente a 'vita migliore'.",
+      "Riconfigurare le economie industrializzate verso una 'prosperità post-crescita' comporta dunque scelte politiche precise: misurare il progresso attraverso indicatori multidimensionali di benessere equo e sostenibile (come il BES elaborato in Italia dall'ISTAT), favorire la durata e la riparabilità dei beni, ridurre l'orario di lavoro e potenziare i servizi pubblici universali.",
+      "In definitiva, la vera sfida intellettuale e politica delle società opulente non consiste nello scoprire come continuare a crescere all'infinito su un pianeta finito, ma nell'imparare l'arte della misura, della sufficienza e della condivisione equa delle risorse disponibili."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale distinzione concettuale opera l'autore nel secondo paragrafo tra 'sviluppo' e 'crescita economica'?",
+        "points": 1,
+        "reponse_modele": "Lo sviluppo indica un miglioramento qualitativo della salute, della cultura e della società, mentre la crescita misura solo l'aumento quantitativo continuo delle merci prodotte.",
+        "mots_cles": [
+          { "mot": "qualitativo", "variantes": ["condizioni di vita", "cultura"], "poids": 0.5 },
+          { "mot": "quantitativa", "variantes": ["PIL", "volume complessivo"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Quale obiezione muove Tim Jackson alla teoria della 'crescita verde' nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Dimostra con i dati reali che i risparmi ottenuti grazie alle nuove tecnologie vengono annullati dal fatto che le persone continuano a comprare e consumare sempre di più.",
+        "mots_cles": [
+          { "mot": "neutralizzati", "variantes": ["annullati", "efficienza"], "poids": 0.5 },
+          { "mot": "consumi", "variantes": ["scala", "aumento assoluto"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Perché nemmeno le energie rinnovabili bastano a garantire un consumismo infinito secondo il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché fabbricare pannelli solari, pale eoliche e batterie richiede comunque l'estrazione di molti minerali rari con danni ambientali se non si riducono i consumi.",
+        "mots_cles": [
+          { "mot": "estrazione", "variantes": ["litio", "rame", "terre rare"], "poids": 0.6 },
+          { "mot": "riduca la domanda", "variantes": ["energetica", "impatti"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Che cosa significa per Serge Latouche uscire dalla 'religione della crescita' nel sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Significa liberarsi dalla convinzione sbagliata che accumulare sempre più oggetti porti automaticamente alla felicità, senza per questo cadere nella povertà.",
+        "mots_cles": [
+          { "mot": "non miseria", "variantes": ["emancipare", "equazione"], "poids": 0.5 },
+          { "mot": "più merci", "variantes": ["vita migliore", "immaginario"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quali strumenti concreti vengono proposti nel settimo paragrafo per costruire un'economia 'post-crescita'?",
+        "points": 1,
+        "reponse_modele": "Usare nuovi indici di benessere oltre al PIL, produrre oggetti che durino e si possano riparare, lavorare meno ore e rafforzare i servizi pubblici.",
+        "mots_cles": [
+          { "mot": "indicatori", "variantes": ["BES", "benessere"], "poids": 0.5 },
+          { "mot": "riparabilità", "variantes": ["orario di lavoro", "servizi pubblici"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Perché l'autore afferma nel quinto paragrafo che l'aumento del PIL nei Paesi ricchi produce 'rendimenti decrescenti' sul benessere?",
+        "points": 1,
+        "reponse_modele": "Perché quando una società è già benestante, diventare ancora più ricca non aumenta la salute né la felicità se crescono stress, smog e disuguaglianze.",
+        "mots_cles": [
+          { "mot": "soglia", "variantes": ["speranza di vita", "felicità"], "poids": 0.5 },
+          { "mot": "disuguaglianze", "variantes": ["stress", "degrado"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza il senso del termine 'ossimoro' applicato all'espressione 'crescita sostenibile' nel titolo e nel primo paragrafo.",
+        "points": 1,
+        "reponse_modele": "Indica una contraddizione logica tra due parole opposte, perché una crescita materiale infinita non può essere compatibile con un pianeta dalle risorse limitate.",
+        "mots_cles": [
+          { "mot": "contraddizione", "variantes": ["opposte", "logica"], "poids": 0.6 },
+          { "mot": "limitate", "variantes": ["infinita", "finito"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'espressione 'bacchetta magica' nel quarto paragrafo ('non costituisce una bacchetta magica capace di sostenere un'espansione consumistica illimitata').",
+        "points": 1,
+        "reponse_modele": "Indica una soluzione miracolosa e immediata capace di risolvere da sola ogni problema senza richiedere sacrifici né cambiamenti nelle abitudini.",
+        "mots_cles": [
+          { "mot": "soluzione miracolosa", "variantes": ["immediata", "da sola"], "poids": 0.7 },
+          { "mot": "cambiamenti", "variantes": ["problema", "illusoria"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'arte della misura' nell'ultima frase del testo?",
+        "points": 1,
+        "reponse_modele": "Indica la saggezza morale e politica di sapersi fermare al giusto equilibrio, accontentandosi di ciò che è sufficiente senza cadere nell'eccesso.",
+        "mots_cles": [
+          { "mot": "equilibrio", "variantes": ["saggezza", "fermarsi"], "poids": 0.6 },
+          { "mot": "sufficienza", "variantes": ["non eccesso", "limite"], "poids": 0.4 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-046b",
+    "id2": "C1-046b",
+    "titre": "L'ipoteca sul domani: la responsabilità morale delle generazioni presenti verso quelle future",
+    "titre2": "Esercizio 46",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-046b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-046b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Per gran parte della storia umana, l'etica tradizionale si è concentrata quasi esclusivamente sulle relazioni tra esseri umani contemporanei, legati dalla prossimità spaziale e temporale. Le conseguenze delle scelte collettive restavano infatti circoscritte entro un orizzonte prevedibile, consentendo a ciascuna generazione di agire senza dover interrogarsi sugli effetti remoti delle proprie decisioni. Nell'era della potenza tecnologica planetaria, tuttavia, questo confine morale si è dissolto: le scelte energetiche, economiche e ambientali compiute oggi incidono in modo irreversibile sulle condizioni di abitabilità della Terra per i secoli a venire.",
+      "Come aveva già intuito il filosofo conservatore Edmund Burke nel Settecento, la società umana non è un semplice contratto commerciale stipulato tra i soli viventi per soddisfare interessi immediati, bensì un'alleanza morale e storica tra coloro che sono vissuti, coloro che vivono e coloro che devono ancora nascere. Riprendendo e radicalizzando questa intuizione di fronte alle minacce nucleari ed ecologiche, il filosofo Hans Jonas ha formulato nel secolo scorso il celebre imperativo della responsabilità intergenerazionale, ricordandoci che l'esistenza stessa dell'umanità futura costituisce il primo dovere etico del presente.",
+      "Eppure, nelle democrazie contemporanee, i cittadini non ancora nati rappresentano paradossalmente una maggioranza silenziosa e del tutto priva di rappresentanza politica. Poiché le generazioni future non possono votare alle elezioni odierne, né scioperare né far valere i propri interessi nei mercati finanziari, i sistemi politici tendono strutturalmente a privilegiare il soddisfacimento immediato degli elettori presenti, scaricando sul futuro il costo del debito pubblico, del consumo di suolo e delle emissioni climalteranti.",
+      "Questo fenomeno, che il filosofo australiano Roman Krznaric ha efficacemente definito 'tirannia del presente' o 'miopia cronologica', si alimenta di una cultura mediatica ed economica ossessionata dall'istantaneità. Dalle scadenze trimestrali delle borse finanziarie al ciclo continuo delle notizie sui social network, tutto spinge i decisori pubblici e privati a ragionare sul brevissimo periodo, trattando il futuro come una sorta di discarica temporale in cui relegare i problemi irrisolti.",
+      "Un'ulteriore difficoltà psicologica risiede nella distanza astratta con cui percepiamo i posteri. Mentre proviamo immediata empatia verso una persona in difficoltà accanto a noi, faticano a suscitare la stessa urgenza morale individui che nasceranno tra cinquant'anni e di cui non conosciamo i volti né i nomi. Pur tuttavia, l'asimmetria di potere tra noi e loro è assoluta: noi possiamo compromettere gravemente la loro esistenza, mentre essi non hanno alcun modo di difendersi dalle nostre scelte.",
+      "Negli ultimi anni, fortunatamente, la cultura giuridica internazionale ha iniziato a colmare questo vuoto istituzionale. Diverse corti costituzionali europee — tra cui quella tedesca e quella italiana con la storica riforma dell'articolo 9 della Costituzione — hanno riconosciuto esplicitamente la tutela dell'ambiente e della biodiversità anche nell'interesse delle future generazioni, trasformando un dovere morale in un parametro giuridico vincolante.",
+      "Accanto alle riforme costituzionali, occorre tuttavia creare istituzioni specificamente dedicate alla difesa del lungo periodo, come i commissari parlamentari per le generazioni future già sperimentati in alcuni Paesi, e ripensare l'educazione civica affinché i cittadini imparino a ragionare sulla scala dei decenni anziché dei mesi.",
+      "In definitiva, essere buoni antenati non significa pretendere di pianificare ogni dettaglio della vita di chi verrà dopo di noi, bensì consegnare loro un pianeta sano, istituzioni democratiche solide e un margine reale di libertà per poter scegliere il proprio destino."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Perché l'etica tradizionale non basta più a guidare le scelte collettive nell'epoca attuale secondo il primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché riguardava solo i rapporti tra persone vive nello stesso momento, mentre oggi le tecnologie umane modificano il pianeta per i secoli futuri.",
+        "mots_cles": [
+          { "mot": "contemporanei", "variantes": ["prossimità", "circoscritte"], "poids": 0.5 },
+          { "mot": "irreversibile", "variantes": ["secoli", "abitabilità"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Quale concezione della società proponeva Edmund Burke nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "La vedeva non come un semplice accordo economico tra chi vive oggi, ma come un patto storico e morale tra passato, presente e chi deve ancora nascere.",
+        "mots_cles": [
+          { "mot": "alleanza", "variantes": ["patto", "non contratto"], "poids": 0.5 },
+          { "mot": "ancora nascere", "variantes": ["vissuti", "vivono"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Perché gli interessi delle generazioni future vengono sistematicamente trascurati nelle democrazie attuali secondo il terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché chi non è ancora nato non vota e non protesta, quindi i politici preferiscono accontentare gli elettori attuali rimandando i debiti e i danni ecologici.",
+        "mots_cles": [
+          { "mot": "non possono votare", "variantes": ["priva di rappresentanza", "elettori"], "poids": 0.6 },
+          { "mot": "scaricando", "variantes": ["debito", "emissioni"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Che cosa intende Roman Krznaric con l'espressione 'tirannia del presente' nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Indica l'ossessione della finanza, dei media e della politica per i risultati immediati, che spinge a ignorare le conseguenze future dei problemi di oggi.",
+        "mots_cles": [
+          { "mot": "miopia cronologica", "variantes": ["istantaneità", "brevissimo periodo"], "poids": 0.6 },
+          { "mot": "discarica temporale", "variantes": ["borse", "social"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quali progressi giuridici e istituzionali vengono citati nel sesto e settimo paragrafo per tutelare chi verrà dopo di noi?",
+        "points": 1,
+        "reponse_modele": "La modifica della Costituzione italiana per proteggere l'ambiente per i posteri e l'istituzione di commissari parlamentari dedicati alle scelte a lungo termine.",
+        "mots_cles": [
+          { "mot": "articolo 9", "variantes": ["Costituzione", "corti"], "poids": 0.5 },
+          { "mot": "commissari parlamentari", "variantes": ["lungo periodo", "decenni"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Analizza l'asimmetria morale evidenziata dall'autore nel quinto paragrafo tra chi vive oggi e chi nascerà tra cinquant'anni.",
+        "points": 1,
+        "reponse_modele": "Noi abbiamo il potere assoluto di rovinare le loro condizioni di vita prima ancora che nascano, mentre loro non hanno alcun modo di difendersi o opporsi.",
+        "mots_cles": [
+          { "mot": "asimmetria di potere", "variantes": ["compromettere", "assoluta"], "poids": 0.6 },
+          { "mot": "non hanno alcun modo", "variantes": ["difendersi", "astratta"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Che cosa significa 'essere buoni antenati' secondo la conclusione del testo?",
+        "points": 1,
+        "reponse_modele": "Non vuol dire decidere tutto al posto dei nostri discendenti, ma lasciare loro una Terra vivibile e istituzioni libere affinché possano scegliere da soli.",
+        "mots_cles": [
+          { "mot": "non pianificare", "variantes": ["dettaglio", "libertà"], "poids": 0.5 },
+          { "mot": "pianeta sano", "variantes": ["destino", "istituzioni"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato della metafora 'discarica temporale' nel quarto paragrafo ('trattando il futuro come una sorta di discarica temporale').",
+        "points": 1,
+        "reponse_modele": "Indica l'atteggiamento irresponsabile di rimandare al futuro tutti i costi ecologici, economici e sociali che non vogliamo affrontare nel presente.",
+        "mots_cles": [
+          { "mot": "rimandare", "variantes": ["relegare", "irrisolti"], "poids": 0.6 },
+          { "mot": "costi", "variantes": ["problemi", "irresponsabile"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica il termine 'posteri' nel quinto paragrafo ('la distanza astratta con cui percepiamo i posteri')?",
+        "points": 1,
+        "reponse_modele": "Indica gli esseri umani che vivranno nelle epoche future dopo di noi, ossia le generazioni che verranno.",
+        "mots_cles": [
+          { "mot": "epoche future", "variantes": ["dopo di noi", "generazioni future"], "poids": 0.7 },
+          { "mot": "discendenti", "variantes": ["verranno", "nascituri"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-047b",
+    "id2": "C1-047b",
+    "titre": "La nuova geopolitica della scarsità: risorse naturali, conflitti e sicurezza globale",
+    "titre2": "Esercizio 47",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-047b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-047b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Per gran parte del Novecento, gli equilibri geopolitici internazionali sono stati plasmati dalla competizione per il controllo dei giacimenti petroliferi e delle rotte energetiche fossili. Nel XXI secolo, tuttavia, la combinazione tra crescita demografica mondiale, espansione dei consumi industriali e degrado ambientale sta inaugurando una stagione geopolitica assai più complessa, in cui la scarsità di risorse naturali vitali — dall'acqua dolce ai suoli fertili, fino ai minerali critici per la transizione digitale ed ecologica — torna a essere uno dei principali fattori di tensione internazionale.",
+      "Come aveva già previsto lo studioso americano Michael Klare nel suo celebre saggio 'Guerre per le risorse', quando beni indispensabili alla sopravvivenza umana e alla potenza industriale diventano scarsi o irregolarmente distribuiti, essi cessano di essere semplici merci scambiate sul mercato per trasformarsi in strumenti di pressione strategica e in potenziali micce di conflitto armato.",
+      "Particolarmente critica appare la questione dell'accesso all'acqua dolce. Sebbene copra gran parte della superficie terrestre, l'acqua potabile utilizzabile rappresenta una frazione minima e distribuita in modo profondamente diseguale. Nei grandi bacini fluviali transfrontalieri — dal Nilo al Tigri ed Eufrate, fino al Mekong — la costruzione di grandi dighe idroelettriche a monte e l'aggravarsi delle siccità climatiche rischiano di scatenare aspre controversie diplomatiche tra Stati rivieraschi.",
+      "Parallelamente, la corsa globale alla decarbonizzazione e all'intelligenza artificiale ha acceso una competizione feroce attorno ai cosiddetti 'minerali critici' — litio, cobalto, nichel, rame e terre rare. Poiché l'estrazione e soprattutto la raffinazione di tali elementi risultano fortemente concentrate in pochissimi Paesi, le potenze industriali occidentali si trovano oggi esposte a nuove vulnerabilità strategiche che spingono a ridefinire alleanze commerciali e catene di fornitura.",
+      "A ciò si aggiunge il fenomeno silenzioso dell'accaparramento delle terre agricole ('land grabbing'): governi e fondi sovrani di Paesi poveri di acqua o di terreni coltivabili acquistano o affittano milioni di ettari fertili in Africa, Asia o America Latina per garantire la propria sicurezza alimentare nazionale, sottraendo spesso risorse vitali alle comunità contadine locali.",
+      "Un aspetto frequentemente trascurato è la cosiddetta 'maledizione delle risorse': in molti Paesi ricchi di materie prime ma dotati di istituzioni deboli, la rendita estrattiva alimenta corruzione politica, disuguaglianze estreme, devastazione ambientale e conflitti civili cronici, impedendo una diversificazione economica sostenibile.",
+      "Tuttavia, la scarsità delle risorse non conduce inevitabilmente alla guerra qualora la comunità internazionale sappia sostituire la logica predatoria della competizione a somma zero con meccanismi cooperativi di gestione condivisa: trattati vincolanti sui bacini idrici transfrontalieri, accordi commerciali etici che favoriscano la trasformazione industriale nei Paesi produttori e investimenti massicci nell'economia circolare e nel riciclo dei materiali critici.",
+      "In definitiva, la sicurezza geopolitica del XXI secolo non si costruirà accumulando arsenali militari per difendere scorte decrescenti, bensì riducendo la nostra impronta materiale e trasformando la gestione delle risorse finite della Terra in un banco di prova della cooperazione pacifica tra i popoli."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale mutamento nello scenario geopolitico globale viene descritto nel primo paragrafo rispetto al Novecento?",
+        "points": 1,
+        "reponse_modele": "Oltre al petrolio, oggi le tensioni internazionali nascono sempre più dalla mancanza di acqua, terre fertili e minerali necessari alle nuove tecnologie.",
+        "mots_cles": [
+          { "mot": "acqua dolce", "variantes": ["suoli", "minerali critici"], "poids": 0.6 },
+          { "mot": "scarsità", "variantes": ["tensione", "non solo petrolio"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Perché i grandi fiumi che attraversano più Paesi sono oggi fonte di forti tensioni diplomatiche nel terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché la costruzione di grandi dighe nei Paesi a monte riduce l'acqua disponibile per gli Stati più a valle, aggravando gli effetti della siccità.",
+        "mots_cles": [
+          { "mot": "dighe", "variantes": ["a monte", "bacini"], "poids": 0.5 },
+          { "mot": "siccità", "variantes": ["rivieraschi", "controversie"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Che cosa si intende per 'land grabbing' descritto nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Indica l'acquisto o l'affitto di vastissimi terreni fertili nei Paesi poveri da parte di Stati o fondi stranieri per produrre cibo destinato all'esportazione.",
+        "mots_cles": [
+          { "mot": "accaparramento", "variantes": ["acquistano", "terreni"], "poids": 0.6 },
+          { "mot": "comunità contadine", "variantes": ["sicurezza alimentare", "sottraendo"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "In che cosa consiste il paradosso della 'maledizione delle risorse' analizzato nel sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Molti Paesi ricchissimi di minerali o petrolio restano poveri e instabili perché i guadagni facili alimentano corruzione, guerre civili e distruzione ambientale.",
+        "mots_cles": [
+          { "mot": "corruzione", "variantes": ["conflitti civili", "istituzioni deboli"], "poids": 0.6 },
+          { "mot": "diversificazione", "variantes": ["rendita", "disuguaglianze"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quali soluzioni cooperative propone l'autore nel settimo paragrafo per evitare conflitti legati alle risorse?",
+        "points": 1,
+        "reponse_modele": "Propone accordi internazionali vincolanti per dividere l'acqua dei fiumi, commercio giusto con i Paesi produttori e un forte riciclo dei materiali rari.",
+        "mots_cles": [
+          { "mot": "trattati", "variantes": ["bacini idrici", "condivisa"], "poids": 0.5 },
+          { "mot": "riciclo", "variantes": ["economia circolare", "produttori"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Perché la transizione ecologica e digitale crea nuove vulnerabilità geopolitiche secondo il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché l'estrazione e la lavorazione dei minerali indispensabili per batterie e computer sono controllate da pochissimi Paesi al mondo.",
+        "mots_cles": [
+          { "mot": "raffinazione", "variantes": ["concentrate", "pochissimi Paesi"], "poids": 0.6 },
+          { "mot": "vulnerabilità", "variantes": ["fornitura", "litio"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza la tesi conclusiva dell'autore nell'ultimo paragrafo riguardo al vero significato della sicurezza internazionale.",
+        "points": 1,
+        "reponse_modele": "Sostiene che la pace non si difende aumentando le armi, ma consumando meno risorse naturali e imparando a gestirle insieme in modo pacifico.",
+        "mots_cles": [
+          { "mot": "non arsenali", "variantes": ["militari", "riducendo"], "poids": 0.5 },
+          { "mot": "cooperazione", "variantes": ["impronta materiale", "pacifica"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'espressione 'competizione a somma zero' nel settimo paragrafo.",
+        "points": 1,
+        "reponse_modele": "Indica una rivalità in cui il guadagno o il vantaggio ottenuto da una parte corrisponde esattamente alla perdita subita dall'altra.",
+        "mots_cles": [
+          { "mot": "guadagno", "variantes": ["vantaggio", "una parte"], "poids": 0.5 },
+          { "mot": "perdita", "variantes": ["altra parte", "rivalità"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'aggettivo 'rivieraschi' nel terzo paragrafo ('controversie diplomatiche tra Stati rivieraschi')?",
+        "points": 1,
+        "reponse_modele": "Indica gli Stati o i territori situati lungo le rive dello stesso fiume, lago o mare e che ne condividono le acque.",
+        "mots_cles": [
+          { "mot": "rive", "variantes": ["sponde", "lungo"], "poids": 0.7 },
+          { "mot": "fiume", "variantes": ["acque", "condividono"], "poids": 0.3 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-048b",
+    "id2": "C1-048b",
+    "titre": "Chi ha acceso il fuoco e chi paga il conto: la giustizia climatica e le responsabilità differenziate",
+    "titre2": "Esercizio 48",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-048b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-048b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Nel dibattito ecologico contemporaneo si ripete spesso lo slogan rassicurante secondo cui, di fronte al riscaldamento globale, 'siamo tutti sulla stessa barca'. Sebbene tale immagine intenda evocare opportunamente la comune vulnerabilità dell'umanità entro un'unica atmosfera planetaria, essa rischia al contempo di occultare una verità storica e morale fondamentale: non tutti hanno contribuito allo stesso modo a provocare la tempesta, e non tutti dispongono delle medesime scialuppe di salvataggio per affrontarla. Proprio da questa consapevolezza nasce il concetto di 'giustizia climatica'.",
+      "Già nel 1992, la Convenzione Quadro delle Nazioni Unite sui Cambiamenti Climatici adottata al Vertice di Rio sancì il principio cardine delle 'responsabilità comuni ma differenziate'. La logica giuridica ed etica di tale principio appare limpida: i Paesi di antica industrializzazione dell'Europa e del Nord America hanno costruito la propria prosperità bruciando enormi quantità di carbone e petrolio per oltre due secoli, accumulando nell'atmosfera la quota preponderante dei gas serra oggi presenti.",
+      "Al contrario, la stragrande maggioranza dei Paesi dell'Africa, dell'Asia meridionale e dell'America Latina presenta emissioni storiche pro capite irrisorie, eppure subisce con violenza sproporzionata gli effetti più devastanti dello sconvolgimento climatico. Dalle isole del Pacifico minacciate dall'innalzamento degli oceani alle regioni del Sahel colpite dalla desertificazione, milioni di persone vedono compromessi il diritto al cibo, all'acqua e all'abitazione per colpa di un modello produttivo di cui non hanno beneficiato.",
+      "A complicare il quadro contribuisce l'ingresso sulla scena globale delle grandi economie emergenti, come la Cina e l'India, divenute oggi tra i maggiori emettitori attuali in termini assoluti mentre sollevano centinaia di milioni di cittadini dalla povertà estrema. Se da un lato è innegabile che nessuna stabilizzazione del clima sia possibile senza una rapida decarbonizzazione anche delle potenze emergenti, dall'altro queste ultime rivendicano legittimamente il diritto allo sviluppo, chiedendo che i Paesi ricchi si facciano carico per primi dei tagli più drastici e trasferiscano tecnologie pulite.",
+      "Per anni, i negoziati internazionali sul clima si sono arenati proprio sul nodo dei finanziamenti climatici e del cosiddetto meccanismo 'Loss and Damage' — il fondo destinato a risarcire i Paesi più vulnerabili per le perdite e i danni irreversibili già subiti a causa di eventi meteorologici estremi. Molti governi occidentali hanno a lungo esitato a riconoscere una responsabilità storica giuridicamente vincolante, temendo di aprire la strada a richieste illimitate di indennizzo.",
+      "Inoltre, la giustizia climatica non riguarda soltanto i rapporti tra Stati nazionali, ma attraversa profondamente l'interno di ogni singola società. Anche nei Paesi industrializzati, infatti, l'impatto delle ondate di calore, dell'inquinamento urbano e del rincaro energetico colpisce con maggiore durezza le fasce a basso reddito, gli anziani e i lavoratori esposti alle intemperie, mentre i ceti più benestanti presentano un'impronta ecologica individuale enormemente superiore.",
+      "Realizzare un'autentica giustizia climatica richiede dunque un duplice impegno solidale: sul piano internazionale, onorare gli impegni finanziari verso il Sud globale cancellando il debito ecologico e finanziario; sul piano interno, accompagnare la transizione verde con misure fiscali progressive che proteggano i cittadini più vulnerabili.",
+      "In definitiva, la lotta al cambiamento climatico non è soltanto una sfida ingegneristica di sostituzione energetica, bensì la grande questione morale del nostro secolo: non ci può essere transizione ecologica duratura se essa non è al contempo profondamente giusta ed equa."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quale limite nasconde lo slogan secondo cui 'siamo tutti sulla stessa barca' nel primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Nasconde il fatto che non tutti i Paesi hanno inquinato allo stesso modo né hanno le stesse risorse economiche per difendersi dai disastri climatici.",
+        "mots_cles": [
+          { "mot": "non tutti hanno contribuito", "variantes": ["stesso modo", "scialuppe"], "poids": 0.6 },
+          { "mot": "occultare", "variantes": ["vulnerabilità", "giustizia climatica"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "Che cosa stabilisce il principio delle 'responsabilità comuni ma differenziate' sancito a Rio nel 1992 secondo il secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Riconosce che tutti devono proteggere il clima, ma i Paesi occidentali industrializzati hanno un dovere maggiore perché hanno inquinato di più nella storia.",
+        "mots_cles": [
+          { "mot": "antica industrializzazione", "variantes": ["Europa", "Nord America"], "poids": 0.5 },
+          { "mot": "emissioni", "variantes": ["due secoli", "gas serra"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Quale posizione assumono le grandi economie emergenti come Cina e India nei negoziati sul clima secondo il quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Chiedono di poter combattere la povertà sviluppandosi, pretendendo che i Paesi già ricchi riducano per primi le emissioni e condividano tecnologie verdi.",
+        "mots_cles": [
+          { "mot": "diritto allo sviluppo", "variantes": ["povertà", "emergenti"], "poids": 0.5 },
+          { "mot": "tecnologie pulite", "variantes": ["Paesi ricchi", "tagli"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Che cos'è il meccanismo 'Loss and Damage' e perché ha incontrato resistenze in Occidente nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "È un fondo per risarcire i Paesi poveri colpiti dai disastri climatici, frenato dai governi occidentali per timore di dover pagare indennizzi illimitati.",
+        "mots_cles": [
+          { "mot": "risarcire", "variantes": ["perdite e danni", "vulnerabili"], "poids": 0.6 },
+          { "mot": "indennizzo", "variantes": ["responsabilità storica", "esitato"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "In che modo la giustizia climatica riguarda anche le disuguaglianze interne ai singoli Paesi secondo il sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché anche nelle nazioni ricche i ceti più poveri e gli anziani soffrono di più il caldo e il caro bollette pur consumando e inquinando molto meno dei ricchi.",
+        "mots_cles": [
+          { "mot": "basso reddito", "variantes": ["anziani", "calore"], "poids": 0.5 },
+          { "mot": "impronta ecologica", "variantes": ["benestanti", "superiore"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Quali due linee d'azione propone l'autore nel settimo paragrafo per realizzare un'autentica giustizia climatica?",
+        "points": 1,
+        "reponse_modele": "Aiutare economicamente i Paesi del Sud del mondo riducendo i loro debiti e usare tasse eque all'interno degli Stati per proteggere le famiglie fragili.",
+        "mots_cles": [
+          { "mot": "Sud globale", "variantes": ["debito", "impegni finanziari"], "poids": 0.5 },
+          { "mot": "fiscali progressive", "variantes": ["vulnerabili", "interno"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Analizza la tesi conclusiva dell'autore nell'ultimo paragrafo sul legame tra tecnologia ed etica nella transizione.",
+        "points": 1,
+        "reponse_modele": "Afferma che sostituire le fonti energetiche non basta a salvare il pianeta se il cambiamento non corregge anche le ingiustizie sociali tra popoli e classi.",
+        "mots_cles": [
+          { "mot": "non soltanto ingegneristica", "variantes": ["morale", "sfida"], "poids": 0.5 },
+          { "mot": "giusta ed equa", "variantes": ["duratura", "transizione"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato del verbo 'arenarsi' nel quinto paragrafo ('per anni, i negoziati internazionali sul clima si sono arenati').",
+        "points": 1,
+        "reponse_modele": "Indica il bloccarsi, l'interrompersi o il restare fermi senza riuscire ad avanzare né a trovare un accordo concreto.",
+        "mots_cles": [
+          { "mot": "bloccarsi", "variantes": ["fermarsi", "interrompersi"], "poids": 0.7 },
+          { "mot": "senza accordo", "variantes": ["avanzare", "negoziati"], "poids": 0.3 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'debito ecologico' nel settimo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Indica l'obbligo morale ed economico dei Paesi ricchi di compensare i Paesi poveri per aver sfruttato le loro risorse e inquinato l'atmosfera per secoli.",
+        "mots_cles": [
+          { "mot": "obbligo", "variantes": ["compensare", "Paesi ricchi"], "poids": 0.6 },
+          { "mot": "inquinamento storico", "variantes": ["risorse", "Sud"], "poids": 0.4 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-049b",
+    "id2": "C1-049b",
+    "titre": "Dalla linea al cerchio: l'economia circolare come alternativa al modello industriale lineare",
+    "titre2": "Esercizio 49",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-049b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-049b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Dalla prima rivoluzione industriale fino ai giorni nostri, il sistema produttivo dominante si è retto su una sequenza lineare apparentemente semplice ed efficiente: estrarre materie prime dal sottosuolo, trasformarle in merci, consumarle e gettarle via come rifiuti al termine di un ciclo di vita sempre più breve. Questo modello 'prendi, produci, usa e getta' ha tuttavia raggiunto i propri limiti fisici ed economici: da un lato esaurisce risorse naturali non rinnovabili, dall'altro sommerge ecosistemi terrestri e marini sotto montagne crescenti di scarti tossici e non biodegradabili.",
+      "Come avevano già teorizzato negli anni Settanta l'architetto ed economista svizzero Walter Stahel e successivamente la Ellen MacArthur Foundation, l'economia circolare propone un cambiamento radicale di paradigma ispirato ai cicli rigenerativi della natura stessa. In un ecosistema biologico, infatti, il concetto di 'rifiuto' non esiste: ciò che costituisce uno scarto per un organismo diventa nutrimento prezioso per un altro, chiudendo continuamente il cerchio della materia.",
+      "Applicare questo principio all'industria contemporanea significa molto più che potenziare la semplice raccolta differenziata a valle del consumo. Il cuore autentico dell'economia circolare risiede nell''ecodesign', ovvero nella riprogettazione radicale dei prodotti fin dalla fase ideativa affinché siano durevoli, modulari, facilmente riparabili, aggiornabili e composti da materiali puri e separabili che possano essere recuperati integralmente a fine vita.",
+      "Parallelamente, il modello circolare promuove una profonda evoluzione nei rapporti tra imprese e consumatori, favorendo il passaggio dal possesso esclusivo dei beni all'accesso ai servizi ('product-as-a-service'). Quando un'azienda mantiene la proprietà di un elettrodomestico, di un pneumatico o di un impianto di illuminazione e vende al cliente l'uso garantito nel tempo, essa ha tutto l'interesse economico a progettare oggetti robusti, longevi e facili da rigenerare anziché programmati per guastarsi rapidamente.",
+      "In Paesi come l'Italia, storicamente poveri di materie prime minerarie ed energetiche ma ricchi di ingegno manifatturiero, l'economia circolare rappresenta già oggi una straordinaria leva strategica. Non a caso, l'industria italiana del riciclo e del recupero dei materiali figura tra le più avanzate d'Europa, trasformando scarti tessili, metallurgici, cartari e organici in nuove materie prime seconde competitive.",
+      "Tuttavia, la diffusione su larga scala della circolarità incontra ancora notevoli barriere economiche e normative. Finché l'estrazione delle materie prime vergini resta artificialmente economica perché non incorpora i costi ambientali dei danni ecologici, il materiale riciclato fatica talvolta a competere sul piano dei prezzi, mentre il lavoro manuale di riparazione e rigenerazione risulta penalizzato da un'elevata tassazione sul lavoro rispetto alle imposte sulle risorse naturali.",
+      "Superare questi ostacoli richiede una riforma fiscale ecologica coraggiosa: ridurre le tasse sul lavoro di riparazione e manutenzione, introdurre norme europee severe contro l'obsolescenza programmata e rendere obbligatorio l'uso di quote minime di materiali riciclati nei nuovi manufatti.",
+      "In definitiva, passare dalla linea al cerchio non costituisce soltanto una risposta tecnica al problema dei rifiuti, bensì una rivoluzione culturale che ci insegna a progettare con intelligenza, a rispettare il valore della materia e a trasformare ogni fine in un nuovo inizio."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quali due conseguenze negative rendono insostenibile il modello industriale lineare secondo il primo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Consuma fino all'esaurimento le risorse naturali limitate della Terra e accumula quantità enormi di rifiuti inquinanti nell'ambiente.",
+        "mots_cles": [
+          { "mot": "esaurisce risorse", "variantes": ["non rinnovabili", "materie prime"], "poids": 0.5 },
+          { "mot": "scarti", "variantes": ["rifiuti", "tossici"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "In che modo l'economia circolare imita il funzionamento degli ecosistemi naturali secondo il secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Come in natura gli scarti di una specie nutrono un'altra senza creare spazzatura, così nell'industria ogni materiale usato deve tornare a essere risorsa.",
+        "mots_cles": [
+          { "mot": "non esiste", "variantes": ["rifiuto", "natura"], "poids": 0.5 },
+          { "mot": "nutrimento", "variantes": ["chiudendo il cerchio", "rigenerativi"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Perché l''ecodesign' è più importante della semplice raccolta differenziata secondo il terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché interviene prima, progettando oggetti robusti, facili da riparare e fatti con materiali separabili che si possono recuperare davvero a fine vita.",
+        "mots_cles": [
+          { "mot": "fase ideativa", "variantes": ["riprogettazione", "riparabili"], "poids": 0.6 },
+          { "mot": "non semplice raccolta", "variantes": ["a valle", "separabili"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Quale vantaggio ecologico offre la vendita del servizio d'uso al posto della vendita del prodotto nel quarto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Se l'azienda resta proprietaria dell'oggetto e lo affitta nel tempo, ha interesse a costruirlo resistente e facile da riparare invece che farlo rompere presto.",
+        "mots_cles": [
+          { "mot": "mantiene la proprietà", "variantes": ["accesso ai servizi", "uso"], "poids": 0.6 },
+          { "mot": "robusti", "variantes": ["longevi", "non guastarsi"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quali barriere fiscali ed economiche frenano oggi la diffusione dell'economia circolare secondo il sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "I materiali nuovi costano poco perché non pagano i danni ambientali, mentre il lavoro umano per riparare gli oggetti è tassato molto pesantemente.",
+        "mots_cles": [
+          { "mot": "materie prime vergini", "variantes": ["costi ambientali", "prezzi"], "poids": 0.5 },
+          { "mot": "tassazione sul lavoro", "variantes": ["riparazione", "penalizzato"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Perché l'economia circolare assume un valore strategico particolare per un Paese come l'Italia nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Perché l'Italia ha poche risorse naturali proprie nel sottosuolo, quindi recuperare e riutilizzare i materiali di scarto riduce la dipendenza dall'estero.",
+        "mots_cles": [
+          { "mot": "poveri di materie prime", "variantes": ["riciclo", "manifatturiero"], "poids": 0.6 },
+          { "mot": "materie prime seconde", "variantes": ["avanzate", "scarti"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Quali tre interventi legislativi propone l'autore nel settimo paragrafo per favorire la transizione circolare?",
+        "points": 1,
+        "reponse_modele": "Propone di abbassare le tasse sulle riparazioni, vietare i prodotti progettati per rompersi presto e imporre l'uso di materiali riciclati nelle fabbriche.",
+        "mots_cles": [
+          { "mot": "ridurre le tasse", "variantes": ["riparazione", "manutenzione"], "poids": 0.5 },
+          { "mot": "obsolescenza programmata", "variantes": ["quote minime", "riciclati"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'espressione 'materie prime seconde' nel quinto paragrafo.",
+        "points": 1,
+        "reponse_modele": "Indica materiali ottenuti dal recupero e dal riciclo dei rifiuti che possono essere riutilizzati dalle industrie al posto delle risorse naturali vergini.",
+        "mots_cles": [
+          { "mot": "recupero", "variantes": ["riciclo", "rifiuti"], "poids": 0.6 },
+          { "mot": "riutilizzati", "variantes": ["al posto", "vergini"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'aggettivo 'modulari' nel terzo paragrafo ('affinché siano durevoli, modulari, facilmente riparabili')?",
+        "points": 1,
+        "reponse_modele": "Indica oggetti composti da singole parti o componenti indipendenti che possono essere smontati, sostituiti o aggiornati separatamente senza buttare l'intero prodotto.",
+        "mots_cles": [
+          { "mot": "parti", "variantes": ["componenti", "sostituiti"], "poids": 0.6 },
+          { "mot": "separatamente", "variantes": ["smontati", "non buttare"], "poids": 0.4 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C1-050b",
+    "id2": "C1-050b",
+    "titre": "Cemento e clorofilla: il rapporto conflittuale tra sviluppo urbano e conservazione degli ecosistemi",
+    "titre2": "Esercizio 50",
+    "audios": [
+      {
+        "id": "audio-it-read-c1-050b-1",
+        "url": "soundcloud.com"
+      },
+      {
+        "id": "audio-it-read-c1-050b-2",
+        "url": "soundcloud.com"
+      }
+    ],
+    "texte": [
+      "Per la prima volta nella storia dell'umanità, oltre la metà della popolazione mondiale risiede oggi in aree urbane, e secondo le proiezioni delle Nazioni Unite tale quota supererà il settanta per cento entro la metà del secolo. Questa espansione metropolitana vertiginosa ha trasformato le città nei principali motori dell'innovazione culturale ed economica contemporanea, ma al contempo ha reso sempre più acuto il conflitto tra la crescita edilizia e la conservazione degli ecosistemi naturali circostante.",
+      "Nei decenni del boom economico del secondo dopoguerra, lo sviluppo urbano in molti Paesi occidentali — e in modo particolarmente intenso in Italia — ha seguito un modello espansivo e predatorio basato sul consumo incessante di suolo agricolo e naturale. Intere fasce costiere, pianure fertili e aree periurbane sono state ricoperte da colate di cemento, centri commerciali e infrastrutture stradali, secondo la logica della cosiddetta 'città diffusa' a bassa densità che moltiplica l'uso dell'automobile privata e frammenta gli habitat selvatici.",
+      "Le conseguenze ecologiche di questa impermeabilizzazione del terreno si manifestano oggi con drammatica evidenza ogni volta che si verificano eventi meteorologici estremi. Privato della propria capacità naturale di assorbire l'acqua piovana, il suolo cementificato trasforma anche piogge intense ma non eccezionali in alluvioni devastanti, mentre durante l'estate l'asfalto e gli edifici accumulano calore generando pericolose 'isole di calore urbane' che aggravano la mortalità tra gli anziani.",
+      "Come aveva già intuito con straordinaria lungimiranza l'urbanista e attivista Jane Jacobs nella sua opera celebre 'Vita e morte delle grandi città', una città sana non può essere progettata come una macchina meccanica separata dai cicli biologici della natura, bensì come un ecosistema vivente complesso in cui la qualità della vita umana dipende dalla ricchezza degli spazi verdi e dalla biodiversità urbana.",
+      "Negli ultimi anni, fortunatamente, l'architettura e la pianificazione territoriale più avanzate stanno sperimentando una riconciliazione creativa tra spazio costruito e natura attraverso le cosiddette 'soluzioni basate sulla natura' ('nature-based solutions'). Dalla forestazione urbana alla creazione di tetti e facciate vegetali — come il celebre Bosco Verticale di Milano progettato da Stefano Boeri — fino al ripristino dei corsi d'acqua tombati e dei parchi fluviali, gli alberi e le piante tornano a essere riconosciuti come vere e proprie infrastrutture ecologiche indispensabili per filtrare l'aria, abbassare le temperature e favorire il benessere psicologico dei cittadini.",
+      "Tuttavia, questa rinascita verde delle metropoli nasconde anche un insidioso paradosso sociale noto come 'gentrificazione verde'. Quando la riqualificazione ecologica di un quartiere avviene senza politiche pubbliche di tutela abitativa, l'aumento di valore degli immobili adiacenti ai nuovi parchi finisce spesso per espellere proprio gli abitanti a basso reddito, riservando il diritto alla natura urbana ai soli ceti benestanti.",
+      "Armonizzare lo sviluppo urbano con la tutela degli ecosistemi impone pertanto regole urbanistiche rigorose: azzerare il consumo netto di nuovo suolo privilegiando la rigenerazione degli edifici dismessi e delle aree industriali abbandonate, potenziare il trasporto pubblico e garantire una distribuzione equa degli spazi verdi in tutti i quartieri popolari.",
+      "In definitiva, la città del XXI secolo non potrà più crescere contro la natura divorando il proprio territorio, ma dovrà imparare a fiorire dentro la natura stessa, diventando un laboratorio di convivenza armoniosa tra civiltà umana e mondo vivente."
+    ],
+    "questions": [
+      {
+        "id": "Q1",
+        "question": "Quali caratteristiche e danni presenta il modello della 'città diffusa' descritto nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "È un'espansione disordinata fatta di case sparse, strade e centri commerciali che consuma terreni agricoli, obbliga a usare l'auto e divide gli ambienti naturali.",
+        "mots_cles": [
+          { "mot": "consumo di suolo", "variantes": ["cemento", "agricolo"], "poids": 0.5 },
+          { "mot": "automobile", "variantes": ["frammenta", "habitat"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q2",
+        "question": "In che modo l'impermeabilizzazione del suolo aggrava sia le alluvioni sia il caldo estivo secondo il terzo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Il cemento impedisce alla terra di assorbire la pioggia causando inondazioni, e in estate l'asfalto trattiene il calore facendo salire troppo le temperature.",
+        "mots_cles": [
+          { "mot": "assorbire", "variantes": ["piovana", "alluvioni"], "poids": 0.5 },
+          { "mot": "isole di calore", "variantes": ["asfalto", "anziani"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q3",
+        "question": "Che cosa sono le 'nature-based solutions' illustrate nel quinto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Sono progetti urbani che usano alberi, tetti verdi, palazzi ricoperti di piante e fiumi riaperti per pulire l'aria, rinfrescare le città e migliorare la salute.",
+        "mots_cles": [
+          { "mot": "forestazione urbana", "variantes": ["Bosco Verticale", "vegetali"], "poids": 0.6 },
+          { "mot": "infrastrutture ecologiche", "variantes": ["filtrare", "temperature"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q4",
+        "question": "Che cos'è il paradosso della 'gentrificazione verde' denunciato nel sesto paragrafo?",
+        "points": 1,
+        "reponse_modele": "Quando si creano nuovi parchi e giardini in un quartiere popolare, gli affitti salgono così tanto che gli abitanti poveri sono costretti ad andarsene.",
+        "mots_cles": [
+          { "mot": "aumento di valore", "variantes": ["immobili", "parchi"], "poids": 0.5 },
+          { "mot": "espellere", "variantes": ["basso reddito", "benestanti"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q5",
+        "question": "Quali regole urbanistiche propone l'autore nel settimo paragrafo per conciliare città ed ecologia?",
+        "points": 1,
+        "reponse_modele": "Propone di fermare il consumo di terreni vergini ristrutturando vecchie fabbriche abbandonate, migliorare i mezzi pubblici e creare parchi anche nelle periferie.",
+        "mots_cles": [
+          { "mot": "azzerare il consumo", "variantes": ["rigenerazione", "dismessi"], "poids": 0.6 },
+          { "mot": "trasporto pubblico", "variantes": ["spazi verdi", "popolari"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q6",
+        "question": "Analizza il pensiero dell'urbanista Jane Jacobs citato nel quarto paragrafo.",
+        "points": 1,
+        "reponse_modele": "Sostiene che la città non va trattata come una macchina artificiale isolata, ma come un organismo vivente legato agli equilibri biologici della natura.",
+        "mots_cles": [
+          { "mot": "non macchina", "variantes": ["ecosistema vivente", "complesso"], "poids": 0.6 },
+          { "mot": "biodiversità", "variantes": ["cicli biologici", "spazi verdi"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q7",
+        "question": "Spiega il senso della contrapposizione finale nell'ultimo paragrafo tra crescere 'contro la natura' e fiorire 'dentro la natura'.",
+        "points": 1,
+        "reponse_modele": "Significa passare da un'edilizia che distrugge il territorio esterno a un modo di abitare che integra alberi, acqua ed ecosistemi all'interno della vita cittadina.",
+        "mots_cles": [
+          { "mot": "non divorando", "variantes": ["contro", "territorio"], "poids": 0.5 },
+          { "mot": "convivenza", "variantes": ["dentro", "armoniosa"], "poids": 0.5 }
+        ]
+      },
+      {
+        "id": "Q8",
+        "question": "Spiega il significato dell'espressione 'corsi d'acqua tombati' nel quinto paragrafo.",
+        "points": 1,
+        "reponse_modele": "Indica fiumi o torrenti cittadini che in passato sono stati coperti con strade e cemento, facendoli scorrere sottoterra come tubature.",
+        "mots_cles": [
+          { "mot": "coperti", "variantes": ["sottoterra", "cemento"], "poids": 0.6 },
+          { "mot": "fiumi", "variantes": ["torrenti", "strade"], "poids": 0.4 }
+        ]
+      },
+      {
+        "id": "Q9",
+        "question": "Che cosa indica l'espressione 'aree periurbane' nel secondo paragrafo?",
+        "points": 1,
+        "reponse_modele": "Indica le zone di passaggio situate ai margini delle grandi città, dove l'ambiente urbano si mescola con i campi e la campagna.",
+        "mots_cles": [
+          { "mot": "margini", "variantes": ["periferia", "intorno"], "poids": 0.6 },
+          { "mot": "campagna", "variantes": ["città", "transizione"], "poids": 0.4 }
+        ]
+      }
+    ]
   }
 ]
+
